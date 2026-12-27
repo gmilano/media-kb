@@ -26917,3 +26917,190 @@ the wrong fix), `181-D4` (`unrestricted`/`unencumbered`), `181-D5` (an index fil
    (`164-R6`, **honoured**), secondary press's characterisation of a statute (`Trend 757`, **honoured:
    every regional claim marked †**), and `gh api .../contents` as a retrieval channel (`157-R3`,
    **thirtieth**).
+
+---
+
+## Trend 879 (`#726`) — 🥇🥇🥇 **A legal-form suffix is not a region, and the test fails in both directions at once**
+
+`180-R5` proposed reading a holder's region from a legal-form suffix (`Ltda`, `S.A.`, `S.A. de C.V.`,
+`EIRELI`, `SciELO`). Measured before the seal over the **721** licence bodies this KB has committed:
+**3** carry one in a copyright line, and **2 of the 3 are EMEA** — `Odoo S.A.` (Belgium),
+`YMAGIS S.A.` (France). Measured after the harvest: the single genuine LATAM holder found this pass
+writes **`Globo Comunicação e Participações S/A`** — **a slash, not dots** — which the vocabulary
+cannot match. **False positive 2 of 3; false negative on the one case it was built for.** The suffix
+is a company-law artefact shared across the Romance-language world; it was never a geography.
+⇒ **Place a holder by reading its NAME, and say that is what you did.**
+
+## Trend 880 (`#727`) — 🥇🥇🥇 **`Pattern 517` is retired, and the decomposition is worth more than the number**
+
+Scored on the sub-1,500 B band proposed as its rescue, the MIT byte screen returns **26.7 % exact
+(32 of 120 scoreable)** over the 150 band bodies of passes 174–180 against a sealed bar of **≥ 85 %** —
+**refuted by 58.3 points**, and nomination 1's own stated consequence retires it. Three populations
+give **26.7 %**, **87.5 %** (pass 181's bodies) and **58.8 %** (31 bodies fetched this pass).
+**A screen whose rate moves 60 points with the population is measuring the population.** The residual
+decomposes mechanically: `bytedance/deer-flow` misses by **+41 B** and carries a **second copyright
+line of exactly +41 B**; `globocom/m3u8` (**+45**) and `globocom/hlsclient` (**+51**) carry one holder
+line and **58 B / 64 B of prose above the notice**. ⇒ **The formula models a single-holder,
+no-preamble, canonical-wrap file; roughly a fifth of real MIT files are not that. Flag for reading;
+never assert, confirm or withdraw.**
+
+## Trend 881 (`#728`) — 🥇🥇 **A fifth of MIT bodies cannot be scored by the formula at all, and one of them is the control that vouched for it**
+
+`Pattern 517` hard-requires the literal `Copyright (c) `. **30 of 150 (20.0 %)** band bodies do not
+carry it: **18** write `Copyright 2023 Oliver Lau` with no marker, **2** write `Copyright (C)` with a
+capital the case-sensitive regex misses, **2** use `©`. The `Copyright 2023 Oliver Lau` body is
+**`607011/sudokuplusplus`** — the file pass 181 **printed as its own must-hit control**, calling
+1,057 B *"`Pattern 517`'s own base constant"*. ⇒ **An unscoreable file was used as evidence for the
+scorer. Before citing a body as a control, run the instrument on it.**
+
+## Trend 882 (`#729`) — 🥇🥇🥇 **The figure "11" was the gate's TOTAL, published as one of its rules**
+
+Pass 181 reported *"the older committed gate has an empty-row rule and reports **11**"*. Re-run:
+**R2 (empty) = 10**, R3 = 1, R5 = 1, **TOTAL = 12** on the published tree; **R2 = 10, TOTAL = 11** on
+its seal-time tree. **The empty-row count was never 11 in any tree** — 11 was the total defect count.
+The row denominator matches no tree either: **19,600** published against **19,500** at seal and
+**19,604** at publication. And the `R3` defect is **pass 181's own reporting table**
+(`intel/trends.md:26713`), flagged because the word `placeholder` sits in its header — `176-R2` inside
+the instrument. ⇒ **Quote a gate's RULE, never its total, and name the rule.**
+
+## Trend 883 (`#730`) — 🥇🥇🥇 **A denominator can be a chimera: true of no tree at all**
+
+Nomination 2 stated *"578 `## Pattern` headings whose highest number is 534"*. The parent commit reads
+**578 / max 530**; the commit **containing** the nomination reads **584 / max 536**. **The pair was
+never true of any tree.** `177-R1`'s ninth reproduction, and the first where the two halves of one
+figure come from **different snapshots** rather than from one stale one. ⇒ **`Pattern 527` is not
+enough: re-derive both halves of a figure, from the same tree, and name the tree.**
+
+## Trend 884 (`#731`) — 🥇🥇 **`181-D4` is not a one-off; it is the house style, at 4 instances in 584 headings**
+
+**65** patterns state a score of the form "N of N"; **53** state a population under 50. Four name a
+class whose exemplar is **absent from their own stated population**: `Pattern 419` (an all-positive
+sample of 2 riders, its counterexample named outside it), `Pattern 202` (a class priced from passes
+75–76 against a population of 4 from a later pass), `Pattern 412` (*"copyleft every time — 3 of 3"*),
+and 🥇🥇🥇 `Pattern 517` itself (*"10 of 10 exact over **1,063–1,106 B**"* — **a byte window that
+excludes by construction the modified notice the screen exists to flag**). ⇒ **State the population a
+rule was measured on AND the class it would take to falsify it. If the second is absent from the
+first, the score is not a score.**
+
+## Trend 885 (`#732`) — 🥇🥇🥇 **The search channel is saturated for this industry; the ORG axis is not**
+
+Across 8 GitHub queries and 5 web searches, **31** candidates surfaced and **23 were already held
+(74.2 %)** — **15 of 16 (93.8 %)** in the ranked batch. Seven ranked capability queries produced **3**
+new slugs between them; **one organisation (`org:globocom`, 268 repos) produced 6.** ⚠️ Multi-term
+queries are a separate trap: four four-term queries returned **0** because GitHub ANDs the terms.
+⇒ **At a few thousand catalogued slugs, ranked capability search returns the catalogue. Probe
+ORGANISATIONS — name the companies in the region and read their orgs.**
+
+## Trend 886 (`#733`) — 🔴 **A classifier that honours a rule in its comments can still break it in its order**
+
+This pass's own verifier tested `GNU GENERAL PUBLIC LICENSE` + `version 3` **before** `GNU LESSER`,
+so **every LGPL-3.0 body read as GPL-3.0** — the LGPL-3.0 text opens by *incorporating the terms and
+conditions of version 3 of the GNU General Public License*. It produced a **false accusation** against
+`DeepLabCut/DeepLabCut` (catalogued LGPL-3.0, 7,651 B), caught because a **catalogued row acted as the
+oracle for the instrument** — `172-R3` inverted. The same run printed *"20 spellings × 2 branches"*
+while probing **10 spellings on 2 branches**. ⇒ **`179-D3`/`180-D6` are ORDERING rules, and an ordering
+rule is kept in the sequence of branches, not in the comment above them. Assert the ordering contract
+at import.**
+
+## Scorecard — pass 182 (the SHARED-SUFFIX plane)
+
+| Prediction | Verdict | Measured |
+| --- | --- | --- |
+| `182-P1` — `Pattern 517` bounded to the sub-1,500 B band, as a rate | 🔴 **REFUTED** on the sealed bar; age clause **CONFIRMED** | **26.7 %** exact on the older half (bar ≥ 85 %) — short by **58.3 points**; fresh half **87.5 %**, difference **+60.8** (bar ≥ +8). Consequence taken: **the screen is retired, not bounded** |
+| `182-P2` — the validation-population audit | ✅ **HIT**, both clauses | **53** patterns state a population under 50 (bar ≥ 8); **4** name a class whose exemplar is absent from it (bar ≥ 3): `419`, `202`, `412`, `517` |
+| `182-P3` — one LATAM grant file, suffix test replaced first | ✅ **HIT**, and over the bar | **5** permissive repos whose notice names a Brazilian holder (bar ≥ 3), **all 5 new** (bar ≥ 1) |
+| `182-P4` — the row layer | 🟡 **SPLIT** | **3** agents against a bar of **5** — clause **NOT MET**, stated not padded; **6** foundational repos (bar ≥ 5) ✅; **1** real cell-vs-file disagreement over **14** bodies read (bar ≥ 1) ✅ |
+| `182-P5` — the row-hygiene figure reproduces at exactly 11 | 🔴 **REFUTED** | **R2 = 10**, not 11 — and **11 was the gate's TOTAL defect count**, never an empty-row count |
+
+**2 HIT — 2 REFUTED — 1 SPLIT.** 🥇 **Sixth consecutive pass of this KB in which the REFUTED line
+produces the headline**, and the first in which a refutation *corrected the meaning of a published
+number* rather than its value.
+
+🔴 **`182-P4`'s agent clause is recorded as a miss and not rewritten.** Three real agents were found
+where five were sealed. A prediction rewritten after the result is not a prediction (`181-P5`'s rule,
+honoured here against my own interest).
+
+🥇🥇 **The catalogue won 13 of 14 and lost 1, and the loss is the useful one.** `grame-cncm/faust` is
+catalogued **GPL-2.0**; its only reachable licence file states **LGPL-2.1** (27,544 B, read, holders
+GRAME + INRIA). **The published cell is stricter than the file** — the opposite of every licence error
+this KB has caught before, and it would have talked a studio out of a substrate it could lawfully link
+against. `172-R3` reaches its **eighteenth** reproduction with the catalogue ahead on the sample.
+
+🔴 **Two self-inflicted defects are published rather than quietly fixed:** a licence classifier whose
+branch order broke the ordering rule it cites (`Trend 886`), and an `N of N` extractor that read
+`GPL-2.0/3.0` as *"2 of 3"* and **inflated 65 patterns to 93** before being caught by reading
+`Pattern 252` and finding it states no score at all.
+
+## Nominations for pass 183 (media reads its own first)
+
+1. 🥇🥇🥇 **RUN THE ORG AXIS DELIBERATELY, ACROSS ALL FOUR REGIONS.** One organisation out-yielded seven
+   ranked capability queries **6 to 3** this pass, and it broke a twenty-pass regional gap. This has
+   never been run as a method. ⚠️ **Re-derive the denominator first (`Pattern 527`, and `Trend 883`:
+   both halves from the SAME tree):** this pass's already-held rate was **74.2 % over 31 candidates**,
+   and the catalogue stood at **3,344 distinct slugs carrying both a GitHub URL and a licence token,
+   over 5,312 such rows**. **Prediction to seal: a named list of ≥ 12 broadcaster and publisher
+   organisations, 3 per region, yields ≥ 8 permissive repositories new to this KB, i.e. a new-row rate
+   at least 3× the 6.5 % the ranked queries returned.** Falsifier: < 8, which makes `org:globocom` a
+   property of Globo rather than of the axis. ⚠️ **A 422 is not a zero (`168-R5`) — print the probed
+   list, including the orgs that do not exist.**
+2. 🥇🥇🥇 **THE UNSCOREABLE-BY-CONSTRUCTION AUDIT, generalised from `Trend 881`.** 20.0 % of band MIT
+   bodies cannot be scored by `Pattern 517` because they lack the literal `Copyright (c) `. The
+   question is how much of this KB's licence metrology rests on tokens its own corpus does not carry.
+   **Prediction to seal: of the patterns that define a matcher over licence text, ≥ 4 key on a literal
+   string absent from ≥ 10 % of the 721 committed bodies, and ≥ 1 keys on a string absent from a
+   majority.** Falsifier: < 4. ⚠️ **Case-sensitivity is the first axis to vary (`48-L3`, `170-R9`, and
+   the 2 `Copyright (C)` bodies this pass) — and flatten whitespace before matching (`167-R5`).**
+3. 🥇🥇 **SETTLE `grame-cncm/faust`, AND WITH IT THE "STRICTER THAN THE FILE" CLASS.** This pass found
+   the catalogue's first error that costs a client *freedom it was entitled to*. **Prediction to seal:
+   probing the catalogue for rows whose published family is STRICTER than the file (GPL where the file
+   is LGPL, AGPL where the file is GPL, copyleft where the file is permissive) returns ≥ 3 further
+   instances over ≥ 40 bodies read.** Falsifier: 0, which makes `faust` an isolated transcription slip.
+   ⚠️ **Never return after the first grant (`173-R1`/`179-D5`) — `faust`'s file sits at `COPYING.txt`
+   behind 19 spellings, and its first line is a product version, not a title.**
+4. 🥇 **PROBE JAPAN IN JAPANESE.** APAC carried this pass on Korean statute and a Fuji TV figure, both
+   from English secondary press, and **no native-term probe was run** in the world's third-largest media
+   market. **Prediction to seal: native-term probes (`字幕`, `放送`, `生成AI`, `報道`) return > 0 in
+   `search/repositories` and surface ≥ 2 permissive repositories new to this KB.** Falsifier: 0, which
+   would place the gap in Japan's publishing culture rather than in the probe — **and would be the first
+   honest basis for saying so.** ⚠️ **Run the frontier check first (`44-R1`): short CJK tokens are
+   substrings of longer words.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a THIRTY-SECOND pass.** `152-R0` stands: an unattended pass may
+   **BUILD** and may **not PUBLISH outward**. This pass holds a catalogued row naming a stricter licence
+   family than its file, two `NOASSERTION` badges over canonical MIT, and a published Apache-2.0 byte
+   constant that **1 of 5 genuine files** matches. **Nothing was filed, mailed or reported; no maintainer,
+   standards body, directory, foundry or regulator was contacted. Left for a human.** ⚠️ **And
+   `gmilano/media-kb` ships NO licence file** for its own 20,000-plus rows — **fourteen passes old**.
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a legal-form suffix as a REGION**
+   (`Trend 879`; `S.A.` is 2-of-3 EMEA and Brazil writes `S/A`); 🥇🥇🥇 **a gate's TOTAL quoted as one
+   of its RULES** (`Trend 882`; *"11 empty rows"* was 10 empty + 1 column-count); 🥇🥇🥇 **a figure whose
+   two halves come from different trees** (`Trend 883`; 578/534 true of neither); 🥇🥇🥇 **a byte window
+   as a validation population for a byte screen** (`Pattern 517`'s *"10 of 10 over 1,063–1,106 B"*
+   excludes the modified notice by construction); 🥇🥇 **a control cited without running the instrument
+   on it** (`Trend 881`; `607011/sudokuplusplus` is unscoreable by the screen it vouched for);
+   🥇🥇 **a family test whose ORDER contradicts its own comment** (`Trend 886`; GENERAL before LESSER);
+   🥇🥇 **`N of N` matched loosely** (`GPL-2.0/3.0` reads as *"2 of 3"*; 65 inflated to 93);
+   🥇 **a four-term GitHub query** (the terms are ANDed; four such queries returned 0);
+   🥇 **a 200 on a RENAMED slug as a statement about the owner** (`calesthio/OpenMontage` still answers
+   the AGPL body eight passes after the rename was recorded); plus all carried: `curl -sI | head -1`
+   (`181-R1`, **confirmed verbatim: `HTTP/1.1 200 Connection Established` for a 404**), `S.A.` without a
+   frontier check (`44-R1`/`181-R2`, **2 bound / 3 substring**), a directory's licence field (`180-R7`),
+   a fork's grant file as a statement about the fork (`180-R8`, **third instance:
+   `alfadur7/llm-wiki-newsroom` ships `SamurAIGPT`'s notice**), `NOASSERTION` as a claim the licence is
+   unknown (`175-R3`/`164-R7`, **two instances: `globocom/m3u8` and `globocom/hlsclient` are canonical
+   MIT**), a published BYTE RANGE for Apache-2.0 (`172-R4`, **widest measurement yet: 5,746 B spread
+   across five genuine files, 1 of 5 at the constant**), a nomination's denominator (`Trend 851`/
+   `Pattern 527`, **ninth reproduction**), the MIT byte formula as anything but a screen (`148-R3`/
+   `Pattern 517`, 🔴 **RETIRED this pass as an assertion instrument**), a sweep's zero as a statement
+   about the class (`171-R3`, **and a four-term query is its cheapest form**), a `search/repositories`
+   422 as evidence (`168-R5`, **honoured: five non-existent orgs printed, not counted as zero**), a
+   project's documentation language as its owner's region (`168-R7`, **and `Trend 879` closes the
+   substitute that replaced it**), a control PRINTED rather than ASSERTED (`168-R1`, **honoured: it
+   caught `Trend 886`**), `gh api repos/{slug}` as a channel (`174-R3`, **twelfth: 403 for every
+   unattached repository**), `gh api .../contents` as a retrieval channel (`157-R3`, **thirty-first**),
+   `git ls-remote` as proof of a current owner (`147-R3`/`145-R3`, **and a raw 200 on a stale slug is
+   its weaker form**), a licence family decided by a MENTION (`165-R1`), a `NOTICE` read as a grant
+   (`165-R12`), secondary press's characterisation of a statute (`Trend 757`, **honoured: every regional
+   claim marked †**), a per-LINE grep for a grant verb (`167-R5`, **honoured: flattened throughout**),
+   a text-mode read as a byte measurement (`178-D1`, **honoured: binary throughout**), and a globbed
+   `LICENSE*` on a case-sensitive host (`170-R9`, **honoured: explicit spellings, and `LICENCE` found
+   the National Archives row**).

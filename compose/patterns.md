@@ -25640,3 +25640,148 @@ starting point. 🔴 **Four cautions, all measured this pass and none inferred:*
 4. **Nothing in this stack has been deployed or exercised.** `G66-7` execution debt, **thirty-fourth
    consecutive pass**: the stack is assembled from **files read**, not from a pipeline run against a real
    MXF asset.
+
+## Pattern 537 — The LATAM newsroom pipeline, assembled only from files read at pass 182
+
+**Why it sells.** It is the first stack in this KB that a Latin American engagement can start from
+**Latin American code** — MIT, from the largest broadcaster in the region, with Brazil's
+seat-in-country decree turning local presence into a compliance asset rather than a cost.
+
+**The spine, every licence read to the byte this pass:**
+
+| Stage | Component | Licence (READ) | What it contributes |
+| --- | --- | --- | --- |
+| Author | [globocom/megadraft](https://github.com/globocom/megadraft) | MIT, 1,096 B | The editing surface and, critically, a **structured document model** (Draft.js) rather than HTML soup |
+| Render — web | the same model | MIT | One model, no second copy to drift |
+| Render — mobile | [globocom/react-native-draftjs-render](https://github.com/globocom/react-native-draftjs-render) | MIT, 1,098 B | Renders the **same** model natively; notice names *Globo Comunicação e Participações S/A* |
+| Package | [globocom/m3u8](https://github.com/globocom/m3u8) | MIT, 1,135 B (badged `NOASSERTION`) | HLS playlist parse/serialise for any video in the story |
+| Deliver | [globocom/hlsclient](https://github.com/globocom/hlsclient) | MIT, 1,141 B (badged `NOASSERTION`) | Reference consumer; **stale since 2016 — read it, do not depend on it** |
+| Resolve | [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) | Apache-2.0, 10,173 B | The asset-reference seam so the agent resolves once and every tool agrees |
+| Caption | [open-ribbi/velocut](https://github.com/open-ribbi/velocut) | MIT, 1,065 B | Local-first cut driven by an agent, not a timeline |
+
+**Wiring the agent, concretely.**
+
+1. **Agent writes into the MODEL, never the rendered page.** Megadraft's content state is JSON blocks
+   with entity ranges. A headline-variant or style-guide agent emits **block patches**, so the mobile
+   renderer picks the change up with no second integration. ⛔ **Do not let an agent emit HTML here** —
+   it strips the entity ranges that both renderers depend on.
+2. **Resolve every asset reference through OpenAssetIO before the agent sees it.** The agent receives a
+   resolved locator, not a path. This is what keeps one pipeline working across a DAM migration.
+3. **Parse and re-emit playlists with `m3u8`, and treat `hlsclient` as documentation.** The parser is
+   maintained to 2025; the client stopped in 2016. **Read the client for the protocol, write your own
+   consumer.**
+4. **Pin the Globo components by commit, not by tag.** Three of the six last pushed in 2016, 2020 and
+   2024. MIT means you may vendor them; **vendor them deliberately** and record the commit.
+5. 🔴 **Do not infer the holder from the badge.** Two of these are badged `NOASSERTION` and both are
+   canonical MIT read to the byte. **Read the file, record the bytes, cite the notice.**
+
+🥇 **The sellable sentence:** *"Your newsroom's content model, its two renderers and its delivery
+parser are MIT and were written in Brazil. We add the agent layer and the conformance record, and you
+own the result."*
+
+---
+
+## Pattern 538 — Probe ORGANISATIONS, not capabilities, once a catalogue passes a few thousand rows
+
+**Problem it prevents.** Spending a pass's whole search budget to rediscover your own catalogue. At
+pass 182 this KB held **3,344 distinct slugs** carrying both a GitHub URL and a licence token. Eight
+`search/repositories` queries and five web searches surfaced **31** candidates of which **23 were
+already held (74.2 %)** — **15 of 16 (93.8 %)** in the ranked batch. **Seven ranked capability queries
+produced 3 new slugs; one organisation produced 6.**
+
+**Recipe.**
+
+1. **Name the companies, by region, before you write a query.** Broadcasters, publishers, public
+   service media, exchanges, agencies. This is domain knowledge, not search.
+2. **Probe `org:<name>` and sort by stars.**
+
+   ```
+   gh api -X GET search/repositories -f q="org:globocom" -f sort=stars -f per_page=15 \
+     --jq '.total_count as $t | "total=\($t)", (.items[] |
+       "\(.full_name)\t\(.license.spdx_id // "NONE")\t\(.stargazers_count)*\t\(.pushed_at[0:10])")'
+   ```
+
+3. 🔴 **Record the 422s as PROBED, never as zero.** `org:televisa`, `org:folha`, `org:clarinhub`,
+   `org:gruporecord`, `org:rtve` all return **HTTP 422** — *"the listed users and repositories cannot
+   be searched"*. That means **no org under that exact name**, not that the company publishes nothing
+   (`168-R5`). Print the list.
+4. ⚠️ **Never AND four terms.** `agent subtitle dubbing localization pushed:>2026-11-01 stars:>40`
+   returns **0**; so do three more four-term queries. GitHub ANDs them. **Two terms plus one qualifier
+   is the working shape.**
+5. **Then read the licence file of everything you keep** (`Pattern 412`, `Pattern 275`), because an org
+   probe gives you a badge and a badge is not a grant.
+
+**Measured at pass 182:** new-row rate **6.5 %** from ranked capability queries against **100 % of the
+6 read** from one organisation. ⚠️ **One organisation is an anecdote; nomination 1 of pass 183 prices
+the axis at 12 orgs across 4 regions.**
+
+---
+
+## Pattern 539 — State the population a rule was measured on AND the class that would falsify it
+
+**Problem it prevents.** `181-D4`, which pass 182 measured to be the house style rather than an
+accident: **4 of the 584 pattern headings** in this KB name a class whose exemplar is **absent from
+their own stated validation population**, and **53 state a population under 50**.
+
+**The four instances, as a worked example of the defect:**
+
+| Pattern | Stated score | The class it names | Why the population could not falsify it |
+| --- | --- | --- | --- |
+| `Pattern 419` | *"fired on 2 of 2 riders"* | `NOASSERTION` detects a rider | **No negatives in the population.** Its own text names `contentauth/c2pa-rs` as a clean `NOASSERTION` — **outside** the 2 |
+| `Pattern 202` | *"3 of 4"* ordinary | a *bespoke restriction* | The exemplar (MVT License 1.1) is from **passes 75–76**, not from the **4** resolved in the stated pass |
+| `Pattern 412` | *"3 of 3"* | README-only licences are *copyleft every time* | An **all-positive sample of three**; one permissive instance refutes it and none was sought |
+| `Pattern 517` | *"10 of 10 exact over 1,063–1,106 B"* | an unmodified MIT template | 🥇🥇🥇 **A byte window excludes the MODIFIED notice by construction** — the very thing the screen exists to flag |
+
+**Recipe — two lines added to any rule you publish.**
+
+1. **`Population:`** what was measured, with its size **and the tree it was read from** (`Trend 883`:
+   a figure whose halves come from different commits is true of neither).
+2. **`Falsifier present:`** the class whose instance would break the rule, and **whether the population
+   contained one**. If it did not, the score is a description of the population.
+
+```python
+def report(rule, population, falsifier_instances):
+    assert falsifier_instances >= 1, (
+        f"{rule}: population of {len(population)} contains no instance that could falsify it; "
+        f"report as DESCRIPTIVE, never as a score")
+```
+
+⚠️ **This is why `Pattern 517` is retired rather than repaired.** Its rate over three populations reads
+**26.7 % / 87.5 / 58.8 %**. A screen whose number moves 60 points with the population is **measuring
+the population**, and no bound rescues it — only reading the file does.
+
+---
+
+## Pattern 540 — Read a licence file whose FIRST LINE is not a title
+
+**Problem it prevents.** `Pattern 275` step 3 says *"read the first line"*. At pass 182 the most
+consequential file of the pass opens with **`FAUST compiler, Version 2.95.5`** — a product release
+string. The first line identifies nothing, and a classifier reading only the head returns `UNKNOWN`
+or, worse, the wrong family.
+
+**Recipe.**
+
+1. **Probe past the common spellings.** `grame-cncm/faust`'s grant is at **`COPYING.txt`**, reached
+   only after **9 further spellings × 2 branches**. Include `COPYING.txt`, `COPYING.md`,
+   `COPYING.LESSER`, `GPL.txt`, `LICENSE.GPL`, `licence.txt`.
+2. **Classify on the GRANT CLAUSE, scanning the whole flattened body, not the head.** The clause here
+   sits on lines 5–8: *"under the terms of the GNU Lesser General Public License … either version 2.1
+   of the License, or (at your option) any later version."*
+3. 🔴 **Order the qualifier families BEFORE the plain one.** `LESSER` and `AFFERO` must be tested before
+   `GNU GENERAL PUBLIC LICENSE`, because the LGPL-3.0 text **opens by incorporating the GPL-3 terms**
+   and GPL-3 §13 is **titled** *"Use with the GNU Affero General Public License"*. Pass 182's own
+   verifier shipped this backwards and manufactured a false accusation against `DeepLabCut/DeepLabCut`.
+
+   ```python
+   if "gnu affero general public license" in head:  return "AGPL-3.0"
+   if "gnu lesser general public license" in head:  return "LGPL-3.0" if "version 3" in head else "LGPL"
+   if "gnu general public license" in head and "version 3" in head: return "GPL-3.0"
+   ```
+
+4. **Count the grant clauses before you report one** (`173-R1`/`179-D5`). A compiler and its standard
+   library are routinely licensed differently in the same repository — which is exactly the open
+   question `faust` leaves.
+5. 🥇 **When the file disagrees with your catalogue, check which way the error RUNS.** `faust` is
+   catalogued **GPL-2.0** and its file says **LGPL-2.1** — the cell is **stricter** than the file. That
+   costs a client *freedom it was entitled to* (LGPL permits dynamic linking into a proprietary
+   deliverable; GPL-2.0 does not). **Flag it, price both postures, and let a human settle it.**

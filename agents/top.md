@@ -15256,3 +15256,56 @@ difference is **not** the dual-grant class pass 180 found:
 *aggregate notice*, and the project's own grant is the one at the head. This is why `181-D6` below had
 to be fixed before any of these could be read correctly.
 <!-- as-of-scope: END pass 181 -->
+
+---
+
+## Pass 182 (2026-12-27) — the SHARED-SUFFIX plane: 🥇🥇🥇 **three agents verified by reading the file, and the only NEW rows of the pass came from navigating to an organisation, not from any search**
+
+**What was probed.** 8 `search/repositories` queries and 5 web searches surfaced **31** candidate
+slugs. **23 were already held by this KB** — and in the second batch, **15 of 16**. The ranking is
+saturated for this industry: at 3,344 distinct catalogued slugs, the top of every media query is this
+catalogue's own contents. 🥇🥇🥇 **Every genuinely new row below was found by opening a known media
+company's GitHub ORGANISATION, not by searching for a capability.** `175-R4` is paid and the measure
+is published: **74.2 % already-held across the pass, 93.8 % on the ranked batch.**
+
+### New agent rows — licence READ, never taken from a badge (`Trend 863`, `165-R1`)
+
+| Agent | Repo | Licence (bytes, READ) | ★ | Last push | What it does |
+| --- | --- | --- | --- | --- | --- |
+| velocut | [open-ribbi/velocut](https://github.com/open-ribbi/velocut) | ✅ **MIT** — 1,065 B, read (`main/LICENSE`), notice *Copyright (c) 2026 willbean* | 406 | 2026-10-13 | AI-native, local-first video editor; agent drives the cut rather than a timeline UI |
+| MioSub | [corvo007/MioSub](https://github.com/corvo007/MioSub) | 🔴 **AGPL-3.0** — 34,500 B, read (`main/LICENSE`) | 852 | 2026-12-09 | One-stop subtitle agent: download → transcribe → translate → burn-in, no human step |
+| llm-wiki-newsroom | [alfadur7/llm-wiki-newsroom](https://github.com/alfadur7/llm-wiki-newsroom) | ✅ **MIT** — 1,095 B, read (`main/LICENSE`) ⚠️ notice names **`SamurAIGPT`**, not the repo owner | 180 | 2026-12-21 | Harness engineering applied to a knowledge pipeline; newsroom-shaped |
+
+🔴 **Three, not five, and the shortfall is stated rather than padded.** The sealed bar for this pass
+was ≥ 5 agents. Searching harder did not produce more *new* agents — it produced more rows this KB
+already had. **Fewer real rows beat padding**, and the already-held rate above is the finding that
+replaces the missing two.
+
+⚠️ **`alfadur7/llm-wiki-newsroom` is `180-R8`'s THIRD instance** — a grant file read as a statement
+about the repository that ships it. The notice reads *Copyright (c) 2023 SamurAIGPT* on a repository
+owned by `alfadur7` and pushed 2026-12-21. The grant is real; **the holder it names is upstream.**
+Do not cite this row as evidence of who owns the code.
+
+### 🔴 The accusation this pass raises against its OWN catalogue
+
+| Row | This KB publishes | The file says | Why it is commercially the wrong way round |
+| --- | --- | --- | --- |
+| [grame-cncm/faust](https://github.com/grame-cncm/faust) (`repos/foundations.md:1634`) | **GPL-2.0** | 🔴 **LGPL-2.1** — the only licence file found, `master/COPYING.txt`, **27,544 B, READ**: *"under the terms of the GNU Lesser General Public License … either version 2.1"*, **0** occurrences of `GNU GENERAL PUBLIC LICENSE`; holders **GRAME** + **INRIA** (both France) | GPL-2.0 forbids linking into a proprietary deliverable; **LGPL-2.1 permits dynamic linking.** The published cell is *stricter* than the file, so it would have talked a studio **out of** a usable DSP substrate |
+
+⚠️ Flagged for reading, **not withdrawn** (`148-R3` as strengthened by pass 181). A repository may carry
+more than one grant (`173-R1`), and this is one file at one path. **What is certain is that the cell
+and the file disagree, and a human should settle which governs the compiler.**
+
+⚠️ **`grame-cncm/faust` also breaks the probe that found it.** Its grant sits at `COPYING.txt`, which
+was **not** in this pass's first spelling set; it took **9 further spellings × 2 branches** to reach.
+And its **first line is `FAUST compiler, Version 2.95.5`** — a product version, not a title — so
+`Pattern 275` step 3 (*"read the first line"*) identifies nothing here. **A licence file whose first
+line is a release string is a new member of the titleless class.**
+
+### Verification channel, stated (`168-R1`, printed not asserted)
+
+- ✅ `curl -s -o /dev/null -w '%{http_code}'` returns the **real** status: must-hit `200`, must-miss `404`.
+- 🔴 **`curl -sI | head -1` reproduces `181-R1` verbatim** — it returns `HTTP/1.1 200 Connection Established`, the agent proxy's `CONNECT`, for a confirmed 404. **The second status line is the real one** (`Pattern 533`).
+- 🔴 **`gh api repos/{slug}` 403s for every repository not attached to this session** — `Pattern 275`'s premise holds, `174-R3`'s **twelfth** reproduction. `search/repositories` works; `repos/{slug}` does not.
+- 🔴 **A raw fetch on a RENAMED path still answers 200.** `calesthio/OpenMontage/main/LICENSE` returns the AGPL-3.0 body at 34,523 B although this KB recorded the rename to `OpenMontageInc/OpenMontage` eight passes ago. **A 200 on a stale slug says nothing about the current owner** (`147-R3`/`145-R3`).
+- 🔴 **`github.com` HTML is not a URL verifier in this environment, and the control proves it is the HOST.** Every one of the **18** repository URLs written this pass answers **403** on `https://github.com/<slug>` — and so do **`torvalds/linux`** (must-hit) and **`this-owner-cannot-exist-182/nor-this-repo`** (must-miss). ⚠️ **A channel that answers 403 for the existent and the nonexistent alike is blind, and a 403 from it is evidence of nothing** (`171-R1`, 47th; `167-R1`). **All 18 were verified instead by fetching the licence body from `raw.githubusercontent.com` and reading it: 0 slugs written without a body read.**

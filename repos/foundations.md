@@ -16559,3 +16559,54 @@ which `| head -1` does — returns `200` for every URL on earth, which is indist
 file exists."* The fleet rule and this KB's local overturning of it are **both partly right**, and the
 discriminant is neither the tool nor the industry: **it is the tunnel.** `Pattern 533`.
 <!-- as-of-scope: END pass 181 -->
+
+---
+
+## Pass 182 (2026-12-27) — the SHARED-SUFFIX plane: 🥇🥇🥇 **LATAM's permissive media substrate exists, it belongs to the largest broadcaster in the region, and no search in 182 passes had surfaced it**
+
+**The twenty-pass LATAM streak is broken by an organisation, not a query.** `181-P7` recorded that no
+prior pass of this KB had committed a licence body from a LATAM rights holder. This pass commits
+**five**, all MIT, all read to the byte, all from **`globocom`** — Grupo Globo, Brazil, the largest
+media group in Latin America, which publishes **268** public repositories.
+
+⚠️ **It was not found by searching for a capability.** Every Portuguese-language capability query
+(`legenda video`, `transcricao audio portugues`, `emissora radio automacao`, `podcast transcricao
+brasil`) returned **1, 30, 1 and 0** results, dominated by 0★ student repositories. **The substrate
+was reached by naming the company and reading its org.**
+
+### New foundational rows — LATAM, licence READ (`Trend 863`)
+
+| Repo | Licence (bytes, READ) | ★ | Last push | Notice — the holder, verbatim | Why it is foundational |
+| --- | --- | --- | --- | --- | --- |
+| [globocom/m3u8](https://github.com/globocom/m3u8) | ✅ **MIT** — 1,135 B, read (`master/LICENSE`) ⚠️ badged **`NOASSERTION`** | 2,288 | 2025-01-31 | *Copyright (c) 2012 globo.com webmedia@corp.globo.com* | The Python HLS playlist parser much of the streaming world actually imports |
+| [globocom/hlsclient](https://github.com/globocom/hlsclient) | ✅ **MIT** — 1,141 B, read (`master/LICENSE`) ⚠️ badged **`NOASSERTION`** | 105 | 2016-06-02 | *Copyright (c) 2012 globo.com webmedia@corp.globo.com* | HLS client/consumer built on the parser above; stale, but the reference implementation |
+| [globocom/megadraft](https://github.com/globocom/megadraft) | ✅ **MIT** — 1,096 B, read (`master/LICENSE`) | 1,220 | 2025-11-13 | *Copyright (c) 2016, Globo.com (https://globo.com)* | Rich-text editor built on Draft.js — a newsroom CMS editing surface, production-proven |
+| [globocom/react-native-draftjs-render](https://github.com/globocom/react-native-draftjs-render) | ✅ **MIT** — 1,098 B, read (`master/LICENSE`) | 390 | 2024-04-24 | 🥇 *Copyright (c) 2017 **Globo Comunicação e Participações S/A*** | Renders the editor's model on mobile: the publish side of the same content pipeline |
+| [globocom/share-bar](https://github.com/globocom/share-bar) | ✅ **MIT** — 1,075 B, read (`master/LICENSE`) | 158 | 2020-01-15 | *Copyright (c) 2014 Globo.com* | Dependency-free social share bar; trivial, but it is MIT and it is theirs |
+| [globocom/GloboDNS](https://github.com/globocom/GloboDNS) | ✅ **Apache-2.0** — 10,142 B, read (`master/LICENSE`) | 139 | 2023-04-26 | licence boilerplate only; no project notice line | Bind name-server API — the delivery-infrastructure layer under the streaming stack |
+
+🥇🥇🥇 **`NOASSERTION` is not a claim the licence is unknown, and here it is wrong twice.** GitHub
+badges both `m3u8` and `hlsclient` `NOASSERTION`; both files are **canonical MIT read to the byte**.
+`175-R3` and `164-R7` reproduce together, on the two most-depended-upon rows of the set.
+
+### 🔴 The LATAM picture is not only Globo, and the rest of it is a gap worth stating
+
+| Probe | Result | Reading |
+| --- | --- | --- |
+| `org:estadao` (O Estado de S. Paulo, Brazil) | **25** repos; top four **GPL-3.0 / none**, newest push **2020-01-20**; `estadao/basometro` **GPL-3.0 35,149 B READ** | Brazil's second newspaper does publish open source — **copyleft and abandoned.** Unusable as a client starting point, and that is a finding, not a silence |
+| `org:lanacion` (Argentina) | **1** repo, 0★, last push **2018-09-20**, **no licence file** | Present, inert |
+| `org:televisa`, `org:folha`, `org:clarinhub`, `org:gruporecord`, `org:rtve` | **HTTP 422** on all five | ⚠️ **A 422 is not evidence** (`168-R5`). It says no org exists under that exact name — not that the company publishes nothing. **Probed and stated; not counted as zero** |
+
+### 🔴 The Apache-2.0 byte constant this KB publishes does not hold, measured on five files
+
+| Repo | Apache-2.0 body, READ | Delta vs the published canonical 11,357 B |
+| --- | --- | --- |
+| [mitre/caldera](https://github.com/mitre/caldera) | 15,888 B | **+4,531** — something substantial is appended |
+| [FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) | 11,381 B | +24 |
+| [LucasR0cha/JOTV-Android](https://github.com/LucasR0cha/JOTV-Android) | 11,357 B | **0 — the only exact hit of the five** |
+| [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) | 10,173 B | −1,184 — appendix boilerplate absent |
+| [globocom/GloboDNS](https://github.com/globocom/GloboDNS) | 10,142 B | −1,215 — appendix boilerplate absent |
+
+**Spread 5,746 B across five genuine Apache-2.0 files; 1 of 5 at the constant.** `172-R4` reproduces,
+and this is the widest measurement of it this KB has made. **A byte count does not identify
+Apache-2.0 either — in both directions.**

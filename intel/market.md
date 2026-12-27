@@ -36817,3 +36817,114 @@ review can act on**; the region that produced **one BSD file of 1,555 bytes** pr
 that survives into a client deliverable. **`168-R7` is the rule that makes this measurable and `180-R5`
 is its only permitted substitute — and on this pass's three new rows the substitute fires once.**
 <!-- as-of-scope: END pass 181 -->
+
+---
+
+## Opportunities by region — pass 182 (2026-12-27): the SHARED-SUFFIX plane, **where LATAM stops being the region with no grant file and becomes the region whose grant file no suffix test can match**
+
+> † Every regulatory claim below is from **secondary press or a law-firm digest**, not from primary
+> articulated text, and is marked accordingly (`Trend 757`). `WebFetch` is unavailable (42nd pass), so
+> no statute, decree or guideline was read in the original this pass.
+
+### North America
+
+- **Adoption is real and it is concentrated.** † Netflix disclosed roughly **300 titles** that touched
+  generative AI workflows in the **first half of 2026** alone; adoption is furthest along in
+  **post-production and localisation**, where it already moves cost and schedule.
+- **Regulation is state-level and unsettled.** † No federal AI statute is enacted; a Trump executive
+  order and a patchwork of state rules are the live instruments, and **SAG-AFTRA** is pressing for
+  impersonation protections. ⚠️ **Not read in the original. Do not quote a section number from this KB.**
+- 🔴 **The gap, stated because silence looks like coverage.** No FCC AI-disclosure rule and no state
+  statute text was reached this pass. The region's own primary channel was **not probed** — only
+  secondary outlooks were. **This is a probe gap, not an absence of regulation.**
+- **Opportunity.** The adoption is in the two stages where **provenance obligations bite hardest**
+  (post and localisation) and where the published-licence posture matters least — a studio can operate
+  copyleft tooling here without distributing it. **Sell the conformance record, not the renderer.**
+
+### EMEA
+
+- **The region's clock is the hardest-dated of the four.** † The **AI Act**'s main application date is
+  **2 August 2026**, with some provisions applicable since **2 August 2025**; the **AI Act Omnibus**
+  passed the European Parliament **569 to 45**, introducing delayed application dates and a new ban on
+  nudifier applications. The **European Media Freedom Act** is applying, with member-state alignment
+  reforms under way.
+- 🥇 **The broadcasters have put a concrete objection on the record.** † On **16 June 2026** the **EBU**
+  and private-broadcaster groups wrote to the Commission on the **Article 50** transparency guidelines,
+  warning the draft's **deepfake definition is broad enough that broadcasters would label large volumes
+  of non-deceptive content**. The **ACT** position is that where an AVMS uses AI itself, **existing
+  editorial-responsibility frameworks already apply**.
+- 🥇🥇 **EMEA writes the code on this plane, and it writes it copyleft.** The region supplied this pass's
+  most consequential file: **`grame-cncm/faust`**, **LGPL-2.1**, holders **GRAME** and **INRIA** (France).
+  It also supplied **`ClairMeta/ClairMeta`** (BSD-3-Clause, 1,470 B, notice *YMAGIS S.A.*, France) and
+  **`nationalarchives/dr2-court-document-package-anonymiser`** (MIT, 1,105 B, **Crown Copyright, UK**,
+  behind the British spelling `LICENCE`).
+- **Opportunity.** The Article 50 objection is a **product brief**: broadcasters need a labelling
+  decision that distinguishes deceptive from non-deceptive synthetic content **and records why**. That
+  is an evidence pipeline, and it is exactly what `Pattern 536`'s substrate was assembled for.
+
+### APAC
+
+- 🥇 **APAC has the only binding, dated, media-relevant AI statute of the four regions.** † South Korea's
+  **AI Basic Act took effect 22 January 2026**, covering **disclosure and labelling** of generative and
+  high-impact AI. Japan's instrument is a **framework law** — structure, not obligation. Law-firm
+  analysis groups the region as **binding risk-based (Korea, Vietnam)** versus **targeted rules (China)**.
+- 🥇 **And APAC has the only published production figure.** † **Fuji TV** stood up a generative-AI test
+  studio in Tokyo and reports workload reductions of **up to 70–80 %** on some live-action drama
+  production steps. † Stations in **Indonesia, Taiwan and India** are using **AI avatars** in news.
+- **India moves on the commercial side rather than the AI side.** † The MIB scrapped the **12-minute-per-hour**
+  advertising cap on linear TV, and **TRAI** is considering rules for FAST services.
+- **APAC writes the most code on this plane.** `FireRedTeam/FireRed-OpenStoryline` (Apache-2.0, 11,381 B,
+  read), `corvo007/MioSub` (AGPL-3.0, 34,500 B, read), plus `buxuku/SmartSub`, `Huanshere/VideoLingo`
+  and `krillinai/OpenCreator` already held. 🔴 **Note the split: the region's biggest repos are Apache
+  and GPL/AGPL, not MIT.**
+- 🔴 **The gap.** **No Japanese-language probe was run** — `身体拘束`-style native-term probing is what
+  broke the equivalent gap in another KB of this fleet. Japan is measured here **only through English
+  secondary press**, and that is a statement about the probe.
+
+### LATAM
+
+- 🥇🥇🥇 **The twenty-pass streak breaks, and it breaks on an organisation.** `181-P7` recorded that no
+  pass of this KB had ever committed a licence body from a LATAM rights holder. This pass commits
+  **five**, all **MIT**, all read to the byte, all from **`globocom`** — Grupo Globo, Brazil, **268
+  public repositories**. The decisive notice reads **`Globo Comunicação e Participações S/A`**.
+- 🥇🥇🥇 **And it refutes the instrument that was supposed to find it.** The nominated suffix vocabulary
+  (`Ltda`, `S.A.`, `S.A. de C.V.`, `EIRELI`, `SciELO`) **cannot match `S/A`** — a slash, not dots — while
+  `S.A.` itself false-positives on **Odoo S.A.** (Belgium) and **YMAGIS S.A.** (France), **2 of the 3**
+  hits in the whole 721-body corpus. ⚠️ **The suffix test fails in both directions; reading the holder's
+  name is what placed it.**
+- **Regulation is the region's strong suit, as in every recent pass.** † Brazil: **Decree 12,975/2026**
+  requires application providers to keep a **legal representative and seat in Brazil**, a reporting
+  channel, and measures against artificial distribution networks; a **5 % CIDE-Digital** levy on large
+  digital services was signed into law **to help fund journalism**. † Mexico: amendments to the **Federal
+  Copyright Law (LFDA)** and **Federal Labour Law (LFT)** published **May 2026**, described as the
+  country's **first sector-specific AI regulation** — though sources conflict, with another holding that
+  Mexico has no AI-specific legislation at all. ⚠️ **The conflict is published rather than resolved.**
+- 🔴 **The rest of LATAM's media open source is present and inert, and that is measured, not assumed.**
+  `org:estadao` returns **25** repos, top four **GPL-3.0 or unlicensed**, newest push **2020-01-20**;
+  `org:lanacion` returns **1** repo, 0★, 2018, no licence file. `org:televisa`, `org:folha`,
+  `org:clarinhub`, `org:gruporecord` all return **HTTP 422** — ⚠️ **no org under that name, which is not
+  the same as publishing nothing** (`168-R5`).
+- **Opportunity.** Globo's stack is the **content model** (`megadraft`) plus its **renderers**
+  (`react-native-draftjs-render`) plus the **delivery parser** (`m3u8`) — a newsroom pipeline under MIT,
+  from a holder in the region, with a seat-in-Brazil decree making local presence a compliance asset
+  rather than a cost. 🥇 **This is the first pass where a LATAM engagement can be started from LATAM code.**
+
+---
+
+## Pass 182 (2026-12-27) — cross-region reading: **the suffix was the wrong unit, and the organisation was the right one**
+
+1. **Three of four regions were placed by a PROBED denominator, and the fourth is declared.** North
+   America and APAC are placed by secondary press with the gap named; EMEA and LATAM are placed by
+   **licence files read to the byte**. `172-D2` honoured: where a region was not placed, the probe that
+   failed is printed.
+2. 🥇🥇🥇 **The regional signal that cannot be inferred is still the grant file, and this pass sharpens
+   how to read it.** Pass 181 established that a holder's region cannot be read from documentation
+   language (`168-R7`). This pass establishes that it **cannot be read from the legal-form suffix
+   either** — `S.A.` spans France, Belgium, Spain and Switzerland, and Brazil's own companies write
+   `S/A`. **What survives is the holder's NAME, read in context.**
+3. 🥇🥇 **EMEA supplies the code and the objection; APAC supplies the statute and the production number;
+   LATAM supplies the indicator and now the substrate; North America supplies the adoption and no
+   primary text.** The division of labour has held for several passes and is now visible on one plane.
+4. **Nomination for `183`: the ORG axis, across all four regions.** One organisation out-yielded seven
+   ranked capability queries **6 to 3** this pass. That is a method, not an anecdote, and it has never
+   been run deliberately.

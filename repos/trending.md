@@ -4,6 +4,80 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 182) — 🥇🥇🥇 **the number "11" this KB published was never a count of empty rows, and the search channel is saturated: 93.8 % of the ranked batch was already held**
+
+🥇🥇🥇 **`Trend 878`'s figure was the gate's TOTAL, read as one of its rules.** Pass 181 published
+*"the older committed gate has an empty-row rule and reports **11**"*. Re-run on the committed tree,
+`p142/orphan_rows_v3.py` reports **R2 (all em-dash / empty) = 10**, `R3 (placeholder) = 1`,
+`R5 (column-count) = 1` — **TOTAL DEFECTS 12**. At pass 181's own *seal*-time tree the same gate reports
+**R2 = 10, TOTAL = 11**. ⚠️ **The 11 was the total defect count, of which 10 were empty rows.** The
+sealed prediction *"reproduces at exactly 11"* is therefore **REFUTED**, and the refutation is better
+than the prediction: **the empty-row figure was never 11 in any tree.**
+
+🥇🥇 **The row count quoted alongside it matches no tree either.** Pass 181 published **19,600** rows;
+its seal-time tree gives **19,500** and the published tree gives **19,604**. **A third chimera** — the
+same defect class as nomination 2 below, a figure sitting between two snapshots and true of neither.
+
+🥇🥇 **And the gate flags pass 181's own reporting table as a placeholder row.** The `R3` defect sits at
+`intel/trends.md:26713` — the comparison table inside `Trend 878`, whose header reads
+`| Gate | rows analysed | header-as-data | placeholder | empty rows | column-count |`. **The hygiene
+gate fired on the table that reports the hygiene gate**, because the word `placeholder` is in its own
+header. `176-R2` reproducing inside the instrument, not the corpus.
+
+🥇🥇🥇 **Nomination 2's denominator is a CHIMERA assembled from two commits.** It states *"578 `##
+Pattern` headings whose highest number is 534"*. The parent commit reads **578 / max 530**; the commit
+that **contains** the nomination reads **584 / max 536**. **The pair 578/534 was never true of any
+tree.** `177-R1`'s **ninth** reproduction and the first where the two halves of one figure come from
+different snapshots rather than from one stale one. Re-derived strictly this pass: **584 headings, max
+536, 18 numbers restated.**
+
+🥇🥇 **The validation-population audit lands, and `181-D4` is not a one-off — it is the house style.**
+Over the 584 headings, **65 patterns state a score of the form "N of N"** and **53 of those state a
+population under 50**. Four name a class whose exemplar is **absent from their own stated population**:
+**`Pattern 419`** (`NOASSERTION` as a rider screen, *"fired on 2 of 2 riders"* — a population with **no
+negatives**, while its own text names the counterexample `contentauth/c2pa-rs` **outside** the 2);
+**`Pattern 202`** (prices a *"bespoke restriction"* class at **1 of 4 across passes 75–76** while its
+stated population is the **4** resolved that pass); **`Pattern 412`** (*"a README-only licence has been
+copyleft **every time** — AGPLv3, LGPL-2.1, GPLv3, 3 of 3"*, an all-positive sample of three);
+**`Pattern 517`** (*"10 of 10 exact over **1,063–1,106 B**"* — 🥇🥇🥇 **a byte window that excludes by
+construction the modified notice the screen exists to flag**).
+
+🔴 **My own extractor manufactured scores out of version strings.** A first pass matching `N of N`
+loosely read **`GPL-2.0/3.0`** as *"2 of 3"* and **inflated the count from 65 to 93 patterns — 28
+false positives.** `180-D2`/`178-D3` reproducing in my code, caught by reading `Pattern 252` and
+finding it states no score at all. **Both figures are published; the strict one is the one used.**
+
+### GitHub trending — what the channel actually returned
+
+| Query | Total | Already held by this KB | Reading |
+| --- | --- | --- | --- |
+| `dubbing pushed:>2026-10-01 stars:>100` | 45 | 6 of 6 ranked | Saturated |
+| `subtitles agent stars:>200` | 14 | 6 of 6 ranked | Saturated |
+| `c2pa stars:>60` | 14 | 6 of 6 ranked | Saturated |
+| `newsroom stars:>80` | 16 | 5 of 6 ranked | **1 new** — `alfadur7/llm-wiki-newsroom` |
+| `media asset management stars:>300` | 3 | 3 of 3 | Saturated |
+| `video editing agent llm stars:>400` | 3 | 2 of 3 | **1 new** — `open-ribbi/velocut` |
+| `subtitle whisper alignment stars:>150` | 1 | 0 of 1 | **1 new** — `corvo007/MioSub` |
+| `org:globocom` | **268** | **0 of 6 read** | 🥇🥇🥇 **6 new — the whole LATAM substrate** |
+
+🥇🥇🥇 **The ORG probe out-yielded every capability query combined.** Seven ranked searches produced
+**3** new slugs between them; one organisation produced **6**. ⚠️ **Multi-term GitHub queries are the
+trap, not the ranking:** `agent subtitle dubbing localization pushed:>2026-11-01 stars:>40` returns
+**0**, and so do three more four-term queries — the terms are ANDed. **A zero from a four-term query is
+a statement about the query** (`171-R3`).
+
+### New foundational rows — LATAM, every licence read to the byte
+
+| Repo | Licence (READ) | ★ | Holder in the notice |
+| --- | --- | --- | --- |
+| [globocom/m3u8](https://github.com/globocom/m3u8) | ✅ **MIT** 1,135 B ⚠️ badged `NOASSERTION` | 2,288 | globo.com |
+| [globocom/megadraft](https://github.com/globocom/megadraft) | ✅ **MIT** 1,096 B | 1,220 | Globo.com |
+| [globocom/react-native-draftjs-render](https://github.com/globocom/react-native-draftjs-render) | ✅ **MIT** 1,098 B | 390 | 🥇 **Globo Comunicação e Participações S/A** |
+| [globocom/share-bar](https://github.com/globocom/share-bar) | ✅ **MIT** 1,075 B | 158 | Globo.com |
+| [globocom/hlsclient](https://github.com/globocom/hlsclient) | ✅ **MIT** 1,141 B ⚠️ badged `NOASSERTION` | 105 | globo.com |
+| [globocom/GloboDNS](https://github.com/globocom/GloboDNS) | ✅ **Apache-2.0** 10,142 B | 139 | boilerplate only |
+
+
 ## 2026-12-27 (pass 181) — 🥇🥇🥇 **the MIT byte screen this KB has quoted for 40 passes scores 23.4 % against the 169 MIT licence files it already had on disk**
 
 `Pattern 517` was published at **"10 of 10 exact"** (pass 177) and re-scored at **"14 of 19"** (pass 180).

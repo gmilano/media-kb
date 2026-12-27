@@ -1,0 +1,22 @@
+[
+ {
+  "slug": "alfadur7/llm-wiki-newsroom",
+  "branch": "main",
+  "path": "LICENSE",
+  "bytes": 1095,
+  "sha256": "aaba54950cd0b9f4",
+  "family": "MIT",
+  "notice": "Copyright (c) 2023 SamurAIGPT",
+  "first_line": "MIT License"
+ },
+ {
+  "slug": "estadao/basometro",
+  "branch": "master",
+  "path": "LICENSE",
+  "bytes": 35149,
+  "sha256": "3972dc9744f6499f",
+  "family": "GPL-3.0",
+  "notice": "Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+  "first_line": "GNU GENERAL PUBLIC LICENSE"
+ }
+]

@@ -4,6 +4,71 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 182) — 🥇🥇🥇 **the LATAM legal-form test is refuted in BOTH directions before it is used, and the real Brazilian suffix is the one it cannot match**
+
+🥇🥇🥇 **`S.A.` is not a LATAM marker, and `S/A` is the one that was needed.** Pass 181 nominated
+`180-R5`'s legal-form suffixes (`Ltda`, `S.A.`, `S.A. de C.V.`, `EIRELI`, `SciELO`) as *"readable in a
+notice"*. Measured **before the seal** over the **721** licence bodies this KB has committed: exactly
+**3** carry such a suffix in a copyright line, and **2 of the 3 are EMEA** — `Odoo S.A.` (Belgium) and
+`YMAGIS S.A.` (France, via `ClairMeta/ClairMeta`). **False-positive rate 2 of 3.** Then the harvest
+produced the other half: `globocom/react-native-draftjs-render`'s notice reads **`Globo Comunicação e
+Participações S/A`** — **a slash, not dots.** The nominated vocabulary **cannot match the single
+genuine LATAM holder the pass found.** ⚠️ **A false positive on `S.A.` and a false negative on `S/A`:
+the test fails in both directions, and what actually placed the holder was reading the name.**
+
+🥇🥇 **The frontier check fired too, exactly where `44-R1` said it would.** `S.A.` reads **2
+regex-bound / 3 naive-substring** over the committed corpus. Two letters and two dots capture.
+
+🥇🥇🥇 **`Pattern 517` is RETIRED as an assertion instrument, and the decomposition is the finding.**
+Scored over the sub-1,500 B band that `Pattern 513` defines — the bound nomination 1 proposed as the
+rescue — it returns **26.7 % exact (32 of 120 scoreable) on the 150 band bodies of passes 174–180**
+against a sealed bar of **≥ 85 %**. **Refuted by 58.3 points**, and nomination 1's own stated
+consequence applies: the screen is **retired, not bounded**. Three populations, three rates:
+**26.7 %** (174–180), **87.5 %** (pass 181's own 158 bodies), **58.8 %** (the 31 bodies fetched this
+pass). ⚠️ **A screen whose rate moves by 60 points with the population is measuring the population.**
+
+🥇🥇 **And the residual decomposes into three NAMED mechanisms, not noise.**
+`bytedance/deer-flow` misses by **+41 B** and carries a **second copyright line** whose length is
+**+41 B** — exact. `globocom/m3u8` (**+45**) and `globocom/hlsclient` (**+51**) carry **one** holder
+line but **58 B and 64 B of prose above the notice** (*"m3u8 is licensed under the MIT License:"* then
+*"The MIT License"* — a title the formula's `+10` term does not recognise, because it matches only the
+exact string `The MIT License (MIT)`). **The formula models a single-holder, no-preamble, canonical-wrap
+file. A fifth of real MIT files are not that.**
+
+🥇🥇 **A fifth of MIT bodies in the band cannot be scored by the formula AT ALL, and one of them is
+pass 181's own control.** The recipe hard-requires the literal `Copyright (c) `; **30 of 150 (20.0 %)**
+band bodies do not carry it — **18** write `Copyright 2023 Oliver Lau` with no marker, **2** write
+`Copyright (C)` with a capital C the case-sensitive regex misses, **2** use `©`. 🥇🥇🥇 **The
+`Copyright 2023 Oliver Lau` body is `607011/sudokuplusplus` — the file pass 181 PRINTED as its own
+must-hit control, calling 1,057 B *"`Pattern 517`'s own base constant"*. The control vouching for the
+screen is unscoreable by the screen.**
+
+🔴 **My own licence classifier shipped the ordering defect this KB has a rule about, and a catalogued
+row caught it.** It tested `GNU GENERAL PUBLIC LICENSE` + `version 3` **before** `GNU LESSER`, so every
+LGPL-3.0 body read as GPL-3.0 — because the LGPL-3.0 text opens by *incorporating the terms and
+conditions of version 3 of the GNU General Public License*. It surfaced as a false accusation against
+`DeepLabCut/DeepLabCut` (catalogued **LGPL-3.0**, 7,651 B). **`179-D3`/`180-D6` reproducing inside the
+instrument built to honour them.** Patched (qualifier families first), both controls printed: the
+LGPL-3.0 body now reads LGPL-3.0 and `nebulabroadcast/nebula` still reads **GPL-3.0 at 35,141 B**.
+⚠️ **The catalogue was the oracle for my INSTRUMENT — `172-R3` inverted.**
+
+🔴 **And my own probe message misstated its own probe:** it printed *"20 spellings × 2 branches"* while
+probing **10 spellings on 2 branches**. A figure in my own output that does not reproduce, in the pass
+auditing figures that do not reproduce.
+
+### New agent rows this week — all three verified by reading the file
+
+| Agent | Repo | Licence (bytes, READ) | ★ | Note |
+| --- | --- | --- | --- | --- |
+| velocut | [open-ribbi/velocut](https://github.com/open-ribbi/velocut) | ✅ **MIT** — 1,065 B | 406 | Agent drives the cut; local-first |
+| MioSub | [corvo007/MioSub](https://github.com/corvo007/MioSub) | 🔴 **AGPL-3.0** — 34,500 B | 852 | Full subtitle chain, no human step (APAC) |
+| llm-wiki-newsroom | [alfadur7/llm-wiki-newsroom](https://github.com/alfadur7/llm-wiki-newsroom) | ✅ **MIT** — 1,095 B | 180 | ⚠️ notice names `SamurAIGPT`, not the owner (`180-R8`, third instance) |
+
+🔴 **Three, where five were sealed — and searching harder returned this KB's own contents.** 31
+candidates surfaced; **23 already held (74.2 %)**, and **15 of 16 (93.8 %)** in the ranked batch.
+**Every new row of the pass came from opening an organisation, not from a query.**
+
+
 ## 2026-12-27 (pass 181) — 🥇🥇🥇 **the licence-family rule shipped one pass ago spells the Unlicense `unrestricted`, and it was validated on 43 files that contained no Unlicense**
 
 `Pattern 529` is pass 180's remedy for `180-D6`: *classify the family by the TITLE, corroborated by

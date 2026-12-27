@@ -9378,3 +9378,51 @@ committed** under `compose/code/p181-oracle-rebuild/bodies/`, so no later pass m
 word for a licence text) and grants nothing for its own 20,000-plus rows. Left for a human (`152-R0`, thirty-first
 pass).
 <!-- as-of-scope: END pass 181 -->
+
+---
+
+## Pass 182 (2026-12-27) — the SHARED-SUFFIX plane: **the platform layer answers with a newsroom CMS surface from LATAM, and a DSP compiler whose published licence family is the wrong one**
+
+### Real platforms customisable with AI on top — this pass's additions, licence READ
+
+| Platform | Repo | Licence (bytes, READ) | Layer it occupies | What AI goes on top |
+| --- | --- | --- | --- | --- |
+| Megadraft | [globocom/megadraft](https://github.com/globocom/megadraft) | ✅ **MIT** — 1,096 B | The **editing surface** of a newsroom CMS (Draft.js model) | Inline agent: suggest headline variants, enforce a style guide, flag claims needing a source — inside the editor, against the document model rather than a screenshot |
+| Megadraft mobile render | [globocom/react-native-draftjs-render](https://github.com/globocom/react-native-draftjs-render) | ✅ **MIT** — 1,098 B | The **publish** side of the same model | One content model, two renderers: an agent that rewrites for mobile length edits the **same** structure, not a second copy |
+| Nebula | [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | 🔴 **GPL-3.0** — 35,141 B, read | MAM + broadcast automation | Operate for the client, do **not** ship modified: deployment is not distribution |
+| PlayoutAutomation | [jaskie/PlayoutAutomation](https://github.com/jaskie/PlayoutAutomation) | 🔴 **GPL-2.0** — read | Television playout | Same posture; GPL-2.0 has no network clause, so a hosted control plane beside it is defensible |
+| OpenAssetIO | [OpenAssetIO/OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) | ✅ **Apache-2.0** — 10,173 B, read | Asset-resolution **interoperability standard** | The seam an agent should speak: resolve an asset reference once, and every DCC tool downstream agrees |
+| Serpent | [dolag233/Serpent](https://github.com/dolag233/Serpent) | ✅ **MIT** — 1,077 B, read | Cross-platform digital asset / media manager | Permissive DAM: the only one in this table a studio may fork into a client deliverable |
+
+### 🔴 The licence risk on this layer is the row that is STRICTER than its file
+
+**[grame-cncm/faust](https://github.com/grame-cncm/faust)** — the DSP language compiler behind a large
+share of open audio tooling — is catalogued by this KB as **GPL-2.0**. The only licence file reachable
+at **19 spellings × 2 branches** is `master/COPYING.txt`, **27,544 B, READ**, and it states the **GNU
+Lesser General Public License, version 2.1 or later**, holders **GRAME, Centre National de Creation
+Musicale** and **INRIA**. `GNU GENERAL PUBLIC LICENSE` occurs **0** times in it.
+
+| Posture | Under the published cell (GPL-2.0) | Under the file (LGPL-2.1) |
+| --- | --- | --- |
+| Link the compiler/runtime into a proprietary client deliverable | 🔴 Forbidden | ✅ **Permitted if dynamically linked**, with the §6 relink duty |
+| Ship modifications **to the licensed work itself** | 🔴 Must publish | 🔴 Must publish — unchanged |
+| Operate it as a hosted service for the client | ✅ Permitted | ✅ Permitted (no network clause in either) |
+
+🥇 **The commercial consequence runs the unusual way.** Almost every licence error this KB has caught
+cost a client *more* freedom than the file allowed. **This one costs less:** a studio reading the cell
+would have ruled out a usable audio substrate it was entitled to link against. ⚠️ **Flagged for
+reading, not withdrawn** — a repository may carry more than one grant (`173-R1`), and a human should
+settle which governs the compiler versus the standard library.
+
+### The ERP/CRM probe, answered where it is answerable
+
+**[frappe/frappe](https://github.com/frappe/frappe)** — the framework under ERPNext — re-verified this
+pass: ✅ **MIT, 1,118 B, read** (`master/LICENSE`), notice *Copyright (c) 2016-2018 Frappe Technologies
+Pvt. Ltd.* **India, APAC.** It remains the permissive ERP spine for a media back office; the media
+specifics (rights windows, residuals, royalty splits) are **still** what a studio writes on top, and
+that layer is where the margin is.
+
+🔴 **The platform layer still has no permissive MAM at scale.** Across 182 passes: `nebula` GPL-3.0,
+`mediacms` AGPL-3.0, `jellyfin` GPL-2.0, `PlayoutAutomation` GPL-2.0. **The permissive entries are the
+small ones** — `Serpent` (MIT, 840★) and the Globo components. **Operate copyleft, ship permissive, and
+sell the measurement** remains the only honest posture on this plane.

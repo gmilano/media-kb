@@ -1,0 +1,13 @@
+{
+ "why": "180-D6's remedy (Pattern 529) classifies a licence FAMILY by its TITLE. The pre-seal census finds 106 of 184 committed MIT bodies carry no title line at all. Before that is published, the control question is whether the missing title is a property of the FILE or an artefact of how pass 175 SAVED it (172-R3: read the file, never the census).",
+ "control_slug": "607011/sudokuplusplus",
+ "on_disk": {"path": "compose/code/p175-path-bound-grant/nt_bodies/607011_sudokuplusplus", "bytes": 1057},
+ "live_probe": [
+  {"url": "https://raw.githubusercontent.com/607011/sudokuplusplus/main/LICENSE", "code": 200, "bytes": 1057, "first_120": "Copyright 2023 Oliver Lau\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software"},
+  {"url": "https://raw.githubusercontent.com/607011/sudokuplusplus/main/LICENSE.md", "code": 404},
+  {"url": "https://raw.githubusercontent.com/607011/sudokuplusplus/main/LICENSE.txt", "code": 404},
+  {"url": "https://raw.githubusercontent.com/607011/sudokuplusplus/master/LICENSE", "code": 200, "bytes": 1057}
+ ],
+ "verdict": "The absent title is IN THE FILE. Byte-identical to the committed body at 1,057 B, and 1,057 B is Pattern 517's own base constant. The titleless-MIT class is real and not a save artefact.",
+ "note": "172-R2 also visible: this slug answers BOTH main and master with the same file."
+}

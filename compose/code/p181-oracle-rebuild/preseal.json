@@ -1,0 +1,1208 @@
+{
+ "bodies_total": 563,
+ "per_dir": {
+  "compose/code/p175-path-bound-grant/nt_bodies": {
+   "files": 285,
+   "mit_by_title": 10,
+   "mit_by_verb": 96
+  },
+  "compose/code/p175-path-bound-grant/bodies": {
+   "files": 125,
+   "mit_by_title": 0,
+   "mit_by_verb": 1
+  },
+  "compose/code/p180-frozen-oracle/exhibits": {
+   "files": 43,
+   "mit_by_title": 21,
+   "mit_by_verb": 25
+  },
+  "compose/code/p174-absent-exemplar/bodies": {
+   "files": 54,
+   "mit_by_title": 34,
+   "mit_by_verb": 45
+  },
+  "compose/code/p179-carve-out/exhibits": {
+   "files": 17,
+   "mit_by_title": 2,
+   "mit_by_verb": 1
+  },
+  "compose/code/p179-carve-out/bodies_new": {
+   "files": 19,
+   "mit_by_title": 10,
+   "mit_by_verb": 14
+  },
+  "compose/code/p179-carve-out/bodies_upcase": {
+   "files": 6,
+   "mit_by_title": 1,
+   "mit_by_verb": 1
+  },
+  "compose/code/p176-uncovered-row/exhibits": {
+   "files": 14,
+   "mit_by_title": 1,
+   "mit_by_verb": 1
+  }
+ },
+ "mit_by_verb": 184,
+ "mit_by_title": 78,
+ "mit_verb_without_title": 106,
+ "untitled_share": 0.5761,
+ "nomination3_denominator_claimed": 159,
+ "circumvention": {
+  "vinetrimmer": {
+   "word_bound": 5,
+   "substring": 5,
+   "captor_ratio": 1.0
+  },
+  "cdm": {
+   "word_bound": 5,
+   "substring": 11,
+   "captor_ratio": 2.2
+  },
+  "l3": {
+   "word_bound": 14,
+   "substring": 34,
+   "captor_ratio": 2.4285714285714284
+  },
+  "keybox": {
+   "word_bound": 1,
+   "substring": 1,
+   "captor_ratio": 1.0
+  },
+  "wvd": {
+   "word_bound": 1,
+   "substring": 1,
+   "captor_ratio": 1.0
+  },
+  "pyplayready": {
+   "word_bound": 3,
+   "substring": 3,
+   "captor_ratio": 1.0
+  },
+  "widevineleak": {
+   "word_bound": 4,
+   "substring": 4,
+   "captor_ratio": 1.0
+  },
+  "dumper": {
+   "word_bound": 4,
+   "substring": 4,
+   "captor_ratio": 1.0
+  }
+ },
+ "directory_field": {
+  "openalternative": 1,
+  "sourceforge": 12,
+  "gitlab.com/explore": 1,
+  "listed as": 33,
+  "per the directory": 1,
+  "the directory states": 0,
+  "awesome-selfhosted": 0,
+  "directory states": 0
+ },
+ "mit_bodies": [
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "607011_sudokuplusplus",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "CesiumGS_cesium",
+   "bytes": 55679,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "Chicago_food-inspections-evaluation",
+   "bytes": 1198,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "ETCLabs_OSCRouter",
+   "bytes": 1104,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "GoogleChrome_workbox",
+   "bytes": 1050,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "JimThatcher_sport-streamer",
+   "bytes": 1066,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "MontrealCorpusTools_Montreal-Forced-Aligner",
+   "bytes": 1066,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "MovieLabs_mddf",
+   "bytes": 1144,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "NVIDIA-AI-IOT_deepstream-occupancy-analytics",
+   "bytes": 1085,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "OCR-D_ocrd_all",
+   "bytes": 1156,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "Oberhauser-Dev_wrestling_scoreboard",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "PostHog_posthog",
+   "bytes": 1563,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "SageSELab_AidUI",
+   "bytes": 1062,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "TryGhost_Ghost",
+   "bytes": 1065,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "TuomoKu_SPX-GC",
+   "bytes": 1077,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "UB-Mannheim_spacyopentapioca",
+   "bytes": 1072,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "WWBN_AVideo",
+   "bytes": 1155,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "YanjieZe_GMR",
+   "bytes": 1055,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "acoustid_acoustid-server",
+   "bytes": 1059,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "adobe_trustmark",
+   "bytes": 1218,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "alvr-org_ALVR",
+   "bytes": 1093,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "ascmitc_mhl",
+   "bytes": 1046,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "aws-samples_amazon-transcribe-comprehend-podcast",
+   "bytes": 931,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "baxtree_subaligner",
+   "bytes": 1074,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "bsm_openrtb",
+   "bytes": 1199,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "cbs228_sameold",
+   "bytes": 1052,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "cpdt_gdtf-rs",
+   "bytes": 1065,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "crewAIInc_crewAI",
+   "bytes": 1055,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "dailymotion_vast-client-js",
+   "bytes": 1084,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "dfrg_swash",
+   "bytes": 1054,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "digimarc-corp_c2pa-content-credentials-extension",
+   "bytes": 1065,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "dobiadi_bot-detect",
+   "bytes": 1054,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "duckdb_duckdb",
+   "bytes": 1072,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "eurofurence_fursuit-reg-tool",
+   "bytes": 1093,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "faustomorales_pdqhash-python",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "fleetdm_fleet",
+   "bytes": 1966,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "futzu_threefive",
+   "bytes": 1074,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "godotengine_godot",
+   "bytes": 1149,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "google_woff2",
+   "bytes": 1071,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "googlefonts_fontations",
+   "bytes": 1065,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "gorules_zen",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "growthbook_growthbook",
+   "bytes": 1716,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "haoheliu_versatile_audio_super_resolution",
+   "bytes": 1072,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "harfbuzz_harfbuzzjs",
+   "bytes": 1079,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "iluvcapra_pycmx",
+   "bytes": 1056,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "ina-foss_amalia.js",
+   "bytes": 1096,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "iory_labanotation",
+   "bytes": 1058,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "iptc_python-newsmlg2",
+   "bytes": 1114,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "iptc_sportsml-python",
+   "bytes": 1114,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "jiixyj_libebur128",
+   "bytes": 1059,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "jwagner_smartcrop.js",
+   "bytes": 1056,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "kohler_hotcrp",
+   "bytes": 1540,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "linebender_resvg",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "maplibre_maplibre-gl-js",
+   "bytes": 5984,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "martineastwood_penaltyblog",
+   "bytes": 1055,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "microsoft_PyRIT",
+   "bytes": 1074,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "mlfoundations_open_clip",
+   "bytes": 1229,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "mozilla_popcorn-js",
+   "bytes": 1068,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "muxinc_media-chrome",
+   "bytes": 1053,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "myshell-ai_OpenVoice",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "nprapps_pym.js",
+   "bytes": 1047,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "nyousefi_Fountain",
+   "bytes": 1082,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "okfn-brasil_serenata-de-amor",
+   "bytes": 1064,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "ondyari_FaceForensics",
+   "bytes": 1142,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "openaustralia_morph-cli",
+   "bytes": 1081,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "opencivicdata_scrapers-ca",
+   "bytes": 1058,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "openpreserve_jpylyzer",
+   "bytes": 2273,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "openremote_fleet-management",
+   "bytes": 155036,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "opensanctions_zavod",
+   "bytes": 1065,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "p55d2k_thegist",
+   "bytes": 1050,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "paulrosen_abcjs",
+   "bytes": 1135,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "pixiv_three-vrm",
+   "bytes": 1072,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "playcanvas_engine",
+   "bytes": 1064,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "playcanvas_supersplat",
+   "bytes": 1064,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "policykit_policykit",
+   "bytes": 1050,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "prof-spock_LilypondToBandVideoConverter",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "pwinckles_rocfl",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "rafaelcaricio_scte35",
+   "bytes": 1058,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "rclone_rclone",
+   "bytes": 1095,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "resend_react-email",
+   "bytes": 1059,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "sahana_eden",
+   "bytes": 1075,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "sammdot_plover-maajik",
+   "bytes": 1095,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "silnrsi_pysilfont",
+   "bytes": 1127,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "strapi_strapi",
+   "bytes": 2423,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "sveltejs_svelte",
+   "bytes": 1126,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "textlint-ja_textlint-rule-preset-JTF-style",
+   "bytes": 1047,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "textlint-ja_textlint-rule-preset-ai-writing",
+   "bytes": 1047,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "textlint-ja_textlint-rule-preset-ja-technical-writing",
+   "bytes": 1047,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "textlint_textlint",
+   "bytes": 1055,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "tkarabela_pysubs2",
+   "bytes": 1063,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "vilcans_screenplain",
+   "bytes": 1075,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "visgl_deck.gl",
+   "bytes": 1055,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "vslavik_poedit",
+   "bytes": 1062,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "windytan_redsea",
+   "bytes": 1071,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "xercode_metadata-onix-lib",
+   "bytes": 1083,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/nt_bodies",
+   "file": "yasslab_konjak",
+   "bytes": 1098,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p175-path-bound-grant/bodies",
+   "file": "rdkcentral_Lightning-SDK",
+   "bytes": 12412,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "AryamanSi17__claude-watermark-remover::LICENSE",
+   "bytes": 1082,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "Axinom__cpix-validator::License.txt",
+   "bytes": 1071,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "Axinom__cpix::License.txt",
+   "bytes": 1071,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "Dash-Industry-Forum__cpix-test-vectors::LICENSE",
+   "bytes": 1063,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "KnugiHK__PyPSSH::LICENSE",
+   "bytes": 1062,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "Open-Mercato__open-mercato::LICENSE",
+   "bytes": 1088,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "abrignoni__AI_Provenance_Scanner::LICENSE",
+   "bytes": 1062,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "ahmedrowaihi__cpixts::LICENSE",
+   "bytes": 1070,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "alastairmccormack__pyscte35::LICENSE",
+   "bytes": 1075,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "astronautlabs__scte35::LICENSE",
+   "bytes": 1082,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "bokelleher__hls-scte35::LICENSE",
+   "bytes": 1068,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "cpeoples__ai-watermark-detector::LICENSE",
+   "bytes": 1065,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "dholroyd__scte35-reader::LICENSE-MIT",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "in-reality__c2pa_view::LICENSE",
+   "bytes": 1065,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "juriku__untrace::LICENSE",
+   "bytes": 1063,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "m2amedia__scte35dump::LICENSE-MIT",
+   "bytes": 1057,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "mikecaronna__comfyui_c2pa_signer::LICENSE",
+   "bytes": 1069,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "nfl__scte35::LICENSE",
+   "bytes": 1060,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "quasarstream__python-ffmpeg-video-streaming::LICENSE",
+   "bytes": 1073,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "quasarstream__shaka-php::LICENSE",
+   "bytes": 1099,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "realeyes-media__scte35-swift::LICENSE",
+   "bytes": 1096,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "spsandiford__scte35-python::LICENSE",
+   "bytes": 1074,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "stuarthicks__mrd::LICENSE",
+   "bytes": 1069,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "theRealRobG__SCTE35Parser::LICENSE",
+   "bytes": 1073,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p180-frozen-oracle/exhibits",
+   "file": "unifiedstreaming__pycpix::LICENSE",
+   "bytes": 1052,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "ASRIDK_eurodata",
+   "bytes": 1379,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "CommonsDB_commonsdb-registry-viewer",
+   "bytes": 1510,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "Dicklesworthstone_franken_textiles",
+   "bytes": 3939,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "GPUOpen-LibrariesAndSDKs_RadeonProRenderUSD",
+   "bytes": 12875,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "JeffersonQin_YuzuMarker",
+   "bytes": 1436,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "Mailu_Mailu",
+   "bytes": 1273,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "NatLibFi_Skosmos",
+   "bytes": 1376,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "NousResearch_hermes-agent",
+   "bytes": 1540,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "Sofie-Automation_sisyfos-audio-controller",
+   "bytes": 1297,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "Springwald_AnimatronicWorkbench-AWB",
+   "bytes": 2104,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "StephenAbbott_opencheck",
+   "bytes": 1262,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "UniversalViewer_universalviewer",
+   "bytes": 1227,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "ZLMediaKit_ZLMediaKit",
+   "bytes": 1597,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "a-und-b_ComfyUI_EU_AI_Label",
+   "bytes": 1330,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "ableplayer_ableplayer",
+   "bytes": 1359,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "ahujasid_blender-mcp",
+   "bytes": 1410,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "ahujasid_mcp-for-blender",
+   "bytes": 1410,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "apache_incubator-kie-optaplanner",
+   "bytes": 16989,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "apache_tika",
+   "bytes": 33976,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "apache_trafficserver",
+   "bytes": 28342,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "bitfocus_companion",
+   "bytes": 7059,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "buriedsignals_spotlight",
+   "bytes": 1940,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "casbin_casbin",
+   "bytes": 12602,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "deepnest-next_deepnest",
+   "bytes": 1366,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "devochkaskustikom_ddex-ern-382-mcp",
+   "bytes": 1311,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "dlsandy_Transub",
+   "bytes": 1311,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "duplicati_duplicati",
+   "bytes": 1743,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "fabricjs_fabric.js",
+   "bytes": 1243,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "google_draco",
+   "bytes": 13898,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "google_or-tools",
+   "bytes": 12419,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "hpcaitech_Open-Sora",
+   "bytes": 29803,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "imranbru99_laravel-fleet-management",
+   "bytes": 1425,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "kebabkenraali_super8-fixer",
+   "bytes": 1534,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "leandropericles_hr-nr1-mental-health-agent",
+   "bytes": 1253,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "opensanctions_opensanctions",
+   "bytes": 1208,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "pmaher86_blacksquare",
+   "bytes": 1307,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "qiutongxue_oba-live-tool",
+   "bytes": 1287,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "radiatoryang_merino",
+   "bytes": 1308,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "rdkcentral_Lightning",
+   "bytes": 19348,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "rdkcentral_Thunder",
+   "bytes": 15660,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "recommenders-team_recommenders",
+   "bytes": 1212,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "shaka-project_shaka-player",
+   "bytes": 14924,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "tetsujin28_bandua",
+   "bytes": 2841,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "withastro_astro",
+   "bytes": 3628,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p174-absent-exemplar/bodies",
+   "file": "x007xyz_flycut-caption",
+   "bytes": 1758,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/exhibits",
+   "file": "medusajs__medusa.LICENSE",
+   "bytes": 1402,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "GStreamer__gst-plugins-rs.LICENSE-MIT",
+   "bytes": 1023,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "aws-samples__packaged-vod-downloader.LICENSE",
+   "bytes": 927,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "farshidrezaei__mosaic.LICENSE",
+   "bytes": 1071,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "gravity-zero__mkvgo.LICENSE",
+   "bytes": 1073,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "hominluo__omarchy-podcast.LICENSE",
+   "bytes": 1066,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "ishandutta2007__Awesome-Media-Asset-Management.LICENSE",
+   "bytes": 1068,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "pzanella__moq-lab.LICENSE",
+   "bytes": 1071,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "rdkcentral__aamp.LICENSE",
+   "bytes": 15157,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "sdroege__gst-plugin-rs.LICENSE-MIT",
+   "bytes": 1023,
+   "titled": false
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "sev7enITA__AudioEnhancerMAX.LICENSE",
+   "bytes": 1059,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "storytold__craft-libs.LICENSE-MIT",
+   "bytes": 1102,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "storytold__filmcraft.LICENSE-MIT",
+   "bytes": 1101,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "vbasky__sheathe.LICENSE-MIT",
+   "bytes": 1073,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_new",
+   "file": "velocityzen__Plays.LICENSE",
+   "bytes": 1066,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p179-carve-out/bodies_upcase",
+   "file": "ip2location__ip2location-go.LICENSE.TXT",
+   "bytes": 1077,
+   "titled": true
+  },
+  {
+   "dir": "compose/code/p176-uncovered-row/exhibits",
+   "file": "niklasjordan__meteoalarm.LICENSE",
+   "bytes": 1179,
+   "titled": true
+  }
+ ]
+}

@@ -1,0 +1,808 @@
+[
+ {
+  "branch": "master",
+  "desc": "A small key-value data cache for iOS, macOS and tvOS, written in Swift.",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1071,
+    "copyright_line": "2016 NRK",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Norway -- NRK.",
+  "org": "nrkno",
+  "push": "2020-12-01",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/yr-cachyr",
+  "stars": 123
+ },
+ {
+  "branch": "master",
+  "desc": "Accessible and lightweight Javascript components",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1085,
+    "copyright_line": "2017 Norsk rikskringkasting (NRK)",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Norway -- NRK.",
+  "org": "nrkno",
+  "push": "2024-04-08",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/core-components",
+  "stars": 118
+ },
+ {
+  "branch": "master",
+  "desc": "Terraform Lastpass provider",
+  "hits": [
+   {
+    "apache_placeholder": true,
+    "bytes": 11357,
+    "copyright_line": null,
+    "family": "Apache",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "Apache-2.0",
+  "n_grants": 1,
+  "note": "Norway -- NRK.",
+  "org": "nrkno",
+  "push": "2023-05-06",
+  "read_family": "Apache",
+  "region": "EMEA",
+  "slug": "nrkno/terraform-provider-lastpass",
+  "stars": 59
+ },
+ {
+  "branch": "master",
+  "desc": "JSON diff tool for .NET",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1085,
+    "copyright_line": "2020 Norsk rikskringkasting (NRK)",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Norway -- NRK.",
+  "org": "nrkno",
+  "push": "2023-07-13",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/Quibble",
+  "stars": 57
+ },
+ {
+  "branch": "main",
+  "desc": "The Play SRG applications for iOS and tvOS",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1045,
+    "copyright_line": null,
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Switzerland -- SRG SSR.",
+  "org": "SRGSSR",
+  "push": "2026-11-17",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/playsrg-apple",
+  "stars": 56
+ },
+ {
+  "branch": "master",
+  "desc": "Tooling for Terraform to support environments, hooks, etc.",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1085,
+    "copyright_line": "2016-2020 Yleisradio Oy",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Finland -- Yle. Pass 183 GUESSED `yle` and got a 422.",
+  "org": "Yleisradio",
+  "push": "2021-11-26",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/yle_tf",
+  "stars": 49
+ },
+ {
+  "branch": "master",
+  "desc": "XUnit-like asserts for text strings with JSON content.",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1085,
+    "copyright_line": "2020 Norsk rikskringkasting (NRK)",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Norway -- NRK.",
+  "org": "nrkno",
+  "push": "2023-07-19",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/Quibble.Xunit",
+  "stars": 40
+ },
+ {
+  "branch": "master",
+  "desc": "Robot framework Docker-image for UI-tests",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1074,
+    "copyright_line": "Yleisradio Oy",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENCE.txt"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Finland -- Yle. Pass 183 GUESSED `yle` and got a 422.",
+  "org": "Yleisradio",
+  "push": "2020-02-24",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/docker-robotframework",
+  "stars": 13
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1089,
+    "copyright_line": "2019 Taiwan Public Television Service",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Taiwan -- PTS.",
+  "org": "ptstaiwan",
+  "push": "2020-11-02",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "ptstaiwan/pts-data",
+  "stars": 13
+ },
+ {
+  "branch": "master",
+  "desc": "Library for building GraphQL queries from fragments. Goes nicely with React.",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1083,
+    "copyright_line": "2019-2022 Sveriges Television AB",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Sweden -- Sveriges Television.",
+  "org": "svt",
+  "push": "2023-03-31",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "svt/graphql-defragmentizer",
+  "stars": 12
+ },
+ {
+  "branch": "master",
+  "desc": "Tooling to help to assume AWS IAM roles",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1085,
+    "copyright_line": "2016-2020 Yleisradio Oy",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Finland -- Yle. Pass 183 GUESSED `yle` and got a 422.",
+  "org": "Yleisradio",
+  "push": "2020-01-28",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/yle-aws-role",
+  "stars": 11
+ },
+ {
+  "branch": "master",
+  "desc": "Light-weight static file hosting server designed for kubernetes.",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 10888,
+    "copyright_line": null,
+    "family": "Apache",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "Apache-2.0",
+  "n_grants": 1,
+  "note": "Sweden -- Sveriges Television.",
+  "org": "svt",
+  "push": "2024-09-17",
+  "read_family": "Apache",
+  "region": "EMEA",
+  "slug": "svt/staticsrv",
+  "stars": 11
+ },
+ {
+  "branch": "master",
+  "desc": "[OBSOLETE] AWS Request Signing v4 for http-kit",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1085,
+    "copyright_line": "2016-2017 Yleisradio Oy",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Finland -- Yle. Pass 183 GUESSED `yle` and got a 422.",
+  "org": "Yleisradio",
+  "push": "2023-10-04",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/http-kit-aws4",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": true,
+    "bytes": 11356,
+    "copyright_line": null,
+    "family": "Apache",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "lic": "Apache-2.0",
+  "n_grants": 1,
+  "note": "Germany -- Bayerischer Rundfunk, an ARD member.",
+  "org": "bayerischer-rundfunk",
+  "push": "2022-05-01",
+  "read_family": "Apache",
+  "region": "EMEA",
+  "slug": "bayerischer-rundfunk/android-env-picker",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "This project is no longer maintained. Please migrate to https://github.com/apache/cloudstack-kubernetes-provid",
+  "hits": [],
+  "lic": "Apache-2.0",
+  "n_grants": 0,
+  "note": "Switzerland -- SWISS TXT, an SRG SSR subsidiary.",
+  "org": "swisstxt",
+  "push": "2019-09-20",
+  "read_family": null,
+  "region": "EMEA",
+  "slug": "swisstxt/cloudstack-cloud-controller-manager",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "Browser based address lookup and geocoding based on GNAF data",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1075,
+    "copyright_line": "2022 ABC News",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "US -- ABC News. Pass 183 probed `abcnews-au` (Australia).",
+  "org": "abcnews",
+  "push": "2024-12-05",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/geocoder",
+  "stars": 7
+ },
+ {
+  "branch": "master",
+  "desc": "Mob programming app that helps you keep track of time, breaks and whose turn it is. ",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1104,
+    "copyright_line": "2019-present Sveriges Utbildningsradio AB",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Sweden -- UR, the educational broadcaster.",
+  "org": "sveriges-utbildningsradio",
+  "push": "2022-12-15",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "sveriges-utbildningsradio/ur-mobster",
+  "stars": 7
+ },
+ {
+  "branch": "master",
+  "desc": "Yle Nginx with Nginx-Clojure",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1085,
+    "copyright_line": "2017-2018 Yleisradio Oy",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Finland -- Yle. Pass 183 GUESSED `yle` and got a 422.",
+  "org": "Yleisradio",
+  "push": "2022-06-06",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/yle-nginx-clojure",
+  "stars": 6
+ },
+ {
+  "branch": "master",
+  "desc": "Nagios checks for Cloudstack",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1079,
+    "copyright_line": "2013 Nik Wolfgramm",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Switzerland -- SWISS TXT, an SRG SSR subsidiary.",
+  "org": "swisstxt",
+  "push": "2021-09-02",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "swisstxt/cloudstack-nagios",
+  "stars": 6
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1075,
+    "copyright_line": "2020 ABC News",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "US -- ABC News. Pass 183 probed `abcnews-au` (Australia).",
+  "org": "abcnews",
+  "push": "2024-07-15",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/elections-us2020-electoral-college",
+  "stars": 4
+ },
+ {
+  "branch": "main",
+  "desc": "Hey, stranger! What's on your phone?",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1075,
+    "copyright_line": "2018 ABC News",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "US -- ABC News. Pass 183 probed `abcnews-au` (Australia).",
+  "org": "abcnews",
+  "push": "2024-03-06",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/hey-stranger",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "Income comparisons across Australia",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1080,
+    "copyright_line": "2018-2022 ABC News",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "US -- ABC News. Pass 183 probed `abcnews-au` (Australia).",
+  "org": "abcnews",
+  "push": "2023-03-15",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/interactive-income-inequality",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 744,
+    "copyright_line": "2020, SWISS TXT AG",
+    "family": "ISC",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "ISC",
+  "n_grants": 1,
+  "note": "Switzerland -- SWISS TXT, an SRG SSR subsidiary.",
+  "org": "swisstxt",
+  "push": "2025-12-09",
+  "read_family": "ISC",
+  "region": "EMEA",
+  "slug": "swisstxt/gitbook-visitor-authenticator",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "a kubernetes http cache controller",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1211,
+    "copyright_line": null,
+    "family": "UNKNOWN",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "lic": "Unlicense",
+  "n_grants": 1,
+  "note": "Switzerland -- SWISS TXT, an SRG SSR subsidiary.",
+  "org": "swisstxt",
+  "push": "2023-02-03",
+  "read_family": "UNKNOWN",
+  "region": "EMEA",
+  "slug": "swisstxt/http-cache-controller",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1093,
+    "copyright_line": "2018 DR - Danish Broadcasting Corporation",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Denmark -- DR.",
+  "org": "drdk",
+  "push": "2018-02-08",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "drdk/marvin-opensource",
+  "stars": 2
+ },
+ {
+  "branch": "master",
+  "desc": "Adjusted version of MongoConnector that communicates with DRIP.",
+  "hits": [
+   {
+    "apache_placeholder": true,
+    "bytes": 11357,
+    "copyright_line": null,
+    "family": "Apache",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "Apache-2.0",
+  "n_grants": 1,
+  "note": "Denmark -- DR.",
+  "org": "drdk",
+  "push": "2017-03-30",
+  "read_family": "Apache",
+  "region": "EMEA",
+  "slug": "drdk/mongo-connector-drip",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "Website",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1117,
+    "copyright_line": null,
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Taiwan -- PTS.",
+  "org": "ptstaiwan",
+  "push": "2023-01-04",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "ptstaiwan/mental_disorder",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "AWS temporary session token script to use MFA with CLI tools",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1305,
+    "copyright_line": "2020, SWISS TXT AG",
+    "family": "BSD",
+    "is_notice": false,
+    "mit_verb": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "BSD-2-Clause",
+  "n_grants": 1,
+  "note": "Switzerland -- SWISS TXT, an SRG SSR subsidiary.",
+  "org": "swisstxt",
+  "push": "2023-01-12",
+  "read_family": "BSD",
+  "region": "EMEA",
+  "slug": "swisstxt/aws-session",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1093,
+    "copyright_line": "2018 DR - Danish Broadcasting Corporation",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Denmark -- DR.",
+  "org": "drdk",
+  "push": "2023-08-11",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "drdk/dr-common-monitoring",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1093,
+    "copyright_line": "2020 DR - Danish Broadcasting Corporation",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Denmark -- DR.",
+  "org": "drdk",
+  "push": "2022-12-08",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "drdk/dr-common-ironmq",
+  "stars": 0
+ },
+ {
+  "branch": "development",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1093,
+    "copyright_line": "2018 DR - Danish Broadcasting Corporation",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Denmark -- DR.",
+  "org": "drdk",
+  "push": "2022-12-08",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "drdk/dr-common-restclient",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1089,
+    "copyright_line": "2018 Taiwan Public Television Service",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Taiwan -- PTS.",
+  "org": "ptstaiwan",
+  "push": "2024-04-26",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "ptstaiwan/ptstaiwan.github.io",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "Our Island",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1089,
+    "copyright_line": "2018 Taiwan Public Television Service",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Taiwan -- PTS.",
+  "org": "ptstaiwan",
+  "push": "2023-03-03",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "ptstaiwan/island20",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "hits": [
+   {
+    "apache_placeholder": false,
+    "bytes": 1068,
+    "copyright_line": "Ben Word and Scott Walkinshaw",
+    "family": "MIT",
+    "is_notice": false,
+    "mit_verb": true,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "lic": "MIT",
+  "n_grants": 1,
+  "note": "Sweden -- UR, the educational broadcaster.",
+  "org": "sveriges-utbildningsradio",
+  "push": "2019-02-21",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "sveriges-utbildningsradio/npf-blog-theme",
+  "stars": 0
+ }
+]

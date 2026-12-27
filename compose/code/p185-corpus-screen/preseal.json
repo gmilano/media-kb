@@ -1,0 +1,64 @@
+{
+ "bodies_nomination_said": 1188,
+ "bodies_on_disk": 1188,
+ "catalogued_slugs_distinct": 4497,
+ "control_bodies_named_NOTICE": 29,
+ "control_largest_mit_body_bytes": 155036,
+ "control_must_miss_grant_verb": 720,
+ "control_smallest_mit_body_bytes": 927,
+ "harvest_frozen_already_catalogued_now": 35,
+ "harvest_frozen_population": 296,
+ "harvest_frozen_still_absent": 261,
+ "marker_token_present_anywhere": 0,
+ "mit_bodies_distinct_repo_content": 446,
+ "mit_bodies_total": 468,
+ "newest_pass_section": 185,
+ "noise_field_in_rotation_json": 198,
+ "noise_max_in_files": 752,
+ "nomination1_said": {
+  "bodies": 1188,
+  "rows": 22912,
+  "slugs": 4497,
+  "slugs_with_lic": 3803
+ },
+ "nomination1_said_remaining": 196,
+ "pattern_max": 550,
+ "residual_causes_distinct": {
+  "a SECOND copyright line": 36,
+  "a non-canonical TITLE line": 52,
+  "double spaces / reflowed whitespace": 45,
+  "literal backslash escapes in the body": 1,
+  "unexplained residual": 1
+ },
+ "residual_total_distinct": 135,
+ "screen_scores": {
+  "P544 (no titleless term) :: all": {
+   "exact": 232,
+   "rate": 55.9,
+   "scoreable": 415,
+   "unscoreable": 53
+  },
+  "P544 (no titleless term) :: distinct": {
+   "exact": 214,
+   "rate": 54.2,
+   "scoreable": 395,
+   "unscoreable": 51
+  },
+  "P547 (+ titleless term) :: all": {
+   "exact": 278,
+   "rate": 67.0,
+   "scoreable": 415,
+   "unscoreable": 53
+  },
+  "P547 (+ titleless term) :: distinct": {
+   "exact": 260,
+   "rate": 65.8,
+   "scoreable": 395,
+   "unscoreable": 51
+  }
+ },
+ "slugs_with_url_and_licence_token": 3803,
+ "table_rows_total": 22912,
+ "table_rows_with_url_and_licence_token": 8253,
+ "trend_max": 905
+}

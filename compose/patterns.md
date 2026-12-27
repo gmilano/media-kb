@@ -25304,3 +25304,159 @@ result is known.
 ⚠️ **A nomination written by a pass that has just published the rule against unreproducible denominators
 is not exempt.** All four of pass 178's nominations were priced against figures that do not reproduce, and
 pass 178 is the pass that published `Trend 851`.
+
+## Pattern 528 — The MIT byte screen, with the three terms pass 180 measured
+
+**`Pattern 517` scored 14 of 19 at pass 180 and all five misses decomposed to the byte.** The screen is
+under-specified, not weaker — and `148-R3` still holds that it is **a screen, never an identity test**.
+
+```python
+import re
+CANON_MIT_BODY = 1057                 # template bytes excluding title line and holder
+
+def mit_predict(raw: bytes) -> int:
+    """raw MUST be a binary read (164-R6 / 178-D1): text mode drops one byte per CRLF."""
+    txt  = raw.decode("utf-8", "replace")
+    head = txt.lstrip()
+    # TERM 1 (180-D5, +21 twice) -- the title is not one string.
+    #   "MIT License"           = 11 + 2 newlines = 13
+    #   "The MIT License (MIT)" = 21 + 2 newlines = 23      <- Axinom/cpix, Axinom/cpix-validator
+    #   absent entirely         = 0                          <- m2amedia, dholroyd, unifiedstreaming
+    if   head.startswith("The MIT License"): title = len(head.split("\n", 1)[0]) + 2
+    elif head.startswith("MIT License"):     title = 13
+    else:                                    title = 0
+    m = re.search(r"Copyright\s*(\(c\)|\(C\))?\s*([^\n]*)", txt)
+    marker = 4 if (m and m.group(1)) else 0        # TERM 3 (-5): "(c) " may be absent entirely
+    rest   = (m.group(2).strip() if m else "")
+    # TERM 2 (+5) -- the year may be a RANGE, or bracketed, or both.
+    yrs = re.match(r"\[?\d{4}\]?(\s*-\s*\[?\d{4}\]?)?\s*", rest)
+    years  = len(yrs.group(0)) if yrs else 0
+    holder = rest[years:].strip()
+    return CANON_MIT_BODY + title - 13 + marker - 4 + years - 5 + len(holder)
+```
+
+| repo | bytes | the term that explains it |
+|---|---|---|
+| `Axinom/cpix`, `Axinom/cpix-validator` | 1,071 | title is `The MIT License (MIT)`, 21 chars not 11 |
+| `astronautlabs/scte35` | 1,082 | year **range** `2020-2021` |
+| `realeyes-media/scte35-swift` | 1,096 | bracketed years **and** `- All Rights Reserved` appended |
+| `unifiedstreaming/pycpix` | 1,052 | **no `(c)` marker**, no title line |
+| `quasarstream/shaka-php` | 1,099 | holder is 42 chars: `Amin Yazdanpanah <www.aminyazdanpanah.com>` — **exact** |
+| `m2amedia/scte35dump`, `dholroyd/scte35-reader` | 1,057 | no title line; holder 13 chars **exactly offsets** it |
+
+🔴 **What it is still not.** A screen that flags a file **for reading**. `realeyes-media/scte35-swift` is the
+case that proves it: the screen says +11, the file says MIT, **and the notice says `All Rights Reserved`.**
+No byte count can see that.
+
+## Pattern 529 — Classify a licence by its TITLE, corroborate by BYTES, and never by a word in the body
+
+**`180-D6`, measured at pass 180 over 39 bodies.** A family test that matched `AFFERO` anywhere in the body
+called `shahradelahi/drm` **AGPL**. The badge said **GPL-3.0 and was right**: the file is **35,149 B** — the
+GPL-3 canonical count — and `AFFERO` first occurs at char **28,979**, inside **section 13, titled *"Use with
+the GNU Affero General Public License"***.
+
+**`179-D3` fixed the ORDER when MPL-2.0 turned out to name the LGPL as a Secondary License. Ordering is not
+enough: a GPL-3 body names Affero wherever AGPL sits in the list.**
+
+```python
+# WRONG: any family term, matched anywhere in the body, at any position in the list
+for name, pat in FAMILIES:
+    if re.search(pat, body, re.I): return name          # GPL-3 s.13 -> "AGPL"; MPL-2.0 -> "LGPL"
+
+# RIGHT: the TITLE is the one line a template cannot borrow.
+def classify(raw: bytes):
+    txt  = raw.decode("utf-8", "replace")
+    head = re.sub(r"\s+", " ", txt.strip()[:400])        # 167-R5 flattened, 164-R6 binary
+    for name, pat in TITLE_PATTERNS:                     # AGPL/LGPL/GPL/MPL/Apache/CC*/ISC/BSD/MIT
+        if re.search(pat, head, re.I): return name, "title"
+    for name, pat in BODY_FALLBACK:                      # bare templates with NO title line
+        if re.search(pat, re.sub(r"\s+", " ", txt), re.I): return name, "body(no title)"
+    return "UNKNOWN", "none"
+
+CANON = {"GPL-3.0": 35149, "AGPL-3.0": 34523, "Apache-2.0": 11357,
+         "MPL-2.0": 16725, "CC0-1.0": 7048, "GPL-2.0": 18092}   # corroboration, not proof
+```
+
+**Measured: 39 of 39 bodies classified, 0 UNKNOWN, 4 resolved by the body fallback** because they ship the
+bare template with no title at all (`m2amedia/scte35dump`, `dholroyd/scte35-reader`,
+`realeyes-media/scte35-swift`, `unifiedstreaming/pycpix`). 🔴 **Both stages are required: the title test
+alone returns UNKNOWN for 4 of 39, and the body test alone misfamilies the GPL-3 and MPL-2 files.**
+
+## Pattern 530 — The delivery-conformance stack, assembled only from files read at pass 180
+
+**Every component below was verified in this pass by reading its licence file**; bodies are committed under
+`compose/code/p180-frozen-oracle/exhibits/`. Nothing here is taken from a badge, a directory or a star count.
+
+```
+        ┌─────────────────────── ingest / mezzanine ───────────────────────┐
+        │  quasarstream/python-ffmpeg-video-streaming   MIT      1,073 B   │  863★
+        │     └─ packages DASH + HLS *including the encryption step*       │
+        └──────────────────────────────┬──────────────────────────────────┘
+                                       │ needs keys
+        ┌──────────────────────────────▼──────────────────────────────────┐
+        │  KEY EXCHANGE (CPIX)                                            │
+        │   unifiedstreaming/pycpix   MIT   1,052 B   (CodeShop B.V., NL) │  Python
+        │   Axinom/cpix               MIT   1,071 B                       │  .NET
+        │   google/cpix_cc            Apache-2.0  11,357 B canonical      │  C++
+        │   ahmedrowaihi/cpixts       MIT   1,070 B                       │  TypeScript
+        │   Axinom/cpix-validator     MIT   1,071 B  <- gate the document │
+        │   Dash-Industry-Forum/cpix-test-vectors  MIT 1,063 B (Axinom)   │  fixtures
+        └──────────────────────────────┬──────────────────────────────────┘
+                                       │ emits PSSH boxes
+        ┌──────────────────────────────▼──────────────────────────────────┐
+        │  DIAGNOSTICS -- inspect, never extract                          │
+        │   stuarthicks/mrd      MIT  1,069 B   Widevine + PlayReady PSSH │
+        │   KnugiHK/PyPSSH       MIT  1,062 B   extract + base64 a box    │
+        │   feedsbrain/drm-tools ISC    773 B   shortest grant in the pass│
+        └──────────────────────────────┬──────────────────────────────────┘
+                                       │ same timeline
+        ┌──────────────────────────────▼──────────────────────────────────┐
+        │  AD SIGNALLING (SCTE-35) -- pick by language, all permissive    │
+        │   dholroyd/scte35-reader  Apache-2.0 OR MIT  (Rust, dual)       │
+        │   futzu/cuei              BSD-3-Clause  1,514 B  (Go)           │
+        │   nfl/scte35              MIT  1,060 B  (Java, holder = NFL)    │
+        │   astronautlabs/scte35    MIT  1,082 B  (TypeScript)            │
+        │   Eyevinn/scte35-inserter Apache-2.0 10,174 B  (insert at rate) │
+        │   CMThF/scte35-injector   BSD-3  1,524 B  (offline MPEG-TS CLI) │
+        └──────────────────────────────┬──────────────────────────────────┘
+                                       │ before publication
+        ┌──────────────────────────────▼──────────────────────────────────┐
+        │  PROVENANCE / AI MARKING                                        │
+        │   SSLcom/SSL-Provenance-SDK   Apache-2.0  11,357 B  (sign)      │
+        │   IntelLabs/atlas-c2pa-lib    Apache-2.0  11,357 B  (ML assets) │
+        │   mikecaronna/comfyui_c2pa_signer  MIT  1,069 B  (sign at gen)  │
+        │   in-reality/c2pa_view        MIT  1,065 B  (READ a manifest)   │
+        │   abrignoni/AI_Provenance_Scanner  MIT  1,062 B  (audit/forensic)│
+        └─────────────────────────────────────────────────────────────────┘
+```
+
+**How to wire it, concretely:**
+
+1. **Resolve every trunk with `git ls-remote --symref`** before fetching anything (`172-R2`). In this stack
+   **17 of 29 slugs are on `master`** and the platform layer answers `develop`, **`20.0`** and **`3.0`** —
+   a `main`-or-`master` fallback reads one platform in four.
+2. **Generate the CPIX document** with `pycpix` (Python) or `Axinom/cpix` (.NET), **validate it with
+   `Axinom/cpix-validator`**, and test against `Dash-Industry-Forum/cpix-test-vectors` — **MIT fixtures,
+   rights-held by Axinom, not by DASH-IF.**
+3. **Package with `python-ffmpeg-video-streaming`**, passing the keys the CPIX document carries. Its sibling
+   `quasarstream/shaka-php` is the PHP path onto Shaka Packager.
+4. **Verify the output's PSSH boxes with `stuarthicks/mrd` or `KnugiHK/PyPSSH`.** 🔴 **Do not reach for the
+   higher-starred results on the same search terms** — `widevineleak/*`, `ready-dl/pyplayready`,
+   `DRM-Lab/VineTrimmer`, `kivanii/playready-sl3000-dumper` implement key **extraction**, mostly ship **no
+   licence file at all**, and outrank the specification libraries by stars (`Trend 871`).
+5. **Insert ad markers** with the SCTE-35 library matching your runtime; prefer
+   `dholroyd/scte35-reader`, whose **dual `LICENSE-APACHE` + `LICENSE-MIT`** lets the recipient choose —
+   a fact **no badge states**, since both repositories badge `Apache-2.0` alone (`180-P3`, `Trend 863`).
+6. **Sign provenance before publication** with `SSL-Provenance-SDK`, and **ship a reader**: `c2pa_view` is
+   a **4★ Flutter package** and is the consumer-facing half almost nothing implements.
+7. 🔴 **Inventory the artefact classes before you fork** (`Pattern 524`): this stack contributes two new ones
+   — **a notice that reserves all rights above a verbatim MIT grant** (`realeyes-media/scte35-swift`,
+   `180-R4`) and **a fork whose grant file names its upstream** (`flectra-hq/flectra`, `180-R8`).
+8. 🔴 **The specification repositories are ungranted.** `Dash-Industry-Forum/CPIX`,
+   `Dash-Industry-Forum/ClearKey-Content-Protection` and `unifiedstreaming/cpix-gen` return **no grant file
+   at any of 135 cells**. The implementations are permissive; the normative text is not licensed. **A studio
+   security review asks for the spec's terms, and there are none to produce.**
+
+⚠️ **`Metaphysic-ai/c2pa-public-dataset` is NOT in this stack.** Its badge is `NOASSERTION`; its
+`license.md` (1,571 B) is **Creative Commons Attribution-NonCommercial 4.0**. 🔴 **Not usable commercially**,
+and the empty badge is what hides it (`175-R3`, `164-R7`).

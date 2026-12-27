@@ -1,0 +1,283 @@
+{
+ "trunks": {
+  "unifiedstreaming/pycpix": "master",
+  "google/cpix_cc": "master",
+  "Axinom/cpix": "master",
+  "Axinom/cpix-validator": "master",
+  "ahmedrowaihi/cpixts": "main",
+  "Dash-Industry-Forum/cpix-test-vectors": "master",
+  "Dash-Industry-Forum/CPIX": "master",
+  "unifiedstreaming/cpix-gen": "master",
+  "futzu/cuei": "main",
+  "nfl/scte35": "master",
+  "m2amedia/scte35dump": "master",
+  "dholroyd/scte35-reader": "master",
+  "Eyevinn/scte35-inserter": "master",
+  "astronautlabs/scte35": "main",
+  "CMThF/scte35-editor": "main",
+  "CMThF/scte35-injector": "main",
+  "theRealRobG/SCTE35Parser": "main",
+  "KnugiHK/PyPSSH": "main",
+  "stuarthicks/mrd": "main",
+  "quasarstream/shaka-php": "master",
+  "quasarstream/python-ffmpeg-video-streaming": "master",
+  "IntelLabs/atlas-c2pa-lib": "main",
+  "SSLcom/SSL-Provenance-SDK": "main",
+  "abrignoni/AI_Provenance_Scanner": "main",
+  "in-reality/c2pa_view": "main",
+  "alastairmccormack/pyscte35": "master",
+  "spsandiford/scte35-python": "master",
+  "realeyes-media/scte35-swift": "master",
+  "Dash-Industry-Forum/ClearKey-Content-Protection": "master"
+ },
+ "results": {
+  "Axinom/cpix": [
+   {
+    "cell": "License.txt",
+    "bytes": 1071,
+    "family": "MIT",
+    "verb": true,
+    "first": "The MIT License (MIT) Copyright (c) 2016 Axinom Permission is hereby granted, free of char"
+   }
+  ],
+  "Axinom/cpix-validator": [
+   {
+    "cell": "License.txt",
+    "bytes": 1071,
+    "family": "MIT",
+    "verb": true,
+    "first": "The MIT License (MIT) Copyright (c) 2016 Axinom Permission is hereby granted, free of char"
+   }
+  ],
+  "CMThF/scte35-editor": [
+   {
+    "cell": "LICENSE.md",
+    "bytes": 1524,
+    "family": "BSD",
+    "verb": false,
+    "first": "BSD 3-Clause License Copyright (c) 2026, Clemens Meinhart All rights reserved. Redistribut"
+   }
+  ],
+  "CMThF/scte35-injector": [
+   {
+    "cell": "LICENSE.md",
+    "bytes": 1524,
+    "family": "BSD",
+    "verb": false,
+    "first": "BSD 3-Clause License Copyright (c) 2026, Clemens Meinhart All rights reserved. Redistribut"
+   }
+  ],
+  "Dash-Industry-Forum/cpix-test-vectors": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1063,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2016 Axinom Permission is hereby granted, free of charge, to any"
+   }
+  ],
+  "Eyevinn/scte35-inserter": [
+   {
+    "cell": "LICENSE",
+    "bytes": 10174,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITI"
+   }
+  ],
+  "IntelLabs/atlas-c2pa-lib": [
+   {
+    "cell": "LICENSE",
+    "bytes": 11357,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITI"
+   }
+  ],
+  "KnugiHK/PyPSSH": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1062,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2025 Knugi Permission is hereby granted, free of charge, to any "
+   }
+  ],
+  "SSLcom/SSL-Provenance-SDK": [
+   {
+    "cell": "LICENSE",
+    "bytes": 11357,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITI"
+   }
+  ],
+  "abrignoni/AI_Provenance_Scanner": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1062,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2025 Brigs Permission is hereby granted, free of charge, to any "
+   }
+  ],
+  "ahmedrowaihi/cpixts": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1070,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2026 Ahmed Rowaihi Permission is hereby granted, free of charge,"
+   }
+  ],
+  "alastairmccormack/pyscte35": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1075,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2016 Alastair McCormack Permission is hereby granted, free of ch"
+   }
+  ],
+  "astronautlabs/scte35": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1082,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2020-2021 Astronaut Labs, LLC. Permission is hereby granted, fre"
+   }
+  ],
+  "dholroyd/scte35-reader": [
+   {
+    "cell": "LICENSE-APACHE",
+    "bytes": 10847,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITI"
+   },
+   {
+    "cell": "LICENSE-MIT",
+    "bytes": 1057,
+    "family": "MIT",
+    "verb": true,
+    "first": "Copyright (c) 2018 David Holroyd Permission is hereby granted, free of charge, to any pers"
+   }
+  ],
+  "futzu/cuei": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1514,
+    "family": "BSD",
+    "verb": false,
+    "first": "BSD 3-Clause License Copyright (c) 2022, Adrian All rights reserved. Redistribution and us"
+   }
+  ],
+  "google/cpix_cc": [
+   {
+    "cell": "LICENSE",
+    "bytes": 11357,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITI"
+   }
+  ],
+  "in-reality/c2pa_view": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1065,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2025 Township Permission is hereby granted, free of charge, to a"
+   }
+  ],
+  "m2amedia/scte35dump": [
+   {
+    "cell": "LICENSE-APACHE",
+    "bytes": 10847,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITI"
+   },
+   {
+    "cell": "LICENSE-MIT",
+    "bytes": 1057,
+    "family": "MIT",
+    "verb": true,
+    "first": "Copyright (c) 2018 David Holroyd Permission is hereby granted, free of charge, to any pers"
+   }
+  ],
+  "nfl/scte35": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1060,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2022 NFL Permission is hereby granted, free of charge, to any pe"
+   }
+  ],
+  "quasarstream/python-ffmpeg-video-streaming": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1073,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2019 Amin Yazdanpanah Permission is hereby granted, free of char"
+   }
+  ],
+  "quasarstream/shaka-php": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1099,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2017 Amin Yazdanpanah <www.aminyazdanpanah.com> Permission is he"
+   }
+  ],
+  "realeyes-media/scte35-swift": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1096,
+    "family": "MIT",
+    "verb": true,
+    "first": "Copyright (C) [2003] - [2021] RealEyes Media, LLC - All Rights Reserved Permission is here"
+   }
+  ],
+  "spsandiford/scte35-python": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1074,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2019 Patrick Sandiford Permission is hereby granted, free of cha"
+   }
+  ],
+  "stuarthicks/mrd": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1069,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2025 Stuart Hicks Permission is hereby granted, free of charge, "
+   }
+  ],
+  "theRealRobG/SCTE35Parser": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1073,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2021 Robert Galluccio Permission is hereby granted, free of char"
+   }
+  ],
+  "unifiedstreaming/pycpix": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1052,
+    "family": "MIT",
+    "verb": true,
+    "first": "Copyright 2018 CodeShop B.V. Permission is hereby granted, free of charge, to any person o"
+   }
+  ]
+ }
+}

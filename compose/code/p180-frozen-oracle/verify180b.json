@@ -1,0 +1,117 @@
+{
+ "trunks": {
+  "cpeoples/ai-watermark-detector": "main",
+  "mikecaronna/comfyui_c2pa_signer": "main",
+  "rakib-nyc/nullorigin": "main",
+  "juriku/untrace": "main",
+  "AryamanSi17/claude-watermark-remover": "main",
+  "Metaphysic-ai/c2pa-public-dataset": "main",
+  "robertoamoreno/C2PAC": "main",
+  "g-greatdevaks/kyvernocon-c2pa": "main",
+  "bokelleher/hls-scte35": "main",
+  "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch": "main",
+  "shahradelahi/drm": "main",
+  "feedsbrain/drm-tools": "master"
+ },
+ "results": {
+  "AryamanSi17/claude-watermark-remover": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1082,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2026 mark-hygiene contributors Permission is hereby granted, free of "
+   }
+  ],
+  "Metaphysic-ai/c2pa-public-dataset": [
+   {
+    "cell": "license.md",
+    "bytes": 1571,
+    "family": "CC-BY",
+    "verb": false,
+    "first": "# License ## Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0"
+   }
+  ],
+  "bokelleher/hls-scte35": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1068,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2026 Bo Kelleher Permission is hereby granted, free of charge, to any"
+   }
+  ],
+  "cpeoples/ai-watermark-detector": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1065,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2026 cpeoples Permission is hereby granted, free of charge, to any pe"
+   }
+  ],
+  "feedsbrain/drm-tools": [
+   {
+    "cell": "LICENSE",
+    "bytes": 773,
+    "family": "ISC",
+    "verb": false,
+    "first": "ISC License Copyright (c) 2019-2026, Indra Gunawan <feedsbrain@gmail.com> Permission to use, co"
+   }
+  ],
+  "g-greatdevaks/kyvernocon-c2pa": [
+   {
+    "cell": "LICENSE",
+    "bytes": 11357,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS F"
+   }
+  ],
+  "juriku/untrace": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1063,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2026 juriku Permission is hereby granted, free of charge, to any pers"
+   }
+  ],
+  "mikecaronna/comfyui_c2pa_signer": [
+   {
+    "cell": "LICENSE",
+    "bytes": 1069,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License Copyright (c) 2025 Mike Caronna Permission is hereby granted, free of charge, to an"
+   }
+  ],
+  "rakib-nyc/nullorigin": [
+   {
+    "cell": "LICENSE",
+    "bytes": 11373,
+    "family": "Apache",
+    "verb": false,
+    "first": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS F"
+   }
+  ],
+  "shahradelahi/drm": [
+   {
+    "cell": "LICENSE",
+    "bytes": 35149,
+    "family": "AGPL",
+    "verb": false,
+    "first": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software Foundation,"
+   }
+  ],
+  "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch": [
+   {
+    "cell": "LICENSE",
+    "bytes": 18092,
+    "family": "GPL",
+    "verb": false,
+    "first": "GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free Software Foundati"
+   }
+  ]
+ }
+}

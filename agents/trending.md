@@ -4,6 +4,116 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 180) — 🥇🥇🥇 **the number three passes quoted was stale in a THIRD place, and it was the gate's own source code**
+
+`165-R9` has stood for five passes: `make coverage` reads a census frozen at pass 173 and an oracle frozen
+at pass 167, so *"4,289 catalogued / 3,504 oracle / 785 absent / **3.78x**"* describes the KB as it stood at
+pass 170. Nomination 1 priced a pass against rebuilding them and sealed three bars: **≥ 150 slugs,
+≥ 2.00 pp, ≥ 0.4x**.
+
+**Rebuilt from the working tree, before the first search:**
+
+| figure | frozen | rebuilt | movement | bar | verdict |
+|---|---|---|---|---|---|
+| catalogued slugs | 4,289 | **4,379** | **+90** | ≥ 150 | 🔴 **REFUTED** |
+| absent from oracle | 18.3 % | **20.0 %** | **+1.68 pp** | ≥ 2.00 pp | 🔴 **REFUTED** |
+| recent/old ratio | 3.78x | **5.75x** | **+1.97x** | ≥ 0.4x | ✅ CONFIRMED |
+
+**And the confirmed clause is confirmed for a reason the nomination never names.** Decomposed:
+
+```
+census REBUILT, window frozen (165-174) ->  4.07x     (+0.29x)
+census frozen, window MOVED  (170-179) ->  5.76x     (+1.98x)
+both                                   ->  5.75x     (-0.01x from the census)
+```
+
+🥇🥇🥇 **Rebuilding the census is worth −0.01x. Moving the bucket is worth +1.98x. And the bucket was never
+an artefact — it is three literals in `gapdist.py`'s own source:**
+
+```python
+("pass 165-174 (the last 10)", lambda p: 165 <= p <= 174)    # hardcoded at pass 175
+```
+
+At pass 180 *"the last 10"* is 170–179. **The gate named its own window after the pass that wrote it, and
+then five passes quoted the number.** `180-R1`: when a gate's figure is stale, decompose before blaming an
+input — the stale thing may be in the call path rather than in the data it reads. The remedy, `make
+coverage180`, takes the census from the working tree and **derives** every boundary from the newest pass
+section it can see; neither can go stale again. **Rebuilding the oracle still needs network and remains the
+standing debt — but two of `165-R9`'s three thirds are paid, and they were the cheap two.**
+
+### 🔴 `180-D1` — a defensive `--` turned the saturation corpus from 222 files into 1,670, and the CONTROL caught it
+
+The novelty scorer was written as `grep -rF -c -- "$1" --include=*.md .` — the `--` added to protect a
+pattern that might begin with a dash. **`--` ends option parsing, so `--include=*.md` became a file
+operand and the filter was silently off.** grep then recursed over every `.py`, `.json`, `.tsv`, `.sh` and
+licence exhibit in the repository:
+
+| control | with `--` | correct | 
+|---|---|---|
+| `media` | 5,409 | **3,165** |
+| `LICENSE` | 35,915 | **2,873** |
+| files scanned | 1,670 | **222** |
+| `qqzz-control-absent-180` (must-miss) | **1** | **0** |
+
+🥇 **The must-miss control is what exposed it.** Returning 1, it looked like *"the corpus already contains
+this token"* — the pass-179 finding repeating. It was the scorer **matching its own script**, reachable
+only because the filter was off. `168-R1` requires controls be **printed, not asserted**, and this is the
+clearest payment that rule has taken: without the printed `LICENSE` figure beside a previous run's, every
+saturation number in this pass would have been scored against a corpus 7.5× too wide.
+
+⚠️ **`180-D2`, found in the same repair:** `awk -F: '{s+=$2}'` reads the wrong field on **3 of the 222**
+`.md` paths, which contain a colon (`…/corpus/inovector__mixpost::LICENSE.md`). Split on the **last**
+colon.
+
+### 🥇 `180-D3` — the must-hit control hit, and hit for the wrong reason
+
+`dash packager in:name,description` returned **1,158** and was recorded as the positive control proving the
+channel works. It does — but the term is **dominated by `dashboard`**. Of 177 novel slugs,
+**14 are off-subject on `dashboard` or `docset` alone**: a Bootstrap theme, a Discord bot panel, a Linux
+update dashboard, an R package for the Healthy Eating Index, a SideFX Houdini utility, `cargo-docset`,
+`dash-haskell`. **A control validates the CHANNEL, not the SUBJECT.** `180-R2`: a control that hits can hit
+for the wrong reason, and only reading the hits tells you which.
+
+### 🥇 the stem axis is CLOSED — 0 of 1,071, with both controls printed
+
+`179-R1` found one hand-typed axis inside a generated product. Nomination 3 asked whether the **stem** axis
+hides the same defect. **17 cells absent from the 135** were probed over a bounded population of 63 slugs
+(this pass's 3 ungranted + 60 sampled from the 624 with no grant file at any cell):
+
+```
+1,071 probes   ->   404 x 1,071   200 x 0   429 x 0
+POSITIVE CONTROL  README.md reachable : 57 of 63 slug+trunk pairs
+NEGATIVE CONTROL  must-miss = 404     : 63 of 63
+```
+
+🔴 **0 grants recovered. The falsifier fires and `180-R3` says so: the stem axis is closed; stop
+re-opening it.** Honestly bounded — 6 of the 63 pairs return 404 for `README.md` too, so the zero is firm
+over **57** slugs and unbounded over six. **Without the positive control a wrong trunk and a closed axis
+would look identical.** ⚠️ And the nomination's *"780-slug population"* is the **record count** of
+`refingerprint.json`; the slugs with no grant file number **624**.
+
+### 🥇 `180-D6` — my family test called a GPL-3.0 file AGPL, and the BADGE was right
+
+`shahradelahi/drm` carries badge `GPL-3.0`. The first classifier reported **AGPL**, because it matched
+`AFFERO` anywhere in the body and ordered AGPL first. **GPL-3.0 section 13 is titled *"Use with the GNU
+Affero General Public License"*** — the word first occurs at char **28,979** — and the file is **35,149 B,
+the GPL-3 canonical count this KB publishes in `Pattern 525`.**
+
+🥇 **`172-R3`'s fifteenth reproduction and its third consecutive one in the catalogue's favour**, and
+`179-D3` one licence to the left: that pass found MPL-2.0 names the LGPL and fixed the **order**. Ordering
+is not enough — a GPL-3 body names Affero wherever AGPL sits in the list. **`180-R6`: classify by the
+TITLE, the one line a template cannot borrow.** Re-run over all 39 bodies: **0 UNKNOWN**, 4 resolved by
+body because they carry no title line at all.
+
+### regional, scored BEFORE publication (`175-R4`)
+
+**56 of 60 factual tokens already held = 93.3 %** (`180-P1` HIT at ≥ 80 %), with controls printed.
+The four novelties: **`Nous Research`** (a lab), **`OSS Insight`** (a tracker), **`Key Trends 2026`** (a
+Council of Europe report) and **`Pydantic AI`** (a repository). 🥇 **Three of four are not repositories —
+`Trend 850` holds a fourth time.** Meanwhile `search/repositories`, re-pointed one level down onto CPIX,
+SCTE-35, PSSH and C2PA, returned **177 novel slugs in the same hour** (`180-P2` HIT at ≥ 40).
+
+---
 ## 2026-12-27 (pass 179) — 🥇🥇🥇 **the carve-out census found twelve instances of the class and ten were already in this KB — one of them quoted verbatim in its own cell**
 
 Nomination 1 predicted that sweeping *"≥ 1,000 already-fetched bodies"* for a carve-out predicate would

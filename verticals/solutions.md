@@ -9221,3 +9221,77 @@ occurrences in these files**, while being a SourceForge listing with **no licenc
 It is recorded as a **lead, not a row** (`168-R5`: a listing is not a repository), and it is the whole of
 what eight web searches added to the platform layer this pass.
 <!-- as-of-scope: END pass 179 -->
+
+## Pass 180 (2026-12-27) — the platform layer answers the mandated ERP/CRM probe with **two MIT systems and a licence that is not what the directory says**
+
+<!-- as-of-scope: BEGIN pass 180 -->
+**As-of: 2026-12-27.** The mandated probe `open source platform media ERP CRM MIT Apache` returned, a
+**fourth** consecutive pass, **no platform built for media companies that is also MIT or Apache**. What it
+returned is general-purpose business software, and this pass records what that is worth rather than
+rounding it up.
+
+| platform | what the search result / directory claims | **licence file READ this pass** | usable as an M&E base? |
+|---|---|---|---|
+| **Odoo** ([odoo/odoo](https://github.com/odoo/odoo)) | *"two distinct editions"*, licence **not stated** in the result | **LGPL-3.0** — `LICENSE`, **43,529 B**, trunk **`20.0`** | Community edition only; LGPL-3 constrains linking |
+| **Dolibarr** ([Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)) | 🔴 GitLab's ERP category states **Apache-2.0** | 🔴 **GPL-3.0** — `COPYING`, **35,151 B**, trunk **`develop`** | 🔴 **The directory's field is wrong.** Copyleft |
+| **Flectra** ([flectra-hq/flectra](https://github.com/flectra-hq/flectra)) | listed as **GPL v3 only** | ⚠️ **LGPL-3.0** — `LICENSE`, **43,529 B**, trunk **`3.0`** | Same terms as Odoo, which is what the file says |
+| **Open Mercato** ([Open-Mercato/open-mercato](https://github.com/Open-Mercato/open-mercato)) | MIT, self-hosted, CRM | ✅ **MIT** — `LICENSE`, **1,088 B**, holder `Open Mercato contributors` | Plausible base; the cited six-week build is **non-media** |
+| **Epesi** | MIT, categories CRM / ERP / Groupware | **not read** — SourceForge-hosted, no GitHub slug in the result | Carried as a **lead**, not a row (`168-R5`) |
+| **MediaPlan** | carried from pass 179 | **not read** — SourceForge **listing**, no licence stated | Unchanged: still a listing, still not a repository |
+
+### 🔴 Three claims in this section's first draft were wrong, and the corrections are published rather than the drafts
+
+This pass drafted the table above from the **search results** and then read the files. `M4`/`AP-6`
+require the correction, not the draft:
+
+| drafted | measured | what the draft got wrong |
+|---|---|---|
+| *"Odoo Community is **LGPL-3**, Enterprise proprietary"* | `LICENSE` **43,529 B** says *"Odoo is published under the GNU LESSER GENERAL PUBLIC LICENSE"* | ✅ **correct, but it was carried, not read.** Now read |
+| *"**Flectra** — GPL-3 only, copyleft, not a permissive starting point"* | 🔴 **LGPL-3.0**, and the file is **byte-identical to Odoo's at 43,529 B** | 🔴 **WRONG on the family.** The directory said GPL-3; the file says LGPL-3 |
+| *"Dolibarr ships GPL-3.0"* | `COPYING` **35,151 B**, GPL-3 title line, **+2 B** over the 35,149 canonical | ✅ correct — **and it had been asserted before it was verified.** Now verified |
+
+🥇🥇 **`180-R8` — a FORK's grant file names the UPSTREAM project, so "which project is this licence for?"
+has the wrong answer in the file itself.** `flectra-hq/flectra` is an Odoo fork. Its `LICENSE` is **byte-for-byte
+Odoo's**, opening *"For copyright information, please see the COPYRIGHT file. **Odoo** is published under
+the GNU LESSER GENERAL PUBLIC LICENSE"*. A reader asking what Flectra is licensed under is answered with a
+sentence about Odoo. **0 prior occurrences of this class in this KB**, and it is distinct from `173-R7`
+(sibling repositories with byte-identical grants under the *same* holder) because here the holder named is
+the **upstream competitor**.
+
+🔴 **`180-R7` — a directory's licence field is a claim about a directory, not about a repository.** GitLab's
+ERP category states **Apache-2.0** for Dolibarr; the file is **GPL-3.0**. This KB has catalogued Dolibarr for
+32 passes. The difference between those two answers is the difference between *"fork it for a client"* and
+*"do not"*, and **no badge, star count or category page settles it — only the file does** (`165-R1`).
+
+🥇 **`172-R2` reaches its widest form in this section: not one of these four platforms is on `main`.**
+`develop`, `20.0`, `3.0`, `main` — **two of the four default branches are VERSION NUMBERS.** A hardcoded
+`main` would have read **one of four** and reported three absences; a `main`-or-`master` fallback would
+still have read one.
+
+### What the vertical layer actually gains this pass: a **delivery-conformance** substrate, not a platform
+
+The platform question returns nothing media-shaped, but the key-exchange plane returns the layer a media
+platform has to sit on. A broadcaster's packaging/DRM tier can now be assembled **entirely from read,
+permissively-licensed files**:
+
+| tier | component | licence (file READ this pass) |
+|---|---|---|
+| packaging | `quasarstream/python-ffmpeg-video-streaming` **863★** | MIT, 1,073 B |
+| packaging (PHP) | `quasarstream/shaka-php` | MIT, 1,099 B |
+| key exchange | `unifiedstreaming/pycpix` / `Axinom/cpix` / `google/cpix_cc` | MIT 1,052 B / MIT 1,071 B / Apache 11,357 B |
+| key-exchange validation | `Axinom/cpix-validator` | MIT, 1,071 B |
+| ad signalling | `futzu/cuei` (Go) / `dholroyd/scte35-reader` (Rust) | BSD-3 1,514 B / **Apache-2.0 OR MIT** |
+| DRM diagnostics | `stuarthicks/mrd`, `KnugiHK/PyPSSH`, `feedsbrain/drm-tools` | MIT 1,069 B / MIT 1,062 B / **ISC 773 B** |
+| provenance signing | `SSLcom/SSL-Provenance-SDK`, `IntelLabs/atlas-c2pa-lib` | Apache-2.0, both 11,357 B byte-canonical |
+
+🔴 **The gap is not in the code, it is in the SPECIFICATION's own repository.** CPIX's normative home —
+`Dash-Industry-Forum/CPIX` — **grants nothing at any of 135 spellings**, and neither does
+`Dash-Industry-Forum/ClearKey-Content-Protection`. The implementations are permissive; the specification
+repository is not licensed at all. **A studio security review asks for the spec's terms, and there are
+none to show.**
+
+### 🔴 The unlicensed-platform fact about this KB is unchanged, and now **twelve passes old**
+
+`gmilano/media-kb` ships **no licence file**. It read **50 more licence files** this pass (39 bodies
+committed) and grants nothing for its own 20,000-plus rows. Left for a human (`152-R0`, thirtieth pass).
+<!-- as-of-scope: END pass 180 -->

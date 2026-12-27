@@ -36548,3 +36548,136 @@ agenda and three co-holding public broadcasters produced **zero** new permissive
 as LATAM did. **The thinness is in the permissive-code layer of both, and calling it a LATAM property
 would be a measurement error.**
 <!-- as-of-scope: END pass 179 -->
+
+## Opportunities by region — pass 180 (2026-12-27): the FROZEN-BUCKET plane, **where EMEA writes the permissive code for the first time in nineteen passes and LATAM's instruments are the only ones that bind a platform to a place**
+
+<!-- as-of-scope: BEGIN pass 180 -->
+† = characterisation from secondary press, not read in the primary instrument (`Trend 757`).
+**As-of: 2026-12-27.** `eur-lex.europa.eu` → **`000`**, proxy message printed verbatim:
+`eur-lex.europa.eu:443 — connect_rejected, HTTP 403 (this session's network settings don't allow this host)`
+— a **45th** consecutive pass, attributed to the **host**, never read as a 404 (`165-R14`, `171-R1`).
+**Controls printed, both (`168-R1`):** `raw.githubusercontent.com/videojs/video.js/main/LICENSE` → **200**;
+the same host at a non-existent path → **404**. `curl -sI` is usable in this session and returns
+`HTTP/2 200` — the fleet rule carried from other industries does **not** hold here, as pass 176 found.
+
+**Mandated regional protocol, scored BEFORE publication (`175-R4`, `Pattern 511`): 56 of 60 factual tokens
+already held = 93.3 %.** Controls printed: `media` → 3,165, `LICENSE` → 2,873, fresh must-miss → **0**.
+🔴 **The four novelties are `Nous Research` (a lab), `OSS Insight` (a tracker), `Key Trends 2026` (a Council
+of Europe report) and `Pydantic AI` (a repository) — three of four are not repositories, and `Trend 850`
+holds a fourth time: saturation is a property of the channel, not of the industry.** The same hour,
+`search/repositories` re-pointed one level down onto CPIX / SCTE-35 / PSSH / C2PA returned **177 novel
+slugs**, 41 verified by reading the licence file.
+
+### North America
+
+- **Largest regional market and the least law.** Share estimates run **33.6 %** (Grand View, 2024 scope) to
+  **40.60 %** (Precedence, 2025 generative-AI scope) †. `165-R5` honoured: **published as a range, with both
+  instruments named**, because the two numbers measure different scopes and neither is this region's own
+  statistical system speaking.
+- **The binding instruments are CONTRACTS, not statutes.** The **WGA**, **SAG-AFTRA** and **DGA** agreements
+  cover the AI labour questions †; protections against unauthorised **voice clones** are described as
+  *"emerging"* †. **No federal AI statute reaches media.** 🔴 Third consecutive pass in which this region's
+  duty-holder is identified by a collective agreement rather than a law.
+- 🥇 **This region writes the SCTE-35 layer and holds it under US legal forms.** Read this pass:
+  `nfl/scte35` (**MIT, 1,060 B, holder `NFL`** — a rights-owning broadcaster publishing its own splice
+  decoder), `astronautlabs/scte35` (**MIT, 1,082 B, `Astronaut Labs, LLC.`**),
+  `realeyes-media/scte35-swift` (**MIT, 1,096 B, `RealEyes Media, LLC`**),
+  `spsandiford/scte35-python`, `theRealRobG/SCTE35Parser`, `bokelleher/hls-scte35`, `stuarthicks/mrd`,
+  `google/cpix_cc` (**Apache-2.0, 11,357 B**), `IntelLabs/atlas-c2pa-lib`, `SSLcom/SSL-Provenance-SDK`,
+  `abrignoni/AI_Provenance_Scanner`. **Two placed by the legal-form suffix in the notice itself (`180-R5`),
+  not by documentation language (`168-R7`).**
+- **Opportunity:** the region with the most adoption money and the least statute is where a **contractual**
+  compliance product sells. The deliverable is not a regulator's report — it is **evidence a performer
+  consented**, keyed to a union agreement. The provenance substrate exists and is Apache-2.0.
+
+### EMEA
+
+- 🥇🥇🥇 **For the first time in nineteen passes, EMEA is FIRST on permissive code in the plane under test.**
+  Pass 179 recorded EMEA and LATAM tied at **zero** new permissive repositories. This pass EMEA holds the
+  key-exchange layer outright: `unifiedstreaming/pycpix` (**MIT, 1,052 B, holder `CodeShop B.V.` —
+  Netherlands, read from the notice**), `Axinom/cpix` and `Axinom/cpix-validator` (**MIT, 1,071 B each**),
+  `Eyevinn/scte35-inserter` (**Apache-2.0, 10,174 B**), `CMThF/scte35-editor` and `CMThF/scte35-injector`
+  (**BSD-3-Clause, 1,524 B each**), `m2amedia/scte35dump` and `dholroyd/scte35-reader` (**dual Apache-2.0 OR
+  MIT**, UK-held). **Eight of the pass's verified rows.** The thinness pass 179 measured was a property of
+  that **plane**, not of the region.
+- **The AI Act Omnibus position was adopted 569–45** †, and **DIGITALEUROPE** has asked for technology-neutral
+  horizontal regulation instead of an expanded sector-specific **AVMSD** †. **Media sovereignty** is now the
+  framing: cloud DAM tools relying on third-party AI engines that aggregate data on extra-European servers †.
+- **Eurostat** places information-and-communication firms above other sectors for AI adoption, but the figure
+  still contains software publishers † — the defect `Trend 862`'s lineage has tracked for four passes.
+- **MENA, inside this region and measured separately:** AI adoption spans **75 % (UAC/UAE) to 35 % (Lebanon)**
+  and Arab media AI spending is projected at **$520 M for 2026**, of which **62 % is software** †.
+- **Opportunity:** EMEA is the only region that pairs **a binding statute** with **the permissive code for
+  the layer underneath it**. A sovereignty-compliant packaging + key-exchange + provenance stack can be
+  assembled entirely from files read in this pass, every one EMEA-held or byte-canonical Apache. 🔴 **But the
+  specification repositories are ungranted** — `Dash-Industry-Forum/CPIX` and
+  `Dash-Industry-Forum/ClearKey-Content-Protection` grant nothing at any of 135 spellings, so a studio
+  security review asking for the spec's terms gets no answer.
+
+### APAC
+
+- 🥇 **The only region where the duty is in force, dated, and split across DIFFERENT parties by neighbouring
+  states.** South Korea's **AI Basic Act has been in force since 22 January 2026**; India's amended **IT
+  rules took effect 20 February 2026** and bring *realistic synthetic media* into intermediaries'
+  due-diligence duties †. **Vietnam** has a binding risk-based framework; **China** uses targeted rules;
+  **Singapore** relies on sector guidance and voluntary frameworks; **Japan** emphasises voluntary
+  compliance †. **Indonesia has moved to restrict Grok over deepfake concerns** †.
+- **One commentary frames 2026 as the year the region moved from voluntary frameworks to binding duties** †
+  — the clearest single-sentence statement of a regional transition in any of this pass's eight probes.
+- **Scale:** Media Partners Asia projects a **$179 bn** screen economy in 2026 heading toward **$200 bn**,
+  while APAC adspend grows just **5.2 %** † — 🔴 **the only region this pass where the content figure and the
+  advertising figure point in opposite directions.**
+- **Code: one verified row.** `KnugiHK/PyPSSH` (**MIT, 1,062 B**, Hong Kong). **The region with the most
+  in-force synthetic-media law contributes one permissively-licensed repository to the layer that would
+  implement it.** `172-D2` honoured: the probed denominator is the same 177-slug harvest as every other region.
+- **Opportunity:** **labelling is a statutory duty here and a contractual one in North America.** A single
+  product cannot serve both; the APAC build is a **compliance filing**, and the ASEAN brief's own finding —
+  that media regulations across member states *"struggle to keep pace"* † — is the opening for a per-state
+  rule pack rather than one regional engine.
+
+### LATAM
+
+- 🥇🥇 **LATAM is not thinnest a TWENTIETH consecutive pass, and this pass it holds an axis no other region
+  does: instruments that bind a PLATFORM TO A PLACE.** Brazil has a **Digital Child and Adolescent Statute in
+  force since March 2026**, a **decree on generative-AI services accessible to minors**, and — the axis —
+  a **decree requiring application providers to have a legal representative and a seat in Brazil** †.
+  🥇 **No other region in this pass imposes a presence requirement.** EMEA argues *sovereignty*; **Brazil
+  legislates domicile.**
+- **Uruguay** is the first Latin American state to sign the **Council of Europe AI framework convention** †.
+  **Mexico's** president announced an expert committee to set AI limits in September 2026 while several AI
+  bills sit in Congress without advancing †. A regional survey finds **no country yet has a fully mature,
+  harmonised AI regime**, with **deepfakes and synthetic media becoming enforcement priorities** †.
+- 🥇 **First on institutional method a FOURTH consecutive pass, and the method is now newsroom-level
+  governance rather than advocacy.** **Listín Diario** (Dominican Republic) issued AI guidelines for
+  journalists in **early January 2026**; Lima's **El Comercio** published a ~10-page AI guide; **SiPreBA**
+  and the **Heinrich Böll Foundation** published *"Notes Toward Regulating Artificial Intelligence in the
+  Media"* in **May 2026**; **ADEPA** has published a guide to AI tools; **Aspen Digital's** January 2026
+  report calls for **shared regional AI assets and collective bargaining**; the **International Fund for
+  Public Interest Media** runs the **CTRL+J** convenings †. An IAPA panel reports one newsroom initiative
+  reaching **close to 90 % adoption** †, while a Reuters Institute finding has use concentrated in
+  **transcription, editing and product development** with formal internal policies lagging †.
+- 🔴 **Code: ZERO.** Not one of the 41 repositories verified this pass is LATAM-held, and the legal-form
+  scan (`180-R5`) placed no notice in the region. **This is the axis LATAM is last on, and it is the only
+  one** — and unlike pass 179, it does **not** share last place with EMEA, which is first on it this pass.
+- **Opportunity:** the region that **publishes the governance documents and legislates domicile** is the one
+  to sell **a deployable, in-country compliance artefact** to — not a framework. Brazil's seat requirement
+  makes *where the stack runs* a legal question, and the whole packaging/key-exchange/provenance tier read
+  in this pass is self-hostable, permissively licensed and has **no LATAM maintainer to depend on**.
+
+### 🔴 Regional scoreboard for this plane, with the denominator printed (`172-D2`)
+
+| axis | 1st | last | denominator |
+|---|---|---|---|
+| **permissive repositories in-plane** | 🥇 **EMEA (8)** | 🔴 **LATAM (0)**, APAC 1 | 41 slugs verified from one 177-slug harvest |
+| **in-force dated instruments** | 🥇 **APAC** (3 dated, 2 in force in 2026) | North America (0 statutes) | 8 mandated probes |
+| **institutional method** | 🥇 **LATAM** (4th consecutive) | APAC | 8 mandated probes |
+| **binds a platform to a PLACE** | 🥇 **LATAM** (Brazil, sole) | all others (0) | 8 mandated probes |
+| **adoption money** | 🥇 **North America** (33.6–40.6 %) | LATAM (no figure published) | 8 mandated probes |
+| **novel named projects** | — **no winner: 0 in every region** | — | 60 tokens, 93.3 % already held |
+
+🥇 **`180-P5` HIT, a twentieth pass: LATAM is first on two axes and last on one.** And the pass **inverts**
+pass 179's regional reading rather than repeating it — that pass placed EMEA and LATAM jointly last on
+permissive code; **this pass EMEA is first on it outright.** 🔴 **The constant is not which region is thin.
+It is that the thinness is a property of the PLANE, and a region called empty is a region whose plane has
+not been probed.**
+<!-- as-of-scope: END pass 180 -->

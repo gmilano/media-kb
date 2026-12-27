@@ -16349,3 +16349,85 @@ false of its own probe script, where the five `IRREGULAR` cells were appended **
 Each as-run list is kept beside its script as provenance (`_SPELL_AS_RUN`), so every committed JSON
 still reproduces from the list that produced it.
 <!-- as-of-scope: END pass 179 -->
+
+## Pass 180 (2026-12-27) — the SCTE-35 / CPIX key-exchange foundation layer, **where EMEA writes the code for the first time in nineteen passes**
+
+<!-- as-of-scope: BEGIN pass 180 -->
+**As-of: 2026-12-27.** `CPIX` returned **0 occurrences** across all eight content files before this pass
+(measured pre-seal, `grep -F`), making the content-protection **key-exchange** layer this pass's
+one-level-down probe (`175-R4`). Every row verified by reading the licence file; see
+`agents/top.md` pass 180 for the method and the probe totals.
+
+### Ad-signalling & splice: SCTE-35
+
+| repo | licence (file READ) | bytes | ★ | last push | trunk | what it is |
+|---|---|---|---|---|---|---|
+| [m2amedia/scte35dump](https://github.com/m2amedia/scte35dump) | **Apache-2.0 OR MIT** (dual, both files read) | 10,847 + 1,057 | 34 | 2024-08-28 | `master` | Dumps SCTE-35 from a Transport Stream in a file or RTP stream. Rust |
+| [dholroyd/scte35-reader](https://github.com/dholroyd/scte35-reader) | **Apache-2.0 OR MIT** (dual, both files read) | 10,847 + 1,057 | 8 | 2026-04-13 | `master` | Rust parser for SCTE-35-formatted data — the library under the tool above |
+| [futzu/cuei](https://github.com/futzu/cuei) | **BSD-3-Clause** (`LICENSE`) | 1,514 | 24 | 2024-11-16 | `main` | Go SCTE-35 encoder/decoder, with MPEG-TS multicast support |
+| [nfl/scte35](https://github.com/nfl/scte35) | **MIT** (`LICENSE`, holder `NFL`) | 1,060 | 19 | 2026-12-18 | `master` | Java SCTE-35 decoder. 🥇 **The rights holder is the National Football League** — a rights-owning broadcaster publishing its own splice decoder |
+| [Eyevinn/scte35-inserter](https://github.com/Eyevinn/scte35-inserter) | **Apache-2.0** (`LICENSE`, **−1,183 B**) | 10,174 | 12 | 2022-05-11 | `master` | Inserts SCTE-35 messages at a configurable interval |
+| [CMThF/scte35-editor](https://github.com/CMThF/scte35-editor) | **BSD-3-Clause** (`LICENSE.md`) | 1,524 | 5 | 2026-02-14 | `main` | Creates or edits existing SCTE-35 triggers |
+| [CMThF/scte35-injector](https://github.com/CMThF/scte35-injector) | **BSD-3-Clause** (`LICENSE.md`) | 1,524 | 5 | 2026-07-21 | `main` | Offline MPEG-TS CLI: detect, insert and list SCTE-35 cues |
+| [astronautlabs/scte35](https://github.com/astronautlabs/scte35) | **MIT** (`LICENSE`) | 1,082 | 4 | 2026-10-26 | `main` | TypeScript implementation of the SCTE-35 standard |
+| [alastairmccormack/pyscte35](https://github.com/alastairmccormack/pyscte35) | **MIT** (`LICENSE`) | 1,075 | 4 | 2016-11-27 | `master` | Python SCTE-35 parser/decoder. **Unpushed for ten years** — read as substrate, not as a dependency (`168-R4`) |
+| [spsandiford/scte35-python](https://github.com/spsandiford/scte35-python) | **MIT** (`LICENSE`) | 1,074 | 4 | 2026-12-15 | `master` | Python parser library for SCTE-35 objects |
+| [theRealRobG/SCTE35Parser](https://github.com/theRealRobG/SCTE35Parser) | **MIT** (`LICENSE`) | 1,073 | 3 | 2026-12-22 | `main` | Swift abstraction of SCTE-35 messages |
+| [realeyes-media/scte35-swift](https://github.com/realeyes-media/scte35-swift) | **MIT** (`LICENSE`) ⚠️ **notice reserves all rights** | 1,096 | 3 | 2026-12-22 | `master` | Swift SCTE-35 parser from base64 or hex. See `180-R4` in `agents/top.md` |
+| [bokelleher/hls-scte35](https://github.com/bokelleher/hls-scte35) | **MIT** (`LICENSE`) | 1,068 | 6 | 2026-12-14 | `main` | HLS→MPEG-TS pipeline with SCTE-35 ad-marker injection |
+| [superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch](https://github.com/superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch) | **GPL-2.0** (`LICENSE`, byte-canonical) | 18,092 | 5 | 2026-02-24 | `main` | 🔴 FFmpeg with an SCTE-35 **pass-through** patch. **GPL-2.0 — copyleft, not a starting point for proprietary delivery** |
+
+### Key exchange: CPIX (DASH-IF Content Protection Information Exchange)
+
+| repo | licence (file READ) | bytes | ★ | last push | trunk | what it is |
+|---|---|---|---|---|---|---|
+| [unifiedstreaming/pycpix](https://github.com/unifiedstreaming/pycpix) | **MIT** (`LICENSE`) | 1,052 | 40 | 2025-01-09 | `master` | Python library for working with CPIX documents. 🥇 **Holder is `CodeShop B.V.`, not Unified Streaming** |
+| [google/cpix_cc](https://github.com/google/cpix_cc) | **Apache-2.0** (`LICENSE`, byte-canonical) | 11,357 | 15 | 2019-08-16 | `master` | C++ implementation of the CPIX specification for exchanging encryption keys |
+| [Axinom/cpix](https://github.com/Axinom/cpix) | **MIT** (`License.txt`) | 1,071 | 14 | 2026-12-17 | `master` | .NET library for reading and writing CPIX documents |
+| [Axinom/cpix-validator](https://github.com/Axinom/cpix-validator) | **MIT** (`License.txt`) | 1,071 | 6 | 2023-01-18 | `master` | Web app that validates CPIX documents |
+| [ahmedrowaihi/cpixts](https://github.com/ahmedrowaihi/cpixts) | **MIT** (`LICENSE`) | 1,070 | 3 | 2026-07-04 | `main` | Isomorphic TypeScript CPIX library |
+| [Dash-Industry-Forum/cpix-test-vectors](https://github.com/Dash-Industry-Forum/cpix-test-vectors) | **MIT** (`LICENSE`) | 1,063 | 4 | 2021-05-07 | `master` | CPIX test vectors. 🥇 **Holder is `Axinom`, not DASH-IF** |
+| [Dash-Industry-Forum/CPIX](https://github.com/Dash-Industry-Forum/CPIX) | 🔴 **no grant file at any of 135 cells** | — | 27 | 2024-10-03 | `master` | The CPIX spec repository itself. **Ungranted** |
+| [Dash-Industry-Forum/ClearKey-Content-Protection](https://github.com/Dash-Industry-Forum/ClearKey-Content-Protection) | 🔴 **no grant file at any of 135 cells** | — | 39 | 2020-08-03 | `master` | How ClearKey is signalled in DASH. **Ungranted** |
+| [unifiedstreaming/cpix-gen](https://github.com/unifiedstreaming/cpix-gen) | 🔴 **no grant file at any of 135 cells** | — | 4 | 2021-03-18 | `master` | CPIX generator tool. **Ungranted** |
+
+### Packaging, adjacent
+
+| repo | licence (file READ) | bytes | ★ | last push | what it is |
+|---|---|---|---|---|---|
+| [quasarstream/python-ffmpeg-video-streaming](https://github.com/quasarstream/python-ffmpeg-video-streaming) | **MIT** (`LICENSE`) | 1,073 | 863 | 2026-11-24 | Packages media for DASH and HLS with FFmpeg, **including the encryption step** |
+| [quasarstream/shaka-php](https://github.com/quasarstream/shaka-php) | **MIT** (`LICENSE`, holder incl. a URL, 42 chars) | 1,099 | 91 | 2026-09-23 | PHP wrapper over **Shaka Packager** for DASH/HLS packaging and encryption |
+| [feedsbrain/drm-tools](https://github.com/feedsbrain/drm-tools) | **ISC** (`LICENSE`) | 773 | 67 | 2026-12-24 | Widevine and PlayReady tooling. **ISC — permissive, and the shortest grant file in this pass at 773 B** |
+
+### 🥇🥇 `180-R5` — the jurisdiction is in the copyright line, and it is **not** the documentation language
+
+`168-R7` forbids reading a project's documentation language as its owner's region. But the **legal-form
+suffix inside the notice this pass read** is primary evidence of the holder's jurisdiction, and it costs
+nothing:
+
+| repo | notice, verbatim | suffix | jurisdiction | region |
+|---|---|---|---|---|
+| `unifiedstreaming/pycpix` | `Copyright 2018 CodeShop B.V.` | **B.V.** | Netherlands | **EMEA** |
+| `astronautlabs/scte35` | `Copyright (c) 2020-2021 Astronaut Labs, LLC.` | **LLC** | United States | **North America** |
+| `realeyes-media/scte35-swift` | `Copyright (C) [2003] - [2021] RealEyes Media, LLC - All Rights Reserved` | **LLC** | United States | **North America** |
+
+**Bounded honestly: 3 of the 39 bodies read carry a legal-form suffix.** The other 36 name a person or a
+bare mark (`Axinom`, `NFL`, `Knugi`, `Township`, `Brigs`, `juriku`, `mark-hygiene contributors`) and are
+**not** placed by this rule. A rule that answers one row in thirteen is still a rule — it just is not a census.
+
+### 🔴 `180-D5` — `Pattern 517` scores 14 of 19, and all five misses decompose to the byte
+
+The MIT byte screen (`MIT = 1,057 B + len(holder)`) was run against every MIT body read:
+
+| repo | bytes | predicted | Δ | the missing term |
+|---|---|---|---|---|
+| `Axinom/cpix` | 1,071 | 1,050 | **+21** | title is `The MIT License (MIT)`, **21 chars**, not `MIT License`'s 11 |
+| `Axinom/cpix-validator` | 1,071 | 1,050 | **+21** | same |
+| `astronautlabs/scte35` | 1,082 | 1,077 | **+5** | the year is a **RANGE**, `2020-2021`, five bytes over a single year |
+| `realeyes-media/scte35-swift` | 1,096 | 1,085 | **+11** | bracketed years **and** `- All Rights Reserved` appended to the notice |
+| `unifiedstreaming/pycpix` | 1,052 | 1,057 | **−5** | **no `(c)` marker at all** — `Copyright 2018 CodeShop B.V.` |
+| 14 others | — | — | **0** | exact, incl. `NFL`(3), `Knugi`(5), `Township`(8), `Stuart Hicks`(12), `Amin Yazdanpanah <www.aminyazdanpanah.com>`(42) |
+
+**The screen is under-specified, not weaker** — `148-R3` still holds that it is a screen and never an
+identity test. `Pattern 528` adds the three terms.
+<!-- as-of-scope: END pass 180 -->

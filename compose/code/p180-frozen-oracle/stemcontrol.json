@@ -1,0 +1,37 @@
+{
+ "positive": 57,
+ "negative_404": 63,
+ "n": 63,
+ "unreachable": [
+  [
+   "Dash-Industry-Forum/CPIX",
+   "master",
+   "404"
+  ],
+  [
+   "sshaw/ddex",
+   "master",
+   "404"
+  ],
+  [
+   "cnavarreteliz/encuestas-electorales-chile",
+   "master",
+   "404"
+  ],
+  [
+   "auracast-research/auracast-hackers-toolkit",
+   "main",
+   "404"
+  ],
+  [
+   "prathm7181/psychic-memory",
+   "master",
+   "404"
+  ],
+  [
+   "rohit18morya-stack/casting-audition-management-system",
+   "main",
+   "404"
+  ]
+ ]
+}

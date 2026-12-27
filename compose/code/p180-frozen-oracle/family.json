@@ -1,0 +1,303 @@
+[
+ {
+  "slug": "AryamanSi17/claude-watermark-remover",
+  "cell": "LICENSE",
+  "bytes": 1082,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "Axinom/cpix-validator",
+  "cell": "License.txt",
+  "bytes": 1071,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "Axinom/cpix",
+  "cell": "License.txt",
+  "bytes": 1071,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "CMThF/scte35-editor",
+  "cell": "LICENSE.md",
+  "bytes": 1524,
+  "family": "BSD",
+  "how": "title"
+ },
+ {
+  "slug": "CMThF/scte35-injector",
+  "cell": "LICENSE.md",
+  "bytes": 1524,
+  "family": "BSD",
+  "how": "title"
+ },
+ {
+  "slug": "Dash-Industry-Forum/cpix-test-vectors",
+  "cell": "LICENSE",
+  "bytes": 1063,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "Dolibarr/dolibarr",
+  "cell": "COPYING",
+  "bytes": 35151,
+  "family": "GPL",
+  "how": "title"
+ },
+ {
+  "slug": "Eyevinn/scte35-inserter",
+  "cell": "LICENSE",
+  "bytes": 10174,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "IntelLabs/atlas-c2pa-lib",
+  "cell": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "KnugiHK/PyPSSH",
+  "cell": "LICENSE",
+  "bytes": 1062,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "Metaphysic-ai/c2pa-public-dataset",
+  "cell": "license.md",
+  "bytes": 1571,
+  "family": "CC-BY-NC",
+  "how": "title"
+ },
+ {
+  "slug": "Open-Mercato/open-mercato",
+  "cell": "LICENSE",
+  "bytes": 1088,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "SSLcom/SSL-Provenance-SDK",
+  "cell": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "abrignoni/AI_Provenance_Scanner",
+  "cell": "LICENSE",
+  "bytes": 1062,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "ahmedrowaihi/cpixts",
+  "cell": "LICENSE",
+  "bytes": 1070,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "alastairmccormack/pyscte35",
+  "cell": "LICENSE",
+  "bytes": 1075,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "astronautlabs/scte35",
+  "cell": "LICENSE",
+  "bytes": 1082,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "bokelleher/hls-scte35",
+  "cell": "LICENSE",
+  "bytes": 1068,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "cpeoples/ai-watermark-detector",
+  "cell": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "dholroyd/scte35-reader",
+  "cell": "LICENSE-APACHE",
+  "bytes": 10847,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "dholroyd/scte35-reader",
+  "cell": "LICENSE-MIT",
+  "bytes": 1057,
+  "family": "MIT",
+  "how": "body(no title)"
+ },
+ {
+  "slug": "feedsbrain/drm-tools",
+  "cell": "LICENSE",
+  "bytes": 773,
+  "family": "ISC",
+  "how": "title"
+ },
+ {
+  "slug": "flectra-hq/flectra",
+  "cell": "LICENSE",
+  "bytes": 43529,
+  "family": "LGPL",
+  "how": "title"
+ },
+ {
+  "slug": "futzu/cuei",
+  "cell": "LICENSE",
+  "bytes": 1514,
+  "family": "BSD",
+  "how": "title"
+ },
+ {
+  "slug": "g-greatdevaks/kyvernocon-c2pa",
+  "cell": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "google/cpix_cc",
+  "cell": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "in-reality/c2pa_view",
+  "cell": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "juriku/untrace",
+  "cell": "LICENSE",
+  "bytes": 1063,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "m2amedia/scte35dump",
+  "cell": "LICENSE-APACHE",
+  "bytes": 10847,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "m2amedia/scte35dump",
+  "cell": "LICENSE-MIT",
+  "bytes": 1057,
+  "family": "MIT",
+  "how": "body(no title)"
+ },
+ {
+  "slug": "mikecaronna/comfyui_c2pa_signer",
+  "cell": "LICENSE",
+  "bytes": 1069,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "nfl/scte35",
+  "cell": "LICENSE",
+  "bytes": 1060,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "odoo/odoo",
+  "cell": "LICENSE",
+  "bytes": 43529,
+  "family": "LGPL",
+  "how": "title"
+ },
+ {
+  "slug": "quasarstream/python-ffmpeg-video-streaming",
+  "cell": "LICENSE",
+  "bytes": 1073,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "quasarstream/shaka-php",
+  "cell": "LICENSE",
+  "bytes": 1099,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "rakib-nyc/nullorigin",
+  "cell": "LICENSE",
+  "bytes": 11373,
+  "family": "Apache",
+  "how": "title"
+ },
+ {
+  "slug": "realeyes-media/scte35-swift",
+  "cell": "LICENSE",
+  "bytes": 1096,
+  "family": "MIT",
+  "how": "body(no title)"
+ },
+ {
+  "slug": "shahradelahi/drm",
+  "cell": "LICENSE",
+  "bytes": 35149,
+  "family": "GPL",
+  "how": "title"
+ },
+ {
+  "slug": "spsandiford/scte35-python",
+  "cell": "LICENSE",
+  "bytes": 1074,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "stuarthicks/mrd",
+  "cell": "LICENSE",
+  "bytes": 1069,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch",
+  "cell": "LICENSE",
+  "bytes": 18092,
+  "family": "GPL",
+  "how": "title"
+ },
+ {
+  "slug": "theRealRobG/SCTE35Parser",
+  "cell": "LICENSE",
+  "bytes": 1073,
+  "family": "MIT",
+  "how": "title"
+ },
+ {
+  "slug": "unifiedstreaming/pycpix",
+  "cell": "LICENSE",
+  "bytes": 1052,
+  "family": "MIT",
+  "how": "body(no title)"
+ }
+]

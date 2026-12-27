@@ -1,6 +1,7 @@
-# media-kb — pass 178. `make hooks` is the installer 167-R11 needed a third term for.
+# media-kb — pass 180. `make hooks` is the installer 167-R11 needed a third term for.
 .PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat sat176 accuse \
-	cross silence datescope novelhist cross2 read272 datescope2
+	cross silence datescope novelhist cross2 read272 datescope2 \
+	coverage180 rebuild180 stemaxis family
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -103,3 +104,25 @@ read272:
 # citations are a repository's last-push date, not the Article 50(2) deadline. Zero network.
 datescope2:
 	@python3 -I compose/code/p178-unread-population/datescope2.py
+
+# pass 180 -- nomination 1, THE REMEDY. `make coverage` read THREE frozen things and the nomination
+# named two. Measured: rebuilding the census moves the recent/old ratio by -0.01x; moving the bucket
+# window moves it by +1.98x -- and the window was HARDCODED in gapdist.py's own source as
+# `pass 165-174 (the last 10)`. This successor takes the census from the WORKING TREE and derives
+# every bucket boundary from the newest pass section it can see, so neither can go stale again.
+# Zero network, never `git blame` (172-R1). 4,289 -> 4,379 catalogued, 18.3 % -> 20.0 % absent.
+coverage180:
+	@python3 -I compose/code/p180-frozen-oracle/coverage180.py
+# pass 180 -- the rebuild printed BOTH ways, frozen and current, so the movement is attributable.
+rebuild180:
+	@python3 -I compose/code/p180-frozen-oracle/rebuild.py
+# pass 180 -- nomination 3 / 180-P4: the STEM axis audited the way 179-R1 audited the EXTENSION axis.
+# 0 grants recovered over 1,071 probes with BOTH controls printed (57 of 63 README reachable, 63/63
+# must-miss 404). The axis is CLOSED; 180-R3 says stop re-opening it.
+stemaxis:
+	@python3 -I compose/code/p180-frozen-oracle/stemaxis.py
+# pass 180 -- 180-D6: the family test, by TITLE and corroborated by BYTES. An AGPL-before-GPL list
+# misfamilies EVERY GPL-3.0 body, because GPL-3 section 13 is titled "Use with the GNU Affero
+# General Public License". Re-run over all 39 bodies: 0 UNKNOWN.
+family:
+	@python3 -I compose/code/p180-frozen-oracle/family.py

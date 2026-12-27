@@ -15074,3 +15074,80 @@ its own files, in its own words.** The deficiency was never the catalogue. It is
 are scattered across eight files and had never been collected as a **class** — which is what the table
 above is, and what `Pattern 524` makes operational.
 <!-- as-of-scope: END pass 179 -->
+
+## Pass 180 (2026-12-27) — the content-provenance & AI-marking agent layer, **where the badge is empty and the file says NonCommercial**
+
+<!-- as-of-scope: BEGIN pass 180 -->
+**As-of: 2026-12-27.** Every row below was verified in this pass by **reading its licence file**:
+trunk resolved per slug with `git ls-remote --symref` (`172-R2` — **17 of 29 slugs in the first batch
+resolve to `master`, not `main`: 58.6 %, the highest share this KB has measured**), **every** cell of
+`compose/code/spellings.py` that answers 200 fetched rather than the first (`173-R1`/`179-D5`), body read
+**binary** (`164-R6`/`178-D1`) and matched **flattened** (`167-R5`). Bodies committed under
+`compose/code/p180-frozen-oracle/exhibits/`, so no later pass need take this one's word for a licence text.
+Probe totals: **3,915 cells over 29 slugs** in batch 1 and **1,620 over 12** in batch 2; **0 × 429**
+(`175-D4` armed, none fired).
+
+| agent | repo | licence (file READ) | bytes | ★ | last push | what it does |
+|---|---|---|---|---|---|---|
+| AI_Provenance_Scanner | [abrignoni/AI_Provenance_Scanner](https://github.com/abrignoni/AI_Provenance_Scanner) | **MIT** (`LICENSE`) | 1,062 | 15 | 2025-12-27 | Forensic scanner: uses `exiftool` + `c2pa` to identify metadata tags indicating AI generation — the **evidence** side of the labelling duty |
+| atlas-c2pa-lib | [IntelLabs/atlas-c2pa-lib](https://github.com/IntelLabs/atlas-c2pa-lib) | **Apache-2.0** (`LICENSE`, byte-canonical) | 11,357 | 5 | 2026-12-25 | Rust implementation of C2PA for **ML asset** provenance — signs models and datasets, not just images. Intel Labs |
+| SSL-Provenance-SDK | [SSLcom/SSL-Provenance-SDK](https://github.com/SSLcom/SSL-Provenance-SDK) | **Apache-2.0** (`LICENSE`, byte-canonical) | 11,357 | 5 | 2026-12-23 | C2PA signing SDK from a public CA; the body names `2026 - SSL Corp` **in place of** the `[yyyy]` placeholder |
+| comfyui_c2pa_signer | [mikecaronna/comfyui_c2pa_signer](https://github.com/mikecaronna/comfyui_c2pa_signer) | **MIT** (`LICENSE`) | 1,069 | 4 | 2025-10-06 | ComfyUI custom node that C2PA-signs images **at the point of generation** — the cheapest place to attach a manifest |
+| c2pa_view | [in-reality/c2pa_view](https://github.com/in-reality/c2pa_view) | **MIT** (`LICENSE`) | 1,065 | 4 | 2026-12-15 | Flutter package for **reading and displaying** C2PA manifests — the consumer-facing half almost nothing implements |
+| ai-watermark-detector | [cpeoples/ai-watermark-detector](https://github.com/cpeoples/ai-watermark-detector) | **MIT** (`LICENSE`) | 1,065 | 14 | 2026-12-18 | Detects AI-generated text and checks watermarks |
+| nullorigin | [rakib-nyc/nullorigin](https://github.com/rakib-nyc/nullorigin) | **Apache-2.0** (`LICENSE`, **+16 B** over canonical) | 11,373 | 5 | 2026-08-16 | Research-only AI watermark & provenance **robustness** toolkit — the adversarial side of the same field |
+| untrace | [juriku/untrace](https://github.com/juriku/untrace) | **MIT** (`LICENSE`) | 1,063 | 4 | 2026-08-18 | Finds and removes invisible characters, lookalike letters and hidden markers in text |
+| claude-watermark-remover | [AryamanSi17/claude-watermark-remover](https://github.com/AryamanSi17/claude-watermark-remover) | **MIT** (`LICENSE`) | 1,082 | 10 | 2026-11-23 | Stdlib-first removal of AI provenance marks from text and files. Holder: `mark-hygiene contributors` |
+| mrd | [stuarthicks/mrd](https://github.com/stuarthicks/mrd) | **MIT** (`LICENSE`) | 1,069 | 9 | 2026-10-15 | *"DRM backwards."* Inspects Widevine and PlayReady **PSSH** payloads — a diagnostic, not a circumvention tool |
+| PyPSSH | [KnugiHK/PyPSSH](https://github.com/KnugiHK/PyPSSH) | **MIT** (`LICENSE`) | 1,062 | 17 | 2026-10-29 | Extracts and base64-encodes Widevine/PlayReady PSSH boxes — **APAC-held** (Hong Kong) |
+
+**Eleven rows, eleven licence files read, zero padding.** Every slug was novelty-checked at **0
+occurrences** in all eight content files before it was written (`173-R7`: the SLUG, never a bare project
+name).
+
+### 🔴 `180-R4` — one row carries a grant and a reservation in the same file, and only the first line is read
+
+`realeyes-media/scte35-swift` (**MIT, `LICENSE`, 1,096 B**) opens:
+
+> `Copyright (C) [2003] - [2021] RealEyes Media, LLC - All Rights Reserved`
+
+and then, with no intervening rule or clause, gives the **verbatim MIT body**, grant verb and all
+(`to deal in the Software without restriction`, matched flattened). **A notice that reserves every
+right sits directly above a body that reserves none.** The badge says `MIT`; the file says both. A
+reviewer who reads the first line concludes proprietary; a scanner that matches the grant verb concludes
+MIT; **both are reading the same 1,096 bytes.** Recorded as a row and as a `Pattern 524` artefact class —
+**the artefact carved out is the whole work**, and the instrument that creates it is a copyright line
+rather than a clause.
+
+### 🥇 `180-P3` HIT — the dual grant, and the badge that names one half of it
+
+Nomination 2 asked whether catalogued rows are **dual and published as single**. Its own population
+re-derived at **six** slugs against a bar of eight (sealed, pre-search), so the class was tested on **new**
+rows instead. **Two of the 41 slugs probed carry two distinct grant files, both answering 200:**
+
+| repo | cells answering 200 | badge (`search/repositories`) | what the badge omits |
+|---|---|---|---|
+| [m2amedia/scte35dump](https://github.com/m2amedia/scte35dump) | `LICENSE-APACHE` 10,847 B + `LICENSE-MIT` 1,057 B | `Apache-2.0` | the MIT half |
+| [dholroyd/scte35-reader](https://github.com/dholroyd/scte35-reader) | `LICENSE-APACHE` 10,847 B + `LICENSE-MIT` 1,057 B | `Apache-2.0` | the MIT half |
+
+⚠️ **`173-R7`, sixth reproduction:** these are **different slugs with byte-identical grant files** — both
+hold `Copyright (c) 2018 David Holroyd`, both `LICENSE-MIT` are **1,057 B exactly**. A probe keyed on the
+file, or on a bare project name, would count one repository twice. **The recipient takes the licence they
+prefer; the badge is lossy, not wrong (`Trend 863`).**
+
+### 🔴 The badge said nothing and the file said **NonCommercial**
+
+`Metaphysic-ai/c2pa-public-dataset` carries badge **`NOASSERTION`** — which `175-R3` and `164-R7` both
+forbid reading as *"unknown"* or as *"non-permissive"*. Read, `license.md` (**1,571 B**) is
+**Creative Commons Attribution-NonCommercial 4.0**. 🔴 **Globant cannot use this commercially**, and the
+empty badge is what hides it. **It is published here as a row precisely so the NC term is on the record**
+— the inverse of the usual finding, where the badge over-claims.
+
+### Published as **ungranted**, not filled (`171-R3`)
+
+Four slugs returned nothing at **any** of the 135 cells and are recorded as carrying no grant rather than
+guessed at: `Dash-Industry-Forum/CPIX`, `Dash-Industry-Forum/ClearKey-Content-Protection`,
+`unifiedstreaming/cpix-gen`, `robertoamoreno/C2PAC`. 🔴 **The first two are DASH-IF's own content-protection
+repositories** — the normative home of CPIX — and neither grants anything. The organisation's
+`cpix-test-vectors` **does** grant (MIT, 1,063 B) and its rights holder is **Axinom**, not DASH-IF.
+<!-- as-of-scope: END pass 180 -->

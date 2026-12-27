@@ -1,0 +1,202 @@
+Alex313031/ThoriumOS	540	NOASSERTION	2024-08-29	ChromiumOS fork with Thorium Browser, x264/x265 codecs, Widevine, Kernel 5.15, Linux firmware/modules support,
+Ap0dexMe0/Parser-DRM	30	NONE	2025-07-20	Device File Parser (PlayReady & Widevine)
+Ap0dexMe0/PlayReadyProxy	44	NONE	2025-03-19	PlayReady-Proxy is based on WidevineProxy2 and has been re-code to support PlayReady DRM.
+Ap0dexMe0/PlayReadyProxy-API	23	NONE	2025-03-19	PlayReady-ProxyAPI is an API service designed to work alongside PlayReady-Proxy, enabling seamless integration
+AryamanSi17/claude-watermark-remover	10	MIT	2026-11-23	Stdlib-first removal of AI provenance marks from text and files (Layer A text scrub, C2PA/EXIF/XMP file cleane
+Axinom/cpix	14	MIT	2026-12-17	.NET library for reading and writing CPIX documents
+Axinom/cpix-validator	6	MIT	2023-01-18	Web app for validating CPIX documents
+BrawlerPortico72/cpixonxx	0	NONE	2026-06-19	
+CMThF/scte35-editor	5	BSD-3-Clause	2026-02-14	A SCTE-35 editor to create or edit existing SCTE-35 triggers
+CMThF/scte35-injector	5	BSD-3-Clause	2026-07-21	A offline MPEG-TS CLI tool to detect, insert, and list SCTE-35 cues, written in Rust
+CNTRUN/Termux-command	119	NONE	2018-04-27	char const* const commands[] = { "aapt", " aapt", " zipalign", "abduco", " abduco", "abook", " abook", "alpine
+ClearPlayer/ClearPlayer	12	NONE	2026-09-27	A DASH (MPD) and HLS player for iPhone and iPad, with ClearKey support.
+Comcast/scte35-go	47	Apache-2.0	2026-12-21	Golang implementation of ANSI/SCTE-35
+Comcast/scte35-js	52	Apache-2.0	2026-05-21	A SCTE 35 Parser for JavaScript
+Cpixels5/Cpixels5	0	NONE	2025-05-06	Config files for my GitHub profile.
+Cpixiee/Cpixiee	1	NONE	2024-05-11	
+DRM-Lab/PR-VT	3	NONE	2025-05-17	Vinetrimmer PlayReady Version
+DRM-Lab/VineTrimmer	6	NONE	2026-03-24	DRMLab VineTrimmer with PlayReady and WideVine support
+Dash-Industry-Forum/CPIX	27	NONE	2024-10-03	
+Dash-Industry-Forum/CPIX-Transfer-Protocol	3	NONE	2018-05-17	
+Dash-Industry-Forum/ClearKey-Content-Protection	39	NONE	2020-08-03	The repository holds a description and an issue tracker for how ClearKey-based content protection should be us
+Dash-Industry-Forum/cpix-test-vectors	4	MIT	2021-05-07	CPIX test vectors
+Drakeo/opera-widevine-plugin	0	NONE	2020-06-20	This script build a Slackware package for opera widevine plugin
+Eyevinn/scte35-inserter	12	Apache-2.0	2022-05-11	Tool to insert SCTE35 messages at a configurable interval
+FastPix/Flutter-Video-Player	5	MIT	2026-12-22	FastPix Flutter video player SDK for HLS (HTTP Live Streaming) on Android and iOS - DRM (Widevine/FairPlay), C
+Foovanadil/WP8-PlayReady-SmoothStreaming	2	NONE	2013-03-02	Simple Example of how to do Smooth Streaming PlayReady DRM content in WP8
+GloriousEggroll/chromium-widevine-helper	52	NONE	2026-08-24	This extension downloads and installs Google Widevine from Google for 3rd party linux browsers that don't or c
+HHong214/CPixelCrew	0	NOASSERTION	2026-11-28	A mod for the Claude desktop app: an agents panel that draws every subagent as a pixel mascot, and a progress 
+Hugoved/pypr	11	GPL-3.0	2026-09-18	pypr is a Python tool for parsing and working with PlayReady (PRD) device files, PSSH data, and DRM-related cr
+IntelLabs/atlas-c2pa-lib	5	Apache-2.0	2026-12-25	A Rust library implementing the C2PA standard for ML asset provenance, enabling tracking and verification of m
+IntelLabs/atlas-cli	23	Apache-2.0	2026-12-24	A command-line interface tool for creating, managing, and verifying Content Provenance and Authenticity (C2PA)
+JAGFx/ets2-dashboard-skin	68	MIT	2026-02-17	Packaged application in VueJs to run on a Windows computer It allows to deport some information of the video g
+Kadrick/cpix	0	NONE	2024-02-15	A Go implementation of CPIX specification (not official)
+KnugiHK/PyPSSH	17	MIT	2026-10-29	A lightweight Python tool to extract and base64-encode Widevine and PlayReady PSSH boxes from MP4 init segment
+Leesusan01513/shaka-packager-widevine-61904	0	NONE	2026-11-16	
+MarkipTheMudkip/in-class-project-2	99	NONE	2022-06-04	According to all known laws of aviation,     there is no way a bee should be able to fly.     Its wings are to
+Metaphysic-ai/c2pa-public-dataset	6	NOASSERTION	2025-03-24	An ethical dataset supporting research in digital content provenance and authenticity, compliant with C2PA sta
+Mevio666/dash-clearkey-ios	0	NONE	2026-12-22	
+Mightyjay396/nexpanel	8	AGPL-3.0	2026-12-26	Self-hosted IPTV panel and streaming server (Erlang/OTP + Go + React) with a built-in ClearKey engine (DASH/MP
+MirazMac/Media-Stream-Player	24	MIT	2025-10-10	Play HLS, DASH streams on Windows with Clearkey, Widevine, PlayReady DRM support. Supports Custom Headers. No 
+Mpratyush54/classstream-backend	2	NONE	2026-09-22	A production‑ready Node.js + Express backend powering a comprehensive school management platform used by teach
+Nelsonmichelle54582/shaka-packager-widevine-80367	0	NONE	2026-11-19	
+Nikhil-creat/veritas	5	NONE	2026-09-12	AI content authenticity checker — detects AI-generated/manipulated images, videos, and text using Error Level 
+Nur-allhi/en-tvplayer	21	MIT	2026-12-08	Samsung Tizen IPTV player (M3U/M3U8) — plays DRM-protected ClearKey/PlayReady channels, sideload via .wgt, no 
+OmerKurtulus/DeepReality	7	MIT	2026-08-31	PIN Architecture: a six-layer forensic system for detecting AI-generated and manipulated imagery. Fifteen inde
+PxxBxx/scte35-parser-php	6	NONE	2020-12-09	class to parse SCTE35 messages, be they SpliceInsert or TimeSignal
+PyModel/watermark-remover	43	MIT	2026-12-14	Find and remove AI provenance signals from files you own: hidden Unicode, token watermarks, visible image mark
+RajvardhanPatil07/watermarks-remover	4	MIT	2026-11-09	Strip multi-vendor AI provenance marks: Unicode text hygiene, statistical rewrite hooks, and C2PA/metadata fro
+Robzz/cargo-docset	111	Apache-2.0	2023-11-18	Cargo subcommand to generate a Dash/Zeal docset for your Rust packages.
+S4ltster/Beemovie	54	NONE	2023-07-05	Bee Movie script for educational purposes only, anyways According to all known laws of aviation, there is no w
+SSLcom/SSL-Provenance-SDK	5	Apache-2.0	2026-12-23	SSL's SDK for C2PA - Provenance made easy
+SamsungDForum/PlayerAVPlayDRM	40	NOASSERTION	2016-09-28	PlayerAVplayDRM sample application to play Playready, Widevine DRM contents.
+Saturnre/scaling-succotash	3	LGPL-3.0	2019-02-10	Creative Commons Corporation (“Creative Commons”) is not a law firm and does not provide legal services or leg
+Security4Media/c2pa-video-player	7	Apache-2.0	2026-12-10	React and Video.js based C2PA player for validating video with Content Credentials, displaying trust and prove
+SrijanSriv211/Cpix	2	MIT	2025-07-24	A powerful, offline search engine.
+Tanishqpinge/CPIXSIH26	0	NONE	2026-09-07	
+TheDoctorTeam/shaka-php	1	MIT	2026-01-25	🎞 Shaka PHP is a library that uses Shaka Packager for DASH and HLS packaging and encryption, supporting Common
+TheDuffman85/linux-update-dashboard	210	AGPL-3.0	2026-12-26	A self-hosted web app for managing Linux package updates and container updates across multiple servers. Connec
+Toro7op/M3UChecker	0	NONE	2026-12-23	Быстрый чекер IPTV-плейлистов (M3U/M3U8, HLS, MPEG-DASH, ClearKey и радиопотоков) для Windows с определением р
+UtzXimnUspAp6319/shaka-packager-dash-hls-widevine-drm-76584	0	NONE	2026-11-24	
+ZenithStellar/mytviptv	7	NONE	2026-12-27	MyTV playlist - Malaysian IPTV M3U (ClearKey DASH + external)
+abrignoni/AI_Provenance_Scanner	15	MIT	2025-12-27	Script that uses exiftool and c2pa to identify metadata tags that indicate AI generation
+aedstudiocreative/SaskaTV	0	GPL-3.0	2026-12-26	Aplikasi nonton TV live Indonesia dan internasional dengan dukungan HLS, DASH ClearKey, kategori saluran, favo
+aerynOS/recipes	127	NONE	2026-12-26	aerynOS Package Recipes. Build dashboard: https://dash.aerynos.dev
+ahmedrowaihi/cpixts	3	MIT	2026-07-04	Isomorphic TypeScript library for CPIX (DASH-IF Content Protection Information Exchange) with Widevine/PlayRea
+alastairmccormack/pyscte35	4	MIT	2016-11-27	A Python based SCTE35 parser and decoder
+alegriaw/speke-reference-container	0	NONE	2023-02-02	Secure Packager and Encoder Key Exchange (SPEKE) is part of the AWS Elemental content encryption protection st
+amir2510/script	21	NONE	2018-02-20	<!DOCTYPE html>  <html lang="en" dir="ltr" data-cast-api-enabled="true"> <head><meta name="viewport" content="
+antoinehng/cpix_tools	2	NONE	2018-09-17	Useful CPIX tools for specific and personal use. This is not a comprehensive parsing library!
+arunkumartdr/Clearkey-Encypted-Dashsample	1	NONE	2021-10-07	Clearkey Encrypted Dash File
+astronautlabs/scte35	4	MIT	2021-04-10	Implements the SCTE-35 standard for representing digital program insertion cues.
+autowarefoundation/colcon-dashboard	39	Apache-2.0	2026-12-05	Live web dashboard for colcon builds: dependency graph, timeline, per-package logs, system pressure
+avikekkk/DRMSense	16	NONE	2026-09-26	A web application that detects and displays your browser's Digital Rights Management (DRM) capabilities, inclu
+aws-solutions-library-samples/guidance-for-media-provenance-with-c2pa-on-aws	18	MIT-0	2026-12-22	This Guidance demonstrates how to run the Coalition for Content Provenance and Authenticity (C2PA) standard fo
+awslabs/speke-reference-server	123	Apache-2.0	2026-09-08	Secure Packager and Encoder Key Exchange (SPEKE) is part of the AWS Elemental content encryption protection st
+azamstv00-cpu/iptv-player	0	NONE	2026-07-14	IPTV Player — Glass-design streaming player for DASH/HLS with ClearKey DRM, Firebase auth, and Firestore chann
+barbarosalp/packager	4	NONE	2020-03-09	A simple guide to package content with Shaka packager for Widevine, Playready, FairPlay and to host them with 
+billtong/cpixel-game	2	NONE	2019-10-22	a pixel game using sdl & skia
+billyyarosh/Bootstrap-Clean-Dashboard-Theme	365	MIT	2015-04-13	Bootstrap theme with demo and additional UI components not included in the bootstrap packaging. Fixed footer, 
+bokelleher/hls-scte35	6	MIT	2026-12-14	HLS-to-MPEG-TS pipeline with SCTE-35 ad marker injection using TSDuck
+bythebug/AI-Image-Detector	6	NONE	2025-09-22	Built a privacy-first, client-only web app to detect AI vs real images using EXIF/XMP and C2PA/JUMBF provenanc
+cannonbeach/ott-packager	245	GPL-2.0	2026-12-08	OTT/ABR streaming encoder (H264/HEVC) and packager for DASH and HLS
+chankh/speke-reference-container	1	NONE	2024-12-24	Secure Packager and Encoder Key Exchange (SPEKE) is part of the AWS Elemental content encryption protection st
+charlietech255/oscar-live	0	NONE	2026-12-06	Oscar Live Sports App - Live TV & Sports Streaming with myTV API (MPEG-DASH / ClearKey DRM & HLS)
+chikitang/A	81	NONE	2022-06-08	!DOCTYPE html> <html lang="en" data-color-mode="auto" data-light-theme="light" data-dark-theme="dark" data-a11
+chips0404/udfread-ERROR-ECMA-167-Volume-Recognition-failed	2	NONE	2022-01-31	HandBrake 1.5.1 (2022011000) OS: Microsoft Windows NT 10.0.19044.0 CPU: Intel(R) Core(TM) i7-6700 CPU @ 3.40GH
+contentauth/c2pa-rs	470	NOASSERTION	2026-12-24	Rust SDK for the core C2PA (Coalition for Content Provenance and Authenticity) specification
+cpeoples/ai-watermark-detector	14	MIT	2026-12-18	🕵️ AI content detector and watermark checker. Detect AI-generated text (SynthID, KGW/green-list, Gumbel, Unigr
+cpix42/cpix42	0	NONE	2022-01-22	Config files for my GitHub profile.
+cpixelcube2/cpixelcube2.github.io	0	NONE	2015-05-24	Simple website with extras from cpixelcube.
+dagmar/Cpix-Design	1	NONE	2011-08-11	Desenvolvimento de Sites
+daidai-ok/playready-drm	10	NONE	2019-11-02	PlayReady PSSH Data generator library
+danderfer/Comp_Sci_Sem_2	242	NONE	2023-04-03	According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings are too s
+deBilla/keyos-cpix-api-nodejs	0	NONE	2023-10-11	Keyos CPIX endpoint
+deyvvi/DirectTV-PlayReady	1	NONE	2026-06-20	DirectTV PlayReady DRM integration and content protection solution.
+deyvvi/stamplayer	3	GPL-3.0	2026-08-04	Test HLS, DASH, DRM (Widevine, ClearKey) and trickplay video streams.
+dholroyd/scte35-reader	8	Apache-2.0	2026-04-13	Rust parser data formatted according to SCTE-35
+doverunner/shaka-packager-integration-sample	1	Apache-2.0	2026-01-09	Python sample script for DRM packaging integration using Shaka Packager and DoveRunner CPIX client
+dukeh3/clearkey-dash	0	NONE	2025-04-22	
+emilhe/dash-extensions	448	MIT	2026-07-16	The dash-extensions package is a collection of utility functions, syntax extensions, and Dash components that 
+f/sign-ai-media	13	GPL-3.0	2026-08-10	Sign images and videos with C2PA provenance declaring AI-generated media.
+feedsbrain/drm-tools	67	ISC	2026-12-24	Tools for Widevine and Playready
+fieryglimmer/ai-project-mark-spec	3	NOASSERTION	2026-12-21	SuiteMark Open Provenance SDK — C2PA code provenance (refs/notes/c2pa), MCP server (c2pa-mcp), & EU AI Act Art
+flightcrank/cpix	0	NONE	2026-03-19	A simple software rendered pixel engine written in C
+futzu/cuei	24	BSD-3-Clause	2024-11-16	cuei is the Fastest SCTE35 Encoder/ Decoder on the planet. Now with Multicast support. Written in Go. Parses M
+g-greatdevaks/kyvernocon-c2pa	4	Apache-2.0	2026-05-06	This repository contains the code and manifests for a demo presented at KyvernoCon 2026. The demo illustrates 
+getumbrel/umbrel-dashboard	140	NOASSERTION	2023-03-31	[Deprecated] Moved to https://github.com/getumbrel/umbrel/tree/master/packages/dashboard. Web-based dashboard 
+ggouzi/HLS-SCTE35-monitoring	11	MIT	2023-10-26	A python script to periodically check HLS renditions and parse SCTE35 ad markers in various supported formats
+giammy12/iptv-desktop-player	0	MIT	2026-12-03	Player IPTV desktop con HLS, DASH, MPEG-TS, ClearKey e EPG
+google/cpix_cc	15	Apache-2.0	2019-08-16	A C++ implementation of CPIX specification for the exchange of encryption keys and DRM information.
+gregrutz-comcast/scte35-parser	5	NONE	2016-12-20	
+haidrrrry/claude-watermark-remover	75	NOASSERTION	2026-11-09	Remove AI watermarks and provenance metadata from text, images and documents. Strips invisible Unicode, C2PA C
+hamburger101/PS4Search	1	NOASSERTION	2026-12-11	Gecko-based web browser PKG for jailbroken PS4 (20 tabs, HLS/DASH, ClearKey EME, signed auto-update)
+hlitpxu/scte35_generator	5	NONE	2024-08-13	
+hmanikkothu/SCTE35-Parser	10	NONE	2018-08-09	
+in-reality/c2pa_view	4	MIT	2026-12-15	A Flutter package for reading and displaying C2PA (Coalition for Content Provenance and Authenticity) manifest
+infsolution/cpix	0	NONE	2026-08-09	
+jamesjiadazhan/dietaryindex	172	MIT	2026-11-09	R Package for Calculating Healthy Eating Index-2020 (HEI2020), Alternative Healthy Eating Index (AHEI),  Dieta
+jchan-mk/scte35_decoder	6	NONE	2017-11-30	Parser / Decoder for scte35 message
+jfeltz/dash-haskell	77	LGPL-3.0	2020-03-16	dash docset builder for Haskell packages and cabal project dependencies
+jules-timmerman/PlayReady-Reverse-Intern	14	GPL-3.0	2023-07-14	Compilation of some of the work I have done reversing Microsoft's DRM PlayReady during my Internship in the SP
+julianYaman/discord-bot-dashboard	314	NONE	2022-05-04	The npm package for using the Discord Bot Dashboard inside your own source code
+juriku/untrace	4	MIT	2026-08-18	Find and remove invisible characters, lookalike letters, hidden payloads and C2PA provenance metadata in text,
+kangrebahancuy-cmyk/cpixtopia	0	GPL-3.0	2026-12-24	
+karandeepsingh7070/DRM-Encoder	17	NONE	2025-06-16	DRM Video Encoder & Player is a web application that allows users to convert normal videos to DRM-encrypted fo
+karthik/dashboard	43	NOASSERTION	2019-05-26	A R package dashboard generator
+karthikrshet/ClaudeMark	10	MIT	2026-11-02	Open-source, local-first AI watermark & provenance forensics platform — statistical detection, Unicode stegano
+kivanii/playready-sl3000-dumper	6	MIT	2026-09-02	A tool for extracting and dumping PlayReady SL3000 DRM keys from software-based implementations
+klonnet23/helloy-word	97	NONE	2022-08-29	    {   "releases": {     "2.0.4": [       "[Fixed] Refresh for Enterprise repositories did not handle API err
+kubolive/nginx-rtmp-v2-kubo	0	MPL-2.0	2026-12-22	High-performance Rust NGINX RTMP/E-RTMP, HTTP-FLV, HLS, LL-HLS, MPEG-DASH (ClearKey), DVR & Control Plane modu
+kuu/scte35-scheduler-demo	3	NONE	2022-05-17	MediaLive SCTE35 Scheduler Demo
+landonasato/Function	41	NONE	2020-10-03	According to all known laws of aviation, there is no way a bee should be able to fly. Its wings are too small 
+laraflock/dashboard	40	MIT	2016-10-24	Base Admin Dashboard Package for Laravel
+latinsundon24/msplayer	0	NONE	2026-10-27	msplayer: landscape iOS IPTV player with AVPlayer + VLC (MobileVLCKit), HLS / DASH+ClearKey / m3u / txt / EPG
+lazyop/JioTV-Localhost	4	GPL-3.0	2026-08-14	A lightweight, high-performance PHP proxy and dynamic M3U playlist generator for JioTV+. Features DASH/HLS str
+luishighnest/hhj	0	NONE	2026-12-13	Android M3U player for HLS, DASH MPD, and ClearKey DRM streams
+m2amedia/scte35dump	34	Apache-2.0	2024-08-28	Dump SCTE-35 data from a Transport Stream contained within a file or RTP network stream
+marcfores/DRM-Cryptography-System	0	NONE	2026-09-10	Python-based Digital Rights Management (DRM) system featuring AES-128 CTR encryption, RSA-2048 key exchange, a
+maruyaofficial-code/maruyatv-player	0	NONE	2026-12-21	MaruyaTV IPTV player (DASH ClearKey + HLS) with Node/PHP proxy
+mateodd1/shaka-proxy	2	NONE	2026-12-24	Proxy MPEG-DASH con soporte CENC/ClearKey, descifrado mediante Shaka Packager y remultiplexado con FFmpeg a MP
+mcpasin/web-analytics-dashboard	45	NONE	2015-08-08	This is a simple Web Analytics Dashboard created with R and Shiny package. Visualizations are interactive and 
+mdsohelmia/shaka-go	0	NONE	2024-03-22	A media packaging and development framework for VOD and Live DASH and HLS applications, supporting Common Encr
+medooze/cpix	0	MIT	2024-05-07	
+mikecaronna/comfyui_c2pa_signer	4	MIT	2025-10-06	ComfyUI custom node for C2PA image signing - digitally sign your images with cryptographic certificates to pro
+msinghms001/kaltura	0	NONE	2021-06-02	demo of mpeg-Dash video encrypted with CLEARKEY DRM 
+msmenzyk/mtl-c2pa-mcp	3	MIT	2026-05-29	MCP server for reading C2PA content provenance manifests from media files (Google Lyria AI MP3s, Adobe Content
+muhamedadeM/azure-media	0	NONE	2022-08-10	i need to download video from this link "https://almen-almentormedia-euno.streaming.media.azure.net/b2253229-2
+muzhiyun/Dash	2	NONE	2023-06-03	PlayReady DRM
+n0stal6ic/VT-PR	46	GPL-3.0	2026-03-29	VineTrimmer with PlayReady and WideVine support, WIP. A DRM Removal Framework for Streaming Services.
+n0stal6ic/pyplayready2	2	NOASSERTION	2026-03-24	Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module)
+naminx/cpix	0	NONE	2025-05-15	Display a ratio of color pixels by total pixels
+ncrypthic/mpeg-dash-clearkey	1	NONE	2022-12-11	Sample MPEG-Dash video player with clearkey encryption using Encrypted Media Extension standard
+nerderlyne/cpix	0	NONE	2025-04-18	
+nfl/scte35	19	MIT	2026-12-18	Java library that handles decoding strings that follow the SCTE 35 Standard
+ngmisl/C2PAremover	43	Unlicense	2026-11-11	A command-line tool to detect and remove Content Authenticity Initiative (CAI) metadata, also known as C2PA (C
+nixiz/scte35-parser	3	MIT	2018-09-10	SCTE 35 Parser in C
+nodtem66/dash-videojs-sample	3	NONE	2017-09-25	Example of video.js for playing MPEG-DASH media with CENC encryption with GPAC's mp4box
+numbersprotocol/pyc2pa	45	GPL-3.0	2022-06-22	Python implementation of C2PA: Coalition for Content Provenance and Authenticity.
+ondarrupeasu/drm-lab-web	0	NONE	2026-07-27	Laboratorio DRM docente (Shaka Player, DASH, ClearKey) — cadena de protección de contenido para alumnos A/V
+pesaventofilippo/aftertv	0	NONE	2026-05-22	A custom stream player for DASH clearKey streams. You need an API server.
+peter-zyj/SCTE35_Filter	4	NONE	2015-01-27	
+probiner/DASH	137	MIT	2026-04-15	Quality of Life utilities package for SideFX Houdini.
+quasarstream/PHP-FFmpeg-video-streaming	536	MIT	2026-06-15	📼 Package media content for online streaming(DASH and HLS) using FFmpeg
+quasarstream/python-ffmpeg-video-streaming	863	MIT	2026-11-24	📼 Package media content for online streaming(DASH and HLS) using FFmpeg
+quasarstream/shaka-php	91	MIT	2026-09-23	🎞 Shaka PHP is a library that uses Shaka Packager for DASH and HLS packaging and encryption, supporting Common
+rafaelcaricio/scte35	9	MIT	2026-06-26	Parse and encoding of data compliant to the SCTE-35 standard.
+rakib-nyc/nullorigin	5	Apache-2.0	2026-08-16	Research-only AI watermark & provenance robustness toolkit: local reverse proxy (OpenAI/Anthropic/Gemini) + CL
+rald/CPixelDancerDev	0	NONE	2020-10-22	
+ranajahanzaib/article50-provenance-labeller	3	MIT	2026-12-11	Local-first EU AI Act Article 50 media disclosure workspace, C2PA signing CLI, and verifiable publication pack
+ready-dl/csplayready	13	NONE	2025-04-04	C# implementation of Microsoft's Playready DRM CDM (Content Decryption Module)
+ready-dl/pyplayready	171	NONE	2025-04-04	Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module) 
+realeyes-media/scte35-swift	3	MIT	2023-03-20	Swift library for parsing SCTE35 data either via base64 or hex string
+riedlse/scte35	17	NONE	2019-08-27	SCTE 35 encoder and decoder with Base64 Support
+robertoamoreno/C2PAC	4	NONE	2024-02-06	This script allows users to read and manipulate C2PA (Coalition for Content Provenance and Authenticity) metad
+sandri-kun/IPTV-DRM-Stream-Player	12	NONE	2026-10-11	A powerful Android IPTV drm stream player supporting M3U/M3U8 playlists, MPD (DASH), and DRM protection like W
+scunning1987/medialive_scte35_inserter	8	NONE	2023-10-02	This CloudFormation allows you to insert SCTE35's per a repeating time based method in Amazon EventBridge (cro
+serverless-operations/serverless-dashboard-for-atom	48	MIT	2023-01-25	This is a Atom editor package which allows you to deploy and visualize your serverless service with Serverless
+shahradelahi/drm	3	GPL-3.0	2026-12-24	🔑 Native Rust-powered Widevine, PlayReady, PSSH, and CENC/CBCS/HLS decryption for Node.js.
+shaka-project/shaka-packager	2688	NOASSERTION	2026-12-19	A media packaging and development framework for VOD and Live DASH and HLS applications, supporting Common Encr
+sjpfenninger/dash-docsets	71	NONE	2015-05-09	Dash docsets for common scientific Python packages
+spsandiford/scte35-python	4	MIT	2019-06-19	A python parser library for SCTE-35 objects
+stuarthicks/mrd	9	MIT	2026-10-15	"DRM" backwards. Inspect Widevine and PlayReady PSSH payloads.
+superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch	5	GPL-2.0	2026-02-24	ffmpeg with the SuperKabuki SCTE-35 pass through patch applied.
+superkabuki/threefive_is_scte35	27	GPL-2.0	2026-12-23	The #1 SCTE-35 parser for five years. threefive decodes and encodes all SCTE-35 formats ***. 
+t-ricci-digit/test-shaka-xbox-mpegdash-clearkey	0	NONE	2023-10-09	Test Shaka Xbox MPEG-Dash ClearKey
+theRealRobG/SCTE35Parser	3	MIT	2025-07-11	A Swift implemented abstraction of SCTE-35 messages; in particular the Splice Info Section type.
+theRealRobG/scte35	3	MIT	2023-01-24	A Rust implemented parser of SCTE-35 messages; in particular the Splice Info Section type.
+unifiedstreaming/cpix-gen	4	NONE	2021-03-18	CPIX generator tool
+unifiedstreaming/pycpix	40	MIT	2025-01-09	Python library for working with CPIX documents
+vankhanhblls/VK-IPTV	0	NONE	2026-12-27	VK IPTV - Web Python & Android TV APK (DASH ClearKey, HLS, M3U, FLV, Xtream, UDP) by Van Khanh
+vohidjon123/google	50	NONE	2022-04-13	(function(sttc){/*     Copyright The Closure Library Authors.   SPDX-License-Identifier: Apache-2.0  */  var n
+warm-vodka/heliumix	0	GPL-3.0	2026-12-18	❄️ Helium browser flake, featuring policy support, WideVine package, and module
+webaugur/chrome-polish	0	NONE	2026-12-20	Lean system-wide Google Chrome policy as a Debian package (keeps Sync and Widevine DRM)
+widevineleak/Vinetrimmer-Playready-V1.0	234	MIT	2025-06-21	DRM Tool to download DRM Videos
+widevineleak/pyplayready	17	NOASSERTION	2025-10-30	Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module)
+wiltodelta/remove-ai-watermarks	6866	Apache-2.0	2026-12-27	Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip 
+wokesorg/pyplayready	1	NOASSERTION	2026-10-04	Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module)
+xlaro/HexPlayer	4	MIT	2026-10-26	HexPlayer is a fast IPTV and media player supporting HLS, DASH, M3U8, MPD, DRM, ClearKey, custom headers, live
+yqmark/agreement	30	NONE	2019-10-10	Privacy Policy introduction We understand the importance of personal information to you and will do our utmost
+ytshortarchnemix/archnemix-overnight-shortgen	0	NOASSERTION	2026-04-26	Overnight batch video generation pipeline for ArchNemix ShortGen — automated TTS, alignment, subtitle burn-in 
+yuviDX/widevine-bin	0	NONE	2020-11-25	npm package to get binary of google widevine 
+zealot-zew/Anti-Piracy-Youtube	0	NONE	2024-07-29	Anti Piracy YouTube is a cutting-edge video streaming platform designed to offer a secure and scalable alterna

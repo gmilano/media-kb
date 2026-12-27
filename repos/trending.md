@@ -4,6 +4,75 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 180) — 🥇🥇🥇 **`CPIX` was at zero in all eight files, and the layer it names turns out to be held by EMEA while the `dash packager` control was counting dashboards**
+
+`CPIX` — the DASH-IF **Content Protection Information Exchange** format, the document a packager and a DRM
+licence server swap keys in — returned **0 occurrences** across all eight content files, measured with
+`grep -F` before the seal. Alongside it: `Ad-ID` 0, `podroll` 0, `IAB Podcast` 0. ⚠️ **And `SMPTE 2110`
+returned 0 while `ST 2110` returned 75** — a **spelling** artefact, not an absence, which is `179-D1`'s
+class one layer up and the reason the plane was chosen by probe rather than by intuition.
+
+**177 novel slugs** over 11 probes in one hour (`180-P2` HIT at ≥ 40); **41 verified by reading the licence
+file**; **39 bodies committed** under `compose/code/p180-frozen-oracle/exhibits/`.
+
+### 🥇 the one finding a licence sweep cannot see: **the rights holder is not the GitHub org**
+
+| repo | org | rights holder in the file this pass READ |
+|---|---|---|
+| [Dash-Industry-Forum/cpix-test-vectors](https://github.com/Dash-Industry-Forum/cpix-test-vectors) | DASH Industry Forum | 🥇 **`Axinom`** |
+| [unifiedstreaming/pycpix](https://github.com/unifiedstreaming/pycpix) | Unified Streaming | 🥇 **`CodeShop B.V.`** |
+
+**Two of 39 bodies name a holder the slug does not.** Neither badge, star count nor description carries
+this; only the file does. And the **three** DASH-IF/Unified-Streaming content-protection repositories that
+are the normative home of CPIX — `Dash-Industry-Forum/CPIX`, `Dash-Industry-Forum/ClearKey-Content-Protection`,
+`unifiedstreaming/cpix-gen` — **grant nothing at any of 135 cells** and are published as ungranted
+(`171-R3`), not filled.
+
+### 🔴 the population is BIFURCATED, and half of it is not a starting point
+
+The key-exchange layer's open-source population splits cleanly, and the split is **legal, not technical**:
+
+| class | exemplars (novel this pass) | licence reality |
+|---|---|---|
+| **spec implementations** | `google/cpix_cc`, `Axinom/cpix`, `unifiedstreaming/pycpix`, `ahmedrowaihi/cpixts`, `Axinom/cpix-validator` | permissive, readable, **safe to build on** |
+| **diagnostics** | `stuarthicks/mrd`, `KnugiHK/PyPSSH`, `feedsbrain/drm-tools` | MIT / ISC, inspect PSSH boxes only |
+| 🔴 **CDM circumvention** | `widevineleak/Vinetrimmer-Playready-V1.0`, `ready-dl/pyplayready`, `ready-dl/csplayready`, `Ap0dexMe0/PlayReadyProxy`, `DRM-Lab/VineTrimmer`, `n0stal6ic/VT-PR`, `kivanii/playready-sl3000-dumper`, `jules-timmerman/PlayReady-Reverse-Intern` | 🔴 **mostly NO licence file at all**, and they implement **key extraction**, not key exchange |
+
+🔴 **Globant can build on the first two classes and must not touch the third.** They answer the same search
+terms, sit adjacent in the same result pages, and several are among the **most-starred** results for
+`playready drm` and `widevine packager`. **A star-ranked harvest of this layer surfaces circumvention tools
+above specification libraries** — recorded as a sourcing hazard, not catalogued as an asset.
+
+### SCTE-35 is a *crowded* permissive layer, and it is the opposite of the C2PA finding
+
+Fourteen SCTE-35 repositories were read this pass across **Rust, Go, Java, TypeScript, Python, Swift and C**
+— `m2amedia/scte35dump`, `dholroyd/scte35-reader`, `futzu/cuei`, `nfl/scte35`, `Eyevinn/scte35-inserter`,
+`CMThF/scte35-editor`, `CMThF/scte35-injector`, `astronautlabs/scte35`, `alastairmccormack/pyscte35`,
+`spsandiford/scte35-python`, `theRealRobG/SCTE35Parser`, `realeyes-media/scte35-swift`,
+`bokelleher/hls-scte35`, `superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch`. **Thirteen of the fourteen are
+permissive** (MIT, BSD-3, Apache, dual Apache-OR-MIT); the fourteenth is GPL-2.0 and it is the FFmpeg patch.
+🥇 **The ad-signalling layer is solved in open source in seven languages. The labelling layer it will have to
+carry is not** — see `agents/top.md` pass 180, where the C2PA consumer-side reader is a **4★ Flutter
+package**.
+
+### 🥇 the single most-starred thing in the plane is a holder with a URL in its name
+
+`quasarstream/python-ffmpeg-video-streaming` — **MIT, 1,073 B, 863★** — packages DASH and HLS **including
+encryption**, and its sibling `quasarstream/shaka-php` (**MIT, 1,099 B, 91★**) wraps Shaka Packager for PHP.
+The second file's holder is `Amin Yazdanpanah <www.aminyazdanpanah.com>` — **42 characters**, and
+`Pattern 517` predicts its byte count **exactly** at 1,057 + 42 = 1,099.
+
+### `172-R2` is at its strongest here: **17 of 29 trunks are not `main`**
+
+`Axinom/cpix`, `Axinom/cpix-validator`, `Dash-Industry-Forum/cpix-test-vectors`,
+`Dash-Industry-Forum/CPIX`, `unifiedstreaming/cpix-gen`, `nfl/scte35`, `m2amedia/scte35dump`,
+`dholroyd/scte35-reader`, `Eyevinn/scte35-inserter`, `quasarstream/shaka-php`,
+`quasarstream/python-ffmpeg-video-streaming`, `alastairmccormack/pyscte35`, `spsandiford/scte35-python`,
+`realeyes-media/scte35-swift`, `Dash-Industry-Forum/ClearKey-Content-Protection` and two more resolve to
+**`master`**. **58.6 % — the highest share this KB has measured.** A hardcoded `main` default would have
+read 12 of 29 and reported 17 absences. **This layer is old, and old repositories are on `master`.**
+
+---
 ## 2026-12-27 (pass 179) — 🥇🥇🥇 **the "complete" generated spelling space uppercased exactly one extension, and `project-osrm/osrm-backend`'s grant was behind `LICENSE.TXT` — a file this KB had already read and published to the byte**
 
 `Pattern 516` was written at pass 177 **because a hand-typed list manufactures absences.** It replaced

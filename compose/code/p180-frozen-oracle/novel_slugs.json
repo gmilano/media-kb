@@ -1,0 +1,1241 @@
+[
+ {
+  "slug": "quasarstream/python-ffmpeg-video-streaming",
+  "stars": 863,
+  "badge": "MIT",
+  "pushed": "2026-11-24",
+  "desc": "\ud83d\udcfc Package media content for online streaming(DASH and HLS) using FFmpeg"
+ },
+ {
+  "slug": "Alex313031/ThoriumOS",
+  "stars": 540,
+  "badge": "NOASSERTION",
+  "pushed": "2024-08-29",
+  "desc": "ChromiumOS fork with Thorium Browser, x264/x265 codecs, Widevine, Kernel 5.15, Linux firmware/modules support,"
+ },
+ {
+  "slug": "quasarstream/PHP-FFmpeg-video-streaming",
+  "stars": 536,
+  "badge": "MIT",
+  "pushed": "2026-06-15",
+  "desc": "\ud83d\udcfc Package media content for online streaming(DASH and HLS) using FFmpeg"
+ },
+ {
+  "slug": "emilhe/dash-extensions",
+  "stars": 448,
+  "badge": "MIT",
+  "pushed": "2026-07-16",
+  "desc": "The dash-extensions package is a collection of utility functions, syntax extensions, and Dash components that "
+ },
+ {
+  "slug": "billyyarosh/Bootstrap-Clean-Dashboard-Theme",
+  "stars": 365,
+  "badge": "MIT",
+  "pushed": "2015-04-13",
+  "desc": "Bootstrap theme with demo and additional UI components not included in the bootstrap packaging. Fixed footer, "
+ },
+ {
+  "slug": "julianYaman/discord-bot-dashboard",
+  "stars": 314,
+  "badge": "NONE",
+  "pushed": "2022-05-04",
+  "desc": "The npm package for using the Discord Bot Dashboard inside your own source code"
+ },
+ {
+  "slug": "cannonbeach/ott-packager",
+  "stars": 245,
+  "badge": "GPL-2.0",
+  "pushed": "2026-12-08",
+  "desc": "OTT/ABR streaming encoder (H264/HEVC) and packager for DASH and HLS"
+ },
+ {
+  "slug": "widevineleak/Vinetrimmer-Playready-V1.0",
+  "stars": 234,
+  "badge": "MIT",
+  "pushed": "2025-06-21",
+  "desc": "DRM Tool to download DRM Videos"
+ },
+ {
+  "slug": "TheDuffman85/linux-update-dashboard",
+  "stars": 210,
+  "badge": "AGPL-3.0",
+  "pushed": "2026-12-26",
+  "desc": "A self-hosted web app for managing Linux package updates and container updates across multiple servers. Connec"
+ },
+ {
+  "slug": "jamesjiadazhan/dietaryindex",
+  "stars": 172,
+  "badge": "MIT",
+  "pushed": "2026-11-09",
+  "desc": "R Package for Calculating Healthy Eating Index-2020 (HEI2020), Alternative Healthy Eating Index (AHEI),  Dieta"
+ },
+ {
+  "slug": "ready-dl/pyplayready",
+  "stars": 171,
+  "badge": "NONE",
+  "pushed": "2025-04-04",
+  "desc": "Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module) "
+ },
+ {
+  "slug": "getumbrel/umbrel-dashboard",
+  "stars": 140,
+  "badge": "NOASSERTION",
+  "pushed": "2023-03-31",
+  "desc": "[Deprecated] Moved to https://github.com/getumbrel/umbrel/tree/master/packages/dashboard. Web-based dashboard "
+ },
+ {
+  "slug": "probiner/DASH",
+  "stars": 137,
+  "badge": "MIT",
+  "pushed": "2026-04-15",
+  "desc": "Quality of Life utilities package for SideFX Houdini."
+ },
+ {
+  "slug": "aerynOS/recipes",
+  "stars": 127,
+  "badge": "NONE",
+  "pushed": "2026-12-26",
+  "desc": "aerynOS Package Recipes. Build dashboard: https://dash.aerynos.dev"
+ },
+ {
+  "slug": "Robzz/cargo-docset",
+  "stars": 111,
+  "badge": "Apache-2.0",
+  "pushed": "2023-11-18",
+  "desc": "Cargo subcommand to generate a Dash/Zeal docset for your Rust packages."
+ },
+ {
+  "slug": "klonnet23/helloy-word",
+  "stars": 97,
+  "badge": "NONE",
+  "pushed": "2022-08-29",
+  "desc": "    {   \"releases\": {     \"2.0.4\": [       \"[Fixed] Refresh for Enterprise repositories did not handle API err"
+ },
+ {
+  "slug": "quasarstream/shaka-php",
+  "stars": 91,
+  "badge": "MIT",
+  "pushed": "2026-09-23",
+  "desc": "\ud83c\udf9e Shaka PHP is a library that uses Shaka Packager for DASH and HLS packaging and encryption, supporting Common"
+ },
+ {
+  "slug": "jfeltz/dash-haskell",
+  "stars": 77,
+  "badge": "LGPL-3.0",
+  "pushed": "2020-03-16",
+  "desc": "dash docset builder for Haskell packages and cabal project dependencies"
+ },
+ {
+  "slug": "sjpfenninger/dash-docsets",
+  "stars": 71,
+  "badge": "NONE",
+  "pushed": "2015-05-09",
+  "desc": "Dash docsets for common scientific Python packages"
+ },
+ {
+  "slug": "JAGFx/ets2-dashboard-skin",
+  "stars": 68,
+  "badge": "MIT",
+  "pushed": "2026-02-17",
+  "desc": "Packaged application in VueJs to run on a Windows computer It allows to deport some information of the video g"
+ },
+ {
+  "slug": "feedsbrain/drm-tools",
+  "stars": 67,
+  "badge": "ISC",
+  "pushed": "2026-12-24",
+  "desc": "Tools for Widevine and Playready"
+ },
+ {
+  "slug": "GloriousEggroll/chromium-widevine-helper",
+  "stars": 52,
+  "badge": "NONE",
+  "pushed": "2026-08-24",
+  "desc": "This extension downloads and installs Google Widevine from Google for 3rd party linux browsers that don't or c"
+ },
+ {
+  "slug": "vohidjon123/google",
+  "stars": 50,
+  "badge": "NONE",
+  "pushed": "2022-04-13",
+  "desc": "(function(sttc){/*     Copyright The Closure Library Authors.   SPDX-License-Identifier: Apache-2.0  */  var n"
+ },
+ {
+  "slug": "serverless-operations/serverless-dashboard-for-atom",
+  "stars": 48,
+  "badge": "MIT",
+  "pushed": "2023-01-25",
+  "desc": "This is a Atom editor package which allows you to deploy and visualize your serverless service with Serverless"
+ },
+ {
+  "slug": "n0stal6ic/VT-PR",
+  "stars": 46,
+  "badge": "GPL-3.0",
+  "pushed": "2026-03-29",
+  "desc": "VineTrimmer with PlayReady and WideVine support, WIP. A DRM Removal Framework for Streaming Services."
+ },
+ {
+  "slug": "mcpasin/web-analytics-dashboard",
+  "stars": 45,
+  "badge": "NONE",
+  "pushed": "2015-08-08",
+  "desc": "This is a simple Web Analytics Dashboard created with R and Shiny package. Visualizations are interactive and "
+ },
+ {
+  "slug": "Ap0dexMe0/PlayReadyProxy",
+  "stars": 44,
+  "badge": "NONE",
+  "pushed": "2025-03-19",
+  "desc": "PlayReady-Proxy is based on WidevineProxy2 and has been re-code to support PlayReady DRM."
+ },
+ {
+  "slug": "karthik/dashboard",
+  "stars": 43,
+  "badge": "NOASSERTION",
+  "pushed": "2019-05-26",
+  "desc": "A R package dashboard generator"
+ },
+ {
+  "slug": "SamsungDForum/PlayerAVPlayDRM",
+  "stars": 40,
+  "badge": "NOASSERTION",
+  "pushed": "2016-09-28",
+  "desc": "PlayerAVplayDRM sample application to play Playready, Widevine DRM contents."
+ },
+ {
+  "slug": "laraflock/dashboard",
+  "stars": 40,
+  "badge": "MIT",
+  "pushed": "2016-10-24",
+  "desc": "Base Admin Dashboard Package for Laravel"
+ },
+ {
+  "slug": "unifiedstreaming/pycpix",
+  "stars": 40,
+  "badge": "MIT",
+  "pushed": "2025-01-09",
+  "desc": "Python library for working with CPIX documents"
+ },
+ {
+  "slug": "Dash-Industry-Forum/ClearKey-Content-Protection",
+  "stars": 39,
+  "badge": "NONE",
+  "pushed": "2020-08-03",
+  "desc": "The repository holds a description and an issue tracker for how ClearKey-based content protection should be us"
+ },
+ {
+  "slug": "autowarefoundation/colcon-dashboard",
+  "stars": 39,
+  "badge": "Apache-2.0",
+  "pushed": "2026-12-05",
+  "desc": "Live web dashboard for colcon builds: dependency graph, timeline, per-package logs, system pressure"
+ },
+ {
+  "slug": "m2amedia/scte35dump",
+  "stars": 34,
+  "badge": "Apache-2.0",
+  "pushed": "2024-08-28",
+  "desc": "Dump SCTE-35 data from a Transport Stream contained within a file or RTP network stream"
+ },
+ {
+  "slug": "Ap0dexMe0/Parser-DRM",
+  "stars": 30,
+  "badge": "NONE",
+  "pushed": "2025-07-20",
+  "desc": "Device File Parser (PlayReady & Widevine)"
+ },
+ {
+  "slug": "yqmark/agreement",
+  "stars": 30,
+  "badge": "NONE",
+  "pushed": "2019-10-10",
+  "desc": "Privacy Policy introduction We understand the importance of personal information to you and will do our utmost"
+ },
+ {
+  "slug": "Dash-Industry-Forum/CPIX",
+  "stars": 27,
+  "badge": "NONE",
+  "pushed": "2024-10-03",
+  "desc": ""
+ },
+ {
+  "slug": "MirazMac/Media-Stream-Player",
+  "stars": 24,
+  "badge": "MIT",
+  "pushed": "2025-10-10",
+  "desc": "Play HLS, DASH streams on Windows with Clearkey, Widevine, PlayReady DRM support. Supports Custom Headers. No "
+ },
+ {
+  "slug": "futzu/cuei",
+  "stars": 24,
+  "badge": "BSD-3-Clause",
+  "pushed": "2024-11-16",
+  "desc": "cuei is the Fastest SCTE35 Encoder/ Decoder on the planet. Now with Multicast support. Written in Go. Parses M"
+ },
+ {
+  "slug": "Ap0dexMe0/PlayReadyProxy-API",
+  "stars": 23,
+  "badge": "NONE",
+  "pushed": "2025-03-19",
+  "desc": "PlayReady-ProxyAPI is an API service designed to work alongside PlayReady-Proxy, enabling seamless integration"
+ },
+ {
+  "slug": "Nur-allhi/en-tvplayer",
+  "stars": 21,
+  "badge": "MIT",
+  "pushed": "2026-12-08",
+  "desc": "Samsung Tizen IPTV player (M3U/M3U8) \u2014 plays DRM-protected ClearKey/PlayReady channels, sideload via .wgt, no "
+ },
+ {
+  "slug": "amir2510/script",
+  "stars": 21,
+  "badge": "NONE",
+  "pushed": "2018-02-20",
+  "desc": "<!DOCTYPE html>  <html lang=\"en\" dir=\"ltr\" data-cast-api-enabled=\"true\"> <head><meta name=\"viewport\" content=\""
+ },
+ {
+  "slug": "nfl/scte35",
+  "stars": 19,
+  "badge": "MIT",
+  "pushed": "2026-12-18",
+  "desc": "Java library that handles decoding strings that follow the SCTE 35 Standard"
+ },
+ {
+  "slug": "KnugiHK/PyPSSH",
+  "stars": 17,
+  "badge": "MIT",
+  "pushed": "2026-10-29",
+  "desc": "A lightweight Python tool to extract and base64-encode Widevine and PlayReady PSSH boxes from MP4 init segment"
+ },
+ {
+  "slug": "karandeepsingh7070/DRM-Encoder",
+  "stars": 17,
+  "badge": "NONE",
+  "pushed": "2025-06-16",
+  "desc": "DRM Video Encoder & Player is a web application that allows users to convert normal videos to DRM-encrypted fo"
+ },
+ {
+  "slug": "riedlse/scte35",
+  "stars": 17,
+  "badge": "NONE",
+  "pushed": "2019-08-27",
+  "desc": "SCTE 35 encoder and decoder with Base64 Support"
+ },
+ {
+  "slug": "widevineleak/pyplayready",
+  "stars": 17,
+  "badge": "NOASSERTION",
+  "pushed": "2025-10-30",
+  "desc": "Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module)"
+ },
+ {
+  "slug": "avikekkk/DRMSense",
+  "stars": 16,
+  "badge": "NONE",
+  "pushed": "2026-09-26",
+  "desc": "A web application that detects and displays your browser's Digital Rights Management (DRM) capabilities, inclu"
+ },
+ {
+  "slug": "abrignoni/AI_Provenance_Scanner",
+  "stars": 15,
+  "badge": "MIT",
+  "pushed": "2025-12-27",
+  "desc": "Script that uses exiftool and c2pa to identify metadata tags that indicate AI generation"
+ },
+ {
+  "slug": "google/cpix_cc",
+  "stars": 15,
+  "badge": "Apache-2.0",
+  "pushed": "2019-08-16",
+  "desc": "A C++ implementation of CPIX specification for the exchange of encryption keys and DRM information."
+ },
+ {
+  "slug": "Axinom/cpix",
+  "stars": 14,
+  "badge": "MIT",
+  "pushed": "2026-12-17",
+  "desc": ".NET library for reading and writing CPIX documents"
+ },
+ {
+  "slug": "cpeoples/ai-watermark-detector",
+  "stars": 14,
+  "badge": "MIT",
+  "pushed": "2026-12-18",
+  "desc": "\ud83d\udd75\ufe0f AI content detector and watermark checker. Detect AI-generated text (SynthID, KGW/green-list, Gumbel, Unigr"
+ },
+ {
+  "slug": "jules-timmerman/PlayReady-Reverse-Intern",
+  "stars": 14,
+  "badge": "GPL-3.0",
+  "pushed": "2023-07-14",
+  "desc": "Compilation of some of the work I have done reversing Microsoft's DRM PlayReady during my Internship in the SP"
+ },
+ {
+  "slug": "ready-dl/csplayready",
+  "stars": 13,
+  "badge": "NONE",
+  "pushed": "2025-04-04",
+  "desc": "C# implementation of Microsoft's Playready DRM CDM (Content Decryption Module)"
+ },
+ {
+  "slug": "ClearPlayer/ClearPlayer",
+  "stars": 12,
+  "badge": "NONE",
+  "pushed": "2026-09-27",
+  "desc": "A DASH (MPD) and HLS player for iPhone and iPad, with ClearKey support."
+ },
+ {
+  "slug": "Eyevinn/scte35-inserter",
+  "stars": 12,
+  "badge": "Apache-2.0",
+  "pushed": "2022-05-11",
+  "desc": "Tool to insert SCTE35 messages at a configurable interval"
+ },
+ {
+  "slug": "sandri-kun/IPTV-DRM-Stream-Player",
+  "stars": 12,
+  "badge": "NONE",
+  "pushed": "2026-10-11",
+  "desc": "A powerful Android IPTV drm stream player supporting M3U/M3U8 playlists, MPD (DASH), and DRM protection like W"
+ },
+ {
+  "slug": "Hugoved/pypr",
+  "stars": 11,
+  "badge": "GPL-3.0",
+  "pushed": "2026-09-18",
+  "desc": "pypr is a Python tool for parsing and working with PlayReady (PRD) device files, PSSH data, and DRM-related cr"
+ },
+ {
+  "slug": "ggouzi/HLS-SCTE35-monitoring",
+  "stars": 11,
+  "badge": "MIT",
+  "pushed": "2023-10-26",
+  "desc": "A python script to periodically check HLS renditions and parse SCTE35 ad markers in various supported formats"
+ },
+ {
+  "slug": "AryamanSi17/claude-watermark-remover",
+  "stars": 10,
+  "badge": "MIT",
+  "pushed": "2026-11-23",
+  "desc": "Stdlib-first removal of AI provenance marks from text and files (Layer A text scrub, C2PA/EXIF/XMP file cleane"
+ },
+ {
+  "slug": "daidai-ok/playready-drm",
+  "stars": 10,
+  "badge": "NONE",
+  "pushed": "2019-11-02",
+  "desc": "PlayReady PSSH Data generator library"
+ },
+ {
+  "slug": "hmanikkothu/SCTE35-Parser",
+  "stars": 10,
+  "badge": "NONE",
+  "pushed": "2018-08-09",
+  "desc": ""
+ },
+ {
+  "slug": "stuarthicks/mrd",
+  "stars": 9,
+  "badge": "MIT",
+  "pushed": "2026-10-15",
+  "desc": "\"DRM\" backwards. Inspect Widevine and PlayReady PSSH payloads."
+ },
+ {
+  "slug": "Mightyjay396/nexpanel",
+  "stars": 8,
+  "badge": "AGPL-3.0",
+  "pushed": "2026-12-26",
+  "desc": "Self-hosted IPTV panel and streaming server (Erlang/OTP + Go + React) with a built-in ClearKey engine (DASH/MP"
+ },
+ {
+  "slug": "dholroyd/scte35-reader",
+  "stars": 8,
+  "badge": "Apache-2.0",
+  "pushed": "2026-04-13",
+  "desc": "Rust parser data formatted according to SCTE-35"
+ },
+ {
+  "slug": "scunning1987/medialive_scte35_inserter",
+  "stars": 8,
+  "badge": "NONE",
+  "pushed": "2023-10-02",
+  "desc": "This CloudFormation allows you to insert SCTE35's per a repeating time based method in Amazon EventBridge (cro"
+ },
+ {
+  "slug": "OmerKurtulus/DeepReality",
+  "stars": 7,
+  "badge": "MIT",
+  "pushed": "2026-08-31",
+  "desc": "PIN Architecture: a six-layer forensic system for detecting AI-generated and manipulated imagery. Fifteen inde"
+ },
+ {
+  "slug": "ZenithStellar/mytviptv",
+  "stars": 7,
+  "badge": "NONE",
+  "pushed": "2026-12-27",
+  "desc": "MyTV playlist - Malaysian IPTV M3U (ClearKey DASH + external)"
+ },
+ {
+  "slug": "Axinom/cpix-validator",
+  "stars": 6,
+  "badge": "MIT",
+  "pushed": "2023-01-18",
+  "desc": "Web app for validating CPIX documents"
+ },
+ {
+  "slug": "DRM-Lab/VineTrimmer",
+  "stars": 6,
+  "badge": "NONE",
+  "pushed": "2026-03-24",
+  "desc": "DRMLab VineTrimmer with PlayReady and WideVine support"
+ },
+ {
+  "slug": "Metaphysic-ai/c2pa-public-dataset",
+  "stars": 6,
+  "badge": "NOASSERTION",
+  "pushed": "2025-03-24",
+  "desc": "An ethical dataset supporting research in digital content provenance and authenticity, compliant with C2PA sta"
+ },
+ {
+  "slug": "PxxBxx/scte35-parser-php",
+  "stars": 6,
+  "badge": "NONE",
+  "pushed": "2020-12-09",
+  "desc": "class to parse SCTE35 messages, be they SpliceInsert or TimeSignal"
+ },
+ {
+  "slug": "bokelleher/hls-scte35",
+  "stars": 6,
+  "badge": "MIT",
+  "pushed": "2026-12-14",
+  "desc": "HLS-to-MPEG-TS pipeline with SCTE-35 ad marker injection using TSDuck"
+ },
+ {
+  "slug": "bythebug/AI-Image-Detector",
+  "stars": 6,
+  "badge": "NONE",
+  "pushed": "2025-09-22",
+  "desc": "Built a privacy-first, client-only web app to detect AI vs real images using EXIF/XMP and C2PA/JUMBF provenanc"
+ },
+ {
+  "slug": "jchan-mk/scte35_decoder",
+  "stars": 6,
+  "badge": "NONE",
+  "pushed": "2017-11-30",
+  "desc": "Parser / Decoder for scte35 message"
+ },
+ {
+  "slug": "kivanii/playready-sl3000-dumper",
+  "stars": 6,
+  "badge": "MIT",
+  "pushed": "2026-09-02",
+  "desc": "A tool for extracting and dumping PlayReady SL3000 DRM keys from software-based implementations"
+ },
+ {
+  "slug": "CMThF/scte35-editor",
+  "stars": 5,
+  "badge": "BSD-3-Clause",
+  "pushed": "2026-02-14",
+  "desc": "A SCTE-35 editor to create or edit existing SCTE-35 triggers"
+ },
+ {
+  "slug": "CMThF/scte35-injector",
+  "stars": 5,
+  "badge": "BSD-3-Clause",
+  "pushed": "2026-07-21",
+  "desc": "A offline MPEG-TS CLI tool to detect, insert, and list SCTE-35 cues, written in Rust"
+ },
+ {
+  "slug": "FastPix/Flutter-Video-Player",
+  "stars": 5,
+  "badge": "MIT",
+  "pushed": "2026-12-22",
+  "desc": "FastPix Flutter video player SDK for HLS (HTTP Live Streaming) on Android and iOS - DRM (Widevine/FairPlay), C"
+ },
+ {
+  "slug": "IntelLabs/atlas-c2pa-lib",
+  "stars": 5,
+  "badge": "Apache-2.0",
+  "pushed": "2026-12-25",
+  "desc": "A Rust library implementing the C2PA standard for ML asset provenance, enabling tracking and verification of m"
+ },
+ {
+  "slug": "Nikhil-creat/veritas",
+  "stars": 5,
+  "badge": "NONE",
+  "pushed": "2026-09-12",
+  "desc": "AI content authenticity checker \u2014 detects AI-generated/manipulated images, videos, and text using Error Level "
+ },
+ {
+  "slug": "SSLcom/SSL-Provenance-SDK",
+  "stars": 5,
+  "badge": "Apache-2.0",
+  "pushed": "2026-12-23",
+  "desc": "SSL's SDK for C2PA - Provenance made easy"
+ },
+ {
+  "slug": "gregrutz-comcast/scte35-parser",
+  "stars": 5,
+  "badge": "NONE",
+  "pushed": "2016-12-20",
+  "desc": ""
+ },
+ {
+  "slug": "hlitpxu/scte35_generator",
+  "stars": 5,
+  "badge": "NONE",
+  "pushed": "2024-08-13",
+  "desc": ""
+ },
+ {
+  "slug": "rakib-nyc/nullorigin",
+  "stars": 5,
+  "badge": "Apache-2.0",
+  "pushed": "2026-08-16",
+  "desc": "Research-only AI watermark & provenance robustness toolkit: local reverse proxy (OpenAI/Anthropic/Gemini) + CL"
+ },
+ {
+  "slug": "superkabuki/FFmpeg_with_SuperKabuki_SCTE35_patch",
+  "stars": 5,
+  "badge": "GPL-2.0",
+  "pushed": "2026-02-24",
+  "desc": "ffmpeg with the SuperKabuki SCTE-35 pass through patch applied."
+ },
+ {
+  "slug": "Dash-Industry-Forum/cpix-test-vectors",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2021-05-07",
+  "desc": "CPIX test vectors"
+ },
+ {
+  "slug": "RajvardhanPatil07/watermarks-remover",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2026-11-09",
+  "desc": "Strip multi-vendor AI provenance marks: Unicode text hygiene, statistical rewrite hooks, and C2PA/metadata fro"
+ },
+ {
+  "slug": "alastairmccormack/pyscte35",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2016-11-27",
+  "desc": "A Python based SCTE35 parser and decoder"
+ },
+ {
+  "slug": "astronautlabs/scte35",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2021-04-10",
+  "desc": "Implements the SCTE-35 standard for representing digital program insertion cues."
+ },
+ {
+  "slug": "barbarosalp/packager",
+  "stars": 4,
+  "badge": "NONE",
+  "pushed": "2020-03-09",
+  "desc": "A simple guide to package content with Shaka packager for Widevine, Playready, FairPlay and to host them with "
+ },
+ {
+  "slug": "g-greatdevaks/kyvernocon-c2pa",
+  "stars": 4,
+  "badge": "Apache-2.0",
+  "pushed": "2026-05-06",
+  "desc": "This repository contains the code and manifests for a demo presented at KyvernoCon 2026. The demo illustrates "
+ },
+ {
+  "slug": "in-reality/c2pa_view",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2026-12-15",
+  "desc": "A Flutter package for reading and displaying C2PA (Coalition for Content Provenance and Authenticity) manifest"
+ },
+ {
+  "slug": "juriku/untrace",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2026-08-18",
+  "desc": "Find and remove invisible characters, lookalike letters, hidden payloads and C2PA provenance metadata in text,"
+ },
+ {
+  "slug": "lazyop/JioTV-Localhost",
+  "stars": 4,
+  "badge": "GPL-3.0",
+  "pushed": "2026-08-14",
+  "desc": "A lightweight, high-performance PHP proxy and dynamic M3U playlist generator for JioTV+. Features DASH/HLS str"
+ },
+ {
+  "slug": "mikecaronna/comfyui_c2pa_signer",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2025-10-06",
+  "desc": "ComfyUI custom node for C2PA image signing - digitally sign your images with cryptographic certificates to pro"
+ },
+ {
+  "slug": "peter-zyj/SCTE35_Filter",
+  "stars": 4,
+  "badge": "NONE",
+  "pushed": "2015-01-27",
+  "desc": ""
+ },
+ {
+  "slug": "robertoamoreno/C2PAC",
+  "stars": 4,
+  "badge": "NONE",
+  "pushed": "2024-02-06",
+  "desc": "This script allows users to read and manipulate C2PA (Coalition for Content Provenance and Authenticity) metad"
+ },
+ {
+  "slug": "spsandiford/scte35-python",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2019-06-19",
+  "desc": "A python parser library for SCTE-35 objects"
+ },
+ {
+  "slug": "unifiedstreaming/cpix-gen",
+  "stars": 4,
+  "badge": "NONE",
+  "pushed": "2021-03-18",
+  "desc": "CPIX generator tool"
+ },
+ {
+  "slug": "xlaro/HexPlayer",
+  "stars": 4,
+  "badge": "MIT",
+  "pushed": "2026-10-26",
+  "desc": "HexPlayer is a fast IPTV and media player supporting HLS, DASH, M3U8, MPD, DRM, ClearKey, custom headers, live"
+ },
+ {
+  "slug": "DRM-Lab/PR-VT",
+  "stars": 3,
+  "badge": "NONE",
+  "pushed": "2025-05-17",
+  "desc": "Vinetrimmer PlayReady Version"
+ },
+ {
+  "slug": "Dash-Industry-Forum/CPIX-Transfer-Protocol",
+  "stars": 3,
+  "badge": "NONE",
+  "pushed": "2018-05-17",
+  "desc": ""
+ },
+ {
+  "slug": "Saturnre/scaling-succotash",
+  "stars": 3,
+  "badge": "LGPL-3.0",
+  "pushed": "2019-02-10",
+  "desc": "Creative Commons Corporation (\u201cCreative Commons\u201d) is not a law firm and does not provide legal services or leg"
+ },
+ {
+  "slug": "ahmedrowaihi/cpixts",
+  "stars": 3,
+  "badge": "MIT",
+  "pushed": "2026-07-04",
+  "desc": "Isomorphic TypeScript library for CPIX (DASH-IF Content Protection Information Exchange) with Widevine/PlayRea"
+ },
+ {
+  "slug": "deyvvi/stamplayer",
+  "stars": 3,
+  "badge": "GPL-3.0",
+  "pushed": "2026-08-04",
+  "desc": "Test HLS, DASH, DRM (Widevine, ClearKey) and trickplay video streams."
+ },
+ {
+  "slug": "fieryglimmer/ai-project-mark-spec",
+  "stars": 3,
+  "badge": "NOASSERTION",
+  "pushed": "2026-12-21",
+  "desc": "SuiteMark Open Provenance SDK \u2014 C2PA code provenance (refs/notes/c2pa), MCP server (c2pa-mcp), & EU AI Act Art"
+ },
+ {
+  "slug": "kuu/scte35-scheduler-demo",
+  "stars": 3,
+  "badge": "NONE",
+  "pushed": "2022-05-17",
+  "desc": "MediaLive SCTE35 Scheduler Demo"
+ },
+ {
+  "slug": "nixiz/scte35-parser",
+  "stars": 3,
+  "badge": "MIT",
+  "pushed": "2018-09-10",
+  "desc": "SCTE 35 Parser in C"
+ },
+ {
+  "slug": "nodtem66/dash-videojs-sample",
+  "stars": 3,
+  "badge": "NONE",
+  "pushed": "2017-09-25",
+  "desc": "Example of video.js for playing MPEG-DASH media with CENC encryption with GPAC's mp4box"
+ },
+ {
+  "slug": "realeyes-media/scte35-swift",
+  "stars": 3,
+  "badge": "MIT",
+  "pushed": "2023-03-20",
+  "desc": "Swift library for parsing SCTE35 data either via base64 or hex string"
+ },
+ {
+  "slug": "shahradelahi/drm",
+  "stars": 3,
+  "badge": "GPL-3.0",
+  "pushed": "2026-12-24",
+  "desc": "\ud83d\udd11 Native Rust-powered Widevine, PlayReady, PSSH, and CENC/CBCS/HLS decryption for Node.js."
+ },
+ {
+  "slug": "theRealRobG/SCTE35Parser",
+  "stars": 3,
+  "badge": "MIT",
+  "pushed": "2025-07-11",
+  "desc": "A Swift implemented abstraction of SCTE-35 messages; in particular the Splice Info Section type."
+ },
+ {
+  "slug": "theRealRobG/scte35",
+  "stars": 3,
+  "badge": "MIT",
+  "pushed": "2023-01-24",
+  "desc": "A Rust implemented parser of SCTE-35 messages; in particular the Splice Info Section type."
+ },
+ {
+  "slug": "Foovanadil/WP8-PlayReady-SmoothStreaming",
+  "stars": 2,
+  "badge": "NONE",
+  "pushed": "2013-03-02",
+  "desc": "Simple Example of how to do Smooth Streaming PlayReady DRM content in WP8"
+ },
+ {
+  "slug": "Mpratyush54/classstream-backend",
+  "stars": 2,
+  "badge": "NONE",
+  "pushed": "2026-09-22",
+  "desc": "A production\u2011ready Node.js + Express backend powering a comprehensive school management platform used by teach"
+ },
+ {
+  "slug": "SrijanSriv211/Cpix",
+  "stars": 2,
+  "badge": "MIT",
+  "pushed": "2025-07-24",
+  "desc": "A powerful, offline search engine."
+ },
+ {
+  "slug": "antoinehng/cpix_tools",
+  "stars": 2,
+  "badge": "NONE",
+  "pushed": "2018-09-17",
+  "desc": "Useful CPIX tools for specific and personal use. This is not a comprehensive parsing library!"
+ },
+ {
+  "slug": "billtong/cpixel-game",
+  "stars": 2,
+  "badge": "NONE",
+  "pushed": "2019-10-22",
+  "desc": "a pixel game using sdl & skia"
+ },
+ {
+  "slug": "chips0404/udfread-ERROR-ECMA-167-Volume-Recognition-failed",
+  "stars": 2,
+  "badge": "NONE",
+  "pushed": "2022-01-31",
+  "desc": "HandBrake 1.5.1 (2022011000) OS: Microsoft Windows NT 10.0.19044.0 CPU: Intel(R) Core(TM) i7-6700 CPU @ 3.40GH"
+ },
+ {
+  "slug": "mateodd1/shaka-proxy",
+  "stars": 2,
+  "badge": "NONE",
+  "pushed": "2026-12-24",
+  "desc": "Proxy MPEG-DASH con soporte CENC/ClearKey, descifrado mediante Shaka Packager y remultiplexado con FFmpeg a MP"
+ },
+ {
+  "slug": "muzhiyun/Dash",
+  "stars": 2,
+  "badge": "NONE",
+  "pushed": "2023-06-03",
+  "desc": "PlayReady DRM"
+ },
+ {
+  "slug": "n0stal6ic/pyplayready2",
+  "stars": 2,
+  "badge": "NOASSERTION",
+  "pushed": "2026-03-24",
+  "desc": "Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module)"
+ },
+ {
+  "slug": "Cpixiee/Cpixiee",
+  "stars": 1,
+  "badge": "NONE",
+  "pushed": "2024-05-11",
+  "desc": ""
+ },
+ {
+  "slug": "TheDoctorTeam/shaka-php",
+  "stars": 1,
+  "badge": "MIT",
+  "pushed": "2026-01-25",
+  "desc": "\ud83c\udf9e Shaka PHP is a library that uses Shaka Packager for DASH and HLS packaging and encryption, supporting Common"
+ },
+ {
+  "slug": "arunkumartdr/Clearkey-Encypted-Dashsample",
+  "stars": 1,
+  "badge": "NONE",
+  "pushed": "2021-10-07",
+  "desc": "Clearkey Encrypted Dash File"
+ },
+ {
+  "slug": "chankh/speke-reference-container",
+  "stars": 1,
+  "badge": "NONE",
+  "pushed": "2024-12-24",
+  "desc": "Secure Packager and Encoder Key Exchange (SPEKE) is part of the AWS Elemental content encryption protection st"
+ },
+ {
+  "slug": "dagmar/Cpix-Design",
+  "stars": 1,
+  "badge": "NONE",
+  "pushed": "2011-08-11",
+  "desc": "Desenvolvimento de Sites"
+ },
+ {
+  "slug": "deyvvi/DirectTV-PlayReady",
+  "stars": 1,
+  "badge": "NONE",
+  "pushed": "2026-06-20",
+  "desc": "DirectTV PlayReady DRM integration and content protection solution."
+ },
+ {
+  "slug": "doverunner/shaka-packager-integration-sample",
+  "stars": 1,
+  "badge": "Apache-2.0",
+  "pushed": "2026-01-09",
+  "desc": "Python sample script for DRM packaging integration using Shaka Packager and DoveRunner CPIX client"
+ },
+ {
+  "slug": "hamburger101/PS4Search",
+  "stars": 1,
+  "badge": "NOASSERTION",
+  "pushed": "2026-12-11",
+  "desc": "Gecko-based web browser PKG for jailbroken PS4 (20 tabs, HLS/DASH, ClearKey EME, signed auto-update)"
+ },
+ {
+  "slug": "ncrypthic/mpeg-dash-clearkey",
+  "stars": 1,
+  "badge": "NONE",
+  "pushed": "2022-12-11",
+  "desc": "Sample MPEG-Dash video player with clearkey encryption using Encrypted Media Extension standard"
+ },
+ {
+  "slug": "wokesorg/pyplayready",
+  "stars": 1,
+  "badge": "NOASSERTION",
+  "pushed": "2026-10-04",
+  "desc": "Python implementation of Microsoft's Playready DRM CDM (Content Decryption Module)"
+ },
+ {
+  "slug": "BrawlerPortico72/cpixonxx",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-06-19",
+  "desc": ""
+ },
+ {
+  "slug": "Cpixels5/Cpixels5",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2025-05-06",
+  "desc": "Config files for my GitHub profile."
+ },
+ {
+  "slug": "Drakeo/opera-widevine-plugin",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2020-06-20",
+  "desc": "This script build a Slackware package for opera widevine plugin"
+ },
+ {
+  "slug": "HHong214/CPixelCrew",
+  "stars": 0,
+  "badge": "NOASSERTION",
+  "pushed": "2026-11-28",
+  "desc": "A mod for the Claude desktop app: an agents panel that draws every subagent as a pixel mascot, and a progress "
+ },
+ {
+  "slug": "Kadrick/cpix",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2024-02-15",
+  "desc": "A Go implementation of CPIX specification (not official)"
+ },
+ {
+  "slug": "Leesusan01513/shaka-packager-widevine-61904",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-11-16",
+  "desc": ""
+ },
+ {
+  "slug": "Mevio666/dash-clearkey-ios",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-12-22",
+  "desc": ""
+ },
+ {
+  "slug": "Nelsonmichelle54582/shaka-packager-widevine-80367",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-11-19",
+  "desc": ""
+ },
+ {
+  "slug": "Tanishqpinge/CPIXSIH26",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-09-07",
+  "desc": ""
+ },
+ {
+  "slug": "Toro7op/M3UChecker",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-12-23",
+  "desc": "\u0411\u044b\u0441\u0442\u0440\u044b\u0439 \u0447\u0435\u043a\u0435\u0440 IPTV-\u043f\u043b\u0435\u0439\u043b\u0438\u0441\u0442\u043e\u0432 (M3U/M3U8, HLS, MPEG-DASH, ClearKey \u0438 \u0440\u0430\u0434\u0438\u043e\u043f\u043e\u0442\u043e\u043a\u043e\u0432) \u0434\u043b\u044f Windows \u0441 \u043e\u043f\u0440\u0435\u0434\u0435\u043b\u0435\u043d\u0438\u0435\u043c \u0440"
+ },
+ {
+  "slug": "UtzXimnUspAp6319/shaka-packager-dash-hls-widevine-drm-76584",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-11-24",
+  "desc": ""
+ },
+ {
+  "slug": "aedstudiocreative/SaskaTV",
+  "stars": 0,
+  "badge": "GPL-3.0",
+  "pushed": "2026-12-26",
+  "desc": "Aplikasi nonton TV live Indonesia dan internasional dengan dukungan HLS, DASH ClearKey, kategori saluran, favo"
+ },
+ {
+  "slug": "alegriaw/speke-reference-container",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2023-02-02",
+  "desc": "Secure Packager and Encoder Key Exchange (SPEKE) is part of the AWS Elemental content encryption protection st"
+ },
+ {
+  "slug": "azamstv00-cpu/iptv-player",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-07-14",
+  "desc": "IPTV Player \u2014 Glass-design streaming player for DASH/HLS with ClearKey DRM, Firebase auth, and Firestore chann"
+ },
+ {
+  "slug": "charlietech255/oscar-live",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-12-06",
+  "desc": "Oscar Live Sports App - Live TV & Sports Streaming with myTV API (MPEG-DASH / ClearKey DRM & HLS)"
+ },
+ {
+  "slug": "cpix42/cpix42",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2022-01-22",
+  "desc": "Config files for my GitHub profile."
+ },
+ {
+  "slug": "cpixelcube2/cpixelcube2.github.io",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2015-05-24",
+  "desc": "Simple website with extras from cpixelcube."
+ },
+ {
+  "slug": "deBilla/keyos-cpix-api-nodejs",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2023-10-11",
+  "desc": "Keyos CPIX endpoint"
+ },
+ {
+  "slug": "dukeh3/clearkey-dash",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2025-04-22",
+  "desc": ""
+ },
+ {
+  "slug": "flightcrank/cpix",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-03-19",
+  "desc": "A simple software rendered pixel engine written in C"
+ },
+ {
+  "slug": "giammy12/iptv-desktop-player",
+  "stars": 0,
+  "badge": "MIT",
+  "pushed": "2026-12-03",
+  "desc": "Player IPTV desktop con HLS, DASH, MPEG-TS, ClearKey e EPG"
+ },
+ {
+  "slug": "infsolution/cpix",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-08-09",
+  "desc": ""
+ },
+ {
+  "slug": "kangrebahancuy-cmyk/cpixtopia",
+  "stars": 0,
+  "badge": "GPL-3.0",
+  "pushed": "2026-12-24",
+  "desc": ""
+ },
+ {
+  "slug": "kubolive/nginx-rtmp-v2-kubo",
+  "stars": 0,
+  "badge": "MPL-2.0",
+  "pushed": "2026-12-22",
+  "desc": "High-performance Rust NGINX RTMP/E-RTMP, HTTP-FLV, HLS, LL-HLS, MPEG-DASH (ClearKey), DVR & Control Plane modu"
+ },
+ {
+  "slug": "latinsundon24/msplayer",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-10-27",
+  "desc": "msplayer: landscape iOS IPTV player with AVPlayer + VLC (MobileVLCKit), HLS / DASH+ClearKey / m3u / txt / EPG"
+ },
+ {
+  "slug": "luishighnest/hhj",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-12-13",
+  "desc": "Android M3U player for HLS, DASH MPD, and ClearKey DRM streams"
+ },
+ {
+  "slug": "marcfores/DRM-Cryptography-System",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-09-10",
+  "desc": "Python-based Digital Rights Management (DRM) system featuring AES-128 CTR encryption, RSA-2048 key exchange, a"
+ },
+ {
+  "slug": "maruyaofficial-code/maruyatv-player",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-12-21",
+  "desc": "MaruyaTV IPTV player (DASH ClearKey + HLS) with Node/PHP proxy"
+ },
+ {
+  "slug": "mdsohelmia/shaka-go",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2024-03-22",
+  "desc": "A media packaging and development framework for VOD and Live DASH and HLS applications, supporting Common Encr"
+ },
+ {
+  "slug": "medooze/cpix",
+  "stars": 0,
+  "badge": "MIT",
+  "pushed": "2024-05-07",
+  "desc": ""
+ },
+ {
+  "slug": "msinghms001/kaltura",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2021-06-02",
+  "desc": "demo of mpeg-Dash video encrypted with CLEARKEY DRM "
+ },
+ {
+  "slug": "muhamedadeM/azure-media",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2022-08-10",
+  "desc": "i need to download video from this link \"https://almen-almentormedia-euno.streaming.media.azure.net/b2253229-2"
+ },
+ {
+  "slug": "naminx/cpix",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2025-05-15",
+  "desc": "Display a ratio of color pixels by total pixels"
+ },
+ {
+  "slug": "nerderlyne/cpix",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2025-04-18",
+  "desc": ""
+ },
+ {
+  "slug": "ondarrupeasu/drm-lab-web",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-07-27",
+  "desc": "Laboratorio DRM docente (Shaka Player, DASH, ClearKey) \u2014 cadena de protecci\u00f3n de contenido para alumnos A/V"
+ },
+ {
+  "slug": "pesaventofilippo/aftertv",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-05-22",
+  "desc": "A custom stream player for DASH clearKey streams. You need an API server."
+ },
+ {
+  "slug": "rald/CPixelDancerDev",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2020-10-22",
+  "desc": ""
+ },
+ {
+  "slug": "t-ricci-digit/test-shaka-xbox-mpegdash-clearkey",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2023-10-09",
+  "desc": "Test Shaka Xbox MPEG-Dash ClearKey"
+ },
+ {
+  "slug": "vankhanhblls/VK-IPTV",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-12-27",
+  "desc": "VK IPTV - Web Python & Android TV APK (DASH ClearKey, HLS, M3U, FLV, Xtream, UDP) by Van Khanh"
+ },
+ {
+  "slug": "warm-vodka/heliumix",
+  "stars": 0,
+  "badge": "GPL-3.0",
+  "pushed": "2026-12-18",
+  "desc": "\u2744\ufe0f Helium browser flake, featuring policy support, WideVine package, and module"
+ },
+ {
+  "slug": "webaugur/chrome-polish",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2026-12-20",
+  "desc": "Lean system-wide Google Chrome policy as a Debian package (keeps Sync and Widevine DRM)"
+ },
+ {
+  "slug": "ytshortarchnemix/archnemix-overnight-shortgen",
+  "stars": 0,
+  "badge": "NOASSERTION",
+  "pushed": "2026-04-26",
+  "desc": "Overnight batch video generation pipeline for ArchNemix ShortGen \u2014 automated TTS, alignment, subtitle burn-in "
+ },
+ {
+  "slug": "yuviDX/widevine-bin",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2020-11-25",
+  "desc": "npm package to get binary of google widevine "
+ },
+ {
+  "slug": "zealot-zew/Anti-Piracy-Youtube",
+  "stars": 0,
+  "badge": "NONE",
+  "pushed": "2024-07-29",
+  "desc": "Anti Piracy YouTube is a cutting-edge video streaming platform designed to offer a secure and scalable alterna"
+ }
+]

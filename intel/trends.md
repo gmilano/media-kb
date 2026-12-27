@@ -26432,3 +26432,197 @@ shipped as MIT and are dual MIT-OR-Apache.
    `$(curl -s …)` as a byte measurement (`164-R6`, **honoured**), secondary press's characterisation of a
    statute (`Trend 757`, **honoured: every regional claim marked `†`**), and `gh api .../contents` as a
    retrieval channel (`157-R3`, **twenty-eighth**).
+
+## Trend 865 (`#712`) — 🥇🥇🥇 **The stale thing was in the gate's SOURCE, not in either artefact the nomination blamed**
+
+`165-R9` stood five passes: `make coverage` reads a census frozen at pass 173 and an oracle frozen at pass
+167. Rebuilt from the working tree at pass 180, the catalogued count moves **4,289 → 4,379 (+90**, bar
+≥ 150, **REFUTED)** and the absent rate **18.3 % → 20.0 % (+1.68 pp**, bar ≥ 2.00 pp, **REFUTED)**. Only the
+ratio clears its bar, **3.78x → 5.75x**, and decomposing it dissolves the explanation:
+
+| held frozen | moved | ratio |
+|---|---|---|
+| window | census | **4.07x** (+0.29x) |
+| census | window | **5.76x** (+1.98x) |
+| — | both | 5.75x (**−0.01x** from the census) |
+
+**`gapdist.py` hardcodes `("pass 165-174 (the last 10)", lambda p: 165 <= p <= 174)` in its own source.** It
+was written at pass 175 and named the window after itself. **`180-R1`: when a gate's number is stale,
+decompose before blaming an input — the stale thing may be a literal in the call path.** `make coverage180`
+derives every boundary from the newest pass section it can see.
+
+## Trend 866 (`#713`) — 🥇🥇🥇 **`--` before a grep pattern silently disabled `--include`, and only the printed control showed it**
+
+`grep -rF -c -- "$pat" --include=*.md .` scans **1,670 files, not 222**: `--` ends option parsing, so
+`--include` becomes a file operand. `media` reads **5,409** instead of 3,165; `LICENSE` reads **35,915**
+instead of 2,873. 🥇 **The must-miss control returned `1` and was nearly read as *"the corpus contains its
+own control token"* — pass 179's genuine finding repeating. It was the scorer matching its own script.**
+`168-R1` requires controls **printed, not asserted**; this is the clearest payment that rule has taken.
+**Every saturation figure in the pass would otherwise have been scored against a corpus 7.5× too wide.**
+
+## Trend 867 (`#714`) — 🥇🥇 **A must-hit control can hit for the wrong reason: `dash packager` returned 1,158 and was counting dashboards**
+
+The positive control that proved `search/repositories` was working is **dominated by `dashboard`**. Of 177
+novel slugs, **14 are off-subject on `dashboard` or `docset` alone** — a Bootstrap theme, a Discord bot
+panel, `cargo-docset`, `dash-haskell`, and an **R package for the Healthy Eating Index-2020**. 🥇 **`180-R2`:
+a control validates the CHANNEL, not the SUBJECT.** The same pass measured the inverse at the term level —
+`SMPTE 2110` returns **0** while `ST 2110` returns **75**, so a zero was a **spelling**, not an absence
+(`179-D1`'s class, one layer up).
+
+## Trend 868 (`#715`) — 🥇🥇 **A GPL-3.0 body names the Affero licence in section 13, so an AGPL-first family test misfamilies every one of them — and the badge was right**
+
+`shahradelahi/drm` carries badge `GPL-3.0`. This pass's first classifier said **AGPL**, matching `AFFERO`
+anywhere in the body. **GPL-3 §13 is titled *"Use with the GNU Affero General Public License"***; the word
+first occurs at char **28,979**, and the file is **35,149 B — the GPL-3 canonical count `Pattern 525`
+publishes.** 🥇 **`172-R3`'s fifteenth reproduction and third consecutive one in the catalogue's favour.**
+`179-D3` found MPL-2.0 names the LGPL and fixed the **order**; ordering is not enough, because a GPL-3 body
+names Affero wherever AGPL sits in the list. **`180-R6`: classify by the TITLE — the one line a template
+cannot borrow.** Re-run over 39 bodies: **0 UNKNOWN**, 4 resolved by body because they carry no title line.
+
+## Trend 869 (`#716`) — 🥇🥇 **A fork's grant file names the upstream project, and a directory's licence field names a third thing**
+
+Two platform-layer measurements in one pass:
+
+- **`flectra-hq/flectra`** is an Odoo fork. Its `LICENSE` is **byte-identical to Odoo's at 43,529 B** and
+  opens *"**Odoo** is published under the GNU LESSER GENERAL PUBLIC LICENSE"*. **A reader asking what
+  Flectra grants is answered with a sentence about Odoo.** The directory called it **GPL-3**; the file says
+  **LGPL-3**. 0 prior occurrences of this class here — and distinct from `173-R7`, because the holder named
+  is the **upstream competitor** rather than a sibling under one owner.
+- **`Dolibarr/dolibarr`**: GitLab's ERP category states **Apache-2.0**; `COPYING` is **35,151 B of GPL-3.0**
+  (**+2 B** over canonical). This KB has catalogued Dolibarr for **32 passes**.
+
+🔴 **`180-R7`/`180-R8`: a directory's licence field is a claim about a directory; a fork's licence file may
+be a claim about another project.** Neither is settled by a badge — only by the file.
+
+## Trend 870 (`#717`) — 🥇 **The stem axis is CLOSED: 0 of 1,071, with both controls printed**
+
+`179-R1` found one hand-typed axis inside a generated spelling space. Nomination 3 asked the same of the
+**stem** axis. **17 absent cells × 63 slugs = 1,071 probes → `404` × 1,071, `200` × 0, `429` × 0.**
+Controls: **README.md reachable for 57 of 63** slug+trunk pairs, **must-miss 404 for 63 of 63**. 🔴 **The
+falsifier fires; `180-R3` says stop re-opening the axis.** Bounded honestly: firm over 57 slugs, unbounded
+over six. 🥇 **Without the positive control a wrong trunk and a closed axis look identical.** ⚠️ And the
+nomination's *"780-slug population"* is the **record count**; the slugs with no grant file number **624**.
+
+## Trend 871 (`#718`) — 🥇 **The key-exchange layer's open-source population is bifurcated, and the circumvention half outranks the specification half by stars**
+
+`CPIX` was at **0 occurrences** in all eight files before this pass. Read, the layer splits **legally**:
+specification implementations (`google/cpix_cc` Apache-2.0 11,357 B; `Axinom/cpix` MIT 1,071 B;
+`unifiedstreaming/pycpix` MIT 1,052 B) and **CDM circumvention tools** (`widevineleak/*`, `ready-dl/*`,
+`Ap0dexMe0/PlayReadyProxy`, `DRM-Lab/VineTrimmer`, `kivanii/playready-sl3000-dumper`) which **mostly carry
+no licence file at all** and implement key **extraction**, not key **exchange**. 🔴 **A star-ranked harvest
+of `playready drm` or `widevine packager` surfaces the second class above the first.** Recorded as a
+sourcing hazard. 🔴 **And the specification's own repositories grant nothing**: `Dash-Industry-Forum/CPIX`,
+`Dash-Industry-Forum/ClearKey-Content-Protection` and `unifiedstreaming/cpix-gen` return **no grant file at
+any of 135 cells**, while the implementations around them are permissive.
+
+## Nominations for pass 181 (media reads its own first)
+
+1. 🥇🥇🥇 **REBUILD THE ORACLE ITSELF — the one third of `165-R9` pass 180 could not pay.** The census and
+   the bucket window are now derived on every run and cannot go stale again; `p167-ownership/multi_hits.tsv`
+   is **13 passes old** and still frozen, and **875 of 4,379 catalogued slugs (20.0 %) are absent from it**,
+   **104 of them at a 100.0 % rate** in passes 170–179. **Prediction to seal: re-fingerprinting the 875
+   absent slugs finds ≥ 25 whose published licence cell disagrees with the file, i.e. ≥ 25 accusations
+   `make gate` and `make accuse` cannot currently raise because the oracle cannot see the rows.** Falsifier:
+   < 25, which would mean the gap is wide but harmless and `ACCUSATIONS: 0` can be read at face value.
+   ⚠️ **Price it first: 875 slugs × 135 cells is ~118,000 probes. Bound the population or bound the
+   spelling set, and say which (`Pattern 527`).**
+
+2. 🥇🥇🥇 **THE DIRECTORY-FIELD AUDIT: how many catalogued rows rest on a claim nobody read?** `180-R7` found
+   GitLab stating Apache-2.0 for a GPL-3 project, and `180-R8` found a fork whose grant names its upstream.
+   Both were caught only because the file was read. **Prediction to seal: of the catalogued rows whose
+   licence cell cites a DIRECTORY, a listing, or a sibling project rather than a file — `openalternative`,
+   `sourceforge`, `gitlab.com/explore`, "listed as", "per the directory" — ≥ 6 exist, and ≥ 2 disagree with
+   the file when read.** Falsifier: < 6, which would mean the catalogue already keys on files and `180-R7`
+   is a property of this pass's sources rather than of the KB. ⚠️ **Word-bound every term (`178-D3`), never
+   `--` before the pattern (`180-D1`), and split on the LAST colon (`180-D2`).**
+
+3. 🥇🥇 **CLOSE `Pattern 517` WITH ITS THREE MISSING TERMS, OR RETIRE IT AS A SCREEN.** Pass 180 scored it
+   **14 of 19** and all five misses decompose: the `The MIT License (MIT)` title variant (**+21**, twice),
+   a year RANGE (**+5**), a modified notice (**+11**) and an absent `(c)` marker (**−5**). **Prediction to
+   seal: adding those three terms takes the screen to ≥ 18 of 19 on this pass's own corpus AND ≥ 90 % on the
+   159 MIT bodies already committed under `exhibits/` across passes 165–180 — a population that exists on
+   disk and was counted before the seal.** Falsifier: < 90 % on the committed corpus, which would mean the
+   formula is a local regularity and `148-R3` should be strengthened from *"a screen"* to *"not a test"*.
+
+4. 🥇🥇 **IS THE CIRCUMVENTION CLASS CATALOGUED ANYWHERE IN THIS KB?** `Trend 871` found a star-ranked
+   harvest surfaces CDM-breaking tools above specification libraries. This KB has run **180 passes of
+   star-ranked harvests.** **Prediction to seal: grepping the eight content files for the circumvention
+   vocabulary — `vinetrimmer`, `cdm`, `l3`, `keybox`, `wvd`, `pyplayready`, `widevineleak`, `dumper` —
+   finds ≥ 3 distinct slugs already published as catalogue rows.** Falsifier: 0–2, which would mean 180
+   passes of star-ranking never surfaced the class and the hazard is specific to this plane's search terms.
+   ⚠️ **`l3` and `cdm` are two and three characters and will capture (`44-R1`); run the frontier check
+   BEFORE the census and print the controls.**
+
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a THIRTIETH pass.** `152-R0` stands: an unattended pass may **BUILD**
+   and may **not PUBLISH outward**. This pass holds a dataset whose empty badge conceals a **NonCommercial**
+   term, three DASH-IF/Unified-Streaming content-protection repositories that grant nothing, a platform
+   directory stating the wrong licence family for a 32-pass catalogue row, a fork whose grant names its
+   upstream, and an MIT file whose notice reserves all rights. **Nothing was filed, mailed or reported; no
+   maintainer, standards body, directory, foundry or regulator was contacted. Left for a human.**
+   ⚠️ **And the fact about this KB is twelve passes older: `gmilano/media-kb` ships NO licence file** and
+   grants nothing for its own 20,000-plus rows.
+
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **`--` before a grep pattern** (`180-D1`;
+   `--include` becomes a file operand, 222 files → 1,670, `LICENSE` 2,873 → 35,915, and the must-miss
+   control returning 1 was the scorer reading its own script); 🥇🥇🥇 **a gate's figure blamed on its INPUTS**
+   (`180-R1`; the census rebuild was worth −0.01x and a hardcoded window +1.98x); 🥇🥇 **a MUST-HIT control
+   as evidence the term is on-subject** (`180-R2`/`180-D3`; `dash packager` = 1,158, dominated by
+   `dashboard`); 🥇🥇 **an AGPL-before-GPL family test, or any family test matching `AFFERO` in the BODY**
+   (`180-D6`; GPL-3 §13 names it, so every GPL-3 file misfamilies — and the badge was right); 🥇🥇 **a
+   DIRECTORY's licence field** (`180-R7`; GitLab says Apache-2.0, `COPYING` says GPL-3.0);
+   🥇🥇 **a FORK's grant file as a statement about the fork** (`180-R8`; Flectra's names Odoo, byte-identical
+   at 43,529 B); 🥇 **`awk -F: '{s+=$2}'` over paths that may contain a colon** (`180-D2`; 3 of 222 `.md`
+   paths do — split on the LAST colon); 🥇 **a notice read without its body, or a body without its notice**
+   (`180-R4`; `realeyes-media/scte35-swift` reserves all rights above a verbatim MIT grant);
+   🥇 **`main`-or-`master` as the default-branch fallback** (`172-R2` at its widest: **17 of 29** slugs on
+   `master`, and the platform layer answers `develop`, **`20.0`** and **`3.0`** — two of four defaults are
+   VERSION NUMBERS);
+   plus all carried: a generated set as evidence its AXES are complete (`179-R1`, **paid: the stem axis is
+   measured and CLOSED, `Trend 870`**), a nomination's inventory of files on disk (`Trend 859`), a licence
+   PREDICATE over a licence corpus (`Trend 861`), a whole-corpus movement generalised from one pass
+   (`Trend 862`), a SPDX badge as a complete statement of a grant (`Trend 863`, **and two dual grants this
+   pass are badged `Apache-2.0` alone**), `grep -E` with a shell-interpolated pattern (`179-D1`,
+   **honoured: `-F` throughout**), one clause of a template subtracted as the template (`179-D2`), a family
+   test ordered LGPL before MPL (`179-D3`, **and `180-D6` is its stronger form**), EXECUTING a module to
+   test it parses (`179-D4`), a licence classifier returning after the FIRST grant (`173-R1`/`179-D5`,
+   **honoured: every 200 fetched, which is how both dual grants were found**), a nomination's denominator
+   (`Trend 851`/`Pattern 527`, **seventh reproduction — all four of pass 179's**), a pattern's prose
+   disagreeing with its code block (`Trend 853`), a licence FAMILY COUNT as a test for multiple grants
+   (`Trend 855`), a text-mode read as a byte measurement (`178-D1`, **honoured: binary throughout**), a date
+   string as an identifier (`Trend 857`), `LICENSE` grepped in a README (`178-R4`), `COPYRIGHT` excluded
+   rather than sorted last (`Trend 856`/`Trend 864`), a hardcoded default-branch list (`172-R2`,
+   **honoured**), a gitignored path in a committed call path (`177-D1`), a bare project NAME across sibling
+   repositories (`173-R7`, **sixth: `m2amedia/scte35dump` and `dholroyd/scte35-reader` carry byte-identical
+   1,057 B grants under one holder**), a saturation match counted without reading it in context
+   (`176-R2`, **honoured**), a sub-1,500 B band as a screen for restrictive licences (`Pattern 513`), a
+   globbed `LICENSE*` on a case-sensitive host (`170-R9`), a `search/repositories` 422 as evidence
+   (`168-R5`, **honoured: `MediaPlan` and `Epesi` stay leads, not rows**), a NOMINATION's claim of novelty
+   (`174-R1`), a URL in boilerplate read as a PATH (`175-D1`), a rate carried across an unprinted population
+   boundary (`175-P1`), a mandated SEARCH as evidence of novelty (`175-R4`, **honoured: 93.3 % already-held,
+   scored before publication**), a `429` counted as a `404` (`175-D4`, **armed, 0 fired in 6,606 probes**),
+   `NOASSERTION` as a claim the licence is unknown (`175-R3`, **and `Metaphysic-ai/c2pa-public-dataset` is
+   this pass's exemplar: badge NOASSERTION, file CC-BY-NC**), a licence-family table assumed complete or
+   STATIC (`175-D5`), a star count as a currency signal (`168-R4`, **and `alastairmccormack/pyscte35` is
+   unpushed for ten years**), `gh api repos/⟨slug⟩` as a channel (`174-R3`, **tenth**), a spelling list that
+   assumes the extension names a FORMAT (`174-R5`), a rule applied at ONE of two call sites (`173-R5`),
+   `git blame` as a row CREATION date (`172-R1`, **honoured: dated by section**), the KB's CENSUS as an
+   oracle for its PROSE (`172-R3`, **fifteenth, third consecutive positive**), *"not placed"* without the
+   PROBED denominator (`172-D2`, **honoured on four regions**), a published BYTE RANGE for Apache-2.0
+   (`172-R4`, **and this pass read 10,174 / 10,847 / 11,357 / 11,373**), a refusal attributed to the METHOD
+   when it belongs to the HOST (`171-R1`, **honoured, 45th**), a sweep's zero as a statement about the class
+   (`171-R3`, **honoured: four slugs published as ungranted**), `"MAM"` as a probe (`171-R6`, **sixteenth**),
+   `creative commons` as a pattern for `CC0` (`170-R3`), the MIT byte formula as anything but a SCREEN
+   (`148-R3`/`Pattern 517`, **14 of 19 this pass, all five misses decomposed**), `git ls-remote` as proof of
+   a current owner (`147-R3`), a project's documentation language as its owner's region (`168-R7`,
+   **honoured, and `180-R5` is the permitted substitute: the LEGAL-FORM SUFFIX in the notice**), a control
+   PRINTED rather than ASSERTED (`168-R1`, **honoured six times, and it caught `180-D1`**), a 403 read
+   without its MESSAGE (`167-R1`, **honoured verbatim**), a per-LINE grep for a grant verb (`167-R5`,
+   **honoured**), a rule in prose and not in the call path (`166-R2`), a Change License as the present
+   licence (`166-R3`), a `000` from a network-blocked host read as a 404 (`165-R14`, **honoured**), a
+   `NOTICE` read as a grant (`165-R12`, **honoured: `NOTICE` and `LICENSES` excluded from the stem probe**),
+   a survey figure without its INSTRUMENT (`165-R5`), a licence family decided by a MENTION (`165-R1`,
+   **and Dolibarr is this pass's instance**), a gate reading a CACHED census (`165-R9`, 🟡 **two of three
+   thirds PAID, the oracle outstanding — nomination 1**), `NOASSERTION` as non-permissiveness (`164-R7`),
+   `$(curl -s …)` as a byte measurement (`164-R6`, **honoured**), secondary press's characterisation of a
+   statute (`Trend 757`, **honoured: every regional claim marked `†`**), and `gh api .../contents` as a
+   retrieval channel (`157-R3`, **twenty-ninth**).

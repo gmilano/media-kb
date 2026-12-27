@@ -1,0 +1,21 @@
+{
+ "spell_n": 135,
+ "absent_candidates": [
+  "LICENSE-BSD",
+  "LICENCE-MIT",
+  "LICENSE_1_0",
+  "LICENSE.APACHE",
+  "license-apache",
+  "copying",
+  "Copying",
+  "COPYING.LIB",
+  "LICENSE-APACHE-2.0",
+  "LICENSE.BSD",
+  "LICENSE-GPL",
+  "LICENSE.Apache-2.0",
+  "NOTICE",
+  "LICENSES"
+ ],
+ "nofile_population": 624,
+ "refingerprint_n": 780
+}

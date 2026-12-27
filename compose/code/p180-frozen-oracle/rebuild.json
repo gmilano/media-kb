@@ -1,0 +1,119 @@
+{
+ "frozen": {
+  "n": 4289,
+  "absent": 785,
+  "rate": 18.3,
+  "ratio_real_last10": 5.76,
+  "ratio_frozen_bucket": 3.78,
+  "buckets": {
+   "pass <= 149": {
+    "n": 4142,
+    "absent": 719,
+    "rate": 17.36
+   },
+   "pass 150-164": {
+    "n": 67,
+    "absent": 20,
+    "rate": 29.85
+   },
+   "pass 165-169": {
+    "n": 45,
+    "absent": 23,
+    "rate": 51.11
+   },
+   "pass 170-179 (the real last 10)": {
+    "n": 19,
+    "absent": 19,
+    "rate": 100.0
+   }
+  }
+ },
+ "rebuilt": {
+  "n": 4379,
+  "absent": 875,
+  "rate": 19.98,
+  "ratio_real_last10": 5.75,
+  "ratio_frozen_bucket": 4.07,
+  "buckets": {
+   "pass <= 149": {
+    "n": 4143,
+    "absent": 720,
+    "rate": 17.38
+   },
+   "pass 150-164": {
+    "n": 73,
+    "absent": 26,
+    "rate": 35.62
+   },
+   "pass 165-169": {
+    "n": 45,
+    "absent": 23,
+    "rate": 51.11
+   },
+   "pass 170-179 (the real last 10)": {
+    "n": 104,
+    "absent": 104,
+    "rate": 100.0
+   }
+  }
+ },
+ "rebuilt_minus_frozen": [
+  "5g-mag/rt-dvb-i-application",
+  "5g-mag/rt-dvb-i-service-list-registry",
+  "AIEGOBOT/agent-audio",
+  "AlexanderLiteplo/stemdeck",
+  "ChatCut-Inc/agent-plugin",
+  "DRM3Labs/newsroomfloor-agent-plugin",
+  "Dash-Industry-Forum/livesim2",
+  "DojoCodingLabs/remotion-superpowers",
+  "ErsatzTV/ErsatzTV",
+  "Fazzani/grab",
+  "GStreamer/gst-plugins-rs",
+  "GlobalBroadcastAutomation/GlobalBroadcastAutomation",
+  "Hoanganhvu123/mediaforge-mam",
+  "MCERQUA/OpenVoiceUI",
+  "Mintahandrews/verity",
+  "NVlabs/nanolize",
+  "Neeeophytee/ai-watermarks-reality-check",
+  "Nexartis/open-creator-studio",
+  "POMXARK/voice-studio",
+  "PeakProductivity/audio-loudness-lufs-core",
+  "Phantom-Con-Artist/jatraa",
+  "SkyworkAI/SkyReels-V3",
+  "Soranokuni/PlayOutVue",
+  "Soranokuni/PlayoutTranscode",
+  "Streampunk/sdpoker",
+  "Subtitld/subtitld",
+  "Tapetown-Audio/stream-norm",
+  "Upasana-Pawar/newsroom-ai-copilot",
+  "Utopian-Academy/Deckboy",
+  "Valkyra-Labs/charon-audio",
+  "Wauter/smart-subtitle-converter-mcp",
+  "addictedcs/soundfingerprinting",
+  "akshinmrv/Voxa",
+  "asiernoide/agentpodcast",
+  "aws-samples/packaged-vod-downloader",
+  "c2pa-design/skills",
+  "celestegau/publielectoral-mobile-app",
+  "cporter202/open-creator",
+  "dcrearer/scte-signal",
+  "demiralpdev/.RISE",
+  "doofzoff/pagedMark",
+  "farshidrezaei/mosaic",
+  "go-streamkit/streamkit",
+  "gravity-zero/mkvgo",
+  "guaardvark/guaardvark",
+  "hanyeol/model-compose",
+  "hardhackerlabs/podwise-cli",
+  "hojicha39/audio-loudness-master-mcp",
+  "hominluo/omarchy-podcast",
+  "infoamazonia/amazonia-minada"
+ ],
+ "frozen_minus_rebuilt": [
+  "repos/",
+  "search/repositories"
+ ],
+ "n_rebuilt_minus_frozen": 92,
+ "n_frozen_minus_rebuilt": 2,
+ "oracle_n": 3504
+}

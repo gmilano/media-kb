@@ -1,0 +1,46 @@
+{
+ "target_population": [
+  "GStreamer/gst-plugins-rs",
+  "ghbalf/freecad-ai",
+  "sdroege/gst-plugin-rs",
+  "storytold/craft-libs",
+  "storytold/filmcraft",
+  "vbasky/sheathe"
+ ],
+ "n": 6,
+ "already_multi": {
+  "jgm/pandoc": [
+   "COPYRIGHT",
+   "COPYING.md"
+  ],
+  "quarto-dev/quarto-cli": [
+   "COPYRIGHT",
+   "COPYING.md"
+  ],
+  "taylorbcraft/eztrack": [
+   "LICENSE",
+   "LICENSE.md"
+  ]
+ },
+ "by_path": {
+  "LICENSE": 96,
+  "license.txt": 17,
+  "license.md": 14,
+  "COPYING.txt": 8,
+  "LICENSE.md": 5,
+  "LICENSE-MIT": 5,
+  "COPYING.md": 4,
+  "License.md": 4,
+  "UNLICENSE": 4,
+  "LICENCE.md": 4,
+  "COPYRIGHT": 4,
+  "LICENSE.txt": 3,
+  "LICENSE.rst": 3,
+  "COPYING": 2,
+  "LICENSE.MD": 1,
+  "LICENSE-CODE": 1,
+  "LICENSE.adoc": 1,
+  "MIT-LICENSE": 1,
+  "License": 1
+ }
+}

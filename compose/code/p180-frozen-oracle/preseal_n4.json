@@ -1,0 +1,128 @@
+{
+ "n_slugs": 38,
+ "slugs": {
+  "urchade/GLiNER": [
+   "BESPOKE"
+  ],
+  "duixcom/Duix-Mobile": [
+   "BESPOKE"
+  ],
+  "facebookresearch/sam3": [
+   "BESPOKE"
+  ],
+  "facebookresearch/vggt": [
+   "BESPOKE"
+  ],
+  "openownership/lib-cove-bods": [
+   "theme and related assets"
+  ],
+  "BetterAgeVerify/BetterAgeVerify": [
+   "BESPOKE"
+  ],
+  "msxie92/MangaInpainting": [
+   "BESPOKE"
+  ],
+  "P4ST4S/AutoScanlate-AI": [
+   "BESPOKE"
+  ],
+  "mike-ady/Stenokey": [
+   "BESPOKE"
+  ],
+  "Tencent-Hunyuan/HunyuanVideo-Foley": [
+   "BESPOKE"
+  ],
+  "koosoli/OpenShotDesigner": [
+   "BESPOKE"
+  ],
+  "JimLiu/baocut": [
+   "BESPOKE"
+  ],
+  "GML-MMGroup/AdCraft": [
+   "BESPOKE"
+  ],
+  "PopostAI/popost": [
+   "BESPOKE"
+  ],
+  "videojs/video.js": [
+   "trademark of"
+  ],
+  "idaholab/Malcolm": [
+   "trademark of"
+  ],
+  "duckduckgo/tracker-radar": [
+   "does not apply to"
+  ],
+  "SigmaHQ/sigma": [
+   "router, not a grant"
+  ],
+  "5G-MAG/rt-dvb-i-application": [
+   "BESPOKE"
+  ],
+  "eeveetza/Py1812": [
+   "BESPOKE"
+  ],
+  "eeveetza/p1546": [
+   "BESPOKE"
+  ],
+  "PySport/kloppy": [
+   "BESPOKE"
+  ],
+  "defold/defold": [
+   "BESPOKE"
+  ],
+  "eeveetza/p452": [
+   "BESPOKE"
+  ],
+  "Dash-Industry-Forum/dash.js": [
+   "BESPOKE"
+  ],
+  "68publishers/consent-management-platform": [
+   "BESPOKE"
+  ],
+  "OmfooGuy/Omfoo": [
+   "BESPOKE"
+  ],
+  "Tencent-Hunyuan/HunyuanVideo": [
+   "BESPOKE"
+  ],
+  "5G-MAG/rt-libflute": [
+   "BESPOKE"
+  ],
+  "guardian/frontend": [
+   "are the property of"
+  ],
+  "opendataservices/cove": [
+   "theme and related assets"
+  ],
+  "openownership/cove-bods": [
+   "theme and related assets"
+  ],
+  "directus/directus": [
+   "BESPOKE"
+  ],
+  "MTG/essentia": [
+   "BESPOKE"
+  ],
+  "Fraunhofer-IIS/mpeghdec": [
+   "BESPOKE"
+  ],
+  "5G-MAG/rt-dvb-i-service-list-registry": [
+   "BESPOKE"
+  ],
+  "tnc-ca-geo/animl-frontend": [
+   "BESPOKE"
+  ],
+  "newsdev/elex": [
+   "BESPOKE"
+  ]
+ },
+ "term_hits": {
+  "BESPOKE": 228,
+  "theme and related assets": 11,
+  "are the property of": 10,
+  "not licensed for": 4,
+  "trademark of": 3,
+  "does not apply to": 6,
+  "router, not a grant": 6
+ }
+}

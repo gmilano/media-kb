@@ -24692,3 +24692,90 @@ satisfy, in the market that produces well over two-thirds of the hemisphere's du
 And the instrument is already exporting the work it protects** — reported pressure on Netflix, Prime
 Video and ViX with dubbing shifting to Argentina and Brazil — **so the buyer is a studio that wants to
 keep Mexican work in Mexico and needs to show why it can.**
+
+## Pattern 509 — the GRANT-BY-REFERENCE reader: resolving a licence file that names a licence instead of quoting it
+
+**Why.** `175-R2`: **8 of the 23** apparently ungranted files in the withheld population name a real
+licence and never quote it, and **2 of the 8 are commercially decisive** —
+[`catchpoint/WebPageTest`](https://github.com/catchpoint/WebPageTest) is **PolyForm Shield 1.0.0**
+(source-available, not OSI) and [`v-novaltd/LCEVCdec`](https://github.com/v-novaltd/LCEVCdec) is
+**BSD-3-Clause-Clear with patents expressly withheld**. Every operative-verb matcher in this KB reports
+both as **no grant**. `165-R1` forbids deciding a family by a *mention*; both rules are right, and the
+discriminator is **what else is in the file**.
+
+**Wire it.**
+
+1. Fetch the licence file as `Pattern 507` does — `git ls-remote --symref … HEAD` for the trunk, then
+   `raw.githubusercontent.com` only (`171-R1`). Never `gh api …/contents`: **403, per-repository
+   scope**, printed in `compose/code/p175-path-bound-grant/`.
+2. Whitespace-fold with `tr -s '[:space:]' ' '` **before** any match (`167-R5` — the GitHub template
+   breaks `to deal` / `in the Software` at column 76).
+3. Run the **operative-verb** pass first (`composite.py`'s `GRANTS` table, 17 families; add **SIL
+   OFL 1.1**, which `175-D5` found missing and which cost two false negatives:
+   [`Kaoffie/steno_font`](https://github.com/Kaoffie/steno_font) and
+   [`microsoft/Skeena-Indigenous-Typeface`](https://github.com/microsoft/Skeena-Indigenous-Typeface)).
+4. **Only if that returns zero families**, run the **naming** pass: `Licensed under the ⟨name⟩
+   License`, `is licensed under`, `available at https://…/licenses/…`. **A name found in a file with no
+   operative text anywhere IS the grant. The same name in a file that also carries operative text is a
+   reference to somebody else's** — that is the `165-R1` guard, and it is an ordering rule, not a
+   pattern list.
+5. Emit three states, never two: `GRANT` / `GRANT-BY-REFERENCE(⟨name⟩)` / `NO-GRANT`. ⚠️ **Do not
+   collapse state 2 into state 1 for a client**: `PolyForm Shield` and `BSD-3-Clause-Clear` both resolve
+   to "licensed" and **neither is usable on the terms a studio assumes from "licensed".**
+6. Gate `NO-GRANT` against the refusal vocabulary — `all rights reserved`, `proprietary`,
+   `no licence is granted`, `confidential`. **10 of 23 matched it here, and that is a different answer
+   from "unknown"** (`175-R3`).
+
+🥇 **Commercially: this is the cheapest licence work in the catalogue and it is the only step that
+separates "we could not read it" from "they said no."** Those two outcomes have the same shape in a
+report and opposite consequences in an engagement.
+
+## Pattern 510 — the COVERAGE-AWARE gate: publish what the gate did NOT check, next to what it did
+
+**Why.** `175-P6`: the oracle's absence rate is **17.4 %** for rows older than pass 150 and **65.6 %**
+for rows added in the last ten passes — **3.78×, monotonic across three buckets**. The oracle is the
+pass-170 fingerprint; **every row added since is uncovered by construction**, and those are the newest
+rows, which a reader trusts most. `make gate` printed `ACCUSATIONS: 0` over 5,158 rows without ever
+saying which rows it could not reach.
+
+**Wire it.**
+
+1. `make coverage` (shipped — `compose/code/p175-path-bound-grant/gapdist.py`) partitions catalogued
+   slugs by the **earliest `## ` pass section** they appear in. **Never `git blame`** (`172-R1`: blame
+   dates the last edit and charges a repaired row as a late insertion); **never a network call** —
+   the census and the oracle fingerprint are both committed.
+2. Print **three** numbers with every verdict: rows examined, rows **adjudicated**, rows **withheld or
+   uncovered**. `ACCUSATIONS: 0 / 5,158 examined / 285 withheld / 42 of the newest 64 uncovered` is a
+   true sentence; `ACCUSATIONS: 0` alone is not.
+3. **Rebuild the oracle when the uncovered share of the last ten passes crosses 50 %.** It is at
+   **65.6 %** now. A rebuild is a licence-file sweep, which is why nobody has done one since pass 170 —
+   so the trigger must be a printed number, not a judgement.
+4. Keep the **containment control** in the output: oracle slugs absent from the census — **0 here, both
+   passes**. Without it, a shrinking oracle and a growing catalogue look identical.
+
+## Pattern 511 — the SATURATION-DIRECTED regional search: stop searching the instrument
+
+**Why.** `175-R4`: `make sat` counted 27 factual tokens from this pass's eight regional searches
+against the eight content files **before this pass wrote anything** — **24 already held (88.9 %)**, with
+controls printed. The protocol returns **the frame the KB already has**. The three facts it still
+earned were each **one level more specific than the instrument**: an **ARTICLE** (`Art. 111(4)`) under
+a date held 178 times; the **OPERATORS** (`Grupo RBS`, `CNN Brasil`, `TV Record`) under a regulation
+already held; the **RATE** (**under 1 %** of news visuals carrying C2PA) under a standard mentioned
+285 times.
+
+**Wire it.**
+
+1. Before the first regional search, run `make sat` over the tokens you are **about to** search for.
+   An 80 %+ hit rate means **do not run that search** — re-point it.
+2. Re-point by descending one level, in this order: instrument → **article/section** → **named
+   obligated parties** → **measured rate** → **enforcement count**. **This KB holds instruments and
+   dates in bulk and holds articles, operators and rates almost nowhere.**
+3. **Print the probed denominator for every gap** (`172-D2`). *"No EMEA adoption rate — 2 probes, 0
+   figures"* is information; *"not placed"* is not.
+4. Keep both controls in the output (`168-R1`): a token known present must register (`Article 50` →
+   **285**), a token known absent must register **0** (an invented directive → **0**). **A malformed
+   probe and a genuinely new fact look identical without them** — the defect this KB reproduced as
+   `3052-R3` in another industry and as `175-D4` in its own sweep this pass.
+5. 🥇 **Record the saturation figure in the pass itself.** A protocol that returns 88.9 % known
+   material is not a research protocol any more, and the only way that becomes visible is if somebody
+   publishes the percentage.

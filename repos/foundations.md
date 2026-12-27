@@ -15905,3 +15905,90 @@ four of them by four different methods.** Second instance of `174-R1` in one pas
 `dev` default branch and a `null` licence badge that exists only because GitHub's detector does not
 recognise `licenses/bsl.md`. **Three independent staleness signals on one row, and none of them is
 the star count.**
+
+## Pass 175 (2026-12-26) — the PATH-BOUND-GRANT plane: **the previous pass's headline number was 10 of 20 and it is 3 of 145 — six of the ten "paths" were the Apache licence quoting its own URL**
+
+> **As-of for this section: 2026-12-26.** The whole **145**-row Apache tail outside the published
+> **11,000–12,200 B** band is now read: pass 174 fetched the **20 largest**, this pass fetched the
+> remaining **125**. **179 of 179 fetched byte counts match the oracle's recorded count** across both
+> passes — the oracle's byte column is exact. Instruments in `compose/code/p175-path-bound-grant/`.
+
+### `175-D1` — a URL inside the grant's own boilerplate, read as a PATH that scopes a second grant
+
+Apache-2.0 says *"You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0"*.
+Pass 174's `PATH` regex matches `//www.apache.org/licenses/LICENSE-2.0` as `dir/file`, so **every**
+Apache file whose second grant sits within 600 characters of that sentence was published as *"binding a
+named path"*. `scope2.py` re-runs the same windows with URLs excluded, over the union of both passes'
+bodies, **with both controls printed**:
+
+| measure | pass 174's published figure | corrected |
+|---|---|---|
+| Apache-titled bodies read | 20 | **145** |
+| composite (≥ 2 grant families) | 17 of 20 | **18 of 145** |
+| published as **path-bound** | **10 of 20 (50 %)** | **11 of 145** by the same rule |
+| **path-bound after URL exclusion** | — | 🥇 **3** |
+| reclassified **URL-ONLY** | — | **8** |
+
+**The three genuine path-bound second grants, and they are the whole class:**
+
+| repo | licence — **file read, bytes** | the second grant, and the path it binds | ★ |
+|---|---|---|---|
+| [apache/incubator-kie](https://github.com/apache/incubator-kie) | **Apache-2.0 + BSD** — `LICENSE` **34,595 B** | **BSD** over `drools-drl/drools-drl-parser/src/main/antlr4/.../JavaLexer.g4` and `JavaParser.g4` — two ANTLR grammars | 0 |
+| [google/draco](https://github.com/google/draco) | **Apache-2.0 + MIT + Unlicense** — `LICENSE` **13,898 B** | **MIT** over `ASCIIMathML.js` and `docs/assets/js/ASCIIMathML.js` | 6,8k+ |
+| [apache/jena](https://github.com/apache/jena) | **Apache-2.0 + BSD** — `LICENSE` **13,065 B** | **BSD** over `jena-core/src/main/java/org/apache/jena/rdf/arp/ARP.java` + two more | 1,2k+ |
+
+**The eight reclassified** — the second grant is real, the SCOPE is not: `hpcaitech/Open-Sora`
+(29,803 B), `apache/trafficserver` (28,342 B), `rdkcentral/Lightning` (19,348 B), `rdkcentral/Thunder`
+(15,660 B), `shaka-project/shaka-player` (14,924 B), `rdkcentral/rdkservices` (12,818 B),
+`google/or-tools` (12,419 B), `rdkcentral/Lightning-SDK` (12,412 B). ⚠️ **Removing the URL does not
+remove the second grant — it removes the only thing that said which files the second grant covers. An
+UNSCOPED second grant is the worse commercial fact, not the better one: 15 of the 18 composites in the
+Apache tail name a second family and say nothing about where it applies.** Four of the eight are
+`rdkcentral/*`, the set-top stack this industry runs on.
+
+🥇 **And `174-P2`, published as REFUTED at 50 %, is a HIT.** Its sealed claim was *"< 20 % of the 20
+largest bind a named path"*. Corrected: **3 of 20 = 15 %.** **A scorecard entry was wrong in the
+direction of its own prediction, and only a re-read of the evidence found it** (`175-R1`).
+
+### `175-P1` — the nomination projected ~62 and the answer is 1, because the rate was carried across a population boundary
+
+Nomination 2 extrapolated 10-of-20 over *"the remaining 125"*. The seal recorded, before the first
+search, that pass 174 read the **20 largest** — all ≥ 12,419 B — so the remaining 125 are **2 above the
+band and 123 below**, i.e. **98.4 % byte DEFICIT against the canonical 11,357 B.** Measured:
+
+| population | n | composite | rate |
+|---|---|---|---|
+| above 12,200 B | 2 | 1 | **50.0 %** |
+| below 11,000 B | **123** | **0** | **0.0 %** |
+
+🥇 **The rate was never wrong — 50.0 % here against 50.0 % on the 20 largest. The POPULATION was
+wrong.** A second grant is paid for in bytes, and a file shorter than one grant cannot hold two.
+**`175-P1` HIT on both clauses: 1 against a < 50 bar, and 123 of 123 sub-band rows carry no second
+grant** against a sealed ≥ 90. `175-P2` is **REFUTED at 0**: across all 145, **not one** second grant
+binds a copyleft family to a named path — the commercially dangerous half of `174-R4` does not exist
+in this corpus.
+
+### `175-P3`/`175-D3` — what the byte deficit actually IS, and the completeness test that was not one
+
+**`175-P3` HIT.** The dominant sub-band cluster — **29 rows at 10,172–10,174 B**, against the 25 the
+seal counted from two byte values — is **canonical Apache-2.0 with the APPENDIX removed**: **29 of 29**
+carry section 9's operative text, **0 of 29** carry `APPENDIX: How to apply the Apache License`, and
+**11,357 − 10,174 = 1,183 B** is the appendix. **A stripped appendix removes nothing operative.**
+
+**`175-D3`, my own break:** the first run tested completeness with `END OF TERMS AND CONDITIONS` and
+reported **10 truncated files**. That string is a **separator line, not a grant** — and the edit that
+removes the appendix removes it too. Re-tested on section 9, over the full 123:
+
+| the 123 sub-11,000 B Apache-titled files | n |
+|---|---|
+| carry section 9 — **complete operative grant** | **118** |
+| carry the `END OF TERMS` separator | 113 |
+| carry the appendix | 32 |
+| **no operative grant at all** | **5** |
+
+🥇 **A byte-band gate over Apache flags 123 and should flag 5.** The five, read in full:
+**`internetarchive/heritrix3` (523 B)**, **`ua-parser/uap-core` (608 B)**,
+**`TechTharun/foodguard` (744 B)** and **`Jiboyu78/AIGClable` (1,513 B)** ship the Apache
+**file-header boilerplate** — *"you may not use this file except in compliance with the License"* —
+as their entire `LICENSE`, pointing at a URL and granting nothing themselves (**`175-P4` HIT**);
+**`Bilbycast/bilbycast-mxl-rs` (10,631 B)** stops before section 9.

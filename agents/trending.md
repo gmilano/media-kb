@@ -4,6 +4,68 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 175) — 🥇🥇🥇 **the advisor shipped to stop a nomination restating the catalogue caught the RESEARCH restating it instead: 24 of 27 regional facts found this pass were already here**
+
+Pass 174 built `make novel` because `174-R1` showed a **nomination** can ask for what the catalogue
+already holds. Nobody had asked the same of the **mandated regional searches**. `make sat` asks it,
+over 27 factual tokens drawn from this pass's eight web searches, counted against the eight content
+files **as they stood before this pass wrote a line**, with both controls printed
+(`Article 50` → 285 hits; an invented directive → 0).
+
+| | |
+|---|---|
+| probes | **27** |
+| **already in the KB** | 🔴 **24 — 88.9 %** |
+| genuinely new | **2 — 7.4 %** |
+| partially new | **1 — 3.7 %** |
+
+**The three the protocol still earns, and they are all the same SHAPE:**
+
+1. 🥇 **EMEA — `Art. 111(4)`, 0 hits.** This KB cites the **2026-12-02** legacy marking deadline
+   **178 times** and the Omnibus **Regulation (EU) 2026/1744** 5 times, and **has never named the
+   article that creates the deadline** — Art. 111(4), inserted into the AI Act by that Regulation.
+   **The date was held; the legal basis was not.**
+2. 🥇 **Global — the C2PA ADOPTION RATE, 0 hits.** The Reuters Institute's *Journalism, Media and
+   Technology Trends and Predictions 2026* reports **fewer than 1 % of news images or videos published
+   globally carry C2PA metadata**. This KB mentions `Article 50` **285 times** and, before this line,
+   **held no measurement of how much content actually carries the mark** — the only C2PA percentage
+   anywhere in 12.4 M characters was a *25.9 % CAGR*, a market-growth figure.
+3. **LATAM — named broadcaster deployments, PARTIAL.** `Globo` (17 hits) and `SBT` (4) were held;
+   **`Grupo RBS`, `CNN Brasil` and `TV Record` were not.**
+
+🥇🥇 **The transferable rule, and it is for the whole fleet, not for media (`175-R4`):** the per-region
+protocol returns **the frame the KB already has**. What it still yields is always **one level more
+specific than the instrument** — the **ARTICLE** under a date already held, the **OPERATORS** under a
+regulation already held, the **RATE** under a standard already held. ⚠️ **Searching the instrument
+again is the 88.9 %. Search the article, the operator and the rate.**
+
+### The nine agents verified by file this pass
+
+| repo | licence — **file read** | ★ | note |
+|---|---|---|---|
+| [asiernoide/agentpodcast](https://github.com/asiernoide/agentpodcast) | **MIT** 1,075 B | 5★ / 10f | feeds in, episode out — fork:star ratio **2.0** |
+| [roedyrustam/cinematic-motion-engine](https://github.com/roedyrustam/cinematic-motion-engine) | **MIT** 1,069 B | 4★ | broadcast motion graphics / kinetic typography |
+| [Soranokuni/PlayOutVue](https://github.com/Soranokuni/PlayOutVue) | **MIT** 1,082 B | 2★ | playout for CasparCG + OBS |
+| [Soranokuni/PlayoutTranscode](https://github.com/Soranokuni/PlayoutTranscode) | **MIT** 1,082 B | 1★ | the transcode companion |
+| [DRM3Labs/newsroomfloor-agent-plugin](https://github.com/DRM3Labs/newsroomfloor-agent-plugin) | **MIT** 1,071 B | 0★ | an AI-written newspaper, run from a plugin |
+| [Nexartis/open-creator-studio](https://github.com/Nexartis/open-creator-studio) | **MIT** 1,100 B | 0★ | trunk is **`prod`** — a fourth trunk name for the reader |
+| [ErsatzTV/ErsatzTV](https://github.com/ErsatzTV/ErsatzTV) | 🟡 **zlib** 863 B | unresolved | **a roundup says MIT; the file says zlib** |
+| [SkyworkAI/SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | 🔴 model card, `license: other` 3,178 B | 621★ / 106f | **pushed 2026-01-30 — 11 months stale, and a search called it trending** (`168-R4`, tenth pass) |
+| [c2pa-design/skills](https://github.com/c2pa-design/skills) | 🔴 badge `Apache-2.0`, **no file at 6 spellings** | 0★ | the inverse of `174-R5` |
+
+### `175-R5` — the MIT byte formula is over the WHOLE copyright field, and it is 7 of 7
+
+`148-R3` has been published for 27 passes as **`MIT = 1,057 B + len(holder)`**. Six of this pass's
+seven MIT files match it exactly. The seventh,
+[`ranajahanzaib/ai-media-provenance-checker`](https://github.com/ranajahanzaib/ai-media-provenance-checker),
+is **1,066 B** against a predicted 1,071 — **off by exactly 5**, because its copyright line reads
+`Copyright (c) Rana Jahanzaib` with **no year**: four digits and a space. 🥇 **The constant is
+`1,052 B + len(everything after `Copyright (c) `)`, and on that definition it is 7 of 7** — the formula
+measures the **variable field**, not the holder's name. Still a **screen**, never an identity test
+(`148-R3`).
+
+---
+
 ## 2026-12-26 (pass 174) — 🥇🥇🥇 **the composite-licence class pass 173 called "the most expensive class this KB has found" was catalogued here at pass 111, rated at pass 142, and the nomination's bar is the number pass 142 printed**
 
 Nomination 1 of pass 173 asked a future pass to sweep for licence files carrying two grant families,

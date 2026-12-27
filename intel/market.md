@@ -35744,3 +35744,158 @@ about how the work was made?**
    the only regulatory pressure named anywhere in the result set is **energy**. **A region can have
    saturated adoption and no law** — so adoption does not summon a regulator by itself. **What summons
    one, on this evidence, is a measured adoption number in a licensed-broadcasting state.**
+
+## Opportunities by region — pass 175 (2026-12-26): the PATH-BOUND-GRANT plane, **where the mandated regional protocol returned 88.9 % material this KB already held, and the 11 % it still earned was in every case one level more specific than the instrument**
+
+> **As-of for this section: 2026-12-26.** Every region is written down with the query that reached it
+> or failed to (`172-D2`: never "not placed" without the probed denominator). 🔴 **Each region below is
+> also marked with what `make sat` found: whether the fact was already in these files before this pass
+> wrote a line.** A `000` here would be a blocked host, never a 404 (`165-R14`); no host was blocked
+> this pass. **No primary legal text was read: all four regions are cited from secondary commentary
+> and from publication dates, and that is marked on every claim** (`Trend 757`).
+
+### North America
+
+**Searched:** `AI media North America 2026 adoption regulation players broadcast FCC`.
+**Returned: the reason pass 174 found no federal duty — the duty was PROPOSED and never finalised.**
+
+- 🥇 **Pass 174 recorded *"No FCC instrument, no provenance mandate, no deployer duty"* as an absence.
+  It is a DECISION.** The FCC's **2024 proposal** to require AI disclosures in broadcast political ads
+  **was never finalised**, so there is no federal AI disclaimer duty on broadcast political ads. *(All
+  sources secondary; `FCC-24-74` is on `docs.fcc.gov` and was not retrieved.)* **An absence with a
+  docket behind it prices differently from an absence: it tells a buyer the duty was considered and
+  dropped, not that it is coming.**
+- **What the FCC did do reaches the voice, not the picture:** ruling **FCC 24-17** treats AI-generated
+  voices as *"artificial or prerecorded voice"* under the **TCPA** — a telephony instrument, which is
+  why no broadcast obligation follows from it.
+- **The duty is at state level and it is counted:** NCSL counts **31 states** with laws on deepfakes or
+  synthetic media in political messaging. **California is the most specific for broadcasters** — its
+  disclosure applies to **radio and television broadcast ads containing AI** — and a **law effective
+  August 2026** obliges very large providers of publicly accessible generative-AI systems to supply
+  **detection tools and content-provenance disclosures**. ⚠️ **Most stations are not covered unless
+  they publicly offer their own generative-AI service**, which is the distinction a studio must get
+  right before quoting the work.
+- 🔴 **Still no North American media-sector AI adoption RATE.** Pass 174 obtained adoption *analysis*
+  (Akamai, NewscastStudio) and no figure; this pass's query returned none either. **Two consecutive
+  passes, same gap, now stated with its denominator: 2 probes, 0 figures** (`G175-1`).
+- **Where the engagement is:** the deliverable is **a disclosure pipeline scoped to a state map**, not
+  to a federal rule. 🥇 **And the commercially useful sentence is the negative one: a station buying
+  federal-compliance work is buying something that does not exist.**
+- `make sat`: **5 of 5 North American facts already held** — the never-finalised proposal (2 hits),
+  `FCC 24-17`/TCPA (1), the 31-state count (9), California's provider duty (55), the 39 % ownership cap
+  (21). **The region returned nothing new.**
+
+### EMEA
+
+**Searched:** `AI media EMEA 2026 adoption regulation players EBU broadcasters AI Act` and
+`EU AI Act Omnibus Regulation 2026/1744 machine-readable marking deadline 2 December 2026`.
+**Returned: the densest regulatory layer measured anywhere, still no adoption figure — and the one
+genuinely new fact of the pass.**
+
+- 🥇🥇🥇 **`Art. 111(4)` — 0 hits in 12.4 M characters before this line.** This KB cites the
+  **2026-12-02** legacy marking deadline **178 times** and names **Regulation (EU) 2026/1744** 5 times,
+  and had **never named the article that creates the deadline**. Secondary sources agree it is a new
+  **Article 111(4)** inserted into the AI Act by that Regulation *(OJ publication reported 2026-07-24,
+  entry into force 2026-07-27; **not read from EUR-Lex — the 40th consecutive pass with that debt**)*.
+  ⚠️ **A date without its article cannot be cited to a client's counsel. That is the difference between
+  holding a fact and holding an instrument.**
+- **The deadline has PASSED — 24 days before this pass.** It is narrow: it extends **only the
+  Art. 50(2) marking-and-detection duty**, and **only** for generative systems placed on the EU market
+  **before 2026-08-02**. Systems launched on or after that date had to mark **from day one**.
+- **Art. 50 has been applicable since 2026-08-02**, with exposure at **EUR 15 million or 3 % of
+  worldwide annual turnover**; **Art. 50(4)** puts deepfake disclosure on **deployers** — and a
+  broadcaster putting AI audio to air is a deployer.
+- **The industry's objection remains the DEFINITION:** the **EBU** with **VAUNET, ACT, egta, AER, AKTV
+  and APR** wrote to Executive Vice-President **Virkkunen** *(sources date the letter 16 or 17 June
+  2026; the exact date is still not claimed)* arguing the draft *"deepfake"* definition would cause
+  *"systematic over-labelling of trusted media content."*
+- **New this pass on the supply side:** the **EBU and NVIDIA** have expanded **sovereign AI** standards
+  for European public service media, with EBU president **Delphine Ernotte** framing sovereign cloud
+  and open models as protecting *"editorial independence and cultural diversity"*. **The EBU also
+  publishes an AI Act Handbook — members-only, so unreadable from here** (`G175-2`).
+- 🔴 **No EMEA media-sector adoption rate, a second consecutive pass.** 2 probes, 0 figures.
+- **Where the engagement is:** 🥇 **the deadline passing turns this from a compliance build into a
+  REMEDIATION build.** The buyer is a broadcaster that shipped before 2026-08-02 and is now **late**,
+  and the deliverable is retrofitting machine-readable marking into an existing pipeline — a strictly
+  harder job than marking at generation, and the only region where it is already overdue.
+
+### APAC
+
+**Searched:** `AI media APAC 2026 adoption regulation players broadcasters Japan Korea India` and
+`India IT Rules amendment synthetic content labelling 2026 three hour takedown broadcasters`.
+**Returned: three regimes of three different kinds, and the region's instrument with the shortest
+clock on Earth.**
+
+- **Korea — binding, and first.** The **AI Basic Act** took effect **2026-01-22**; generative-AI
+  providers must tell users they are interacting with AI and **mark generated content**.
+- **Japan — soft law by design.** The **AI Promotion Act** (in force 2025-06-04) emphasises promotion
+  over penalties. *(Both already held: 84 and 4 hits.)*
+- **India — the hardest clock measured in this KB.** The **IT Amendment Rules 2026**, notified
+  **2026-02-10** and effective **2026-02-20**, require platforms to **label** synthetic audio-visual
+  content and, *where technically feasible*, **embed traceable metadata**; the takedown window on a
+  **government or court order** drops from **36 hours to 3**, and to **2 hours** for intimate or
+  morphed images. **Section 79 safe harbour is now conditional on labelling and detection.**
+- ⚠️ **Sources conflict on the 3-hour rule's scope** — one reading covers unlawful content of any kind,
+  another only synthetic content touching public order, national security or electoral integrity.
+  **Both readings are recorded and neither is adopted** (`175-D6`: a secondary disagreement is not
+  resolved by picking the louder source).
+- 🔴 **No broadcaster-specific reading anywhere.** The India rules bind **intermediaries**, and nothing
+  in the result set says whether a TV or news channel is covered. **Declared, with its denominator: 2
+  probes, 0 answers** (`G175-3`). **Japan and Korea likewise produced no broadcaster adoption data.**
+- **Where the engagement is:** 🥇 **India is the only jurisdiction measured where the deliverable is
+  governed by LATENCY rather than by format.** A 3-hour clock from an order makes the buildable thing
+  an **ingest-side detection and takedown queue with an audit trail**, not a marking pipeline — and it
+  is the one place where the engineering requirement is an SLA a studio can price directly.
+- `make sat`: **6 of 6 APAC facts already held** (Korea's date 84 hits, India's rules 36, the 3-hour
+  window 23, the 2-hour window 21, Section 79 6, Japan's Act 4). **The region returned nothing new.**
+
+### LATAM
+
+**Searched:** `AI media LATAM 2026 adoption regulation players Brazil Mexico broadcasters`.
+**Returned: the only region on this pass with NAMED OPERATORS, and `175-P8`'s axis.**
+
+- **Brazil regulates by DECREE while its statute waits.** **Decree 12.880/2026** imposes transparency,
+  risk-assessment and safeguard duties on generative-AI chat services aimed at **minors**; **Decree
+  12.975/2026** requires app providers to keep a **legal representative and a reporting channel in
+  Brazil**. The general AI bill — **Bill 025 of 2026** — is **pending**. **Neither decree is an AI Act,
+  and this KB should stop reading them as one.**
+- **The electoral layer is the strict one:** **TSE Resolution 23.755/2026** governs the 2026 cycle, and
+  an **STF order applies the electoral deepfake rule even where the person depicted CONSENTS**.
+  🥇 **That is the only instrument in any region measured this pass that survives consent** — which
+  means a signed release is not a defence, and a provenance record is not a cure.
+- 🥇🥇 **LATAM is the ONLY region this pass that produced named broadcaster deployments:**
+  **Globo** (multimodal analysis and automated metadata generation on sports coverage), **CNN Brasil**,
+  **Grupo RBS**, **SBT** and **TV Record** — **five named operators**, against **zero** in North
+  America, **zero** in EMEA and **zero** in APAC. *(Source is a Brazilian market report, i.e. secondary;
+  `Globo` and `SBT` were already held here, `Grupo RBS`, `CNN Brasil` and `TV Record` were not.)*
+- ⚠️ **Mexico, and a conflict this pass does NOT resolve.** This pass's source states Mexico's AI
+  amendments to copyright, labour and criminal law — protecting performers against AI impersonation and
+  addressing deepfakes — were **approved by both chambers in April 2026 and are PENDING publication in
+  the DOF**. **Pass 174 cited Mexico's Art. 29 from a DOF publication date.** `gaceta.diputados.gob.mx`
+  was **403 at this session's network layer** for pass 174 and no primary text has been read either
+  time. 🔴 **Two secondary sources disagree about whether the instrument is in force, and the
+  disagreement is recorded rather than arbitrated** (`G175-4`, and it is the cheapest debt in this
+  file: one primary retrieval settles it).
+- **Where the engagement is:** **consent-proof provenance.** Brazil is the only market where the
+  obligation does not dissolve on a release form, and it is the only market with five named operators
+  already deploying. 🥇 **The buyer exists, is named, and cannot contract out of the duty.**
+
+### Where the regions actually stand, per axis (`175-P8`, a FIFTEENTH consecutive pass)
+
+| axis | 1st | 2nd | 3rd | 4th |
+|---|---|---|---|---|
+| **named operator deployments** | 🥇 **LATAM (5)** | — NA (0) | — EMEA (0) | — APAC (0) |
+| regulatory density | EMEA | APAC | LATAM | 🔴 NA |
+| shortest compliance clock | 🥇 **APAC** — India, **3 h** | EMEA — a deadline already **passed** | LATAM — electoral cycle | NA — none federal |
+| survives CONSENT | 🥇 **LATAM** (STF) | — | — | — |
+| measured adoption RATE | 🔴 **none — 4 of 4 regions, 8 probes, 0 figures** | | | |
+| new facts returned this pass | EMEA 1 | LATAM 1 partial | NA 0 | APAC 0 |
+
+**`175-P8` HIT: LATAM is FIRST on two axes** — named operator deployments and consent-survival — **and
+last on none.** 🥇 **And the inversion against pass 174 is exact: pass 174 found "the region with the
+most adoption data has the least law"; pass 175 finds the region with the most LAW has no named
+operator, and the region with the named operators has the only duty a signature cannot discharge.**
+
+🔴 **The honest limit of this whole section: 24 of 27 facts were already here.** The regional protocol
+has **saturated**. What it still returns — an article number, a list of operators, an adoption rate —
+is the layer **below** the instrument, and `175-R4` re-points the protocol at that layer.

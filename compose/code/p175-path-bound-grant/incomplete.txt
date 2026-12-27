@@ -1,0 +1,11 @@
+— the 10 Apache-titled LICENSE files with NO operative grant (no END OF TERMS) —
+     523 B  internetarchive/heritrix3                  LICENSE      br=master     FILE-HEADER boilerplate only
+     608 B  ua-parser/uap-core                         LICENSE      br=master     FILE-HEADER boilerplate only
+     744 B  TechTharun/foodguard                       LICENSE      br=main       FILE-HEADER boilerplate only
+    1513 B  Jiboyu78/AIGClable                         LICENSE      br=main       FILE-HEADER boilerplate only
+   10141 B  qurator-spk/eynollah                       LICENSE      br=main       truncated / partial
+   10142 B  awslabs/amazon-s3-find-and-forget          LICENSE      br=master     truncated / partial
+   10142 B  awslabs/graphstorm                         LICENSE      br=main       truncated / partial
+   10143 B  RenderKit/ospray                           LICENSE.txt  br=devel      truncated / partial
+   10146 B  invoke-ai/InvokeAI                         LICENSE      br=main       truncated / partial
+   10715 B  bbc/simorgh                                LICENSE      br=latest     truncated / partial

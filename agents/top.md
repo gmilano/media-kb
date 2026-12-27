@@ -14708,3 +14708,47 @@ pass in which this KB is correct wherever its own instrument accuses it.
 `medcelerate/MOS-MCP` above is the first artefact in 174 passes that puts an agent on the running
 order, and it has **2★ and no forks**. 🥇 **This is the clearest build-versus-buy answer in the
 catalogue: there is nothing to adopt, and the protocol to speak is published and stable.**
+
+## Pass 175 (2026-12-26) — the PATH-BOUND-GRANT plane: **nine agents verified by file, and the one artefact this pass thought it had discovered turns out to have been catalogued here since pass 142**
+
+> **As-of for this section: 2026-12-26.** Every row verified this pass: existence by `git ls-remote
+> --symref`, licence by **reading the file** off `raw.githubusercontent.com` (`171-R1`), metadata by
+> `search/repositories`. A licence family is the **operative verb**, never a mention (`165-R1`), except
+> where the row says *by reference* — a class this pass had to add and `175-R2` explains why.
+
+| agent | repo | licence — **file read, bytes** | ★ / forks | last push | what it does |
+|---|---|---|---|---|---|
+| **agentpodcast** | [asiernoide/agentpodcast](https://github.com/asiernoide/agentpodcast) | **MIT** — `LICENSE` **1,075 B**, verb present | 5★ / 10f | 2026-12-26 | *"A local-first newsroom for your AI agent: feeds in, episode out."* **The highest fork-to-star ratio in the cohort (2.0), which is the only adoption signal a 5★ repo can give** |
+| **cinematic-motion-engine** | [roedyrustam/cinematic-motion-engine](https://github.com/roedyrustam/cinematic-motion-engine) | **MIT** — `LICENSE` **1,069 B** | 4★ / 0f | 2026-12-26 | Standalone broadcast programmatic motion graphics and kinetic typography — the **graphics** layer, where pass 174 found the running-order layer empty |
+| **PlayOutVue** | [Soranokuni/PlayOutVue](https://github.com/Soranokuni/PlayOutVue) | **MIT** — `LICENSE` **1,082 B** | 2★ / 0f | 2026-12-26 | *"An Open Source Playout for CasparCG and OBS"* — an agent-era front end on the two tools this KB's playout rows already name |
+| **PlayoutTranscode** | [Soranokuni/PlayoutTranscode](https://github.com/Soranokuni/PlayoutTranscode) | **MIT** — `LICENSE` **1,082 B**, byte-identical holder field to the row above | 1★ / 0f | 2026-12-26 | The transcode companion to `PlayOutVue`. **Same author, same licence file length — two repos, one grant** |
+| **newsroomfloor-agent-plugin** | [DRM3Labs/newsroomfloor-agent-plugin](https://github.com/DRM3Labs/newsroomfloor-agent-plugin) | **MIT** — `LICENSE` **1,071 B** | 0★ / 0f | 2026-12-26 | Runs an AI-written newspaper from an agent plugin. **0★ and published today — catalogued as an existence fact, not a recommendation** |
+| **open-creator-studio** | [Nexartis/open-creator-studio](https://github.com/Nexartis/open-creator-studio) | **MIT** — `LICENSE` **1,100 B**, holder `The AI Music Studios, LLC and Nexartis, LLC` | 0★ / 1f | 2026-12-26 | Cross-platform desktop music & video creator studio. ⚠️ **Default branch is `prod`, not `main`** — a fourth distinct trunk name in this KB's reader (`173-R3`) |
+| **ErsatzTV** | [ErsatzTV/ErsatzTV](https://github.com/ErsatzTV/ErsatzTV) | 🟡 **zlib** — `LICENSE` **863 B**, read in full | ★ **UNRESOLVED** | 2026-12-26 | Custom IPTV channels from local, Plex, Jellyfin or Emby libraries. 🥇 **A 2026 roundup states "It is MIT licensed." The file says `zlib License`** (`175-P9`) |
+| **SkyReels-V3** | [SkyworkAI/SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | 🔴 **NOT a software grant** — `LICENSE.txt` **3,178 B** opening `---` / `license: other` | 621★ / 106f | **2026-01-30** | Multimodal video generation. **The licence file is a Hugging Face model card with YAML frontmatter**, carrying Chinese use restrictions, not a grant (`175-D5`) |
+| **c2pa-design/skills** | [c2pa-design/skills](https://github.com/c2pa-design/skills) | 🔴 **badge says `Apache-2.0`; NO licence file at 6 spellings on `master`** | 0★ / 0f | 2026-12-14 | C2PA agent skills. **The inverse of `174-R5`: there the file existed and the spelling list missed it; here the badge asserts a grant and no file answers** |
+
+### `175-P9`, both clauses
+
+**Clause 1 — ≥ 5 agents verified by reading a licence file: HIT at 9.** Clause 2 — ≥ 1 published
+somewhere with a licence that disagrees with its own file: **HIT twice.** `ErsatzTV/ErsatzTV` is
+**zlib** and a roundup calls it MIT; `c2pa-design/skills` carries GitHub's own `Apache-2.0` badge with
+no licence file reachable at `LICENSE`, `LICENSE.md`, `LICENSE.txt`, `NOTICE`, `licenses/LICENSE` or
+`.github/LICENSE` — **404 on all six, printed.**
+
+### 🥇🥇🥇 `175-R6` — **`make novel` caught the author of `make novel`'s successor, on the research axis this time**
+
+This pass's own web research surfaced
+[`wiltodelta/remove-ai-watermarks`](https://github.com/wiltodelta/remove-ai-watermarks) —
+**Apache-2.0, `LICENSE` 11,946 B, 6,866★, 653 forks, pushed 2026-12-26** — and the pass drafted it as
+a headline: *24 days after the EU's legacy marking deadline, the most-starred artefact near this plane
+is a permissively licensed tool to REMOVE the mark.* **Then it ran the check its own nomination 1
+demanded.** `grep` returns **56 mentions across all eight content files**, the earliest in
+`agents/trending.md` at **pass 2**, with a full row in `agents/top.md` since **pass 142** reading
+**6,855★** and **11,946 B** — *byte-identical to this pass's independent read.*
+
+**So the finding is not the repository. It is three things the re-read establishes:**
+
+1. ✅ **The catalogue's byte figure is confirmed by an independent fetch 33 passes later** — 11,946 B both times, and the patent grant re-read.
+2. **The star count is the only thing that moved: 6,855 (pass 142) → 6,856 → 6,866 (today), +11 in 33 passes.** On a 6,866★ repository that is **0.16 %** — ⚠️ **a star count is not a currency signal at this magnitude, and `168-R4` now has a measured floor.**
+3. 🥇 **`174-R1` reproduces on the RESEARCH axis, which no pass had tested.** Pass 174 proved a *nomination* can ask for what the catalogue holds. **A SEARCH can do it too, and it is harder to notice, because a search result arrives with no pass number on it.** `make sat` is this pass's answer and it is wired into the Makefile, not described here (`166-R2`).

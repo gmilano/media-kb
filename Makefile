@@ -1,5 +1,5 @@
 # media-kb — pass 175. `make hooks` is the installer 167-R11 needed a third term for.
-.PHONY: hooks gate gate-asym asof scope term term-creation novel
+.PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -34,3 +34,16 @@ term-creation:
 # case, which is measured in its own output. `--token=w[,w...]` is the form that works.
 novel:
 	@python3 -I compose/code/p174-absent-exemplar/novel.py .
+# 175-P6: `make gate` prints ACCUSATIONS over rows the oracle cannot see. The oracle is the pass-170
+# fingerprint and has never been rebuilt, so every row added since is uncovered BY CONSTRUCTION:
+# 17.4 % absent for rows older than pass 150, 65.6 % for the last ten passes, 3.78x and monotonic.
+# Zero network calls, and NEVER `git blame` (172-R1) -- a slug is dated by the earliest `## ` pass
+# section it appears in, the bound `make term` proved buys 100 %.
+coverage:
+	@python3 -I compose/code/p175-path-bound-grant/gapdist.py
+# 175-R4: has the mandated regional research SATURATED? 24 of 27 factual tokens from pass 175's eight
+# web searches were already in the eight content files (88.9 %). Run this BEFORE the searches, not
+# after: an 80 %+ hit rate means re-point the probe one level down -- article, operator, rate --
+# rather than search the instrument again. Pattern 511. Controls are PRINTED (168-R1).
+sat:
+	@python3 -I compose/code/p175-path-bound-grant/saturation.py

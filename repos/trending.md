@@ -4,6 +4,61 @@ region: Global
 updated: 2026-12-26
 ---
 
+## 2026-12-26 (pass 175) — 🥇🥇🥇 **`make gate`'s `ACCUSATIONS: 0` does not cover the newest rows: two thirds of the slugs added in the last ten passes are not in the oracle at all**
+
+Nomination 4 asked whether the oracle's coverage gap **concentrates in the rows that matter**.
+`174-P6` measured 780 of 4,284 catalogued slugs absent and called the distribution unknown. Measured
+here with **zero network calls and no `git blame`** — `172-R1` forbids blame as a creation date, and
+`make term` proved the `## ` section heading buys **100 %** of the as-of attribution, so a slug is
+dated by the **earliest pass section it appears in** (**4,273 of 4,289 datable, 99.6 %**):
+
+| bucket | catalogued slugs | absent from oracle | absence rate |
+|---|---|---|---|
+| pass ≤ 149 | 4,142 | 719 | **17.4 %** |
+| pass 150–164 | 67 | 20 | **29.9 %** |
+| **pass 165–174 (the last ten)** | 64 | **42** | 🔴 **65.6 %** |
+
+**Ratio recent ÷ old = 3.78×** against nomination 4's **≥ 3× bar — `175-P6` HIT**, and the rate is
+**monotonic across all three buckets**. The containment control still holds perfectly: **0 oracle
+slugs outside the census**.
+
+🥇 **This is not an aging artefact, it is structural and it was predictable from the build date.** The
+oracle is the **3,614-file fingerprint fetched at pass 170** and committed as `multi_hits.tsv`. It has
+not been rebuilt since, so **every row added after pass 170 is uncovered by construction** — and those
+are exactly the rows a reader trusts most, because they are the newest. ⚠️ **`ACCUSATIONS: 0` is a
+statement about the catalogue as it stood at pass 170, and `make gate` has never printed that
+qualification.** `165-R9` says a gate must never read a cached census; the gate honours it for the
+**rows** and violates it for the **oracle**.
+
+**Shipped, not described (`166-R2`):** `make coverage` is in the Makefile and prints the table above,
+per bucket, so the qualification travels with the number.
+
+### Foundational rows corrected or added this pass
+
+| repo | licence — **file read, bytes** | ★ | last push | note |
+|---|---|---|---|---|
+| [apache/incubator-kie](https://github.com/apache/incubator-kie) | **Apache-2.0 + BSD** — `LICENSE` **34,595 B** | 0 | — | 🥇 **1 of only 3 genuine path-bound second grants in the entire 145-row Apache tail** — BSD over two ANTLR `.g4` grammars |
+| [apache/jena](https://github.com/apache/jena) | **Apache-2.0 + BSD** — `LICENSE` **13,065 B** | 1.2k+ | — | BSD over three `rdf/arp/*.java` files. RDF under the metadata layer this industry uses |
+| [google/draco](https://github.com/google/draco) | **Apache-2.0 + MIT + Unlicense** — `LICENSE` **13,898 B** | 6.8k+ | — | **Three families in one file**; MIT bound to `ASCIIMathML.js`. Mesh compression for volumetric/AR delivery |
+| [ErsatzTV/ErsatzTV](https://github.com/ErsatzTV/ErsatzTV) | 🟡 **zlib** — `LICENSE` **863 B** | unresolved — `repo:` **422** (`174-D3`) | 2026-12-26 | Custom IPTV channels from Plex/Jellyfin/Emby. **863 B is below the MIT floor, so the byte screen catches the mislabel before the text does** |
+| [internetarchive/heritrix3](https://github.com/internetarchive/heritrix3) | 🔴 **Apache file-header boilerplate only** — `LICENSE` **523 B**, no operative grant | — | — | The web-archiving crawler behind the Wayback Machine. **The smallest Apache-titled licence file in the oracle, and it grants nothing itself** |
+| [v-novaltd/LCEVCdec](https://github.com/v-novaltd/LCEVCdec) | 🟡 **BSD-3-Clause-Clear by reference** — `COPYING` **817 B** | — | — | MPEG-5 LCEVC decoder. ⚠️ **"No patent licenses are granted under this license"** — stated in the file, and decisive for a codec |
+| [catchpoint/WebPageTest](https://github.com/catchpoint/WebPageTest) | 🟡 **PolyForm Shield 1.0.0 by reference** — `LICENSE.md` **6,622 B** | — | — | Source-available, **not OSI-approved**. A verb-matching classifier reports this file as **no grant** |
+
+### `175-R2` — a grant stated BY REFERENCE is invisible to every operative-verb matcher in this KB
+
+**8 of the 23 ungranted-looking files name a real licence and do not quote it** — ECL-2.0, PolyForm
+Shield, CC BY-NC-SA 4.0 ×2, GPL, Apache-2.0 ×2, BSD-3-Clause-Clear. ⚠️ **Two of those eight are
+commercially decisive** (`WebPageTest` is source-available, `LCEVCdec` withholds patents) **and a verb
+matcher calls both of them "no grant".**
+
+🥇 **This sits in direct tension with `165-R1`, which forbids deciding a family by a MENTION — and
+both rules are right.** The discriminator is **what else is in the file**: a licence name in a file
+that contains **no operative text anywhere** *is* the grant; the same name in a file that **also**
+carries operative text is a reference to somebody else's. `Pattern 509` writes the reader down.
+
+---
+
 ## 2026-12-26 (pass 174) — 🥇🥇🥇 **`search/repositories` is authoritative on NOTHING, in both directions — and this pass proposed two mechanisms for it and killed both with its own controls**
 
 Pass 173 declared nomination 4 **UNPAYABLE** on the finding that *"`search/repositories` 422s on

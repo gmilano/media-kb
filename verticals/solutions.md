@@ -8901,3 +8901,82 @@ speaking **MOS**.
 
 🥇 **`medcelerate/MOS-MCP` (MIT, 1,067 B, 2★) is the whole agent layer over this vertical.** The
 composition that follows is therefore a build, and `Pattern 507` writes it down.
+
+## Pass 175 (2026-12-26) — the PATH-BOUND-GRANT plane: **the 285 platforms this gate has WITHHELD for six passes, read at last — 262 grant below the preamble, 10 grant nothing at all, and all 23 exceptions are already published rows**
+
+> **As-of for this section: 2026-12-26.** `169-R3` withholds from adjudication every repository whose
+> licence file opens with a copyright line, on the ground that *"a preamble subordinates what follows
+> and neither bytes nor structure can see it"*. **285 repositories have sat in that bucket for six
+> passes and nobody read one.** This pass fetched all 285 primary licence files — **285 of 285, zero
+> fetch failures** — and read them.
+
+### First, nomination 3's question, answered with its controls printed
+
+Nomination 3 guessed the missing grant was in a **second file with a family-named extension**
+(`174-R5`'s `LICENSE.GPL`/`LICENSE.MPL`). **1,995 probes — 285 repositories × 7 spellings
+(`.GPL`, `.MPL`, `.APACHE`, `.BSD`, `.LGPL`, `.AGPL`, `.MIT`) — on each repository's
+`ls-remote`-resolved trunk.**
+
+| | |
+|---|---|
+| hits | 🔴 **0 of 1,995** |
+| **`175-P5`** | **HIT** — the nomination's bar was ≥ 20 |
+| CONTROL **+** | `veraPDF/veraPDF-library@integration/LICENSE.GPL` → **200**, `LICENSE.MPL` → **200** |
+| CONTROL **−** | same repo, `LICENSE.NOPE` → **404** |
+| CONTROL on the population | `607011/sudokuplusplus@main/LICENSE` → **200**, `AI4Bharat/OpenHands@main/LICENSE.txt` → **200** |
+| ⚠️ `175-D4` | **88 of the 1,995 returned `429`, not `404`** — the parallel sweep rate-limited itself and **manufactured 88 negatives**. Re-probed serially at 0.35 s: **88 of 88 → 404.** A `429` read as a `404` is `165-R14` committed by the instrument rather than by a host |
+
+🥇 **`174-R5` is a `veraPDF` singleton across the withheld population**, and the channel limit is
+stated rather than worked around: **`gh api repos/⟨slug⟩/contents` would make the spelling list
+unnecessary and is `403` with a per-repository SCOPE message** (probed before the seal on two repos).
+**The family-named-extension reader is irreducibly a guess list here.**
+
+### Then the question nobody had asked: what IS in the 285?
+
+| what the withheld file actually contains | n |
+|---|---|
+| a recognised grant **below** the copyright preamble | **262** |
+| no recognised grant | **23** |
+
+**The preamble does not subordinate. In 262 of 285 cases it is a copyright line sitting above a
+standard grant** — **92 MIT, 87 BSD, 55 Apache-2.0, 11 AGPL-3.0, 5 ISC, 4 CC-BY, 3 MPL-2.0, 2 GPL-3.0**
+and one each of Zlib, GPL-2.0 and LGPL. 🥇 **`169-R3` withheld 285 rows to avoid mis-stating a licence
+and in doing so declined to state 262 licences that were plainly there.**
+
+### The 23 exceptions, classified by reading every one
+
+| class | n | repositories |
+|---|---|---|
+| 🟡 **grant BY REFERENCE** — names a real licence, does not quote it | **8** | `archivesspace/archivesspace` → **ECL-2.0**; `catchpoint/WebPageTest` → **PolyForm Shield 1.0.0** (source-available, not OSI); `duckduckgo/tracker-blocklists` and `duckduckgo/tracker-radar` → **CC BY-NC-SA 4.0**; `git-artes/gr-isdbt` → GPL by reference; `overte-org/overte` and `vircadia/vircadia-native-core` → **Apache-2.0**; `v-novaltd/LCEVCdec` → **BSD-3-Clause-Clear, patents expressly withheld** |
+| 🟢 **full text, family absent from the detector** | **2** | `Kaoffie/steno_font`, `microsoft/Skeena-Indigenous-Typeface` → **SIL OFL 1.1** |
+| 🟡 **bespoke source-available, full text present** | **2** | `NVlabs/instant-ngp`, `NVlabs/nvdiffrast` → **NVIDIA Source Code License** (1-way commercial) |
+| 🔴 **explicit REFUSAL — no licence granted** | **10** | `aegitox/aegitox`, `atharvabankarsound/Gesture-foley`, `blackbeardred/props-inventory`, `eliem08/likeness-license`, `GodingWal/VoxTree`, `jorgedoiany/film-tax-credit-agent`, `lubomirbudin-glitch/mmmover`, `Ramo212121/diyarbakir-sinema-ofisi`, `RyanDsilva/segue`, `yahyarahhawi/Spotless-Film` |
+| 🔴 **bare copyright line, no licence statement** | **1** | `thegetty/scores` — **40 B** |
+
+### `175-P7` — the instrument broke four ways and **the KB is right wherever it accuses**
+
+**All 23 are published catalogue rows.** That is the accusation, so it was checked row by row before
+being written, and **the prose is right on 9 of the 11 that grant nothing.** This KB already publishes
+`Gesture-foley` as *"🔴 PROPRIETARY … grants nothing"*, `props-inventory` as *"a `LICENSE` file that
+grants nothing"*, `likeness-license` as *"🚫 All rights reserved"*, `VoxTree` as *"the most important
+row in this table"*, `film-tax-credit-agent` with its 817 B quoted in full, `mmmover` as *"all rights
+reserved — verified in the licence text"*, `diyarbakir-sinema-ofisi` as *"🔴 ALL RIGHTS RESERVED"* with
+a **"Do NOT fork"** instruction, `segue` as *"State 5 — proprietary"*, and `thegetty/scores` as
+*"`LICENSE` = 40 B, a BARE COPYRIGHT NOTICE with no grant"*.
+
+🥇 **The two that are wrong are both `NOASSERTION`, and both come from the legacy hourly
+auto-pipeline tables at the tail of the two trending files — not from any pass's curated rows.**
+`aegitox/aegitox` reads `NOASSERTION` where its 998 B `LICENSE` says **"PROPRIETARY AND CONFIDENTIAL"**
+with a *"TRANSPARENCY GRANT"* to read only; `yahyarahhawi/Spotless-Film` reads `NOASSERTION` where its
+265 B file forbids *"use, copy, modify, distribute, sublicense, **train, deploy**"* — though that row's
+own note correctly redirects to the MIT fork `dmitrizzle/spotless-film`.
+
+⚠️ **`175-R3`, and it is the inverse of `164-R7`:** that rule says `NOASSERTION` is not a claim of
+**non-permissiveness**. This one says **`NOASSERTION` is not a claim that the licence is UNKNOWN
+either.** GitHub emits it precisely when its detector finds no SPDX match — **which is exactly what an
+explicit refusal produces.** On 2 of 2 cases here, `NOASSERTION` meant **"no".**
+
+🥇🥇 **The commercial reading, for a studio: a WITHHELD row is not a safe row, it is an UNCHECKED
+row.** `make gate` prints `ACCUSATIONS: 0` over 5,158 rows while declining to adjudicate 285
+repositories, **11 of which grant nothing at all and 10 of which say so in terms.** Withholding was
+sold as caution; it is **deferral**, and it defers exactly the rows where the answer is "no".

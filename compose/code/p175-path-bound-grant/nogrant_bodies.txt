@@ -1,0 +1,69 @@
+### aegitox/aegitox  [LICENSE, 998 B, br=main]
+   Copyright (c) 2025-2026 Aegitox. All rights reserved. PROPRIETARY AND CONFIDENTIAL 1. TRANSPARENCY GRANT The documentation, architectural specifications, and placeholder content in this repository are provided strictly for informational, transparency, and auditing purposes. You are permitted to view and read these materials on t
+
+### archivesspace/archivesspace  [COPYING, 748 B, br=master]
+   Copyright 2012 New York University, the Regents of the University of California, the Board of Trustees of the University of Illinois; Copyright 2021 New York University, the Regents of the University of California. Licensed under the Educational Community License, Version 2.0 (the "License"); you may not use this file except in
+
+### atharvabankarsound/Gesture-foley  [LICENSE, 1089 B, br=main]
+   Copyright (c) 2026 Atharva Bankar. All rights reserved. Gesture Foley, including its source code, website, user interface, text, graphics, sound design and documentation, is the proprietary work of Atharva Bankar. This repository is publicly visible so that the project can be viewed and the online demo can be tried. No licence i
+
+### blackbeardred/props-inventory  [LICENSE, 692 B, br=main]
+   Copyright © 2026 Arjun Allen Bhatkhande, doing business as Propolis. All rights reserved. This repository and everything in it (the source code, database schema, designs, brand assets, text and images) is proprietary and confidential. No license is granted. Without the copyright holder's prior written permission, you may not cop
+
+### catchpoint/WebPageTest  [LICENSE.md, 6622 B, br=master]
+   Copyright (c) 2020, Catchpoint Systems Inc. Copyright (c) 2010-2020, WebPageTest LLC. Copyright (c) 2010-2018, Google Inc. Copyright (c) 2005-2010, AOL LLC. Licensed under the PolyForm Shield License 1.0.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at ht
+
+### duckduckgo/tracker-blocklists  [LICENSE, 250 B, br=main]
+   Copyright 2022 Duck Duck Go, Inc. Licensed under the CC BY-NC-SA 4.0 license, available at https://creativecommons.org/licenses/by-nc-sa/4.0/. Note that this license does not apply to any DuckDuckGo logos or marks that may be contained in this repo.
+
+### duckduckgo/tracker-radar  [LICENSE, 251 B, br=main]
+   Copyright 2020 Duck Duck Go, Inc. Licensed under the CC BY-NC-SA 4.0 license, available at https://creativecommons.org/licenses/by-nc-sa/4.0/. Note that this license does not apply to any DuckDuckGo logos or marks that may be contained in this repo.
+
+### eliem08/likeness-license  [LICENSE, 697 B, br=main]
+   Copyright (c) 2026 eliem08. All rights reserved. This software, including its source code, documentation and examples, is proprietary and confidential. No licence to use, copy, modify, merge, publish, distribute, sublicense or sell it is granted except under a separate written agreement with, or a paid subscription purchased fro
+
+### git-artes/gr-isdbt  [LICENSE, 973 B, br=master]
+   Copyright 2015-2025 Federico "Larroca" La Rocca <flarroca@fing.edu.uy> Pablo Belzarena Gabriel Gomez Sena Pablo Flores Guridi Victor Gonzalez Barbone Copyright 2021 Lucas Inglés Instituto de Ingenieria Electrica, Facultad de Ingenieria, Universidad de la Republica, Uruguay. This is free software; you can redistribute it and/or
+
+### GodingWal/VoxTree  [LICENSE, 1188 B, br=main]
+   Copyright (c) 2026 Goding Dak Wal / VoxTree. All rights reserved. This software and its associated documentation files (the "Software") are proprietary and confidential. The Software is the exclusive property of the copyright holder. No part of the Software may be copied, modified, merged, published, distributed, sublicensed, so
+
+### jorgedoiany/film-tax-credit-agent  [LICENSE, 817 B, br=main]
+   Copyright (c) 2026 Jorge Doiany Peguero Almonte. All rights reserved. This software and its associated documentation files (the "Software") are proprietary and confidential. No part of the Software may be used, copied, modified, merged, published, distributed, sublicensed, or sold, in whole or in part, without the prior written
+
+### Kaoffie/steno_font  [LICENSE.md, 4443 B, br=master]
+   Copyright 2021, Kaoffie This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL -------------------------- SIL Open Font License v1.1 ==================================================== Preamble ---------- The goa
+
+### lubomirbudin-glitch/mmmover  [LICENSE, 2336 B, br=main]
+   Copyright (c) 2026 ProBudin (github.com/lubomirbudin-glitch). All rights reserved. The source code in this repository is published for viewing only. No licence is granted. You may read the code and the documentation on GitHub, but you may not copy, modify, distribute, sublicense, sell, publish, or use this software or any part o
+
+### microsoft/Skeena-Indigenous-Typeface  [LICENSE, 4373 B, br=main]
+   © 2020 & 2024 Microsoft Corporation, with Reserved Font Name Skeena. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL ----------------------------------------------------------- SIL OPEN FONT LICENSE Version
+
+### NVlabs/instant-ngp  [LICENSE.txt, 4417 B, br=master]
+   Copyright (c) 2022-2025, NVIDIA Corporation & affiliates. All rights reserved. NVIDIA Source Code License for instant neural graphics primitives ======================================================================= 1. Definitions "Licensor" means any person or entity that distributes its Work. "Software" means the original wor
+
+### NVlabs/nvdiffrast  [LICENSE.txt, 4445 B, br=main]
+   Copyright (c) 2020, NVIDIA Corporation. All rights reserved. Nvidia Source Code License (1-Way Commercial) ======================================================================= 1. Definitions "Licensor" means any person or entity that distributes its Work. "Software" means the original work of authorship made available under t
+
+### overte-org/overte  [LICENSE, 920 B, br=master]
+   Copyright (c) 2013-2019, High Fidelity, Inc. Copyright (c) 2019-2021, Vircadia contributors. Copyright (c) 2022-2026, Overte e.V. All rights reserved. https://overte.org Licensed under the Apache License version 2.0 (the "License"); You may not use this software except in compliance with the License. You may obtain a copy of the
+
+### Ramo212121/diyarbakir-sinema-ofisi  [LICENSE, 726 B, br=main]
+   Copyright (c) 2026 Ramazan Karahan and Diyarbakır Sinema Ofisi. All rights reserved. This repository is published as a portfolio piece. You may view and read the source code on GitHub to evaluate the author's work. No permission is granted to copy, modify, distribute, sublicense or use any part of this repository, in whole or in
+
+### RyanDsilva/segue  [LICENSE, 1108 B, br=main]
+   Copyright © 2026 Ryan Rony Dsilva. All rights reserved. This repository and everything in it (source code, documentation, designs, icons, website content and other assets) is proprietary and confidential, except for the third-party components listed in THIRD_PARTY_NOTICES.md, which remain under their own licences. No licence or
+
+### thegetty/scores  [LICENSE, 40 B, br=main]
+   Copyright (c) 2022, J Paul Getty Trust.
+
+### v-novaltd/LCEVCdec  [COPYING, 817 B, br=main]
+   Copyright (c) V-Nova International Limited 2014-2026. All rights reserved. This software is licensed under the BSD-3-Clause-Clear License by V-Nova Limited. No patent licenses are granted under this license. For enquiries about patent licenses, please contact legal@v-nova.com. The LCEVCdec software is a stand-alone project and i
+
+### vircadia/vircadia-native-core  [LICENSE, 925 B, br=master]
+   Copyright (c) 2013-2019, High Fidelity, Inc. Copyright (c) 2019-2022, DigiSomni LLC. Copyright (c) 2019-2022, Vircadia contributors. All rights reserved. https://vircadia.com Licensed under the Apache License version 2.0 (the "License"); You may not use this software except in compliance with the License. You may obtain a copy o
+
+### yahyarahhawi/Spotless-Film  [LICENSE, 265 B, br=main]
+   Copyright (c) 2026 Yahya Rahhawi All Rights Reserved. No permission is granted to use, copy, modify, distribute, sublicense, train, deploy, or create derivative works from this software, model weights, datasets, or documentation without prior written permission.
+

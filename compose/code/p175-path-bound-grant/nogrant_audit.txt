@@ -1,0 +1,27 @@
+— the 23 withheld files that grant NOTHING, cross-checked against this KB's own rows —
+
+  [REFUSAL]    998 B  aegitox/aegitox                          LICENSE    rows: agents/trending.md×1, repos/trending.md×1
+  [silent ]    748 B  archivesspace/archivesspace              COPYING    rows: repos/foundations.md×1, verticals/solutions.md×2, compose/patterns.md×1
+  [REFUSAL]   1089 B  atharvabankarsound/Gesture-foley         LICENSE    rows: agents/top.md×1, agents/trending.md×1
+  [REFUSAL]    692 B  blackbeardred/props-inventory            LICENSE    rows: repos/foundations.md×1, repos/trending.md×1, verticals/solutions.md×1, compose/patterns.md×1
+  [silent ]   6622 B  catchpoint/WebPageTest                   LICENSE.md rows: agents/top.md×2, agents/trending.md×1
+  [silent ]    250 B  duckduckgo/tracker-blocklists            LICENSE    rows: agents/top.md×1, repos/foundations.md×1
+  [silent ]    251 B  duckduckgo/tracker-radar                 LICENSE    rows: repos/foundations.md×1
+  [REFUSAL]    697 B  eliem08/likeness-license                 LICENSE    rows: agents/top.md×1, agents/trending.md×1
+  [silent ]    973 B  git-artes/gr-isdbt                       LICENSE    rows: agents/top.md×1, agents/trending.md×1, repos/foundations.md×1, repos/trending.md×1
+  [REFUSAL]   1188 B  GodingWal/VoxTree                        LICENSE    rows: agents/top.md×1, agents/trending.md×1, verticals/solutions.md×1
+  [REFUSAL]    817 B  jorgedoiany/film-tax-credit-agent        LICENSE    rows: agents/top.md×1, agents/trending.md×1
+  [silent ]   4443 B  Kaoffie/steno_font                       LICENSE.md rows: agents/top.md×1
+  [REFUSAL]   2336 B  lubomirbudin-glitch/mmmover              LICENSE    rows: repos/foundations.md×1, repos/trending.md×1, compose/patterns.md×1
+  [silent ]   4373 B  microsoft/Skeena-Indigenous-Typeface     LICENSE    rows: agents/trending.md×1, intel/market.md×1
+  [REFUSAL]   4417 B  NVlabs/instant-ngp                       LICENSE.txt rows: agents/top.md×1
+  [REFUSAL]   4445 B  NVlabs/nvdiffrast                        LICENSE.txt rows: agents/top.md×1
+  [REFUSAL]    920 B  overte-org/overte                        LICENSE    rows: verticals/solutions.md×1
+  [REFUSAL]    726 B  Ramo212121/diyarbakir-sinema-ofisi       LICENSE    rows: repos/trending.md×1, compose/patterns.md×1
+  [REFUSAL]   1108 B  RyanDsilva/segue                         LICENSE    rows: agents/top.md×1
+  [silent ]     40 B  thegetty/scores                          LICENSE    rows: agents/top.md×1, repos/trending.md×1, intel/market.md×1
+  [REFUSAL]    817 B  v-novaltd/LCEVCdec                       COPYING    rows: repos/foundations.md×1, repos/trending.md×1, intel/market.md×1
+  [REFUSAL]    925 B  vircadia/vircadia-native-core            LICENSE    rows: verticals/solutions.md×1
+  [REFUSAL]    265 B  yahyarahhawi/Spotless-Film               LICENSE    rows: agents/top.md×1, agents/trending.md×1
+
+  of the 23, PUBLISHED as catalogue rows by this KB: 23

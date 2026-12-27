@@ -1,0 +1,1384 @@
+[
+ {
+  "family_titled": "APACHE",
+  "slug": "Eyevinn/whip",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Eyevinn/srt-whep",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "AcademySoftwareFoundation/openvdb",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "AsuharietYgvar/AppleNeuralHash2ONNX",
+  "spelling": "LICENSE",
+  "bytes": 10902,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "AcademySoftwareFoundation/MaterialX",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "AcademySoftwareFoundation/xstudio",
+  "spelling": "LICENSE",
+  "bytes": 10749,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Edmon02/armenian-video-dubbing",
+  "spelling": "LICENSE",
+  "bytes": 10778,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Bilbycast/bilbycast-mxl-rs",
+  "spelling": "LICENSE",
+  "bytes": 10631,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Eyevinn/strom",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10841,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "AcademySoftwareFoundation/rez",
+  "spelling": "LICENSE",
+  "bytes": 10176,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "KyaniteLabs/kinocut",
+  "spelling": "LICENSE",
+  "bytes": 10733,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "NeTRuNNeRGLiTCH/manga-cleaner",
+  "spelling": "LICENSE",
+  "bytes": 10730,
+  "branch": "python-main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "IABTechLab/adscert",
+  "spelling": "LICENSE",
+  "bytes": 10775,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "IQSS/dataverse",
+  "spelling": "LICENSE.md",
+  "bytes": 10889,
+  "branch": "develop",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "MengeCrowdSim/Menge",
+  "spelling": "LICENSE.txt",
+  "bytes": 10852,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Jiboyu78/AIGClable",
+  "spelling": "LICENSE",
+  "bytes": 1513,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "OpenMoonRay/openmoonray",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "International-Data-Spaces-Association/ids-specification",
+  "spelling": "LICENSE",
+  "bytes": 10172,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "PortSwigger/bypass-bot-detection",
+  "spelling": "LICENSE.md",
+  "bytes": 10831,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "OpenAssetIO/OpenAssetIO",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "RenderKit/ospray",
+  "spelling": "LICENSE.txt",
+  "bytes": 10143,
+  "branch": "devel",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Rikorose/DeepFilterNet",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10837,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Stellar-Soroban/stellar-seat",
+  "spelling": "LICENSE",
+  "bytes": 10292,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "Unbabel/COMET",
+  "spelling": "LICENSE",
+  "bytes": 9693,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "TechTharun/foodguard",
+  "spelling": "LICENSE",
+  "bytes": 744,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "ThingEngineer/ApexPyro",
+  "spelling": "LICENSE",
+  "bytes": 10947,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "SignalK/signalk-server",
+  "spelling": "LICENSE",
+  "bytes": 10172,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "adbar/trafilatura",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "WhimsicalCoder/dooh-bid-validator",
+  "spelling": "LICENSE",
+  "bytes": 10760,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "SafetyMP/Autonomous-EHS-Management",
+  "spelling": "LICENSE",
+  "bytes": 10831,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "alabou/NMOS-Reference",
+  "spelling": "LICENSE",
+  "bytes": 10770,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "arx-deidentifier/arx",
+  "spelling": "LICENSE",
+  "bytes": 10351,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "awslabs/amazon-s3-find-and-forget",
+  "spelling": "LICENSE",
+  "bytes": 10142,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "asadullah48/accessai",
+  "spelling": "LICENSE",
+  "bytes": 10838,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "awslabs/graphstorm",
+  "spelling": "LICENSE",
+  "bytes": 10142,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "atelier-socle/podcast-feed-maker",
+  "spelling": "LICENSE",
+  "bytes": 10763,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "bbc/simorgh",
+  "spelling": "LICENSE",
+  "bytes": 10715,
+  "branch": "latest",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "bminixhofer/nlprule",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10847,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "bilibili/DanmakuFlameMaster",
+  "spelling": "LICENSE",
+  "bytes": 10464,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "box/mojito",
+  "spelling": "LICENSE",
+  "bytes": 9574,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "c2pa-design/c2pa-check",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 9723,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "cshum/imagor",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "datalab-to/surya",
+  "spelling": "LICENSE",
+  "bytes": 9135,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "cotigac/infineon-le-audio",
+  "spelling": "LICENSE",
+  "bytes": 10729,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "conversationai/conversationai-moderator",
+  "spelling": "LICENSE",
+  "bytes": 10755,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "cbs228/sameold",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10844,
+  "branch": "develop",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "dfrg/swash",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10847,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "dreamworksanimation/openmoonray",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "dfki-dsa/pii-guardrail-browser-extension",
+  "spelling": "LICENSE",
+  "bytes": 10260,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "ebu/bear",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "currycan/HaTickets",
+  "spelling": "LICENSE",
+  "bytes": 10258,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "encypherai/c2pa-knowledge-graph",
+  "spelling": "LICENSE",
+  "bytes": 10771,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "eqtylab/integrity",
+  "spelling": "LICENSE",
+  "bytes": 10757,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "eu-digital-identity-wallet/av-lib-ios-longfellow-zkp",
+  "spelling": "LICENSE.txt",
+  "bytes": 9452,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "eu-digital-identity-wallet/av-srv-trust-validator",
+  "spelling": "LICENSE",
+  "bytes": 9425,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "eu-digital-identity-wallet/av-srv-web-issuing-avw-py",
+  "spelling": "LICENSE",
+  "bytes": 9452,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "eu-digital-identity-wallet/av-verifier-frontend-cinema",
+  "spelling": "LICENSE",
+  "bytes": 9425,
+  "branch": "backup",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "getodk/collect",
+  "spelling": "LICENSE.md",
+  "bytes": 10494,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "eu-digital-identity-wallet/av-web-verifier-ui",
+  "spelling": "LICENSE",
+  "bytes": 9425,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "fcrepo/fcrepo",
+  "spelling": "LICENSE",
+  "bytes": 10836,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "fonttools/fontbakery",
+  "spelling": "LICENSE.txt",
+  "bytes": 10851,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "google-ai-edge/mediapipe",
+  "spelling": "LICENSE",
+  "bytes": 12331,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "googlefonts/fontbakery",
+  "spelling": "LICENSE.txt",
+  "bytes": 10851,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "h3r2tic/dolly",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10850,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "googlefonts/fontations",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 9701,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "heygen-com/hyperframes",
+  "spelling": "LICENSE",
+  "bytes": 10763,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "image-rs/image",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "iipc/openwayback",
+  "spelling": "LICENSE",
+  "bytes": 10273,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "invoke-ai/InvokeAI",
+  "spelling": "LICENSE",
+  "bytes": 10146,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "impactcentre/ocrevalUAtion",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "internetarchive/heritrix3",
+  "spelling": "LICENSE",
+  "bytes": 523,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "iscc/iscc-lib",
+  "spelling": "LICENSE",
+  "bytes": 10762,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "jamespero/media-offloader",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 9723,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "johncrestani1/m3m3tic",
+  "spelling": "LICENSE",
+  "bytes": 10768,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "kopia/kopia",
+  "spelling": "LICENSE",
+  "bytes": 10763,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "krmayn/transparency-api-cli",
+  "spelling": "LICENSE",
+  "bytes": 10783,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "kwatcharasupat/bandit",
+  "spelling": "LICENSE",
+  "bytes": 10902,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "kyanitelabs/mcp-video",
+  "spelling": "LICENSE",
+  "bytes": 10733,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "line/lighthouse",
+  "spelling": "LICENSE",
+  "bytes": 10893,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "lovell/sharp",
+  "spelling": "LICENSE",
+  "bytes": 10273,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "linebender/resvg",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10173,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "lingodotdev/lingo.dev",
+  "spelling": "LICENSE.md",
+  "bytes": 10929,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "marqo-ai/marqo",
+  "spelling": "LICENSE",
+  "bytes": 10151,
+  "branch": "mainline",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "matrix-org/synapse",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "develop",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "mcallegari/qlcplus",
+  "spelling": "COPYING",
+  "bytes": 10173,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "mihonapp/mihon",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "mozilla/pdf.js",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "miniflux/v2",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "mediacloud/web-tools",
+  "spelling": "LICENSE",
+  "bytes": 10172,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "mlcommons/croissant",
+  "spelling": "LICENSE.md",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "openfga/openfga",
+  "spelling": "LICENSE",
+  "bytes": 10176,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "nehemiaharchives/copyrightcalc",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "mozilla/vtt.js",
+  "spelling": "LICENSE",
+  "bytes": 10175,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "openownership/bods-dev-handbook",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "openownership/visualisation-tool",
+  "spelling": "LICENSE",
+  "bytes": 10173,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "prebid/Prebid.js",
+  "spelling": "LICENSE",
+  "bytes": 10761,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "prebid/prebid-server",
+  "spelling": "LICENSE",
+  "bytes": 10760,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "prebid/prebid-server-java",
+  "spelling": "LICENSE",
+  "bytes": 10760,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "pwinckles/rocfl",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10834,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "pydata/xarray",
+  "spelling": "LICENSE",
+  "bytes": 10268,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "rdkcentral/Lightning-SDK",
+  "spelling": "LICENSE",
+  "bytes": 12412,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0",
+   "MIT"
+  ],
+  "n_distinct": 2,
+  "notice_framed": false,
+  "scope_paths": [
+   "//www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "crossing": false,
+  "context": "o any person obtaining a copy of this software and associated documentation files (the \u201cSoftware\u201d), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit per"
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "qurator-spk/eynollah",
+  "spelling": "LICENSE",
+  "bytes": 10141,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "recoupable/recoup-catalogs-plugin",
+  "spelling": "LICENSE",
+  "bytes": 10766,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "salesforce-misc/NZC-USEEIOMatchingAgent",
+  "spelling": "LICENSE.txt",
+  "bytes": 10509,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "prebid/openrtb",
+  "spelling": "LICENSE",
+  "bytes": 10760,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "sitespeedio/browsertime",
+  "spelling": "LICENSE",
+  "bytes": 10172,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "storytold/soundcraft",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "servo/font-kit",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10847,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "style-dictionary/style-dictionary",
+  "spelling": "LICENSE",
+  "bytes": 9793,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "storytold/artcraft",
+  "spelling": "LICENSE-APACHE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "the-waterwheel/lightstop",
+  "spelling": "LICENSE",
+  "bytes": 10253,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "tetherto/qvac",
+  "spelling": "LICENSE",
+  "bytes": 10216,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "thecodacus/rendiv",
+  "spelling": "LICENSE",
+  "bytes": 10771,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "thorn-oss/perception",
+  "spelling": "LICENSE",
+  "bytes": 10752,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "tombueng/LuxDMX",
+  "spelling": "LICENSE",
+  "bytes": 10455,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "tigerbeetle/tigerbeetle",
+  "spelling": "LICENSE",
+  "bytes": 10174,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "typst/typst",
+  "spelling": "LICENSE",
+  "bytes": 9723,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "ua-parser/uap-core",
+  "spelling": "LICENSE",
+  "bytes": 608,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "tryopendata/openchart",
+  "spelling": "LICENSE",
+  "bytes": 10352,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "ukwa/w3act",
+  "spelling": "LICENSE",
+  "bytes": 10464,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "unclecode/crawl4ai",
+  "spelling": "LICENSE",
+  "bytes": 9998,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "vmware-tanzu/velero",
+  "spelling": "LICENSE",
+  "bytes": 10255,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "yahoo/hecate",
+  "spelling": "LICENSE",
+  "bytes": 9210,
+  "branch": "master",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "zoharbabin/due-diligence-agents",
+  "spelling": "LICENSE",
+  "bytes": 10762,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ },
+ {
+  "family_titled": "APACHE",
+  "slug": "ystv/ystv-sports-graphics",
+  "spelling": "LICENSE",
+  "bytes": 9793,
+  "branch": "main",
+  "grants": [
+   "Apache-2.0"
+  ],
+  "n_distinct": 1
+ }
+]

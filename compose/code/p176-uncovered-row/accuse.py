@@ -26,7 +26,7 @@ def fams_of(s):
     return {f for f, p in FAM if re.search(p, s)}
 
 def main():
-    recs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bodies", "refingerprint.json")))
+    recs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "json", "refingerprint.json")))
     extra = {s: (p, b, t) for s, p, b, t in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "reprobe_found.json")))}
     file_fam, gone, nofile = {}, set(), set()
     for r in recs:

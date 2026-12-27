@@ -1,0 +1,1060 @@
+{
+ "SCTE-35 ad insertion in:name,description,readme": {
+  "total_count": 143,
+  "returned": 20,
+  "novel": [
+   {
+    "slug": "Dash-Industry-Forum/livesim2",
+    "stars": 66,
+    "pushed": "2026-12-26",
+    "spdx": "NOASSERTION",
+    "desc": "DASH Live Source Simulator v2 in Go",
+    "lang": "Go"
+   },
+   {
+    "slug": "Jesse-perpC/CastPilot-",
+    "stars": 1,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "Automated Broadcast cast media solution ",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "jj358mhz/scte-plugin-generator",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "Flask + Jinja2 web app that generates hardened SCTE-35 plugin scaffolds for the Uplynk LiveSlicer.",
+    "lang": "Jinja"
+   },
+   {
+    "slug": "keithah/kodi-donor-radio",
+    "stars": 2,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "Kodi radio addon POC using Radio Browser with an embedded Python relay and ad-cue observation",
+    "lang": "Python"
+   },
+   {
+    "slug": "adops-tool/awesome-header-bidding",
+    "stars": 1,
+    "pushed": "2026-12-24",
+    "spdx": "CC0-1.0",
+    "desc": "\u26a1 Curated list of header bidding resources, Prebid.js & Prebid Server modules, debugging extensions, identity frameworks",
+    "lang": "Python"
+   },
+   {
+    "slug": "rdkcentral/aamp",
+    "stars": 9,
+    "pushed": "2026-12-26",
+    "spdx": "Apache-2.0",
+    "desc": "Advance Adaptive Media Player (AAMP) core code repo",
+    "lang": "C++"
+   },
+   {
+    "slug": "walaahamedshedeed/viewer-probe",
+    "stars": 0,
+    "pushed": "2026-12-23",
+    "spdx": "MIT",
+    "desc": "Viewer-side stream probe: HLS/DASH/SRT/UDP monitoring, EBU R128, lip sync, latency, SRT stats, SCTE-35",
+    "lang": "Python"
+   },
+   {
+    "slug": "JoaquinBCh/moq-scte35-demo",
+    "stars": 1,
+    "pushed": "2026-12-21",
+    "spdx": "Apache-2.0",
+    "desc": "",
+    "lang": "C"
+   },
+   {
+    "slug": "scottconverse/civiccast",
+    "stars": 0,
+    "pushed": "2026-12-20",
+    "spdx": "Apache-2.0",
+    "desc": "CivicCast native Windows station-in-a-box. Pure native Windows; no WSL, no Docker, no Linux.",
+    "lang": "Python"
+   },
+   {
+    "slug": "rayning0/scenebid",
+    "stars": 0,
+    "pushed": "2026-12-17",
+    "spdx": null,
+    "desc": "SceneBid: AI Video Intelligence and Contextual Ad Decisioning. YouTube video demo: https://youtu.be/xCv5L5h6D8A",
+    "lang": "Python"
+   },
+   {
+    "slug": "bitmovin/bitmovin-api-sdk-examples",
+    "stars": 46,
+    "pushed": "2026-12-15",
+    "spdx": "MIT",
+    "desc": "Set of encoding workflow examples highlighting the use of the Bitmovin API SDKs",
+    "lang": "Java"
+   },
+   {
+    "slug": "CKSharath/fastchan",
+    "stars": 0,
+    "pushed": "2026-12-14",
+    "spdx": null,
+    "desc": "Standalone FAST channel project with SCTE-35, SSAI, SGAI, and device-targeted ads",
+    "lang": "Python"
+   },
+   {
+    "slug": "fancybody/fastchan-ready",
+    "stars": 0,
+    "pushed": "2026-12-14",
+    "spdx": null,
+    "desc": "Standalone FAST channel project with SCTE-35, SSAI, SGAI, and device-targeted ads",
+    "lang": "Python"
+   },
+   {
+    "slug": "karrot0195/simlive-go",
+    "stars": 1,
+    "pushed": "2026-12-12",
+    "spdx": null,
+    "desc": "Simulated-live (24/7 linear) HLS playout system. Module: simlive (Go 1.26.6).",
+    "lang": "Go"
+   },
+   {
+    "slug": "anypointmedia/flower-integration-guide",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "spdx": null,
+    "desc": "Ad integration SDK documentation for Linear TV and OTT/FAST platforms",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "abhimanyuaggarwal/campaign-console",
+    "stars": 0,
+    "pushed": "2026-12-09",
+    "spdx": null,
+    "desc": "",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "pzanella/moq-lab",
+    "stars": 3,
+    "pushed": "2026-12-25",
+    "spdx": "MIT",
+    "desc": "Local Media over QUIC (MoQ) streaming sandbox with SSAI, CSAI, and SGAI ad-insertion modes.",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "hiteshm0/fastchan",
+    "stars": 0,
+    "pushed": "2026-12-08",
+    "spdx": null,
+    "desc": "",
+    "lang": null
+   },
+   {
+    "slug": "Kokovec/The_Vidalizer",
+    "stars": 0,
+    "pushed": "2026-12-06",
+    "spdx": "Apache-2.0",
+    "desc": "Streaming video analyzer: MPEG-TS, ETSI TR 101 290, UDP/RTP/SRT inputs, Dear ImGui GUI",
+    "lang": "C++"
+   }
+  ]
+ },
+ "IMF IMP package media in:name,description": {
+  "total_count": 0,
+  "returned": 0,
+  "novel": []
+ },
+ "CEA-608 CEA-708 captions in:name,description,readme": {
+  "total_count": 265,
+  "returned": 20,
+  "novel": [
+   {
+    "slug": "storytold/craft-libs",
+    "stars": 698,
+    "pushed": "2026-12-27",
+    "spdx": "Apache-2.0",
+    "desc": "Rust libraries for the Craft Apps",
+    "lang": "Rust"
+   },
+   {
+    "slug": "Ownvero/bang-on-pro",
+    "stars": 0,
+    "pushed": "2026-12-27",
+    "spdx": "Apache-2.0",
+    "desc": "Bang On Pro: a free video editor for Mac, Windows and Linux with your own AI inside",
+    "lang": "Rust"
+   },
+   {
+    "slug": "velocityzen/Plays",
+    "stars": 21,
+    "pushed": "2026-12-27",
+    "spdx": "MIT",
+    "desc": "A video and audio player for macOS and Linux",
+    "lang": "Rust"
+   },
+   {
+    "slug": "yama6a/subtitle-toolbox-go",
+    "stars": 0,
+    "pushed": "2026-12-27",
+    "spdx": "MIT",
+    "desc": "A Go library and command line tool that reads, edits and writes subtitles, transcripts and chapter lists in more than 30",
+    "lang": "Go"
+   },
+   {
+    "slug": "Technetium1/stars",
+    "stars": 7,
+    "pushed": "2026-12-27",
+    "spdx": "MIT",
+    "desc": "My stars. View raw for full list.",
+    "lang": null
+   },
+   {
+    "slug": "yama6a/subtitle-toolbox-php",
+    "stars": 1,
+    "pushed": "2026-12-27",
+    "spdx": "NOASSERTION",
+    "desc": "Toolbox for converting and manipulating subtitles",
+    "lang": "PHP"
+   },
+   {
+    "slug": "GStreamer/gst-plugins-rs",
+    "stars": 63,
+    "pushed": "2026-12-27",
+    "spdx": "Apache-2.0",
+    "desc": "GStreamer plugins written in Rust",
+    "lang": "Rust"
+   },
+   {
+    "slug": "sdroege/gst-plugin-rs",
+    "stars": 152,
+    "pushed": "2026-12-27",
+    "spdx": "Apache-2.0",
+    "desc": "Rust crate for writing GStreamer plugins and various plugins - This repository moved to https://gitlab.freedesktop.org/g",
+    "lang": "Rust"
+   },
+   {
+    "slug": "serrss/hls-ai-analyzer",
+    "stars": 14,
+    "pushed": "2026-12-27",
+    "spdx": "Apache-2.0",
+    "desc": "AI analyzer for HLS",
+    "lang": "Java"
+   },
+   {
+    "slug": "d5d9gnhmnw-hue/reel",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "GPL-3.0",
+    "desc": "",
+    "lang": "Swift"
+   },
+   {
+    "slug": "leeerickson/SI-CC",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "GPL-3.0",
+    "desc": "Closed Captioning Creater",
+    "lang": "Python"
+   },
+   {
+    "slug": "Evilenor/Negah",
+    "stars": 2,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "Private, instant, Secure and privacy friendly Windows Photos replacement written in pure Rust. Photo and video viewer an",
+    "lang": "Rust"
+   },
+   {
+    "slug": "getbale/bale-for-silo",
+    "stars": 4,
+    "pushed": "2026-12-26",
+    "spdx": "AGPL-3.0",
+    "desc": "Bale \u2014 a native Xbox client for the Silo media server",
+    "lang": "Rust"
+   },
+   {
+    "slug": "WardBeckSystems/M5040-ANC.WBSps.ca",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "Apache-2.0",
+    "desc": "ANC: SMPTE ST 2110-40 ancillary data, the ADG-40 generator (ATC timecode, CEA-608 captions, metadata) and the ADR-40 rec",
+    "lang": "Rust"
+   },
+   {
+    "slug": "Subtitld/subtitld",
+    "stars": 22,
+    "pushed": "2026-12-26",
+    "spdx": "GPL-3.0",
+    "desc": "A free and open source subtitle editor: time subtitles on the waveform, then transcribe, translate and dub them. For Lin",
+    "lang": "Python"
+   },
+   {
+    "slug": "Adzimmm/premiereai",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "Apache-2.0",
+    "desc": "PremiereAI: AdzimKraf app with the Adzim AI panel (fork of storytold's filmcraft)",
+    "lang": "Rust"
+   },
+   {
+    "slug": "markemer/awesome-stars",
+    "stars": 3,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "A curated list of my GitHub stars!",
+    "lang": null
+   },
+   {
+    "slug": "storytold/filmcraft",
+    "stars": 20378,
+    "pushed": "2026-12-26",
+    "spdx": "Apache-2.0",
+    "desc": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+    "lang": "Rust"
+   },
+   {
+    "slug": "aminkorsel-source/filmcraft",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "Apache-2.0",
+    "desc": "",
+    "lang": "Rust"
+   }
+  ]
+ },
+ "XMLTV EPG grabber in:name,description": {
+  "total_count": 23,
+  "returned": 20,
+  "novel": [
+   {
+    "slug": "Fazzani/grab",
+    "stars": 77,
+    "pushed": "2026-12-27",
+    "spdx": null,
+    "desc": "Daily EPG grabber (xmltv format)",
+    "lang": "Shell"
+   },
+   {
+    "slug": "m3bdelaziz-netizen/amwaj-epg",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "EPG (XMLTV) guides for the Amwaj IPTV app \u2014 OSN, MBC, Egyptian channels and beIN Entertainment. Rebuilt automatically ev",
+    "lang": null
+   },
+   {
+    "slug": "CCRandom/tvheadend-rockchip",
+    "stars": 0,
+    "pushed": "2026-12-24",
+    "spdx": "GPL-3.0",
+    "desc": "Tvheadend fork with Rockchip RKMPP zero-copy transcoding, AVS/AVS2/AVS3/DRA stream support and a native XMLTV URL EPG gr",
+    "lang": "C"
+   },
+   {
+    "slug": "Ruby184/epg-tools",
+    "stars": 1,
+    "pushed": "2026-12-14",
+    "spdx": "MIT",
+    "desc": "Memory-efficient EPG toolkit for Node: grab from XMLTV, M3U and Xtream Codes sources with day-level caching, then merge,",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "szab100/py-epg",
+    "stars": 14,
+    "pushed": "2026-10-05",
+    "spdx": "MIT",
+    "desc": "py_epg is an easy to use, modular, multi-process XMLTV EPG grabber written in Python.",
+    "lang": "Python"
+   },
+   {
+    "slug": "robco/czech-tv-epg-grabber",
+    "stars": 1,
+    "pushed": "2025-11-19",
+    "spdx": "MIT",
+    "desc": "Czech TV EPG Grabber in XMLTV format with multi-source support",
+    "lang": "Python"
+   },
+   {
+    "slug": "jontxudino/urolatb_xmltv_grabber",
+    "stars": 0,
+    "pushed": "2025-02-13",
+    "spdx": "Apache-2.0",
+    "desc": "Scrapes the data from their website and outputs an xmltv compatible file for EPG data for Urola Telebista",
+    "lang": "Python"
+   },
+   {
+    "slug": "topogoogles/cnn-us-epg-grabber",
+    "stars": 1,
+    "pushed": "2024-11-12",
+    "spdx": "MIT",
+    "desc": "The CNN-US-EPG-Grabber is a Kodi addon designed to fetch and generate Electronic Program Guide (EPG) data for CNN US. Th",
+    "lang": "Python"
+   },
+   {
+    "slug": "tomzox/nxtvepg",
+    "stars": 7,
+    "pushed": "2023-07-23",
+    "spdx": "NOASSERTION",
+    "desc": "XMLTV EPG browser & Teletext EPG grabber",
+    "lang": "C"
+   },
+   {
+    "slug": "MPAndrew/EpgGratis",
+    "stars": 25,
+    "pushed": "2023-03-23",
+    "spdx": "GPL-3.0",
+    "desc": "EPG y grabber XMLTV para Movistar+",
+    "lang": "Shell"
+   },
+   {
+    "slug": "MStrecke/sdjsongrab",
+    "stars": 1,
+    "pushed": "2021-07-20",
+    "spdx": "GPL-3.0",
+    "desc": "Grab and cache EPG information from Schedules Direct and create a XMLTV file",
+    "lang": "Python"
+   },
+   {
+    "slug": "Yoda92/danish.epg.grabber",
+    "stars": 1,
+    "pushed": "2019-03-26",
+    "spdx": null,
+    "desc": "A small bash script that grabs xmltv epg data for danish tv.",
+    "lang": "Shell"
+   },
+   {
+    "slug": "JujuBickoille/SFR-TV-EPG-Grabber",
+    "stars": 3,
+    "pushed": "2018-12-11",
+    "spdx": "GPL-3.0",
+    "desc": "XMLTV module for fetch SFR STB EPG sources",
+    "lang": "Python"
+   },
+   {
+    "slug": "jankammerath/iptvx",
+    "stars": 100,
+    "pushed": "2018-04-04",
+    "spdx": "Apache-2.0",
+    "desc": "IPTV player and streamer for Linux that allows to play any stream that LibVLC can play, offers an overlay based on WebKi",
+    "lang": "C"
+   },
+   {
+    "slug": "kmorning/EPGUpater",
+    "stars": 1,
+    "pushed": "2018-02-11",
+    "spdx": null,
+    "desc": "Android EPG Updater which grabs xmltv data from a URL and sends to tvheadend",
+    "lang": "Java"
+   },
+   {
+    "slug": "deepspace221/xmltv-israel",
+    "stars": 5,
+    "pushed": "2018-02-10",
+    "spdx": null,
+    "desc": "xmltv epg grabbing for Israel (Yes, Hot, 4W)",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "exploit-47/tv_grab_bg_neterra",
+    "stars": 0,
+    "pushed": "2016-02-03",
+    "spdx": "GPL-3.0",
+    "desc": "XMLTV epg grabber for bulgarian channels streamed by neterra.tv",
+    "lang": null
+   },
+   {
+    "slug": "jbogers/amino-epg-grabber",
+    "stars": 4,
+    "pushed": "2015-03-16",
+    "spdx": "GPL-3.0",
+    "desc": "A Python program to grab EPG data for KPN based IPTV in XMLTV format",
+    "lang": "Python"
+   },
+   {
+    "slug": "steveyken/pearl_epg_to_xmltv",
+    "stars": 1,
+    "pushed": "2014-08-14",
+    "spdx": null,
+    "desc": "Grabs Hong Kong's Pearl TV listing and outputs XMLTV file (WIP)",
+    "lang": "Ruby"
+   },
+   {
+    "slug": "mm1352000/NzSatEpg",
+    "stars": 0,
+    "pushed": "2014-01-10",
+    "spdx": "AGPL-3.0",
+    "desc": "An XMLTV grabber script for satellite television channels available in New Zealand and Australia.",
+    "lang": "Perl"
+   }
+  ]
+ },
+ "DASH packager CMAF in:name,description": {
+  "total_count": 10,
+  "returned": 10,
+  "novel": [
+   {
+    "slug": "Aneesh495/venturi",
+    "stars": 1,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "Media packager that turns live audio and video into CMAF segments and serves them adaptively through HLS and DASH",
+    "lang": "Factor"
+   },
+   {
+    "slug": "Bhawukp/myfast-media",
+    "stars": 0,
+    "pushed": "2026-12-25",
+    "spdx": null,
+    "desc": "Packaged CMAF media (HLS + DASH) for MyFAST, served by GitHub Pages. Films are Creative Commons (Blender Foundation).",
+    "lang": null
+   },
+   {
+    "slug": "gravity-zero/mkvgo",
+    "stars": 10,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "Pure-Go Matroska, WebM and MP4 toolkit with lossless remuxing and CMAF HLS/DASH packaging. No FFmpeg, no CGO, zero depen",
+    "lang": "Go"
+   },
+   {
+    "slug": "alexandresviana/tnn-packager",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "spdx": null,
+    "desc": "Self-hosted JIT VOD packager: HLS + DASH (CMAF) from MP4, with ABR ladder",
+    "lang": "Go"
+   },
+   {
+    "slug": "xdelirio/nukevideo",
+    "stars": 0,
+    "pushed": "2026-12-25",
+    "spdx": "MIT",
+    "desc": "Open-source, self-hosted video processing & delivery engine \u2014 upload, transcode with FFmpeg (AV1/H.264), package once to",
+    "lang": "PHP"
+   },
+   {
+    "slug": "vbasky/sheathe",
+    "stars": 19,
+    "pushed": "2026-12-02",
+    "spdx": "NOASSERTION",
+    "desc": "Pure-Rust HLS/DASH/CMAF media packager (oracle: Shaka Packager)",
+    "lang": "Rust"
+   },
+   {
+    "slug": "farshidrezaei/mosaic",
+    "stars": 28,
+    "pushed": "2026-08-31",
+    "spdx": "MIT",
+    "desc": "Predictable, Production-Ready Adaptive Bitrate (ABR) Video Packaging for Go (HLS & DASH CMAF)",
+    "lang": "Go"
+   },
+   {
+    "slug": "molotskyb/FSVideoBootcamp",
+    "stars": 6,
+    "pushed": "2026-05-23",
+    "spdx": null,
+    "desc": "Production-grade video streaming bootcamp covering encoding, CMAF packaging, HLS/DASH, and OTT foundations.",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "aws-samples/packaged-vod-downloader",
+    "stars": 7,
+    "pushed": "2026-04-13",
+    "spdx": "MIT-0",
+    "desc": "The Packaged VOD Downloader Workflow simplifies the process of repackaging HLS/TS Video On Demand assets to one or more ",
+    "lang": "Python"
+   },
+   {
+    "slug": "alexmdodge/video-everything",
+    "stars": 3,
+    "pushed": "2021-07-04",
+    "spdx": "MIT",
+    "desc": "Repository with base samples for playing HLS/DASH with CMAF video, across as many platforms as possible. Includes steps ",
+    "lang": "Swift"
+   }
+  ]
+ },
+ "podcast transcript chapters in:name,description": {
+  "total_count": 62,
+  "returned": 20,
+  "novel": [
+   {
+    "slug": "dbatyukar/yt-chapters",
+    "stars": 0,
+    "pushed": "2026-12-27",
+    "spdx": "MIT",
+    "desc": "Long podcast from YouTube -> timestamped transcript (GigaAM) -> topic intervals via any OpenAI-compatible LLM",
+    "lang": "Python"
+   },
+   {
+    "slug": "parler-haut-interagir-librement/timed-text",
+    "stars": 0,
+    "pushed": "2026-12-27",
+    "spdx": "MIT",
+    "desc": "A shared timed-text library reading and writing WebVTT, SRT, chapters and Podcasting 2.0 transcripts for audio, video, p",
+    "lang": "PHP"
+   },
+   {
+    "slug": "parler-haut-interagir-librement/podcast-bundle",
+    "stars": 0,
+    "pushed": "2026-12-27",
+    "spdx": "MIT",
+    "desc": "A podcast on your site: episodes, iTunes and Podcasting 2.0 feeds, chapters, transcripts, private feeds for subscribers,",
+    "lang": "PHP"
+   },
+   {
+    "slug": "neogentrics/rt-audio-studio",
+    "stars": 0,
+    "pushed": "2026-12-27",
+    "spdx": "NOASSERTION",
+    "desc": "Make audiobooks and podcasts on your own computer: record, edit, clean up, mark chapters, check a book against each stor",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "open-data-benchmarks/tube2md",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "100% free, zero-key YouTube & podcast RSS transcript-to-clean-Markdown CLI & MCP server merging fragmented VTT/SRT capti",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "xil686344-cpu/BODUARELABS-NEW-PODPANEL",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "\u2605 Summary dashboard for local podcasts: transcripts, auto summaries, keywords, chapters, SRT/VTT, search. Offline web ap",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "Secular-Labs/darkpatternsindia-podcast",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "Dark Patterns in India: a DarkPatternsIndia.com podcast. Feeds, video, audio, chapters and transcripts.",
+    "lang": "HTML"
+   },
+   {
+    "slug": "Secular-Labs/connectorcrew-podcast",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "Build Your Own Connector: a ConnectorCrew.com podcast. Feeds, video, audio, chapters and transcripts.",
+    "lang": "HTML"
+   },
+   {
+    "slug": "JimmyLv/youtube-video-summarizer",
+    "stars": 0,
+    "pushed": "2026-12-23",
+    "spdx": "MIT",
+    "desc": "YouTube video summarizer MCP server for Claude Code, Cursor, Codex & ChatGPT: timestamped summaries, chapters and transc",
+    "lang": null
+   },
+   {
+    "slug": "inhmedia/hugo-theme-longplay",
+    "stars": 0,
+    "pushed": "2026-12-22",
+    "spdx": "MIT",
+    "desc": "Free Hugo podcast theme that makes its own feed, with a player, chapters and transcripts.",
+    "lang": "HTML"
+   },
+   {
+    "slug": "inhmedia/astro-theme-longplay",
+    "stars": 0,
+    "pushed": "2026-12-22",
+    "spdx": "MIT",
+    "desc": "Free Astro podcast theme that makes its own feed, with a player, chapters and transcripts.",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "hominluo/omarchy-podcast",
+    "stars": 4,
+    "pushed": "2026-12-21",
+    "spdx": "MIT",
+    "desc": "Native podcast player for the Omarchy shell: charts, search, Up Next, inbox, downloads, chapters, live transcripts, sync",
+    "lang": "Python"
+   },
+   {
+    "slug": "veraetogrex-portfolio/vector-podcasts",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "spdx": "MIT",
+    "desc": "An interactive podcast player: a transcript that moves the playhead on a waveform with chapters, subscriptions that unfo",
+    "lang": "HTML"
+   },
+   {
+    "slug": "api-evangelist/taddy",
+    "stars": 0,
+    "pushed": "2026-12-13",
+    "spdx": null,
+    "desc": "Taddy \u2014 independent third-party profile of a public API surface, by API Evangelist. Taddy is a GraphQL API for podcasts ",
+    "lang": null
+   },
+   {
+    "slug": "Richa-Kadian/podcast-chapter-annotation-tool",
+    "stars": 0,
+    "pushed": "2026-12-12",
+    "spdx": null,
+    "desc": "Momento \u2014 AI lecture study companion with synced transcripts, chapters, flashcards, and timestamp-linked recall quizzes ",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "Cline-Projects-AtlasRearden8/ai-for-podcasters-guide",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "spdx": "NOASSERTION",
+    "desc": "A beginner's manual and static HTML site for podcasters who want to use local AI tools for recording enhancement, automa",
+    "lang": "Python"
+   },
+   {
+    "slug": "ViraBuilds/podcast-show-notes",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "spdx": "MIT",
+    "desc": "Free podcast show-notes maker \u2014 transcript to titles, chapters, notes and social posts. Local mode needs no key; AI mode",
+    "lang": "JavaScript"
+   },
+   {
+    "slug": "mattcarrollcode/listenarc",
+    "stars": 0,
+    "pushed": "2026-12-08",
+    "spdx": "Apache-2.0",
+    "desc": "iPhone and Apple Watch podcast player with on-device transcripts and chapters",
+    "lang": "Swift"
+   },
+   {
+    "slug": "davidclarklee/Lectern",
+    "stars": 0,
+    "pushed": "2026-12-07",
+    "spdx": "MIT",
+    "desc": "A Claude skill that turns long YouTube, podcast and lecture transcripts into chaptered study guides with key-point revie",
+    "lang": "JavaScript"
+   }
+  ]
+ },
+ "subtitle burn-in ffmpeg agent in:name,description": {
+  "total_count": 3,
+  "returned": 3,
+  "novel": [
+   {
+    "slug": "agent-pjb/vymax",
+    "stars": 0,
+    "pushed": "2026-11-17",
+    "spdx": "MIT",
+    "desc": "VYMAX is a simple, safe desktop app for batch-converting videos (AVI, TS, MKV, MOV, \u2026) to MP4 and other formats using FF",
+    "lang": "Python"
+   },
+   {
+    "slug": "heavenchenggong/demo-video-subtitler",
+    "stars": 1,
+    "pushed": "2026-11-09",
+    "spdx": "MIT",
+    "desc": "Agent skill: caption a screen-recorded product demo \u2014 analysis, copy, styling, focus-aware placement, ffmpeg burn-in",
+    "lang": "Python"
+   },
+   {
+    "slug": "Maiusless/english-trading-video-translation",
+    "stars": 0,
+    "pushed": "2026-08-06",
+    "spdx": null,
+    "desc": "Agent-facing skill for resource-protected English trading video ASR, Chinese translation, subtitle export, and verified ",
+    "lang": "Shell"
+   }
+  ]
+ },
+ "C2PA content credentials in:name,description": {
+  "total_count": 215,
+  "returned": 20,
+  "novel": [
+   {
+    "slug": "rogersau/slop-check",
+    "stars": 0,
+    "pushed": "2026-12-27",
+    "spdx": null,
+    "desc": "Client-first AI image checker: offline C2PA Content Credentials, AI metadata, open watermarks, pixel forensics, and opt-",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "nasa1024/zhaoyaojing",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "NOASSERTION",
+    "desc": "Free, browser-local AI image & video detector: reads C2PA Content Credentials, EXIF/XMP, PNG parameters (ComfyUI / Stabl",
+    "lang": "Astro"
+   },
+   {
+    "slug": "vigdigital/vig-pixclean",
+    "stars": 1,
+    "pushed": "2026-12-26",
+    "spdx": null,
+    "desc": "\ud83d\uddbc\ufe0f G\u1ee1 d\u1ea5u v\u1ebft AI (C2PA/Content Credentials) & metadata kh\u1ecfi \u1ea3nh \u2014 x\u1eed l\u00fd 100% trong tr\u00ecnh duy\u1ec7t, \u1ea3nh kh\u00f4ng r\u1eddi m\u00e1y b\u1ea1n.",
+    "lang": "HTML"
+   },
+   {
+    "slug": "dkd-dobberkau/c2pa-reader",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "GPL-2.0",
+    "desc": "TYPO3 14 extension: reads and verifies C2PA Content Credentials on file upload (FAL) and shows the result in the file me",
+    "lang": "PHP"
+   },
+   {
+    "slug": "KageRyo/image-provenance-inspector",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "Inspect image metadata, C2PA Content Credentials, and editing provenance to explain camera-captured, AI-edited, and AI-g",
+    "lang": "Python"
+   },
+   {
+    "slug": "egealp96/c2pa-ai-watermark-reference",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "Open technical reference & JSON tables for C2PA Content Credentials, SynthID, EXIF/IPTC/XMP metadata, and invisible Unic",
+    "lang": null
+   },
+   {
+    "slug": "Aster110/ai-image-detector-benchmark-guide",
+    "stars": 0,
+    "pushed": "2026-12-25",
+    "spdx": null,
+    "desc": "Practical guide to AI image detectors (2026-2027): C2PA Content Credentials, SynthID & stripped-JPEG pixel benchmarks co",
+    "lang": null
+   },
+   {
+    "slug": "Cognitive-Proof/utopia-verifier",
+    "stars": 0,
+    "pushed": "2026-12-25",
+    "spdx": "Apache-2.0",
+    "desc": "Checks the Content Credentials (C2PA and CAWG) of text and media, for Utopia World",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "TejaPriyan/is-this-real",
+    "stars": 0,
+    "pushed": "2026-12-25",
+    "spdx": "MIT",
+    "desc": "100% client-side C2PA Content Credentials image provenance checker powered by WebAssembly with AI disclosure detection a",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "sev7enITA/AudioEnhancerMAX",
+    "stars": 11,
+    "pushed": "2026-12-25",
+    "spdx": "MIT",
+    "desc": "Local-first audio workstation for Apple Silicon Mac with mobile Companion apps. Restore recordings, edit and mix in mult",
+    "lang": "Python"
+   },
+   {
+    "slug": "nexonic-technologies/Scruvix",
+    "stars": 1,
+    "pushed": "2026-12-25",
+    "spdx": "MIT",
+    "desc": "Scruvix inspects and removes metadata and C2PA Content Credentials from images, audio, video, and PDFs. Offline and open",
+    "lang": "Rust"
+   },
+   {
+    "slug": "danyalahmed247/jpg-metadata-scrubber",
+    "stars": 0,
+    "pushed": "2026-12-25",
+    "spdx": "MIT",
+    "desc": "Offline, lossless JPEG metadata & C2PA Content Credentials scrubber for Windows, Linux, and Android",
+    "lang": "Kotlin"
+   },
+   {
+    "slug": "MolNi1993/PDF-metadata-inspector",
+    "stars": 0,
+    "pushed": "2026-12-24",
+    "spdx": "Apache-2.0",
+    "desc": "Inspect, edit and clean the metadata of PDF files on Android: Info and XMP, C2PA / Content Credentials, digital signatur",
+    "lang": "Kotlin"
+   },
+   {
+    "slug": "watkinspd/demotools-c2pa",
+    "stars": 0,
+    "pushed": "2026-12-24",
+    "spdx": "Apache-2.0",
+    "desc": "What is this picture, and who made it? Checks the Content Credentials in a PNG or JPEG and explains them in plain words.",
+    "lang": "Python"
+   },
+   {
+    "slug": "guangting0905/c2pa-verify",
+    "stars": 0,
+    "pushed": "2026-12-24",
+    "spdx": "Apache-2.0",
+    "desc": "Read-only C2PA content credentials verifier for JPEG, PNG and WebP in pure MoonBit (verify-only subset).",
+    "lang": "MoonBit"
+   },
+   {
+    "slug": "3d3dcanada/snitch",
+    "stars": 0,
+    "pushed": "2026-12-26",
+    "spdx": "MIT",
+    "desc": "Your photo is telling on you. Find out what, make it stop, or put your name on it. EXIF, IPTC/XMP, C2PA Content Credenti",
+    "lang": "Rust"
+   }
+  ]
+ },
+ "newsroom CMS headless editorial in:name,description": {
+  "total_count": 0,
+  "returned": 0,
+  "novel": []
+ },
+ "MAM media asset management in:name,description": {
+  "total_count": 22,
+  "returned": 20,
+  "novel": [
+   {
+    "slug": "laypauls/laypauls.github.io",
+    "stars": 0,
+    "pushed": "2026-12-12",
+    "spdx": null,
+    "desc": "velio \u2014 free local media asset management (MAM) app for Windows: website",
+    "lang": "HTML"
+   },
+   {
+    "slug": "api-evangelist/orangelogic",
+    "stars": 0,
+    "pushed": "2026-10-31",
+    "spdx": null,
+    "desc": "Orange Logic \u2014 independent third-party profile of a public API surface, by API Evangelist. Orange Logic builds OrangeDAM",
+    "lang": null
+   },
+   {
+    "slug": "api-evangelist/iconik",
+    "stars": 0,
+    "pushed": "2026-10-30",
+    "spdx": null,
+    "desc": "iconik \u2014 independent third-party profile of a public API surface, by API Evangelist. iconik is a hybrid cloud media asse",
+    "lang": null
+   },
+   {
+    "slug": "SuzanneV0/MAM-User-Persona",
+    "stars": 0,
+    "pushed": "2026-10-15",
+    "spdx": null,
+    "desc": "I worked with the Media Asset Management team to create an easy to understand, comprehensive user persona to help develo",
+    "lang": null
+   },
+   {
+    "slug": "ishandutta2007/Awesome-Media-Asset-Management",
+    "stars": 2,
+    "pushed": "2026-09-21",
+    "spdx": "MIT",
+    "desc": "Top Media Asset Management (MAM) (Opensource) \ud83c\udf1f Star if you like it! \ud83c\udf1f",
+    "lang": null
+   },
+   {
+    "slug": "mprice78usa/onset-mam",
+    "stars": 0,
+    "pushed": "2026-04-30",
+    "spdx": null,
+    "desc": "On-prem AI-powered Media Asset Management \u2014 Fastify + Next.js + Python Celery, single-tenant",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "gyrus-ai/AI-Powered-Semantic-Media-Video-Search-and-Media-Asset-Management-tools",
+    "stars": 0,
+    "pushed": "2026-03-24",
+    "spdx": null,
+    "desc": "AI Powered Intelligent Semantic Media and Video Search for Media Asset Management (MAM).Instantly find,tag,organize vide",
+    "lang": null
+   },
+   {
+    "slug": "matthewquine/vinco-mam",
+    "stars": 0,
+    "pushed": "2026-01-20",
+    "spdx": null,
+    "desc": "Vinco Media Asset Management Platform - Sports media asset management with AI-powered athlete recognition",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "Suryadev-S/Raybox",
+    "stars": 0,
+    "pushed": "2025-11-12",
+    "spdx": null,
+    "desc": "A Media Asset Management (MAM) application designed for individuals and organizations who want to manage, search, and or",
+    "lang": "TypeScript"
+   },
+   {
+    "slug": "gyrus-ai/How-Gyrus-AI-Search-Turned-a-Regular-MAM-into-a-Smart-Solution-and-Helped-Win-Over-a-Broadcaster.",
+    "stars": 2,
+    "pushed": "2025-09-09",
+    "spdx": null,
+    "desc": "Gyrus AI Semantic Media Search transforms Media Asset Management/ Digital Asset Management by enabling contextual Media ",
+    "lang": null
+   },
+   {
+    "slug": "gyrus-ai/Tecla-Systems-and-Gyrus-AI-Partner-to-Bring-Next-Gen-Semantic-Media-Search-to-Media-Hive-MAM-at-IBC.",
+    "stars": 1,
+    "pushed": "2025-09-09",
+    "spdx": null,
+    "desc": "Tecla Systems and Gyrus AI have partnered to bring semantic media search into the MediaHive Media Asset Management at IB",
+    "lang": null
+   },
+   {
+    "slug": "gyrus-ai/RAG-Worked.-But-for-Search-GraphRAG-Works-Better",
+    "stars": 2,
+    "pushed": "2025-07-23",
+    "spdx": null,
+    "desc": "Discover how GraphRAG transforms AI media search by enabling intelligent, context-aware retrieval across timelines, spea",
+    "lang": null
+   },
+   {
+    "slug": "fpcsa/media-asset-mgmt",
+    "stars": 3,
+    "pushed": "2025-04-30",
+    "spdx": "MIT",
+    "desc": "Media Asset Management (MAM) solution that fully integrates both remuxing, transcoding and Video-On-Demand features usin",
+    "lang": "Python"
+   },
+   {
+    "slug": "fpcsa/mam-old",
+    "stars": 0,
+    "pushed": "2025-04-30",
+    "spdx": "MIT",
+    "desc": "Media Asset Management solution that fully integrates both transcoding and Video-On-Demand features using OpenSource tec",
+    "lang": "Python"
+   },
+   {
+    "slug": "josev2046/Webhook-Integration-for-OVP-and-DAM-Systems",
+    "stars": 1,
+    "pushed": "2025-04-04",
+    "spdx": "CC0-1.0",
+    "desc": "Webhooks present a powerful method for ensuring assets are synchronised across systems, including OVPs and DAMs. This do",
+    "lang": null
+   },
+   {
+    "slug": "scuc/Media-Asset-Migration",
+    "stars": 1,
+    "pushed": "2024-08-08",
+    "spdx": null,
+    "desc": "A Python script for querying Oracle DBs, and migrating the data from one media asset management (MAM) system to another.",
+    "lang": "Python"
+   },
+   {
+    "slug": "sammed4592/MAM-PROJECT",
+    "stars": 0,
+    "pushed": "2021-09-06",
+    "spdx": null,
+    "desc": "MEDIA ASSET MANAGEMENT",
+    "lang": null
+   },
+   {
+    "slug": "mohamedh5/MAM",
+    "stars": 0,
+    "pushed": "2020-05-05",
+    "spdx": null,
+    "desc": "A Simple media asset management project",
+    "lang": null
+   },
+   {
+    "slug": "RVMAM/MAM",
+    "stars": 0,
+    "pushed": "2020-01-24",
+    "spdx": null,
+    "desc": "Media Asset Management",
+    "lang": null
+   }
+  ]
+ }
+}

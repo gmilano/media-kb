@@ -4,6 +4,70 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 179) — 🥇🥇🥇 **the "complete" generated spelling space uppercased exactly one extension, and `project-osrm/osrm-backend`'s grant was behind `LICENSE.TXT` — a file this KB had already read and published to the byte**
+
+`Pattern 516` was written at pass 177 **because a hand-typed list manufactures absences.** It replaced
+pass 176's 31 typed spellings with a generated cross product, and pass 178 ran 28,032 probes against it.
+
+**The generated product still carried a hand-typed axis.**
+
+```python
+EXTS = ["", ".md", ".txt", ".html", ".rst", ".adoc", ".markdown", ".MD"]
+#                                                                 ^^^^ one of six, uppercased by hand
+```
+
+`LICENSE.MD` is a cell. **`LICENSE.TXT` is not.** Neither is `COPYING.TXT`, `LICENCE.TXT`,
+`LICENSE.RST` or `LICENSE.HTML`. Probing the 22 badge-without-file slugs at the 70 absent cells —
+**1,540 probes, `404`×1,534, `200`×6, `429`×0** (`175-D4` armed, none fired):
+
+**6 grants recovered over 5 repositories, every one of them at `.TXT`.**
+
+| repo | cell | bytes | file says | this KB's published cell |
+|---|---|---|---|---|
+| `project-osrm/osrm-backend` | `LICENSE.TXT` | **1,297 B** | BSD | 🥇 *"BSD-2-Clause — `LICENSE.TXT`, **1,297 B raw**, sha `45a06380adb0`"* |
+| `ip2location/ip2location-go` | `LICENSE.TXT` | **1,077 B** | MIT | 🥇 *"MIT (**1,077** → 859)"* |
+| `pencil2d/pencil` | `LICENSE.TXT` | 17,984 B | GPL-2 | *"GPL-2.0"* |
+| `mautilus/sdk` | `LICENSE.TXT` | 1,516 B | BSD | *"BSD-3-Clause"* |
+| `ebu/ear-production-suite` | `LICENSE.TXT` | 35,149 B | GPL-3 | *"GPL-3.0-or-later"* |
+| `ebu/ear-production-suite` | `COPYRIGHT.TXT` | 835 B | GPL-3 grant naming **BBC + EBU + IRT** | 🥇 not catalogued |
+
+🥇 **Two of the five cells cite a byte count the KB could only have got by reading the exact file the
+sweep then reported absent.** The badge was right, the file was there, the published cell was right —
+**to the byte, twice** — and the instrument built to audit the catalogue could not reach it.
+**`172-R3`, fourteenth reproduction, and the second consecutive one in the catalogue's favour.**
+
+### What it does to nomination 4's number
+
+| | |
+|---|---|
+| population: no grant file at the 85 cells **and** a positive published family | **69** (bar was ≥ 40) |
+| badges resolved | 67 of 69 |
+| **badge-without-file cases** (positive SPDX, no file) | **22** (bar was ≥ 3) |
+| …of which recovered at a cell absent from the 85 | **5** |
+| **genuine badge-without-file cases** | **17** |
+
+**23 % of the class was an artefact of the probe.** `179-P4` HITS at 22 and the honest figure is 17 —
+and the 17 include `tsukumijima/jikkyo-api`, the repository pass 177 broke a twenty-pass streak on.
+
+### The spelling space is now one module
+
+`compose/code/spellings.py`: **135 cells**, generated, imported at six call sites, with the
+`COPYRIGHT`-sorts-last contract **asserted at import time — it raises, it does not warn**. Applied to
+the six lists that were in the call path:
+
+| list | cells | ordering contract |
+|---|---|---|
+| `p163-licence-time/sweep.py` | 20 | OK |
+| `p176-uncovered-row/small_sweep.py` | 26 | 🔴 **VIOLATES** (`COPYRIGHT` idx 16 before `COPYING.LESSER` idx 25) |
+| `p176-uncovered-row/refingerprint.py` | 31 | OK |
+| `p177-unreproducible-denominator/verify_new.py` | 85 | 🔴 **VIOLATES** (idx 56 before `LICENSE.APACHE2` idx 84) |
+| **`p178-unread-population/crossprobe2.py`** | 85 | 🔴 **VIOLATES** — written by the pass that published the fix |
+| `p178-unread-population/verify_new.py` | 85 | OK |
+
+**3 of 6, and the three 85-cell lists are otherwise set-identical** — so a shared module changes nothing
+for them except the thing that was broken. Re-running `make gate` against the shared space:
+**DEFECTS 0, ACCUSATIONS 0, 0 published cells changed.** `179-P3` clause 2 HIT.
+
 ## 2026-12-27 (pass 178) — 🥇🥇🥇 **every denominator pass 177's four nominations priced work against is unreproducible — including the two that `177-R1` itself created to replace the unreproducible ones**
 
 `177-R1` is this KB's rule that *a nomination's stated denominator is not a measurement*. Pass 177

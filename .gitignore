@@ -27,3 +27,10 @@ compose/code/p177-unreproducible-denominator/bodies_new/
 compose/code/p178-unread-population/bodies_cross2/
 compose/code/p178-unread-population/bodies_new/
 compose/code/p178-unread-population/bodies_272/
+
+# pass 179: the 430 re-fetched licence bodies are re-fetchable by carveout.py from the population
+# frozen in pop_sealed.json. 177-D1 honoured: every number published from them is committed as JSON
+# beside the script (carveout.json, families.json, candidates.json). And Trend 859's lesson is paid
+# rather than restated -- the body of EVERY row this pass publishes is committed under exhibits/,
+# bodies_new/ and bodies_upcase/, so no later pass has to take this one's word for a licence text.
+compose/code/p179-carve-out/bodies/

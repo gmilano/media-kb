@@ -18,17 +18,27 @@ Channel rules honoured, all measured in this pass's seal:
                     `to deal in the Software` across a newline at column 76.
 Usage: python3 -I refingerprint.py <slugfile> <outdir>
 """
+# ---- pass 179, nomination 3: THE SPELLING SPACE IS IMPORTED, NOT TYPED ----------------------
+# The list below is kept as PROVENANCE -- it is what this script ran with when its committed JSON
+# was produced -- and is no longer the live space. `compose/code/spellings.py` is the single
+# definition; it fixes 176-D2 (COPYRIGHT sorted last, asserted at import) and 179-R1 (the
+# extension-case asymmetry: the old EXTS uppercased `.MD` and nothing else, so `LICENSE.TXT` was
+# not a cell of the "complete" product and six grants were sitting behind it).
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..")))
+from spellings import SPELL as _SPELL_SHARED, assert_ordering as _assert_ordering
+
 import os, re, subprocess, sys, json, time
 from concurrent.futures import ThreadPoolExecutor
 
 # STAGE A -- the 8 spellings that carry the catalogue, on the RESOLVED trunk only.
-SPELL_A = ["LICENSE","LICENSE.md","LICENSE.txt","COPYING","LICENCE","license","LICENSE.rst","UNLICENSE"]
+_SPELL_AS_RUN_A = ["LICENSE","LICENSE.md","LICENSE.txt","COPYING","LICENCE","license","LICENSE.rst","UNLICENSE"]
 # STAGE B -- 174-R5 / 170-R9: a short list MANUFACTURES absences, so every slug that stage A calls
 # ungranted is re-probed with 23 more spellings AND the guessed trunks. The cost is spent exactly
 # where a false absence would be published.
 # 176-D2 FIXED pass 178: COPYRIGHT moved to LAST. It is an attribution file, not a grant file
 # (165-R12), and at index 9 it outranked COPYING.md at index 12 -- the single standing accusation.
-SPELL_B = ["COPYING.txt","LICENSE-MIT","LICENSE-APACHE","LICENSE.MIT","LICENCE.md","licence",
+_SPELL_AS_RUN_B = ["COPYING.txt","LICENSE-MIT","LICENSE-APACHE","LICENSE.MIT","LICENCE.md","licence",
            "license.txt","license.md","LICENSE.APACHE2","LICENSE-CODE","COPYING.md",
            "LICENSE.html","Licence","License","License.md","LICENSE.adoc","MIT-LICENSE",
            "MIT-LICENSE.txt","LICENSE.MD","COPYING.LESSER","LICENSE.other","LICENSE.markdown",
@@ -152,3 +162,9 @@ def main():
           f"GONE(ls-remote-fail)={gone} raw429={n429}")
 
 main()
+
+
+# the LIVE space (pass 179+). The as-run list above is provenance only.
+SPELL = _SPELL_SHARED
+_assert_ordering(SPELL)
+_AS_RUN = _SPELL_AS_RUN_A + _SPELL_AS_RUN_B

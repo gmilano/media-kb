@@ -9162,3 +9162,62 @@ is a LICENCE gap, not an existence gap, and saying it the loose way for nine pas
 `"MAM"` alone remains unusable as a probe (`171-R6`, **fourteenth**). The zero is never published
 without its query, and this time the query had no zero to publish (`168-R5`, `171-R3`).
 <!-- as-of-scope: END pass 178 -->
+
+## Pass 179 (2026-12-27) — the UNFETCHED-BODY plane: **the platform layer's newest licence risk names Apache-2.0 in its own first paragraph and then overrides it**
+
+<!-- as-of-scope: BEGIN pass 179 -->
+**As-of: 2026-12-27.** Every row below has had its licence file read at the 135-cell space.
+
+### The platform-layer finding: a licence that *cites* a permissive licence is not that licence
+
+[`PopostAI/popost`](https://github.com/PopostAI/popost) — **11,809★, 728 forks, pushed 2026-12-24,
+TypeScript, badge `NOASSERTION`** — is an agentic content studio that ingests links from ten-plus
+platforms (TikTok, Instagram, YouTube) and regenerates the post. Its `LICENSE` is **3,132 B** and opens:
+
+> Popost […] is made by **CLIPCAT AI LTD**. You may use, copy, modify and share Popost under the Apache
+> License, Version 2.0 […] **together with the additional terms below. Where the Apache License and
+> these terms differ, these terms apply.**
+
+**Every family classifier in this KB returns `Apache-2.0` for that file, and all of them are wrong.**
+The additional terms are the licence:
+
+| § | what it does |
+|---|---|
+| 1 | self-hosting, internal use, client work and single-organisation deployment need no permission |
+| **2(a)** | 🔴 **serving any party outside your organisation — hosted, managed or SaaS, or one install with two or more outside workspaces — needs a commercial licence, charged or not** |
+| **2(b)** | 🔴 resale, fee-licensing or bundling into a product needs a commercial licence |
+| **3** | 🔴 **brand lock: where Popost shows its name, logo or copyright to a user, you may not remove or change them** |
+| 4 | what you generate is yours, commercial use included — no conditions |
+| 5 | contributors agree the licensor may make the terms **stricter or more permissive** at will |
+
+**For a studio engagement this is the decisive shape and it is not visible from the badge, the SPDX
+field, or the first line of the file.** §1 permits exactly the pattern an agency uses for a client's own
+deployment; **§2(a) prohibits the multi-tenant pattern an agency uses to serve several clients from one
+install.** The dividing line is tenancy, not payment. `165-R1` — *a licence family decided by a mention* —
+in its most expensive form yet: the mention is of a licence that genuinely applies, **underneath** terms
+that genuinely override it.
+
+⚠️ **`166-R3` adjacent but distinct.** A Change License (BSL) tells you *when* it becomes permissive.
+This tells you nothing of the kind: §5 reserves the right to move the terms in **either** direction.
+
+### Verified platform and infrastructure rows added this pass
+
+| Platform | Repo | Licence (file read) | ★ | Last push | Why it is here |
+|---|---|---|---|---|---|
+| **FilmCraft** | [storytold/filmcraft](https://github.com/storytold/filmcraft) | **MIT OR Apache-2.0** (`LICENSE-MIT` 1,101 B + `LICENSE-APACHE` 10,174 B) | 20,378 | 2026-12-26 | The first open nonlinear editor at a scale that can anchor a post-production engagement. Pure Rust, 7,975 forks. |
+| **AAMP (RDK)** | [rdkcentral/aamp](https://github.com/rdkcentral/aamp) | **Apache-2.0** (`LICENSE`, 15,157 B) ⚠️ trunk `dev_sprint_25_2` | 9 | 2026-12-26 | The player inside a large operator set-top estate. Permissive, and the only such row in this file for the STB layer. |
+| **livesim2** | [Dash-Industry-Forum/livesim2](https://github.com/Dash-Industry-Forum/livesim2) | **BSD** (`LICENSE.md`, 1,786 B) ⚠️ badge `NOASSERTION` | 66 | 2026-12-26 | DASH-IF's own live-source simulator — the test harness a packaging engagement needs on day one. |
+| **sheathe** | [vbasky/sheathe](https://github.com/vbasky/sheathe) | **MIT** (`LICENSE-MIT` 1,073 B); its `LICENSE-APACHE` is a **103 B pointer** | 19 | 2026-12-02 | Pure-Rust HLS/DASH/CMAF packager written against Shaka Packager as oracle — the permissive alternative in a layer dominated by Apache-2.0 C++. |
+| **EAR Production Suite** | [ebu/ear-production-suite](https://github.com/ebu/ear-production-suite) | **GPL-3.0-or-later** (`LICENSE.TXT` 35,149 B) + `COPYRIGHT.TXT` 835 B naming **BBC, EBU and IRT** | 126 | — | Object-based (ADM) audio production for broadcast. 🔴 Copyleft — **not** a base for proprietary client work, but the reference implementation of the standard. |
+
+### 🔴 The correction this pass owes its own file
+
+Pass 178 corrected the nine-pass claim *"there is still no open broadcast MAM"* after finding
+`nebulabroadcast/nebula` (GPL-3.0, 333★). **That correction stands and is not re-litigated here.** What
+this pass adds is the licence shape behind it: the mandated verticals probe
+(`open source platform media ERP CRM MIT Apache`) returned **Apache OFBiz, Odoo, Dolibarr and a
+media-planning tool** — and **`MediaPlan` is the one name in all eight mandated probes with 0 prior
+occurrences in these files**, while being a SourceForge listing with **no licence stated in the result**.
+It is recorded as a **lead, not a row** (`168-R5`: a listing is not a repository), and it is the whole of
+what eight web searches added to the platform layer this pass.
+<!-- as-of-scope: END pass 179 -->

@@ -1,0 +1,694 @@
+{
+ "population": 69,
+ "resolved": 67,
+ "badge_without_file": {
+  "collectiveaccess/providence": {
+   "spdx": "GPL-3.0",
+   "stars": 392,
+   "pushed": "2026-12-24",
+   "kb_cell": [
+    [
+     "verticals/solutions.md",
+     698,
+     "GPL-3.0",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "digital-services-act/transparency-database": {
+   "spdx": "GPL-2.0",
+   "stars": 55,
+   "pushed": "2026-12-09",
+   "kb_cell": [
+    [
+     "agents/top.md",
+     8323,
+     "**GPL-2.0 \u2014 15,170 B / 2,491 w / 278 l, `md5raw 8283b295ef0d`**, read at `LICENCE.txt`",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "agents/top.md",
+     13398,
+     "\ud83d\udd34 **GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "agents/top.md",
+     13428,
+     "**GPL-2.0** (`LICENCE.txt`, 15,170 B); **data CC-BY-4.0**",
+     [
+      "CC",
+      "GPL"
+     ]
+    ],
+    [
+     "agents/top.md",
+     13475,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "agents/top.md",
+     14062,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "agents/trending.md",
+     1617,
+     "GPL-2.0",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     1266,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     6683,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     7050,
+     "**code GPL-2.0** (15,170 B `ead06c5e9b24`) / **data CC BY 4.0**",
+     [
+      "CC",
+      "GPL"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     14640,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     1457,
+     "**GPL-2.0** (`LICENCE.txt`, 15,170 B) **+ CC-BY-4.0 for the DATA**",
+     [
+      "CC",
+      "GPL"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     7764,
+     "**code GPL-2.0** (15,170 B `ead06c5e9b24`, filename `LICENCE.txt`) / **data CC BY 4.0**",
+     [
+      "CC",
+      "GPL"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     8223,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     12044,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     550,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     3661,
+     "**code GPL-2.0** (15,170 B `ead06c5e9b24`) / **data CC BY 4.0**",
+     [
+      "CC",
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     4705,
+     "GPL-2.0 (at `LICENCE.txt`)",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     8080,
+     "[`digital-services-act/transparency-database`](https://github.com/digital-services-act/transparency-database), **GPL-2.0**, 55\u2605 \u2014 ",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     8201,
+     "GPL-2.0",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "ebu/ear-production-suite": {
+   "spdx": "GPL-3.0",
+   "stars": 126,
+   "pushed": "2026-11-18",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     1605,
+     "**GPL-3.0-or-later**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     755,
+     "GPL-3.0-or-later",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "ebu/ebu-tt-live-toolkit": {
+   "spdx": "BSD-3-Clause",
+   "stars": 27,
+   "pushed": "2026-12-23",
+   "kb_cell": [
+    [
+     "agents/top.md",
+     180,
+     "BSD-3-Clause",
+     [
+      "BSD"
+     ]
+    ],
+    [
+     "agents/trending.md",
+     13222,
+     "BSD-3-Clause",
+     [
+      "BSD"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     250,
+     "BSD-3-Clause",
+     [
+      "BSD"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     8931,
+     "**BSD-3-Clause**",
+     [
+      "BSD"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     12660,
+     "BSD-3-Clause",
+     [
+      "BSD"
+     ]
+    ]
+   ]
+  },
+  "element-hq/synapse": {
+   "spdx": "AGPL-3.0",
+   "stars": 4906,
+   "pushed": "2026-12-24",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     8823,
+     "**AGPL-3.0**",
+     [
+      "AGPL"
+     ]
+    ]
+   ]
+  },
+  "esser50k/animatroniceye": {
+   "spdx": "GPL-3.0",
+   "stars": 67,
+   "pushed": "2024-11-05",
+   "kb_cell": [
+    [
+     "agents/top.md",
+     11466,
+     "**GPL-3.0**",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "freedomofpress/securedrop-client": {
+   "spdx": "AGPL-3.0",
+   "stars": 60,
+   "pushed": "2026-12-26",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     2449,
+     "AGPL-3.0",
+     [
+      "AGPL"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     11129,
+     "AGPL-3.0",
+     [
+      "AGPL"
+     ]
+    ]
+   ]
+  },
+  "ip2location/ip2location-go": {
+   "spdx": "MIT",
+   "stars": 565,
+   "pushed": "2026-07-22",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     10183,
+     "**MIT** (1,077 \u2192 **859 / `ff77843f5056`**)",
+     [
+      "MIT"
+     ]
+    ]
+   ]
+  },
+  "mautilus/sdk": {
+   "spdx": "BSD-3-Clause",
+   "stars": 102,
+   "pushed": "2017-05-29",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     3772,
+     "BSD-3-Clause",
+     [
+      "BSD"
+     ]
+    ]
+   ]
+  },
+  "nationalarchives/ctd-data-redact-by-date": {
+   "spdx": "MIT",
+   "stars": 0,
+   "pushed": "2023-09-22",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     10693,
+     "MIT",
+     [
+      "MIT"
+     ]
+    ]
+   ]
+  },
+  "opencpn/opencpn": {
+   "spdx": "GPL-2.0",
+   "stars": 1543,
+   "pushed": "2026-12-25",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     12098,
+     "API says **GPL-2.0**; bytes **UNRESOLVED** (8 paths probed, 8 misses)",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     6290,
+     "**GPL-2.0** (bytes UNRESOLVED)",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "pencil2d/pencil": {
+   "spdx": "GPL-2.0",
+   "stars": 1998,
+   "pushed": "2026-12-21",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     4156,
+     "**GPL-2.0**",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     9815,
+     "GPL-2.0",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     2106,
+     "GPL-2.0",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "postalserver/postal": {
+   "spdx": "MIT",
+   "stars": 17044,
+   "pushed": "2026-12-18",
+   "kb_cell": [
+    [
+     "agents/top.md",
+     2510,
+     "MIT",
+     [
+      "MIT"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     2868,
+     "MIT",
+     [
+      "MIT"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     10796,
+     "MIT",
+     [
+      "MIT"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     1425,
+     "**MIT**",
+     [
+      "MIT"
+     ]
+    ]
+   ]
+  },
+  "project-osrm/osrm-backend": {
+   "spdx": "BSD-2-Clause",
+   "stars": 8326,
+   "pushed": "2026-12-25",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     7512,
+     "**BSD-2-Clause** \u2014 `LICENSE.TXT`, 1,297 B raw / **1,293 B** norm, sha `45a06380adb0`",
+     [
+      "BSD"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     7415,
+     "BSD-2-Clause",
+     [
+      "BSD"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     4031,
+     "**BSD-2-Clause** (1,297 B, sha `df207517bc08` raw)",
+     [
+      "BSD"
+     ]
+    ]
+   ]
+  },
+  "rlguy/blender-flip-fluids": {
+   "spdx": "GPL-3.0",
+   "stars": 2015,
+   "pushed": "2026-12-09",
+   "kb_cell": [
+    [
+     "verticals/solutions.md",
+     3085,
+     "**GPL-3.0**",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "stefanmm/sponsorblock-odysee": {
+   "spdx": "MIT",
+   "stars": 16,
+   "pushed": "2023-12-11",
+   "kb_cell": [
+    [
+     "agents/top.md",
+     9829,
+     "\ud83d\udd34 **API says MIT; NO LICENCE FILE EXISTS** (18 filenames \u00d7 `main`) \u2014 see the metadata correction below",
+     [
+      "MIT"
+     ]
+    ]
+   ]
+  },
+  "tmeiczin/opendcp": {
+   "spdx": "GPL-3.0",
+   "stars": 135,
+   "pushed": "2020-04-28",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     1370,
+     "GPL-3.0",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "tsukumijima/jikkyo-api": {
+   "spdx": "MIT",
+   "stars": 23,
+   "pushed": "2026-12-04",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     11623,
+     "\ud83d\udd34 **API SAYS `MIT`, BYTES SAY NOTHING** \u2014 0 of 12 licence-file probes hit",
+     [
+      "MIT"
+     ]
+    ]
+   ]
+  },
+  "verapdf/verapdf-library": {
+   "spdx": "GPL-3.0",
+   "stars": 358,
+   "pushed": "2026-12-19",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     2780,
+     "**GPL-3.0+ OR MPL-2.0+** (dual)",
+     [
+      "GPL",
+      "MPL"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     15881,
+     "`LICENSE.GPL` + `LICENSE.MPL`",
+     [
+      "GPL",
+      "MPL"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     15902,
+     "**GPL-3.0+ OR MPL-2.0+** \u2014 `LICENSE.GPL` 35,142 B + `LICENSE.MPL` 15,921 B, `integration`",
+     [
+      "GPL",
+      "MPL"
+     ]
+    ],
+    [
+     "compose/patterns.md",
+     3325,
+     "GPL-3.0+ **OR MPL-2.0+**",
+     [
+      "GPL",
+      "MPL"
+     ]
+    ]
+   ]
+  },
+  "wiryaimd/manga-translator": {
+   "spdx": "MIT",
+   "stars": 84,
+   "pushed": "2026-07-30",
+   "kb_cell": [
+    [
+     "agents/top.md",
+     9911,
+     "\ud83d\udd34 **API says MIT; NO LICENCE FILE FOUND (6 filenames \u00d7 2 branches). The DISAGREEMENT RUNS THE OTHER WAY**",
+     [
+      "MIT"
+     ]
+    ]
+   ]
+  },
+  "xlightssequencer/xlights": {
+   "spdx": "GPL-3.0",
+   "stars": 777,
+   "pushed": "2026-12-27",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     3653,
+     "GPL-3.0",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     10171,
+     "GPL-3.0",
+     [
+      "GPL"
+     ]
+    ],
+    [
+     "verticals/solutions.md",
+     1765,
+     "GPL-3.0",
+     [
+      "GPL"
+     ]
+    ]
+   ]
+  },
+  "zulko/moviepy": {
+   "spdx": "MIT",
+   "stars": 15439,
+   "pushed": "2026-08-26",
+   "kb_cell": [
+    [
+     "repos/foundations.md",
+     51,
+     "MIT",
+     [
+      "MIT"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     6945,
+     "MIT",
+     [
+      "MIT"
+     ]
+    ],
+    [
+     "repos/foundations.md",
+     13823,
+     "1,071 B, **MIT** by grant verb",
+     [
+      "MIT"
+     ]
+    ],
+    [
+     "repos/trending.md",
+     2159,
+     "**MIT** (`LICENCE.txt`, 1,071 B)",
+     [
+      "MIT"
+     ]
+    ]
+   ]
+  }
+ },
+ "controls": {
+  "videojs/video.js": {
+   "slug": "videojs/video.js",
+   "channel": "ok",
+   "total_count": 1,
+   "spdx": "NOASSERTION",
+   "key": "other",
+   "name": "Other",
+   "stars": 40352,
+   "pushed": "2026-12-23",
+   "full_name": "videojs/video.js"
+  },
+  "o3de/o3de": {
+   "slug": "o3de/o3de",
+   "channel": "ok",
+   "total_count": 1,
+   "spdx": "NOASSERTION",
+   "key": "other",
+   "name": "Other",
+   "stars": 10047,
+   "pushed": "2026-12-25",
+   "full_name": "o3de/o3de"
+  },
+  "gmilano/this-repo-does-not-exist-179": {
+   "slug": "gmilano/this-repo-does-not-exist-179",
+   "channel": "ERROR",
+   "msg": "gh: Validation Failed (HTTP 422)"
+  }
+ }
+}

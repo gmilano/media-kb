@@ -1,0 +1,7 @@
+  bodies classified: 430
+  family distribution: {'MIT': 158, 'unknown': 110, 'Apache-2.0': 56, 'BSD': 42, 'GPL-3/AGPL-3': 28, 'CC': 15, 'GPL-2': 9, 'LGPL': 8, 'BSL-1.1': 2, 'MPL': 2}
+
+  predicate fires on                 : 81 of 430 bodies (18.8 %)
+  ... by family: {'Apache-2.0': 31, 'GPL-3/AGPL-3': 28, 'unknown': 11, 'CC': 7, 'LGPL': 2, 'BSL-1.1': 1, 'MIT': 1}
+
+  => `trademark`/`assets` over a licence corpus is a count of TEMPLATES, not of carve-outs.

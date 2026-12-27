@@ -4,6 +4,77 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 179) — 🥇🥇🥇 **the carve-out census found twelve instances of the class and ten were already in this KB — one of them quoted verbatim in its own cell**
+
+Nomination 1 predicted that sweeping *"≥ 1,000 already-fetched bodies"* for a carve-out predicate would
+find **≥ 12 further** repositories whose permissive grant excludes a named asset class, and that **≥ 3**
+would be *"rows this KB publishes as cleanly permissive"*.
+
+**Three things were measured before the seal, and all three were wrong in the nomination.**
+
+1. **The bodies do not exist.** 179 are committed; `.gitignore:29` deliberately keeps the rest
+   *re-fetchable* rather than *fetched*. The addressable ceiling is **593 slugs**, not 1,000.
+   `177-R1` / `Pattern 518`, **sixth** reproduction — and the first where the unreproducible figure is
+   an inventory of files on disk rather than a count of rows.
+2. **The two populations the nomination treats as one are disjoint** — `read272.json`'s 271 slugs and
+   `refingerprint.json`'s 156 hit-carrying slugs share **0** members.
+3. **One of them is bounded at bytes < 1,500 by construction**, so the carve-out predicates
+   (`are the property of`, `excluding the`) were being sought in the band where a grant file is too
+   short to carve anything out.
+
+431 pairs were re-fetched and **430 read**. **The class is real at twelve. It is novel at two.**
+
+| | count |
+|---|---|
+| instances of the carve-out class, hand-read | **12** |
+| already catalogued in this KB | **10** |
+| …with the carve-out quoted **verbatim in the cell** | **4** |
+| novel slugs (0 prior occurrences) | **2** — `PopostAI/popost`, `DustyTools/fotofly` |
+| novel **facts** about rows already held | **2** — Malcolm/FoxIO, Medusa/Enterprise Edition |
+| rows this KB publishes as **cleanly permissive** | 🥇 **0** — clause 3 refuted in the catalogue's favour |
+
+🥇 **`174-R1`, sixth reproduction, strongest form yet.** A nomination predicted a sweep would find twelve
+*further* instances of a class whose instances its own KB had already published — as *"NOASSERTION
+(Disney-modified Apache)"*, as *"router, not a grant"*, as *"BESPOKE PROSE SPLIT"*, as the BODS theme
+quote. **The deficiency was never the catalogue; it was that the class had never been collected.**
+
+### The predicate counts TEMPLATES, not carve-outs
+
+`trademark` fires in **69 of 430** bodies. Broken down by family it stops looking like a finding:
+
+| family | bodies | predicate fires | rate |
+|---|---|---|---|
+| **GPL-3 / AGPL-3** | 28 | **28** | 🔴 **100.0 %** |
+| Apache-2.0 | 56 | 31 | 55.4 % |
+| CC (all variants) | 15 | 7 | 46.7 % |
+| **MIT** | 158 | **1** | **0.6 %** |
+| BSD | 42 | **0** | 0.0 % |
+
+**Five templates carry the predicates in their canonical body** — Apache §4 *and* §6, GPL-3 §7(e)
+*and* §10 (*"transfer of all assets"*), the Creative Commons closing trailer, EUPL-1.2 and BSL-1.1.
+⚠️ **`179-D2`: this pass's first stripper removed only the Apache §6 clause and changed the count by
+ZERO**, because Apache also says *"copyright, patent, trademark, and attribution notices"* in §4.
+
+🥇 **The MIT template contains none of the predicates, so the single MIT hit in 158 is pure signal —
+and it is a new class.** [`medusajs/medusa`](https://github.com/medusajs/medusa) opens with
+*"Except for the **Enterprise Edition materials** identified in ENTERPRISE-LICENSE.md, the repository is
+licensed under the MIT License below"* — then the byte-canonical MIT text. **What is carved out is a
+FEATURE SET, not an asset class.** `Pattern 520` re-specified the class as *count artefact classes*;
+this extends it again — **count the things the grant names, whatever kind of thing they are.**
+
+### The best single file in the pass, and nobody found it with a predicate
+
+[`wdas/SeExpr`](https://github.com/wdas/SeExpr), **583 bytes**, Walt Disney Animation Studios:
+
+> Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in
+> compliance with the License **and the following modification to it: Section 6 Trademarks. deleted and
+> replaced with:** […]
+
+**It is not Apache-2.0.** It is Apache-2.0 with a section surgically replaced, and every badge, SPDX
+field and family classifier in existence returns `Apache-2.0` and stops. **This KB already catalogues it
+as *"NOASSERTION (Disney-modified Apache) — read the file before shipping"*.** The row was right before
+the sweep that went looking for it.
+
 ## 2026-12-27 (pass 178) — 🥇🥇🥇 **the licence-family screen that found "221 multi-grant files in 272" was matching `MPL` inside `IMPLIED` and `ISC` inside `DISCLAIM`; the real number is 9**
 
 Nomination 1 sent this pass to read a population of sub-1,500 B licence files and count two things:

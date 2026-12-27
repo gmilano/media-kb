@@ -8,6 +8,16 @@ N4: the 40 sub-1,500 B oracle rows whose TITLE LINE names a family whose canonic
     NOT a path, and the 9 POINTER candidates are where that defect would reproduce.
 
 Same channel rules as refingerprint.py. Reads the BODY, never the badge."""
+# ---- pass 179, nomination 3: THE SPELLING SPACE IS IMPORTED, NOT TYPED ----------------------
+# The list below is kept as PROVENANCE -- it is what this script ran with when its committed JSON
+# was produced -- and is no longer the live space. `compose/code/spellings.py` is the single
+# definition; it fixes 176-D2 (COPYRIGHT sorted last, asserted at import) and 179-R1 (the
+# extension-case asymmetry: the old EXTS uppercased `.MD` and nothing else, so `LICENSE.TXT` was
+# not a cell of the "complete" product and six grants were sitting behind it).
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..")))
+from spellings import SPELL as _SPELL_SHARED, assert_ordering as _assert_ordering
+
 import os, sys, json, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import importlib.util
@@ -30,7 +40,7 @@ def trunk(slug):
     if m: return m.group(1), "resolved"
     return None, "detached-or-empty"
 
-SPELL = ["LICENSE","LICENSE.md","LICENSE.txt","COPYING","LICENCE","license","LICENSE.rst","UNLICENSE",
+_SPELL_AS_RUN = ["LICENSE","LICENSE.md","LICENSE.txt","COPYING","LICENCE","license","LICENSE.rst","UNLICENSE",
          "COPYING.txt","LICENSE-MIT","LICENSE-APACHE","LICENSE.MIT","LICENCE.md","licence",
          "license.txt","license.md","COPYRIGHT","LICENSE.APACHE2","LICENSE-CODE","COPYING.md",
          "Licence","License","License.md","MIT-LICENSE","LICENSE.MD","COPYING.LESSER"]
@@ -112,3 +122,9 @@ def main():
           f"unreachable={sum(1 for r in out if not r['trunk'])}")
 
 main()
+
+
+# the LIVE space (pass 179+). The as-run list above is provenance only.
+SPELL = _SPELL_SHARED
+_assert_ordering(SPELL)
+_AS_RUN = _SPELL_AS_RUN

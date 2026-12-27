@@ -14976,3 +14976,101 @@ independent measurements and neither dominates.* And the captor is new — **gre
 `LICENSE` finds an environment variable name.** A sweep keyed on the word, rather than on a grant
 file at a known path, would have scored this repository as licensed from its own README.
 <!-- as-of-scope: END pass 178 -->
+
+## Pass 179 (2026-12-27) — the UNFETCHED-BODY plane: 🥇🥇🥇 **nineteen agents verified by reading the licence file, five of them published as dual-grant only because this pass's own verifier was caught returning after the first grant**
+
+<!-- as-of-scope: BEGIN pass 179 -->
+**As-of for every row in this section: 2026-12-27.** Existence by `git ls-remote --symref` (trunk
+resolved per repository, never guessed — `173-R2`/`172-R2`; one row below resolves to
+`dev_sprint_25_2`), stars + last-push via `search/repositories`, and **licence by reading the file**
+over the **135-cell** generated spelling space this pass built (`compose/code/spellings.py`,
+nomination 3) — the old 85-cell product could not reach `LICENSE.TXT`. Bytes by binary read, never a
+text-mode read (`164-R6`). Grant verb matched on **flattened** whitespace (`167-R5`), because the
+GitHub MIT template breaks `to deal in the Software` across a line.
+
+### 🔴 `179-D5` — read before the table: this pass's verifier returned after the FIRST grant file
+
+`173-R1` has been a carried rule in this KB for six passes: *a licence classifier that returns after
+the first grant is wrong.* **This pass's own `verify_new.py` did exactly that**, and it was caught
+before publication, not after. Five of the nineteen rows came back `MIT` from `LICENSE-MIT`, and the
+loop stopped there. Re-probed at `LICENSE-APACHE`:
+
+| repo | first hit | second hit | what it actually is |
+|---|---|---|---|
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | `LICENSE-MIT` 1,101 B | `LICENSE-APACHE` **10,174 B** | **MIT OR Apache-2.0**, the Rust dual convention |
+| [storytold/craft-libs](https://github.com/storytold/craft-libs) | `LICENSE-MIT` 1,102 B | `LICENSE-APACHE` **10,174 B** | **MIT OR Apache-2.0** |
+| [GStreamer/gst-plugins-rs](https://github.com/GStreamer/gst-plugins-rs) | `LICENSE-MIT` 1,023 B | `LICENSE-APACHE` **10,847 B** | **MIT OR Apache-2.0** |
+| [sdroege/gst-plugin-rs](https://github.com/sdroege/gst-plugin-rs) | `LICENSE-MIT` 1,023 B | `LICENSE-APACHE` **10,847 B** | **MIT OR Apache-2.0** (same bytes as the org repo) |
+| [vbasky/sheathe](https://github.com/vbasky/sheathe) | `LICENSE-MIT` 1,073 B | `LICENSE-APACHE` **103 B** | 🔴 **MIT + a POINTER.** 103 bytes reading *"Licensed under the Apache License, Version 2.0."* and nothing else — **not a grant text** |
+
+🥇 **And `storytold/filmcraft`'s badge says `Apache-2.0` alone — one half of a dual grant, 20,378★.**
+A badge is a single-valued field; a dual grant is not. **The badge is not wrong, it is lossy**, which
+is a different failure from `178-R4`'s badge-with-no-file and needs a different remedy: read every
+`LICENSE-*` sibling, not just the first that answers 200.
+
+### Tier 1 — verified this pass by reading the licence file
+
+| Agent / tool | Repo | Licence (file read) | ★ | Last push | What it is |
+|---|---|---|---|---|---|
+| **FilmCraft** | [storytold/filmcraft](https://github.com/storytold/filmcraft) | **MIT OR Apache-2.0** (`LICENSE-MIT` 1,101 B + `LICENSE-APACHE` 10,174 B) ⚠️ badge says `Apache-2.0` alone | 20,378 | 2026-12-26 | Nonlinear video editor written from scratch in **pure Rust**. The most-starred novel row of the pass and the first credible open NLE at this scale. 7,975 forks. |
+| **Popost** | [PopostAI/popost](https://github.com/PopostAI/popost) | 🔴 **BESPOKE — *not* Apache-2.0** (`LICENSE`, 3,132 B). See the carve-out table below. | 11,809 | 2026-12-24 | Agentic remake of viral video and image posts — ingests links from 10+ platforms (TikTok, Instagram, YouTube) and regenerates. **CLIPCAT AI LTD.** |
+| **craft-libs** | [storytold/craft-libs](https://github.com/storytold/craft-libs) | **MIT OR Apache-2.0** (1,102 B + 10,174 B) | 698 | 2026-12-27 | The Rust library layer under FilmCraft — usable without the editor. |
+| **gst-plugins-rs** | [GStreamer/gst-plugins-rs](https://github.com/GStreamer/gst-plugins-rs) | **MIT OR Apache-2.0** (1,023 B + 10,847 B) | 63 | 2026-12-27 | GStreamer plugins written in Rust: the memory-safe path into an existing GStreamer pipeline. |
+| **livesim2** | [Dash-Industry-Forum/livesim2](https://github.com/Dash-Industry-Forum/livesim2) | **BSD** (`LICENSE.md`, 1,786 B, *"livesim2 BSD License Agreement"*) ⚠️ badge `NOASSERTION` | 66 | 2026-12-26 | DASH Live Source Simulator v2, in Go — the reference way to generate a live DASH source for testing. |
+| **mosaic** | [farshidrezaei/mosaic](https://github.com/farshidrezaei/mosaic) | **MIT** (`LICENSE`, 1,071 B, grant verb present) | 28 | 2026-08-31 | Adaptive-bitrate (ABR) video packaging pipeline, stated as production-ready. |
+| **Subtitld** | [Subtitld/subtitld](https://github.com/Subtitld/subtitld) | **GPL-3.0** (`LICENSE`, 35,085 B) ⚠️ copyleft — constrains client work | 22 | 2026-12-26 | Subtitle editor that times subtitles against the waveform. |
+| **Plays** | [velocityzen/Plays](https://github.com/velocityzen/Plays) | **MIT** (`LICENSE`, 1,066 B) | 21 | 2026-12-27 | Video and audio player for macOS and Linux. |
+| **sheathe** | [vbasky/sheathe](https://github.com/vbasky/sheathe) | **MIT** (`LICENSE-MIT`, 1,073 B) ⚠️ its `LICENSE-APACHE` is a **103 B pointer**, not a grant | 19 | 2026-12-02 | Pure-Rust HLS/DASH/CMAF packager, written against Shaka Packager as the oracle. |
+| **hls-ai-analyzer** | [serrss/hls-ai-analyzer](https://github.com/serrss/hls-ai-analyzer) | **Apache-2.0** (`LICENSE`, 11,357 B — the canonical byte count) | 14 | 2026-12-27 | AI analyzer for HLS streams. Pushed the day of this pass. |
+| **AudioEnhancerMAX** | [sev7enITA/AudioEnhancerMAX](https://github.com/sev7enITA/AudioEnhancerMAX) | **MIT** (`LICENSE`, 1,059 B) | 11 | 2026-12-25 | Local-first audio workstation for Apple Silicon with a mobile companion. |
+| **mkvgo** | [gravity-zero/mkvgo](https://github.com/gravity-zero/mkvgo) | **MIT** (`LICENSE`, 1,073 B) — trunk is `master` | 10 | 2026-12-26 | Pure-Go Matroska / WebM / MP4 toolkit with **lossless remuxing**. No FFmpeg dependency. |
+| **AAMP** | [rdkcentral/aamp](https://github.com/rdkcentral/aamp) | **Apache-2.0** (`LICENSE`, 15,157 B — Apache **plus residue**) ⚠️ **trunk is `dev_sprint_25_2`**, not `main` | 9 | 2026-12-26 | RDK's Advanced Adaptive Media Player core — the player inside a large installed base of operator set-top boxes. |
+| **packaged-vod-downloader** | [aws-samples/packaged-vod-downloader](https://github.com/aws-samples/packaged-vod-downloader) | 🥇 **MIT-0** (`LICENSE`, **927 B** — below the MIT formula because the attribution clause is *absent*) | 7 | 2026-04-13 | Repackages already-packaged VOD back to a mezzanine-style asset. |
+| **omarchy-podcast** | [hominluo/omarchy-podcast](https://github.com/hominluo/omarchy-podcast) | **MIT** (`LICENSE`, 1,066 B) | 4 | 2026-12-21 | Native podcast player for the Omarchy shell: charts, search, Up Next. |
+| **moq-lab** | [pzanella/moq-lab](https://github.com/pzanella/moq-lab) | **MIT** (`LICENSE`, 1,071 B) | 3 | 2026-12-25 | Local **Media over QUIC** sandbox with server-side and client-side ad insertion. The MoQ + SSAI combination has no other open exemplar in this KB. |
+| **fotofly** | [DustyTools/fotofly](https://github.com/DustyTools/fotofly) | 🥇 **Ms-PL — Microsoft Public License** (`license.md`, 2,648 B) — **a family absent from this KB's licence table** (`175-D5`) | 12 | 2021-08-16 ⚠️ stale 5 y | C# library for reading and writing JPEG metadata via WPF / Windows Imaging Component. |
+
+### Read and NOT published as licensed — the one that returned nothing at 135 cells
+
+| Repo | What the channel claims | What the files say |
+|---|---|---|
+| [Fazzani/grab](https://github.com/Fazzani/grab) | `search/repositories`: licence **`None`** | 🔴 **No grant file at any of the 135 generated cells** (trunk `master`, resolved by `ls-remote --symref`). Badge and file layer **agree**. 77★, daily XMLTV EPG grabber, pushed 2026-12-27 — **actively maintained and ungranted**. Published as ungranted, never filled. |
+
+### 🥇🥇🥇 The asset-carve-out census — 430 licence bodies read, and the KB had already caught ten of the twelve
+
+Nomination 1 sent this pass to sweep *"≥ 1,000 already-fetched bodies"* for a carve-out predicate and
+predicted **≥ 12 further** repositories whose permissive grant excludes a named asset class, of which
+**≥ 3** would be *"rows this KB publishes as cleanly permissive"*. Measured, after the population was
+rebuilt at seal time (`177-R1`, sixth reproduction): **the bodies did not exist** — 179 are committed,
+`.gitignore:29` deliberately keeps the rest re-fetchable rather than fetched, and the ceiling is
+**593 slugs**. 431 (slug, path) pairs were re-fetched; **430 read**.
+
+**The class is real at twelve. It is novel at two.** Of the twelve, **ten are already catalogued
+here**, several with the carve-out quoted verbatim in the cell — and **the number this KB publishes as
+cleanly permissive is ZERO.** Clause 3 is refuted in the catalogue's favour.
+
+| # | repo | grant | what is carved out | already in this KB? |
+|---|---|---|---|---|
+| 1 | [wdas/SeExpr](https://github.com/wdas/SeExpr) | 🥇 **Apache-2.0 with §6 DELETED AND REPLACED** (583 B) | Disney Enterprises' own trademark clause, *"except as required for reproducing the content of the NOTICE file"* | ✅ held as *"NOASSERTION (Disney-modified Apache)"* |
+| 2 | [PopostAI/popost](https://github.com/PopostAI/popost) | 🔴 bespoke; **names** Apache-2.0 and overrides it | §3 brand lock (name, logo, copyright notice may not be removed) + hosting and resale gated | 🆕 **novel, 0 prior occurrences** |
+| 3 | [DustyTools/fotofly](https://github.com/DustyTools/fotofly) | **Ms-PL** | §3(A) *"No Trademark License"* — template, but the **family** is new here | 🆕 **novel, 0 prior occurrences** |
+| 4 | [videojs/video.js](https://github.com/videojs/video.js) | Apache-2.0 (870 B header) | *"Video.js" is a registered trademark of **Brightcove Inc.*** while the project is community-governed | ✅ held, Brightcove named |
+| 5 | [guardian/frontend](https://github.com/guardian/frontend) | Apache-2.0 (723 B header) | **all fonts** → Schwartzco, Inc. t/a Commercial Type | ✅ held (pass 178) |
+| 6 | [idaholab/Malcolm](https://github.com/idaholab/Malcolm) | Apache-2.0 (865 B header) | **JA4+ algorithms** → the FoxIO License; *"JA4+ is a trademark of FoxIO"* | ⚠️ **cell right, carve-out NOT catalogued** — added here |
+| 7 | [medusajs/medusa](https://github.com/medusajs/medusa) | MIT (1,402 B) | 🥇 **the Enterprise Edition materials** → `ENTERPRISE-LICENSE.md`. **A FEATURE SET, not an asset class** | ⚠️ **cell right, carve-out NOT catalogued** — added here |
+| 8 | [o3de/o3de](https://github.com/o3de/o3de) | **Apache-2.0 OR MIT**, licensee elects (1,475 B) | third-party **assets**, and a named copyleft component (Qt, LGPL-3) | ✅ held verbatim |
+| 9 | [openownership/lib-cove-bods](https://github.com/openownership/lib-cove-bods) | AGPL-3.0-or-later (990 B) | *"the BODS theme and related assets (such as the logo)"* — **above the grant, on line 4** | ✅ held, quoted verbatim |
+| 10 | [duckduckgo/tracker-radar](https://github.com/duckduckgo/tracker-radar) | CC BY-NC-SA-4.0 (251 B) | *"this license does not apply to any DuckDuckGo logos or marks"* | ✅ held |
+| 11 | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | **router, not a grant** (384 B) | spec + **logo** public domain; the rules under **DRL-1.1** | ✅ held as *"router, not a grant"* |
+| 12 | [mike-ady/Stenokey](https://github.com/mike-ady/Stenokey) | split (219 B) | *"except for the firmware and electrical schematic"* → GPL-3; the rest CC-SA | ✅ held as *"BESPOKE PROSE SPLIT"* |
+
+🥇 **And a thirteenth was already printed by `make gate`, in its own waiver text, before this pass
+ran:** `spkane/freecad-addon-robust-mcp-server` maps `LICENSE-CODE`→Apache-2.0, `LICENSE-MIT`→MIT and
+**`LICENSE-ICON`→CC-BY-SA-4.0**. *The icons are on different terms, and the gate has been saying so.*
+
+⚠️ **`174-R1`, SIXTH reproduction, and the strongest form yet: a nomination predicted that a sweep
+would find twelve further instances of a class whose instances its own KB had already published, in
+its own files, in its own words.** The deficiency was never the catalogue. It is that the carve-outs
+are scattered across eight files and had never been collected as a **class** — which is what the table
+above is, and what `Pattern 524` makes operational.
+<!-- as-of-scope: END pass 179 -->

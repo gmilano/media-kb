@@ -1,0 +1,3012 @@
+[
+ {
+  "slug": "0xsline/openchatcut",
+  "path": "LICENSE",
+  "bytes": 34523,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "abcnews/interactive-datawrapper-scrollyteller",
+  "path": "LICENSE",
+  "bytes": 1075,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "addictedcs/soundfingerprinting",
+  "path": "license.txt",
+  "bytes": 1054,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "adventists-ai/sophon-realtime",
+  "path": "LICENSE",
+  "bytes": 11358,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "airensoft/ovenmediaengine",
+  "path": "LICENSE",
+  "bytes": 34453,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "akaunting/akaunting",
+  "path": "LICENSE.txt",
+  "bytes": 3654,
+  "family": "BSL-1.1",
+  "predicate_hit": true
+ },
+ {
+  "slug": "alicevision/meshroom",
+  "path": "COPYING.md",
+  "bytes": 1175,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "anil-matcha/open-generative-ai",
+  "path": "LICENSE",
+  "bytes": 1088,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "anonrish/transparency-report-schema",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "anushkasingh98/kathak-text2speech",
+  "path": "LICENSE",
+  "bytes": 1070,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ateymoori/oh-my-android",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "babylonjs/babylon.js",
+  "path": "license.md",
+  "bytes": 9226,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "bbc/audiowaveform",
+  "path": "COPYING",
+  "bytes": 35147,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "borealsystems/director",
+  "path": "license.md",
+  "bytes": 32473,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "camenduru/stable-diffusion-webui-colab",
+  "path": "LICENSE",
+  "bytes": 1211,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "celestegau/publielectoral-mobile-app",
+  "path": "LICENSE",
+  "bytes": 35141,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "cgwire/awesome-cg-vfx-pipeline",
+  "path": "LICENSE",
+  "bytes": 21581,
+  "family": "CC",
+  "predicate_hit": true
+ },
+ {
+  "slug": "chengyi-ai/native-subtitle-quote-image",
+  "path": "LICENSE",
+  "bytes": 1063,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "cicirello/generate-sitemap",
+  "path": "LICENSE",
+  "bytes": 1077,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "claudeheintz/lxascii",
+  "path": "license.txt",
+  "bytes": 1482,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "codebbakgosu/krlaw",
+  "path": "LICENSE",
+  "bytes": 1069,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "conversationai/perspectiveapi",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "creator-assertions/identity-assertion",
+  "path": "license.md",
+  "bytes": 880,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "creator-assertions/metadata-assertion",
+  "path": "license.md",
+  "bytes": 880,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "creator-assertions/training-and-data-mining-assertion",
+  "path": "license.md",
+  "bytes": 880,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "crypto-utils/keygrip",
+  "path": "LICENSE",
+  "bytes": 1122,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "cuppa-joe/dsame",
+  "path": "license.txt",
+  "bytes": 735,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "cvlab-kaist/videomama",
+  "path": "License.md",
+  "bytes": 17688,
+  "family": "CC",
+  "predicate_hit": true
+ },
+ {
+  "slug": "dameikle/okapi-maven-plugin",
+  "path": "LICENSE",
+  "bytes": 10757,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ddvtech/mistserver",
+  "path": "UNLICENSE",
+  "bytes": 1211,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "diffusionstudio/agent",
+  "path": "LICENSE",
+  "bytes": 1073,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "diffusionstudio/editor",
+  "path": "LICENSE",
+  "bytes": 16725,
+  "family": "LGPL",
+  "predicate_hit": true
+ },
+ {
+  "slug": "dustytools/fotofly",
+  "path": "license.md",
+  "bytes": 2648,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "eerotal/libresignage",
+  "path": "LICENSE.rst",
+  "bytes": 1472,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "efeone/beams",
+  "path": "license.txt",
+  "bytes": 1069,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "elvishartisan/rivendell",
+  "path": "COPYING",
+  "bytes": 17992,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "europeana/metis-framework",
+  "path": "LICENSE.MD",
+  "bytes": 13675,
+  "family": "CC",
+  "predicate_hit": true
+ },
+ {
+  "slug": "faisalman/ua-parser-js",
+  "path": "LICENSE.md",
+  "bytes": 32095,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "finderchangchang/brewreel",
+  "path": "LICENSE",
+  "bytes": 9142,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "flymuxdotdev/suno2api-go",
+  "path": "LICENSE",
+  "bytes": 11358,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "frappe/erpnext",
+  "path": "license.txt",
+  "bytes": 35149,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "frappe/hrms",
+  "path": "license.txt",
+  "bytes": 34916,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "getstream/vision-agents",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ghbalf/freecad-ai",
+  "path": "LICENSE-CODE",
+  "bytes": 26419,
+  "family": "LGPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "globaleaks/globaleaks",
+  "path": "LICENSE",
+  "bytes": 41172,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "grame-cncm/faust",
+  "path": "COPYING.txt",
+  "bytes": 27544,
+  "family": "LGPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "green-software-foundation/sci",
+  "path": "LICENCE.md",
+  "bytes": 2347,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "gridspace/grid-apps",
+  "path": "license.md",
+  "bytes": 1075,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "h5p/h5p-interactive-video",
+  "path": "LICENCE.md",
+  "bytes": 1059,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "hehehai/audiosmith",
+  "path": "LICENSE",
+  "bytes": 34523,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "helloyanis/age-verification-bypass",
+  "path": "LICENCE.md",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "highcharts/highcharts",
+  "path": "license.txt",
+  "bytes": 210,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "hsigstad/diarios",
+  "path": "LICENSE",
+  "bytes": 1093,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ics-creative/textlint-rule-preset-icsmedia",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "inclusionai/ming-3.0-tts",
+  "path": "LICENSE",
+  "bytes": 1067,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "inertia42/omegat-openaitrans-plugin",
+  "path": "LICENSE",
+  "bytes": 35146,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "infoamazonia/amazonia-minada",
+  "path": "LICENSE",
+  "bytes": 34523,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "inkle/ink-unity-integration",
+  "path": "LICENCE.md",
+  "bytes": 1356,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "inn/largo",
+  "path": "license.txt",
+  "bytes": 15410,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "internetarchive/brozzler",
+  "path": "license.txt",
+  "bytes": 11324,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ishandutta2007/awesome-retail-media-network-platform",
+  "path": "LICENSE",
+  "bytes": 1068,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jamieden/dsame3",
+  "path": "license.txt",
+  "bytes": 735,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jbm-home/rustle3d",
+  "path": "LICENSE",
+  "bytes": 35149,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "jgm/pandoc",
+  "path": "COPYRIGHT",
+  "bytes": 9965,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jgm/pandoc",
+  "path": "COPYING.md",
+  "bytes": 17763,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jocketf/fimfarchive",
+  "path": "license.md",
+  "bytes": 34893,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "jorensix/panako",
+  "path": "license.txt",
+  "bytes": 32385,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "jpsanders/banner-builder",
+  "path": "LICENSE",
+  "bytes": 1078,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "khronosgroup/gltf",
+  "path": "LICENSE.adoc",
+  "bytes": 1604,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "killbill/killbill-admin-ui",
+  "path": "MIT-LICENSE",
+  "bytes": 1048,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "kinaklub/next.filmfest.by",
+  "path": "UNLICENSE",
+  "bytes": 1211,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "laion-ai/clip-based-nsfw-detector",
+  "path": "license.md",
+  "bytes": 1116,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "languagetool-org/languagetool",
+  "path": "COPYING.txt",
+  "bytes": 26432,
+  "family": "LGPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "latent-spaces/brag",
+  "path": "LICENSE",
+  "bytes": 1076,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "leemysw/yovoice",
+  "path": "LICENSE",
+  "bytes": 11358,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "lexifina/south-korea-law",
+  "path": "LICENSE",
+  "bytes": 2043,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "lexifina/united-states-california-law",
+  "path": "LICENSE.md",
+  "bytes": 763,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "libraryofcongress/newspaper-navigator",
+  "path": "LICENSE",
+  "bytes": 1211,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "libraw/libraw",
+  "path": "COPYRIGHT",
+  "bytes": 1153,
+  "family": "LGPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "liuff19/video-t1",
+  "path": "LICENSE",
+  "bytes": 1069,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "lottie/lottie-spec",
+  "path": "License.md",
+  "bytes": 1107,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "luxcorerender/luxcore",
+  "path": "COPYING.txt",
+  "bytes": 11358,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "lycheeorg/lychee",
+  "path": "LICENSE",
+  "bytes": 1118,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "machinewrapped/llm-subtrans",
+  "path": "LICENSE",
+  "bytes": 1071,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "metabrainz/musicbrainz-server",
+  "path": "COPYING.md",
+  "bytes": 16806,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "metabrainz/picard",
+  "path": "COPYING.txt",
+  "bytes": 17984,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "microsoft/ai-audio-descriptions",
+  "path": "license.md",
+  "bytes": 1071,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mifi/lossless-cut",
+  "path": "LICENSE",
+  "bytes": 17958,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mirli-ai/soundbox",
+  "path": "LICENSE",
+  "bytes": 1075,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ml-kuleuven/socceraction",
+  "path": "LICENSE.rst",
+  "bytes": 1114,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mnvsk97/voice-audition",
+  "path": "LICENSE",
+  "bytes": 1083,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mrtero22/9eye",
+  "path": "LICENSE",
+  "bytes": 34523,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "mtg/essentia",
+  "path": "COPYING.txt",
+  "bytes": 31773,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "muanchen2/renpy-mcp",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "muckrock/documentcloud",
+  "path": "license.md",
+  "bytes": 34520,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "muckrock/muckrock",
+  "path": "license.md",
+  "bytes": 34520,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ndl-lab/ndlkotenocr_cli",
+  "path": "LICENSE",
+  "bytes": 18656,
+  "family": "CC",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ndl-lab/ndlocr_cli",
+  "path": "LICENSE",
+  "bytes": 18574,
+  "family": "CC",
+  "predicate_hit": true
+ },
+ {
+  "slug": "nexu-io/openmotion",
+  "path": "LICENSE",
+  "bytes": 11358,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ngmisl/c2paremover",
+  "path": "LICENSE",
+  "bytes": 1211,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "nivex/dsame",
+  "path": "license.txt",
+  "bytes": 735,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "nprapps/interactive-template",
+  "path": "license.txt",
+  "bytes": 1069,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "openproducer/newspack-platform",
+  "path": "license.txt",
+  "bytes": 19903,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "paddlepaddle/paddlespeech",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "papermanu/splash",
+  "path": "License.md",
+  "bytes": 34940,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "podcastindex-org/podcast-namespace",
+  "path": "COPYING.txt",
+  "bytes": 7048,
+  "family": "CC",
+  "predicate_hit": true
+ },
+ {
+  "slug": "podlove/podlove-publisher",
+  "path": "license.txt",
+  "bytes": 1055,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "popostai/popost",
+  "path": "LICENSE",
+  "bytes": 3132,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ppoloju/sih-sif-precursor-detection",
+  "path": "License",
+  "bytes": 1269,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "probberechts/soccerdata",
+  "path": "LICENSE.rst",
+  "bytes": 1384,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "quarto-dev/quarto-cli",
+  "path": "COPYRIGHT",
+  "bytes": 1262,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "quarto-dev/quarto-cli",
+  "path": "COPYING.md",
+  "bytes": 1081,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "quentinfuxa/whisperlivekit",
+  "path": "LICENSE",
+  "bytes": 11925,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "qwenlm/qwen3-tts",
+  "path": "LICENSE",
+  "bytes": 11343,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "renakoni/voicebag",
+  "path": "LICENSE",
+  "bytes": 34020,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "resourcespace/resourcespace",
+  "path": "license.txt",
+  "bytes": 76,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rokucommunity/brighterscript",
+  "path": "LICENSE",
+  "bytes": 1070,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rokucommunity/roku-debug",
+  "path": "LICENSE",
+  "bytes": 1070,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rokucommunity/roku-deploy",
+  "path": "LICENSE",
+  "bytes": 1070,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rokucommunity/vscode-brightscript-language",
+  "path": "LICENSE",
+  "bytes": 1080,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rss-bridge/rss-bridge",
+  "path": "UNLICENSE",
+  "bytes": 1211,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "showlab/code2video",
+  "path": "LICENSE",
+  "bytes": 1073,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sigil-ebook/sigil",
+  "path": "COPYING.txt",
+  "bytes": 35147,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "skyworkai/skyreels-v1",
+  "path": "LICENSE.txt",
+  "bytes": 12131,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "skyworkai/skyreels-v2",
+  "path": "LICENSE.txt",
+  "bytes": 3179,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sloria/textblob",
+  "path": "LICENSE",
+  "bytes": 1064,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "smacke/ffsubsync",
+  "path": "LICENSE",
+  "bytes": 1053,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "soimort/translate-shell",
+  "path": "LICENSE",
+  "bytes": 1211,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "solvespace/solvespace",
+  "path": "COPYING.txt",
+  "bytes": 35148,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "spartansw/okapi-worldserver-components",
+  "path": "LICENSE",
+  "bytes": 1124,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ssut/py-hanspell",
+  "path": "LICENSE",
+  "bytes": 1077,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "stewlg/craftservices",
+  "path": "LICENSE",
+  "bytes": 35147,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "stronk-dev/akkoord",
+  "path": "UNLICENSE",
+  "bytes": 1212,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "stukenov/broadcast-erp",
+  "path": "LICENSE",
+  "bytes": 1070,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sushant354/lawsofindia",
+  "path": "LICENSE",
+  "bytes": 35141,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "synergycodes/workflowbuilder",
+  "path": "LICENSE",
+  "bytes": 10948,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "taoliveaigc/taomate-fvsr",
+  "path": "LICENSE",
+  "bytes": 11347,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "taylorbcraft/eztrack",
+  "path": "LICENSE",
+  "bytes": 42,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "taylorbcraft/eztrack",
+  "path": "LICENSE.md",
+  "bytes": 1071,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "thecoldblooded/openmontage",
+  "path": "LICENSE",
+  "bytes": 34523,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "themk2k/media-hoarder",
+  "path": "LICENSE.md",
+  "bytes": 2296,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "tiktok-privacy-innovation/privacygo-datacleanroom",
+  "path": "LICENSE",
+  "bytes": 11356,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "tugkanboz/awesome-ai-testing",
+  "path": "LICENSE",
+  "bytes": 7169,
+  "family": "CC",
+  "predicate_hit": true
+ },
+ {
+  "slug": "unidata/netcdf-c",
+  "path": "COPYRIGHT",
+  "bytes": 1452,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "vercel/next.js",
+  "path": "license.md",
+  "bytes": 1079,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "vincentwei1021/video-shotcraft",
+  "path": "LICENSE",
+  "bytes": 11340,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "weareavp/fixity",
+  "path": "License.md",
+  "bytes": 35935,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "wellsa-ai/law-kr",
+  "path": "LICENSE",
+  "bytes": 1066,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "wordpress/wordpress",
+  "path": "license.txt",
+  "bytes": 19903,
+  "family": "GPL-2",
+  "predicate_hit": false
+ },
+ {
+  "slug": "xspanger3770/globalquake",
+  "path": "LICENSE",
+  "bytes": 1069,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "yaofanguk/video-subtitle-extractor",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ynput/ayon-blender",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ynput/ayon-houdini",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ynput/ayon-kitsu",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ynput/ayon-python-api",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ynput/ayon-resolve",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ynput/ayon-shotgrid",
+  "path": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "yoyicue/omegat-tencent-plugin",
+  "path": "LICENSE",
+  "bytes": 35147,
+  "family": "GPL-3/AGPL-3",
+  "predicate_hit": true
+ },
+ {
+  "slug": "zyphra/zonos3-mini",
+  "path": "LICENSE",
+  "bytes": 1069,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "0xfe/vexflow",
+  "path": "LICENSE",
+  "bytes": 1131,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "607011/sudokuplusplus",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "AMWA-TV/nmos",
+  "path": "LICENSE",
+  "bytes": 821,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Ableton/link",
+  "path": "LICENSE.md",
+  "bytes": 801,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "AcademySoftwareFoundation/Imath",
+  "path": "LICENSE.md",
+  "bytes": 1497,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "AcademySoftwareFoundation/OpenColorIO",
+  "path": "LICENSE",
+  "bytes": 1485,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "AcademySoftwareFoundation/OpenColorIO-Config-ACES",
+  "path": "LICENSE",
+  "bytes": 1485,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Chicago/food-inspections-evaluation",
+  "path": "LICENSE.md",
+  "bytes": 1198,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ClairMeta/ClairMeta",
+  "path": "LICENSE",
+  "bytes": 1470,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Cristo-Conklin/AcroGraph",
+  "path": "LICENSE.md",
+  "bytes": 974,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Cyan4973/xxHash",
+  "path": "LICENSE",
+  "bytes": 1389,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ETCLabs/OSCRouter",
+  "path": "LICENSE",
+  "bytes": 1104,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Exiv2/exiv2",
+  "path": "LICENSE.txt",
+  "bytes": 1117,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Eyevinn/test-adserver",
+  "path": "LICENSE",
+  "bytes": 572,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "GetStream/Winds",
+  "path": "LICENSE",
+  "bytes": 1471,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "GantMan/nsfw_model",
+  "path": "LICENSE.md",
+  "bytes": 1243,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "GodingWal/VoxTree",
+  "path": "LICENSE",
+  "bytes": 1188,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "GoogleChrome/workbox",
+  "path": "LICENSE",
+  "bytes": 1050,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "IABTechLab/AAMP",
+  "path": "LICENSE",
+  "bytes": 197,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "IDEA-Research/Motion-X",
+  "path": "LICENSE",
+  "bytes": 765,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "JimThatcher/sport-streamer",
+  "path": "LICENSE.txt",
+  "bytes": 1066,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "JohannesBuchner/imagehash",
+  "path": "LICENSE",
+  "bytes": 1302,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "KantaraInitiative/consent-receipt-v-next",
+  "path": "LICENSE.md",
+  "bytes": 1186,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "LibraryOfCongress/concordia",
+  "path": "LICENSE.md",
+  "bytes": 1327,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "Meshcapade/SMPL_blender_addon",
+  "path": "LICENSE.md",
+  "bytes": 1057,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "MontrealCorpusTools/Montreal-Forced-Aligner",
+  "path": "LICENSE",
+  "bytes": 1066,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "MovieLabs/mddf",
+  "path": "LICENSE",
+  "bytes": 1144,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "NVIDIA-AI-IOT/deepstream-occupancy-analytics",
+  "path": "LICENSE.md",
+  "bytes": 1085,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "NVIDIA-NeMo/Guardrails",
+  "path": "LICENSE.md",
+  "bytes": 654,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "NVIDIA/MDL-SDK",
+  "path": "LICENSE.md",
+  "bytes": 1490,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "NatLibFi/Annif",
+  "path": "LICENSE.txt",
+  "bytes": 606,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "NatLibFi/Annif-client",
+  "path": "LICENSE.txt",
+  "bytes": 601,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "NiklasJordan/meteoalarm",
+  "path": "LICENSE",
+  "bytes": 1179,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "NicolasHug/Surprise",
+  "path": "LICENSE.md",
+  "bytes": 1495,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "OCR-D/ocrd_all",
+  "path": "LICENSE",
+  "bytes": 1156,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Oberhauser-Dev/wrestling_scoreboard",
+  "path": "LICENSE.md",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "OpenLightingProject/ola",
+  "path": "LICENCE",
+  "bytes": 539,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Opendigitalradio/ODR-DabMux",
+  "path": "LICENCE",
+  "bytes": 1327,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Opendigitalradio/ODR-DabMod",
+  "path": "LICENCE",
+  "bytes": 968,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Opendigitalradio/ODR-EncoderManager",
+  "path": "LICENCE",
+  "bytes": 674,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Opendigitalradio/ODR-PadEnc",
+  "path": "LICENCE",
+  "bytes": 976,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Ramo212121/diyarbakir-sinema-ofisi",
+  "path": "LICENSE",
+  "bytes": 726,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "Reyanda/uknpm",
+  "path": "LICENSE",
+  "bytes": 64,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Rikorose/DeepFilterNet",
+  "path": "LICENSE",
+  "bytes": 495,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "RhetTbull/photosmeta",
+  "path": "LICENSE.md",
+  "bytes": 1040,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "RyanDsilva/segue",
+  "path": "LICENSE",
+  "bytes": 1108,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "SMPTE/st2021-4",
+  "path": "LICENSE.md",
+  "bytes": 269,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "SMPTE/st2110-10",
+  "path": "LICENSE.md",
+  "bytes": 269,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "SMPTE/st2110-30",
+  "path": "LICENSE.md",
+  "bytes": 269,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "SageSELab/AidUI",
+  "path": "LICENSE",
+  "bytes": 1062,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Samsung/rlottie",
+  "path": "COPYING",
+  "bytes": 690,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "SigmaHQ/sigma",
+  "path": "LICENSE",
+  "bytes": 384,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "SvFuentes19864/jack-rostro-animatronico",
+  "path": "LICENSE",
+  "bytes": 1493,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "TravisWheelerLab/DIPLOMAT",
+  "path": "LICENSE",
+  "bytes": 1452,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "Tracktion/tracktion_engine",
+  "path": "LICENSE.md",
+  "bytes": 748,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "TryGhost/Ghost",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "TuomoKu/SPX-GC",
+  "path": "LICENSE.txt",
+  "bytes": 1077,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "UB-Mannheim/spacyopentapioca",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "VROOM-Project/vroom",
+  "path": "LICENSE",
+  "bytes": 1296,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "VinAIResearch/CPM",
+  "path": "LICENSE",
+  "bytes": 1492,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "WWBN/AVideo",
+  "path": "LICENSE",
+  "bytes": 1155,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "YanjieZe/GMR",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ZeitOnline/wahltrend",
+  "path": "LICENSE.md",
+  "bytes": 1499,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "acoustid/acoustid-server",
+  "path": "LICENSE",
+  "bytes": 1059,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "adobe/trustmark",
+  "path": "LICENSE",
+  "bytes": 1218,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "aegitox/aegitox",
+  "path": "LICENSE",
+  "bytes": 998,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "aimabel-ai/esrs-xbrl-parser",
+  "path": "LICENSE",
+  "bytes": 746,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "alvr-org/ALVR",
+  "path": "LICENSE",
+  "bytes": 1093,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "archivesspace/archivesspace",
+  "path": "COPYING",
+  "bytes": 748,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ascmitc/mhl",
+  "path": "LICENSE.md",
+  "bytes": 1046,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "atharvabankarsound/Gesture-foley",
+  "path": "LICENSE",
+  "bytes": 1089,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "aws-samples/amazon-transcribe-comprehend-podcast",
+  "path": "LICENSE",
+  "bytes": 931,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "baxtree/subaligner",
+  "path": "LICENSE",
+  "bytes": 1074,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "basecamp/fizzy",
+  "path": "LICENSE.md",
+  "bytes": 1439,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "bbc/audio-orchestrator",
+  "path": "LICENSE",
+  "bytes": 661,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "bbc/storyplayer",
+  "path": "LICENSE",
+  "bytes": 613,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "biglocalnews/civic-scraper",
+  "path": "LICENSE",
+  "bytes": 553,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "blackbeardred/props-inventory",
+  "path": "LICENSE",
+  "bytes": 692,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "blendogames/filmfester",
+  "path": "LICENSE.md",
+  "bytes": 853,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "bminixhofer/nlprule",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "bsm/openrtb",
+  "path": "LICENSE",
+  "bytes": 1199,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "catachresis-colloquium/Reflexive-Choreographic-Studio",
+  "path": "LICENSE",
+  "bytes": 605,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "cbs228/sameold",
+  "path": "LICENSE-MIT",
+  "bytes": 1052,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "changjun7539-maker/MangaTransStudio",
+  "path": "LICENSE.txt",
+  "bytes": 1290,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "clappr/clappr",
+  "path": "LICENSE",
+  "bytes": 1492,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "comScore/ComScore-iOS-watchOS-tvOS",
+  "path": "LICENSE",
+  "bytes": 154,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "comScore/ComScore-Android",
+  "path": "LICENSE",
+  "bytes": 145,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "comScore/Comscore-Swift-Package-Manager",
+  "path": "LICENSE",
+  "bytes": 154,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "conre3/pesqEle",
+  "path": "LICENSE",
+  "bytes": 37,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "coralproject/talk",
+  "path": "LICENSE",
+  "bytes": 552,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "cpdt/gdtf-rs",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "crewAIInc/crewAI",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "cta-wave/device-observation-framework",
+  "path": "LICENSE",
+  "bytes": 1013,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "cube-js/cube",
+  "path": "LICENSE",
+  "bytes": 254,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "d3/d3",
+  "path": "LICENSE",
+  "bytes": 731,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "dailymotion/vast-client-js",
+  "path": "LICENSE",
+  "bytes": 1084,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "dfrg/swash",
+  "path": "LICENSE-MIT",
+  "bytes": 1054,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "digimarc-corp/c2pa-content-credentials-extension",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "dobiadi/bot-detect",
+  "path": "LICENSE",
+  "bytes": 1054,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "duckdb/duckdb",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "duckduckgo/tracker-blocklists",
+  "path": "LICENSE",
+  "bytes": 250,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "duckduckgo/tracker-radar",
+  "path": "LICENSE",
+  "bytes": 251,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "ebu/smpte2110-analyzer",
+  "path": "LICENSE.md",
+  "bytes": 567,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "eeveetza/Py1812",
+  "path": "LICENSE",
+  "bytes": 835,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "eeveetza/p1546",
+  "path": "LICENSE",
+  "bytes": 838,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "eeveetza/p452",
+  "path": "LICENSE",
+  "bytes": 835,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ecmwf/eccodes",
+  "path": "COPYING",
+  "bytes": 7,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "eliem08/likeness-license",
+  "path": "LICENSE",
+  "bytes": 697,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "eu-digital-identity-wallet/av-doc-technical-specification",
+  "path": "LICENSE",
+  "bytes": 227,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "eurofurence/fursuit-reg-tool",
+  "path": "LICENSE.md",
+  "bytes": 1093,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "faustomorales/pdqhash-python",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "fhamborg/NewsMTSC",
+  "path": "LICENSE",
+  "bytes": 1394,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "frab/frab",
+  "path": "LICENSE",
+  "bytes": 1198,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "freelawproject/juriscraper",
+  "path": "LICENSE",
+  "bytes": 1299,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "futzu/threefive",
+  "path": "LICENSE",
+  "bytes": 1074,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "getredash/redash",
+  "path": "LICENSE",
+  "bytes": 1320,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "git-artes/gr-isdbt",
+  "path": "LICENSE",
+  "bytes": 973,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ghedo/loudgain",
+  "path": "COPYING",
+  "bytes": 1327,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "godotengine/godot",
+  "path": "LICENSE.txt",
+  "bytes": 1149,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "google/woff2",
+  "path": "LICENSE",
+  "bytes": 1071,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "googlefonts/fontations",
+  "path": "LICENSE-MIT",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "gorules/zen",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "grizzlypeak3d/DJV",
+  "path": "LICENSE.txt",
+  "bytes": 1482,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "guardian/frontend",
+  "path": "LICENSE",
+  "bytes": 723,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "haoheliu/versatile_audio_super_resolution",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "h3r2tic/dolly",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "harfbuzz/harfbuzzjs",
+  "path": "LICENSE",
+  "bytes": 1079,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "hoene/libmysofa",
+  "path": "LICENSE",
+  "bytes": 1453,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "huertatipografica/teclado-Guarani",
+  "path": "LICENSE.md",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "idaholab/Malcolm",
+  "path": "LICENSE.txt",
+  "bytes": 865,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "iluvcapra/pycmx",
+  "path": "LICENSE",
+  "bytes": 1056,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ina-foss/amalia.js",
+  "path": "LICENSE",
+  "bytes": 1096,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "iory/labanotation",
+  "path": "LICENSE",
+  "bytes": 1058,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "iptc/python-newsmlg2",
+  "path": "LICENSE",
+  "bytes": 1114,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "iptc/sports-newscodes",
+  "path": "LICENSE",
+  "bytes": 444,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "iptc/sportsml-python",
+  "path": "LICENSE",
+  "bytes": 1114,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jarikomppa/soloud",
+  "path": "LICENSE",
+  "bytes": 1170,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jiixyj/libebur128",
+  "path": "COPYING",
+  "bytes": 1059,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jorgedoiany/film-tax-credit-agent",
+  "path": "LICENSE",
+  "bytes": 817,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "juliuste/wahlrecht",
+  "path": "LICENSE",
+  "bytes": 730,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "jwagner/smartcrop.js",
+  "path": "LICENSE",
+  "bytes": 1056,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "kjhealy/nycsets",
+  "path": "LICENSE",
+  "bytes": 42,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "kraboo-labs/dsa-data",
+  "path": "LICENSE",
+  "bytes": 466,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "leev/ngx_http_geoip2_module",
+  "path": "LICENSE",
+  "bytes": 1311,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ledger/ledger",
+  "path": "LICENSE.md",
+  "bytes": 1492,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "leomccormack/Spatial_Audio_Framework",
+  "path": "LICENSE.md",
+  "bytes": 1202,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "lianemeth/bandrehearsal",
+  "path": "LICENSE",
+  "bytes": 0,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "lightning-js/blits",
+  "path": "COPYING",
+  "bytes": 9,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "linebender/resvg",
+  "path": "LICENSE-MIT",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "lmparppei/Beat",
+  "path": "LICENSE.md",
+  "bytes": 507,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "macchant/Riffdeck",
+  "path": "LICENSE",
+  "bytes": 350,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mapillary/OpenSfM",
+  "path": "LICENSE",
+  "bytes": 1292,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "markmcconnell/mai",
+  "path": "LICENSE",
+  "bytes": 1494,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "martineastwood/penaltyblog",
+  "path": "LICENCE",
+  "bytes": 1055,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mbloch/mapshaper",
+  "path": "LICENSE",
+  "bytes": 227,
+  "family": "MPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "maxmind/MaxMind-DB",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "medusajs/medusa",
+  "path": "LICENSE",
+  "bytes": 1402,
+  "family": "MIT",
+  "predicate_hit": true
+ },
+ {
+  "slug": "maxmind/mmdbinspect",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "maxmind/mm-geofeed-verifier",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "maxmind/mmdbwriter",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "meilisearch/meilisearch",
+  "path": "LICENSE",
+  "bytes": 468,
+  "family": "BSL-1.1",
+  "predicate_hit": false
+ },
+ {
+  "slug": "microsoft/PyRIT",
+  "path": "LICENSE",
+  "bytes": 1074,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "microsoft/XLIFF2-Object-Model",
+  "path": "LICENSE.txt",
+  "bytes": 1122,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mike-ady/Stenokey",
+  "path": "LICENSE.txt",
+  "bytes": 219,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "minvws/gfmodules-pseudoniemendienst-stub",
+  "path": "LICENSE.md",
+  "bytes": 439,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "muxinc/media-chrome",
+  "path": "LICENSE",
+  "bytes": 1053,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "myshell-ai/OpenVoice",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "mypaint/libmypaint",
+  "path": "COPYING",
+  "bytes": 792,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "nco/nco",
+  "path": "LICENSE",
+  "bytes": 769,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "netarchivesuite/netarchivesuite",
+  "path": "LICENSE.txt",
+  "bytes": 816,
+  "family": "LGPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "newsdev/archieml-js",
+  "path": "LICENSE",
+  "bytes": 577,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "newsdev/elex",
+  "path": "LICENSE",
+  "bytes": 585,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "newsdev/ai2html",
+  "path": "LICENSE.md",
+  "bytes": 582,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "newsdev/archieml.org",
+  "path": "LICENSE",
+  "bytes": 577,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "nflverse/nflfastR",
+  "path": "LICENSE",
+  "bytes": 57,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "nflverse/nflreadr",
+  "path": "LICENSE",
+  "bytes": 46,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "nprapps/pym.js",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "nyousefi/Fountain",
+  "path": "LICENSE",
+  "bytes": 1082,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "observablehq/framework",
+  "path": "LICENSE",
+  "bytes": 735,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "observablehq/plot",
+  "path": "LICENSE",
+  "bytes": 735,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "o3de/o3de",
+  "path": "LICENSE.txt",
+  "bytes": 1475,
+  "family": "LGPL",
+  "predicate_hit": true
+ },
+ {
+  "slug": "okfn-brasil/serenata-de-amor",
+  "path": "LICENSE",
+  "bytes": 1064,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ondyari/FaceForensics",
+  "path": "LICENSE",
+  "bytes": 1142,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "open-oni/open-oni",
+  "path": "LICENSE",
+  "bytes": 573,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "openaustralia/morph-cli",
+  "path": "LICENSE.txt",
+  "bytes": 1081,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "opencivicdata/scrapers-ca",
+  "path": "LICENSE",
+  "bytes": 1058,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "openownership/lib-cove-bods",
+  "path": "LICENSE",
+  "bytes": 990,
+  "family": "unknown",
+  "predicate_hit": true
+ },
+ {
+  "slug": "openpreserve/jhove",
+  "path": "LICENSE",
+  "bytes": 880,
+  "family": "LGPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "openpreserve/fido",
+  "path": "LICENSE.txt",
+  "bytes": 616,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "opensanctions/zavod",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "overte-org/overte",
+  "path": "LICENSE",
+  "bytes": 920,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "overvale/Textplay",
+  "path": "LICENSE",
+  "bytes": 1495,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "p55d2k/thegist",
+  "path": "LICENSE",
+  "bytes": 1050,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "paulrosen/abcjs",
+  "path": "LICENSE.md",
+  "bytes": 1135,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "petercpark/The_Uni",
+  "path": "LICENSE.txt",
+  "bytes": 211,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "pixiv/three-vrm",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "playcanvas/engine",
+  "path": "LICENSE",
+  "bytes": 1064,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "playcanvas/supersplat",
+  "path": "LICENSE",
+  "bytes": 1064,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "polarch/JSAmbisonics",
+  "path": "LICENSE",
+  "bytes": 1487,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "policykit/policykit",
+  "path": "LICENSE.md",
+  "bytes": 1050,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "projectblacklight/blacklight",
+  "path": "LICENSE",
+  "bytes": 788,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "prof-spock/LilypondToBandVideoConverter",
+  "path": "LICENSE.txt",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "pysentimiento/pysentimiento",
+  "path": "LICENSE.md",
+  "bytes": 338,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "pwinckles/rocfl",
+  "path": "LICENSE-MIT",
+  "bytes": 1057,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rafaelcaricio/scte35",
+  "path": "LICENSE",
+  "bytes": 1058,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rclone/rclone",
+  "path": "COPYING",
+  "bytes": 1095,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rdkcentral/Lightning",
+  "path": "COPYING",
+  "bytes": 7,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rdkcentral/Thunder",
+  "path": "COPYING",
+  "bytes": 7,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rdkcentral/Lightning-SDK",
+  "path": "COPYING",
+  "bytes": 7,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rdkcentral/ThunderJS",
+  "path": "COPYING",
+  "bytes": 7,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "resend/react-email",
+  "path": "LICENSE.md",
+  "bytes": 1059,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "rokudev/automated-channel-testing",
+  "path": "LICENSE",
+  "bytes": 585,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "ryanginn/rds-master",
+  "path": "LICENSE.md",
+  "bytes": 746,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sahana/eden",
+  "path": "LICENSE",
+  "bytes": 1075,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sammdot/plover-maajik",
+  "path": "LICENSE",
+  "bytes": 1095,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "salesforce/Merlion",
+  "path": "LICENSE",
+  "bytes": 1482,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "salesforce/BLIP",
+  "path": "LICENSE.txt",
+  "bytes": 1482,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sandflow/imscJS",
+  "path": "LICENSE",
+  "bytes": 1322,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sandflow/imscHRM",
+  "path": "LICENSE.txt",
+  "bytes": 1242,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sandflow/regxmllib",
+  "path": "LICENSE.txt",
+  "bytes": 1317,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sandflow/ttconv",
+  "path": "LICENSE.txt",
+  "bytes": 1287,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sbosio/rla-es",
+  "path": "LICENSE.md",
+  "bytes": 991,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "serge-community/serge",
+  "path": "LICENSE",
+  "bytes": 185,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "servo/font-kit",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "silnrsi/pysilfont",
+  "path": "LICENSE",
+  "bytes": 1127,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "socialgravity/state-of-ai-identity-licensing-2026",
+  "path": "LICENSE.md",
+  "bytes": 607,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sportsdataverse/cfbfastR",
+  "path": "LICENSE",
+  "bytes": 46,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sportsdataverse/hoopR",
+  "path": "LICENSE",
+  "bytes": 48,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sportsdataverse/hoopR",
+  "path": "LICENSE.md",
+  "bytes": 1418,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "stanfordnlp/stanza",
+  "path": "LICENSE",
+  "bytes": 603,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "streamlink/streamlink",
+  "path": "LICENSE",
+  "bytes": 1350,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "stalwartlabs/stalwart",
+  "path": "LICENSES/MIT.txt",
+  "bytes": 1023,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "sveltejs/svelte",
+  "path": "LICENSE.md",
+  "bytes": 1126,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "techhat/openrecipeformat",
+  "path": "LICENSE",
+  "bytes": 612,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-JTF-style",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-ai-writing",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-ja-technical-writing",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "textlint/textlint",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "thegetty/scores",
+  "path": "LICENSE",
+  "bytes": 40,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "theori-io/nrsc5",
+  "path": "LICENSE",
+  "bytes": 612,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "tkarabela/pysubs2",
+  "path": "LICENSE.txt",
+  "bytes": 1063,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "tmedwards/sugarcube-2",
+  "path": "LICENSE",
+  "bytes": 1341,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "tmedwards/tweego",
+  "path": "LICENSE",
+  "bytes": 1341,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "topojson/topojson",
+  "path": "LICENSE.md",
+  "bytes": 1429,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "varnishcache/varnish-cache",
+  "path": "LICENSE",
+  "bytes": 1457,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "valhalla/valhalla",
+  "path": "LICENSE.md",
+  "bytes": 44,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "vega/altair",
+  "path": "LICENSE",
+  "bytes": 1497,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "videojs/video.js",
+  "path": "LICENSE",
+  "bytes": 870,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "video-dev/hls.js",
+  "path": "LICENSE",
+  "bytes": 1338,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "videojs/videojs-contrib-ads",
+  "path": "LICENSE",
+  "bytes": 552,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "vircadia/vircadia-native-core",
+  "path": "LICENSE",
+  "bytes": 925,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "visgl/deck.gl",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "vilcans/screenplain",
+  "path": "LICENSE.txt",
+  "bytes": 1075,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "w3c-cg/tdm-reservation-protocol",
+  "path": "LICENSE.md",
+  "bytes": 434,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "w3c/dnt",
+  "path": "LICENSE.md",
+  "bytes": 152,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "w3c/imsc",
+  "path": "LICENSE.md",
+  "bytes": 152,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "vslavik/poedit",
+  "path": "COPYING",
+  "bytes": 1062,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "w3c/odrl",
+  "path": "LICENSE.md",
+  "bytes": 436,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "w3c/publ-epub-revision",
+  "path": "LICENSE.md",
+  "bytes": 167,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "wdas/SeExpr",
+  "path": "LICENSE",
+  "bytes": 583,
+  "family": "Apache-2.0",
+  "predicate_hit": true
+ },
+ {
+  "slug": "web-push-libs/web-push",
+  "path": "LICENSE",
+  "bytes": 228,
+  "family": "MPL",
+  "predicate_hit": false
+ },
+ {
+  "slug": "webmproject/libwebp",
+  "path": "COPYING",
+  "bytes": 1496,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "windytan/redsea",
+  "path": "LICENSE",
+  "bytes": 1071,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "windisch-paul/OFF-GBS",
+  "path": "LICENSE.txt",
+  "bytes": 965,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "wradlib/wradlib",
+  "path": "LICENSE.txt",
+  "bytes": 700,
+  "family": "CC",
+  "predicate_hit": false
+ },
+ {
+  "slug": "xercode/metadata-onix-lib",
+  "path": "LICENSE",
+  "bytes": 1083,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "yahyarahhawi/Spotless-Film",
+  "path": "LICENSE",
+  "bytes": 265,
+  "family": "unknown",
+  "predicate_hit": false
+ },
+ {
+  "slug": "yahoo/open_nsfw",
+  "path": "LICENSE.md",
+  "bytes": 1266,
+  "family": "BSD",
+  "predicate_hit": false
+ },
+ {
+  "slug": "yasslab/konjak",
+  "path": "LICENSE.md",
+  "bytes": 1098,
+  "family": "MIT",
+  "predicate_hit": false
+ },
+ {
+  "slug": "zappbrandigan/cwr-parser",
+  "path": "LICENSE",
+  "bytes": 555,
+  "family": "Apache-2.0",
+  "predicate_hit": false
+ },
+ {
+  "slug": "zrythm/zrythm",
+  "path": "COPYING",
+  "bytes": 273,
+  "family": "unknown",
+  "predicate_hit": false
+ }
+]

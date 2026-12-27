@@ -1,0 +1,216 @@
+[
+  {
+    "slug": "storytold/filmcraft",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE-MIT",
+    "bytes": 1101,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "ArtCraft Team and the FilmCraft contributors Permi"
+  },
+  {
+    "slug": "storytold/craft-libs",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE-MIT",
+    "bytes": 1102,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "ArtCraft Team and the craft-libs contributors Perm"
+  },
+  {
+    "slug": "GStreamer/gst-plugins-rs",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE-MIT",
+    "bytes": 1023,
+    "family": "MIT",
+    "verb": true,
+    "first": "Permission is hereby granted, free of charge, to any",
+    "holder": "notice and this permission notice shall be include"
+  },
+  {
+    "slug": "sdroege/gst-plugin-rs",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE-MIT",
+    "bytes": 1023,
+    "family": "MIT",
+    "verb": true,
+    "first": "Permission is hereby granted, free of charge, to any",
+    "holder": "notice and this permission notice shall be include"
+  },
+  {
+    "slug": "vbasky/sheathe",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE-MIT",
+    "bytes": 1073,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "Vikram Bhaskaran Permission is hereby granted, fre"
+  },
+  {
+    "slug": "Dash-Industry-Forum/livesim2",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE.md",
+    "bytes": 1786,
+    "family": "BSD",
+    "verb": true,
+    "first": "# livesim2 BSD License Agreement",
+    "holder": "in this software is being made available under the"
+  },
+  {
+    "slug": "farshidrezaei/mosaic",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 1071,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "Farshid Rezaei Permission is hereby granted, free "
+  },
+  {
+    "slug": "gravity-zero/mkvgo",
+    "trunk": "master",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 1073,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "FEREGOTTO Romain Permission is hereby granted, fre"
+  },
+  {
+    "slug": "rdkcentral/aamp",
+    "trunk": "dev_sprint_25_2",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 15157,
+    "family": "Apache-2.0",
+    "verb": true,
+    "first": "Apache License",
+    "holder": "owner or entity authorized by the copyright owner "
+  },
+  {
+    "slug": "serrss/hls-ai-analyzer",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 11357,
+    "family": "Apache-2.0",
+    "verb": true,
+    "first": "Apache License",
+    "holder": "owner or entity authorized by the copyright owner "
+  },
+  {
+    "slug": "pzanella/moq-lab",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 1071,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "Pietro Zanella Permission is hereby granted, free "
+  },
+  {
+    "slug": "sev7enITA/AudioEnhancerMAX",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 1059,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "Fd Permission is hereby granted, free of charge, t"
+  },
+  {
+    "slug": "aws-samples/packaged-vod-downloader",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 927,
+    "family": "MIT",
+    "verb": true,
+    "first": "Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+    "holder": "Amazon.com, Inc. or its affiliates. All Rights Res"
+  },
+  {
+    "slug": "popostai/popost",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 3132,
+    "family": "Apache-2.0",
+    "verb": false,
+    "first": "# Popost License",
+    "holder": "information to a user (in the web app, the canvas "
+  },
+  {
+    "slug": "dustytools/fotofly",
+    "trunk": "master",
+    "status": "read",
+    "cell": "license.md",
+    "bytes": 2648,
+    "family": "Ms-PL",
+    "verb": false,
+    "first": "## Microsoft Public License (Ms-PL)",
+    "holder": "law. A \"contribution\" is the original software, or"
+  },
+  {
+    "slug": "Subtitld/subtitld",
+    "trunk": "master",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 35085,
+    "family": "GPL-3/AGPL-3",
+    "verb": false,
+    "first": "GNU GENERAL PUBLIC LICENSE",
+    "holder": "Free Software Foundation, Inc. <http://fsf.org/> E"
+  },
+  {
+    "slug": "velocityzen/Plays",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 1066,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "dubs LLC Permission is hereby granted, free of cha"
+  },
+  {
+    "slug": "Fazzani/grab",
+    "trunk": "master",
+    "status": "NO GRANT FILE at 135 cells"
+  },
+  {
+    "slug": "hominluo/omarchy-podcast",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 1066,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "Homin Luo Permission is hereby granted, free of ch"
+  },
+  {
+    "slug": "ishandutta2007/Awesome-Media-Asset-Management",
+    "trunk": "main",
+    "status": "read",
+    "cell": "LICENSE",
+    "bytes": 1068,
+    "family": "MIT",
+    "verb": true,
+    "first": "MIT License",
+    "holder": "Ishan Dutta Permission is hereby granted, free of "
+  }
+]

@@ -10,6 +10,16 @@ instrument that was built to honour them.
 175-D4 is honoured: a 429 is NOT a 404. Every 429 is recorded and re-probed serially afterwards.
 Trunks are reused from the committed refingerprint.json -- no ls-remote is re-spent (147-R3).
 """
+# ---- pass 179, nomination 3: THE SPELLING SPACE IS IMPORTED, NOT TYPED ----------------------
+# The list below is kept as PROVENANCE -- it is what this script ran with when its committed JSON
+# was produced -- and is no longer the live space. `compose/code/spellings.py` is the single
+# definition; it fixes 176-D2 (COPYRIGHT sorted last, asserted at import) and 179-R1 (the
+# extension-case asymmetry: the old EXTS uppercased `.MD` and nothing else, so `LICENSE.TXT` was
+# not a cell of the "complete" product and six grants were sitting behind it).
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..")))
+from spellings import SPELL as _SPELL_SHARED, assert_ordering as _assert_ordering
+
 import json, os, re, subprocess, sys, collections
 from concurrent.futures import ThreadPoolExecutor
 

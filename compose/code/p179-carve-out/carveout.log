@@ -1,0 +1,28 @@
+  sealed population: 431 (slug,path) pairs / 427 slugs   [nomination said >= 1,000 already fetched]
+   ... 40/431
+   ... 80/431
+   ... 120/431
+   ... 160/431
+   ... 200/431
+   ... 240/431
+   ... 280/431
+   ... 320/431
+   ... 360/431
+   ... 400/431
+
+  READ: 430 of 431    not read: {'404': 1}
+  `trademark` ANY                    : 69
+  `trademark` after Apache-6 removed : 69   <-- the boilerplate discriminant
+    does_not_apply_to      any=   3  non-boilerplate=   3
+    property_of            any=   3  non-boilerplate=   3
+    may_not_be_reproduced  any=   1  non-boilerplate=   1
+    excluding              any=   0  non-boilerplate=   0
+    except_the             any=   7  non-boilerplate=   7
+    trademark              any=  69  non-boilerplate=  69
+    logo                   any=  15  non-boilerplate=  15
+    font                   any=   2  non-boilerplate=   2
+    typeface               any=   0  non-boilerplate=   0
+    theme                  any=   1  non-boilerplate=   1
+    assets                 any=  33  non-boilerplate=  33
+
+  CANDIDATES for hand-reading: 44

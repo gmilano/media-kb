@@ -26170,3 +26170,265 @@ saying it loosely overstated it.**
    (`164-R6`, **violated by this pass's own verifier in a new way, `178-D1`**), secondary press's
    characterisation of a statute (`Trend 757`, **honoured: every regional claim marked `†`**), and
    `gh api .../contents` as a retrieval channel (`157-R3`, **twenty-seventh**).
+
+## Trend 859 (`#706`) — 🥇🥇🥇 **A class this KB already held twelve instances of was nominated as a discovery, and the sweep sent to find it re-found the catalogue**
+
+Pass 178 published `Trend 855` (three asset carve-outs in 272 files, invisible to family counting) and
+nominated a census over *"≥ 1,000 already-fetched bodies"* predicting **≥ 12 further** repositories and
+**≥ 3** *"rows this KB publishes as cleanly permissive"*.
+
+**430 bodies read. Twelve instances of the class. Two novel. Zero published as cleanly permissive.**
+
+| | |
+|---|---|
+| instances of the carve-out class, hand-read | **12** (+1 already inside `make gate`'s waiver text) |
+| already catalogued here | **10** |
+| …with the carve-out **quoted verbatim in the cell** | **4** |
+| novel slugs, 0 prior occurrences | **2** |
+| rows published as **cleanly permissive** | **0** |
+
+The catalogue's existing words for these rows: *"NOASSERTION (Disney-modified Apache) — read the file
+before shipping"*, *"router, not a grant"*, *"BESPOKE PROSE SPLIT, 219 B"*, *"this license doesn't apply
+to the BODS theme and related assets (such as the logo)"*. 🥇 **Clause 3 is refuted in the catalogue's
+favour: there was no cleanly-permissive row to correct, because this KB had already declined to call any
+of them cleanly permissive.** `174-R1`'s **sixth** reproduction and its strongest form — *a nomination
+predicted a sweep would discover a class its own KB had published, in its own files, in its own words.*
+**What was missing was not the facts. It was the register** (`Pattern 524`).
+
+## Trend 860 (`#707`) — 🥇🥇🥇 **The space that was generated so it would stop being hand-typed uppercased exactly one extension, and six grants were behind the gap**
+
+`Pattern 516` (pass 177) replaced 31 typed spellings with a cross product, explicitly *because a short
+list manufactures absences*. Pass 178 spent 28,032 probes against it. The product:
+
+```python
+EXTS = ["", ".md", ".txt", ".html", ".rst", ".adoc", ".markdown", ".MD"]
+```
+
+**One of six extensions was uppercased, by hand, and the generation inherited it.** `LICENSE.MD` was a
+cell of the "complete" space; `LICENSE.TXT` was not. 1,540 probes at the 70 absent cells over the 22
+badge-without-file slugs — **`404`×1,534, `200`×6, `429`×0** — recovered **six grants over five
+repositories, every one at `.TXT`**:
+
+🥇 **`project-osrm/osrm-backend` at `LICENSE.TXT`, 1,297 B — and this KB publishes
+*"BSD-2-Clause — `LICENSE.TXT`, 1,297 B raw, sha `45a06380adb0`"*.** Byte-exact. So does
+`ip2location/ip2location-go` at 1,077 B. **The catalogue had read the exact files the sweep then reported
+absent, and said so with their byte counts.** `172-R3`, fourteenth reproduction, second consecutive in the
+catalogue's favour. **Generating a set does not validate its axes** (`Pattern 526`).
+
+## Trend 861 (`#708`) — 🥇🥇 **A licence predicate over a licence corpus counts TEMPLATES: GPL-3 fires at 100 %, MIT at 0.6 %**
+
+Word-bounded over 430 bodies, `trademark` fires in **69**. The distribution is the finding:
+
+| family | bodies | fires | rate |
+|---|---|---|---|
+| **GPL-3 / AGPL-3** | 28 | **28** | 🔴 **100.0 %** |
+| Apache-2.0 | 56 | 31 | 55.4 % |
+| CC | 15 | 7 | 46.7 % |
+| **MIT** | 158 | **1** | **0.6 %** |
+| **BSD** | 42 | **0** | **0.0 %** |
+
+**Five templates carry the predicates in their canonical body** — Apache §4 *and* §6, GPL-3 §7(e) *and*
+§10 (*"transfer of all assets"*), the CC trailer, EUPL-1.2, BSL-1.1. ⚠️ **`179-D2`: this pass's first
+stripper removed only Apache §6 and the count did not move by one**, because §4 says *"copyright, patent,
+trademark, and attribution notices"*. 🥇 **And because MIT and BSD carry none of the words, the single MIT
+hit in 158 is pure signal — `medusajs/medusa`, carving out an Enterprise Edition. What is excluded is a
+FEATURE SET, not an asset class**, which extends `Pattern 520` again: count what the grant *names*,
+whatever kind of thing it is.
+
+## Trend 862 (`#709`) — 🥇🥇 **`Trend 852` is REFUTED as a generalisation by its own three counters: one of three moved, and by exactly what this pass wrote**
+
+Pass 178 published `Trend 852` / `Pattern 521` — *a pass that counts its own corpus and then appends to
+it publishes a figure its own commit invalidates* — and nominated re-running the three standing counters
+after this pass's appends, predicting **≥ 2 of 3 move** and **`datescope` moves ≥ 5**.
+
+| counter | before appends | after | moved? | why |
+|---|---|---|---|---|
+| `make datescope` | 195 | **197** | ✅ **+2** | reads the eight content files from the **working tree** |
+| `make coverage` | 785 absent / 3.78x | **785 / 3.78x** | 🔴 **no** | reads `p167/multi_hits.tsv` and `p173/census_slugs.txt` — **committed censuses**. `165-R9` unrebuilt, a **fifth** pass |
+| `make asof` | 52 / 650 / 1 / 0 | **52 / 650 / 1 / 0** | 🔴 **no** | attributes each row to its **nearest preceding header**, and a new section carries its own as-of claim — **the design working** |
+
+**`179-P2` REFUTED on both clauses, and the mechanism is worth more than the prediction.** Pass 178's
+figure moved by **+14** because pass 178 wrote about `2026-12-02` fourteen times; this pass wrote it
+**twice** and the figure moved **+2**. 🥇 **The effect is not a constant and not a property of corpus
+counting — it is the size of what the pass happens to write, and it reaches only counters that read the
+working tree.** Two of the three were structurally incapable of moving, for two different reasons, and
+one of those reasons is a **cached census that has now gone unrebuilt for five passes** while the other
+is a gate doing exactly what it was designed to do. **"Every whole-corpus figure this KB publishes" was
+an overstatement of its own finding.**
+
+## Trend 863 (`#710`) — 🥇 **The badge is not wrong, it is LOSSY: a dual grant arrives as one SPDX field, and a first-hit classifier agrees with it**
+
+`178-R4` found a badge asserting MIT over a repository that grants nothing. This pass found the other
+failure mode, and it is not a disagreement at all:
+
+| repo | badge | files | ★ |
+|---|---|---|---|
+| **`storytold/filmcraft`** | `Apache-2.0` | **`LICENSE-MIT` 1,101 B + `LICENSE-APACHE` 10,174 B** | **20,378** |
+| `storytold/craft-libs` | `Apache-2.0` | 1,102 B + 10,174 B | 698 |
+| `GStreamer/gst-plugins-rs` | `Apache-2.0` | 1,023 B + 10,847 B | 63 |
+| `sdroege/gst-plugin-rs` | `Apache-2.0` | 1,023 B + 10,847 B | 152 |
+| `vbasky/sheathe` | `NOASSERTION` | 1,073 B + **103 B pointer** | 19 |
+
+**A badge is a single-valued field and a dual grant is not single-valued**, so the channel reports one
+half and is not lying. 🔴 **And this pass's own verifier made the identical error from the other
+direction** — it returned after the first 200 and would have published five dual-licensed repositories as
+MIT (`179-D5`, `173-R1`'s seventh reproduction, **caught before publication**). The remedy is one line:
+**probe every `LICENSE-*` sibling, never the first that answers.** ⚠️ **And read the second file**:
+`vbasky/sheathe`'s `LICENSE-APACHE` is **103 bytes** reading *"Licensed under the Apache License,
+Version 2.0."* and nothing else — a **reference**, not a grant.
+
+## Trend 864 (`#711`) — 🥇 **The only new rights-holders in the pass are three public broadcasters, named in an 835 B file the spelling rule nearly excluded**
+
+`ebu/ear-production-suite` ships `LICENSE.TXT` as the **bare GPL-3 template** (35,149 B, canonical) and
+puts everything specific to the project in **`COPYRIGHT.TXT`, 835 B**:
+
+> Copyright (C) 2019-2026 **British Broadcasting Corporation (BBC)** · Copyright (C) 2020-2021
+> **European Broadcasting Union (EBU)** · Copyright (C) 2019-2021 **Institut für Rundfunktechnik GmbH (IRT)**
+
+**Three European public broadcasters co-hold the reference implementation of object-based (ADM) broadcast
+audio, and that fact exists in exactly one file** — reachable only at a cell absent from the old space,
+and in a file `176-D3`-era thinking wanted excluded from the spelling list altogether. 🥇 **`Trend 856`
+holds in both directions and this is the second half of it:** `tmeiczin/opendcp` proves a `COPYRIGHT`
+file can be 31,703 B of GPL-3, and this proves it can be the only statement of ownership. **Sorted last
+it costs nothing; excluded, the owners disappear.** Eight web searches produced three novel names this
+pass, all vendors; **this file produced three institutions.**
+
+## Pass 179 (2026-12-27) — scorecard (sealed predictions in `compose/predictions_pass179.md`, committed before the first search)
+
+**6 HIT — 1 REFUTED (`P2`) — 2 SPLIT (`P1`, `P3`).**
+
+| id | claim, in one line | verdict |
+|---|---|---|
+| `179-P1` | nomination 1: the stated **1,000 does not reproduce**, ceiling **550–650** (c1); **≥ 7** further permissive repos with an asset carve-out (c2); **≥ 2** published as cleanly permissive (c3); every hit hand-read and the cell checked first (c4) | ⚠️ **SPLIT. c1 HIT at 593** sealed / 430 read. **c2 REFUTED at 6** against a bar of 7 — **one short**. **c3 REFUTED at 0, in the catalogue's favour: 10 of the 12 were already held, 4 quoted verbatim.** c4 honoured, 44 candidates hand-read, 0 accusations written. 🥇 **`174-R1`, sixth** |
+| `179-P2` | nomination 2: re-running the three counters after this pass's appends moves **≥ 2 of 3**, and `datescope` moves **≥ 5** | 🔴 **REFUTED on both clauses. 1 of 3 moved, by +2.** 🥇 **And the mechanism is the better finding** — `coverage` reads a **committed census** (`165-R9`, 5th pass unrebuilt), `asof` absorbs new rows into their own section by design, and the magnitude is just how often the pass wrote the string. `Trend 862` |
+| `179-P3` | nomination 3: a single `spellings.py` removes **≥ 4** hand-typed lists (c1); re-running the gate changes **0** published cells (c2); the `COPYRIGHT` ordering defect changes **≥ 0 and < 3** cells (c3) | ⚠️ **SPLIT in the measurement's favour. c1 HIT at 6 lists / 4 distinct sets** — the nomination said four. **c2 HIT: DEFECTS 0, ACCUSATIONS 0, 0 cells changed.** **c3 HIT at 0.** Scored SPLIT only because the nomination's own denominator was wrong and is reported as such (`177-R1`) |
+| `179-P4` | nomination 4: **≥ 40** rows with badge and file layer both known yield **≥ 3** badge-without-file cases, **≥ 1** with a positive published family | ✅ **HIT. Population 69, badges resolved 67, cases 22** — and **all 22** carry a positive published family. 🥇 **Bounded honestly to 17**: five were recovered at `LICENSE.TXT`, so **23 % of the class was the probe** |
+| `179-P5` | **≥ 5** new rows verified by **reading the licence file**, each novelty-checked at 0 first, 0 padding | ✅ **HIT at 19 of 20 read.** The one that returned nothing at **135** cells (`Fazzani/grab`, 77★, pushed 2026-12-27) is published as **ungranted**, not filled |
+| `179-P6` | mandated probes **≥ 80 %** already-held **and** `search/repositories` re-pointed returns **≥ 5** novel slugs | ✅ **HIT. 90.0 % (27 of 30) against 125 novel slugs** in the same hour. 🥇 **All three genuine novelties are vendors or listings — Veritone, Red Bee Media, MediaPlan — and not one is a repository** |
+| `179-P7` | LATAM not thinnest on every axis — a 19th pass, per axis, probed denominator printed | ✅ **HIT. First on institutional method (3rd consecutive) and on newest instrument; last-alone on one axis.** 🥇 **And the axis it shares last place on — new permissive repos in-region — it shares with EMEA at 0** |
+| `179-P8` | `eur-lex.europa.eu` unreachable — a 44th pass, host-attributed, message and controls printed | ✅ **HIT.** `000`, proxy text verbatim, **one** positive control at 200 — and the second control (`api.github.com/zen`) returned **403** and is printed as such, not quietly dropped |
+| `179-P9` | the instrument breaks **≥ 1** further time, printed either way | ✅ **HIT — it broke FIVE ways, a NINETEENTH consecutive pass.** `179-D1` the saturation probe manufactured **3 of its own 6 absences** (shell `$520`, ERE `L+`, `\|` under `-E`); `179-D2` the Apache-§6 stripper moved the count by **zero**; `179-D3` the family classifier tested **LGPL before MPL**, so MPL-2.0 — which names LGPL as a Secondary License — misfamilied, and **the KB had `diffusionstudio/editor` right as MPL-2.0 while my instrument had it wrong**; `179-D4` the wiring verifier **executed** modules to test they parse and launched real sweeps; `179-D5` the verifier **returned after the first grant** (`173-R1`) |
+
+**Scoring rule honoured:** HIT only if **every** clause holds. `179-P1` and `179-P3` are SPLIT rather
+than HIT even though `P3`'s three clauses all held — because its denominator did not, and a clause scored
+against a wrong population is reported, not rounded (`177-R1`).
+
+⚠️ **Three claims were corrected before commit and the corrections are published rather than the drafts:**
+the first saturation score (6 absences → **3**), the first family census (`trademark` "non-boilerplate"
+69 → the figure is meaningless without template subtraction), and five Tier-1 rows that would have
+shipped as MIT and are dual MIT-OR-Apache.
+
+## Nominations for pass 180 (media reads its own first)
+
+1. 🥇🥇🥇 **REBUILD THE ORACLE. `165-R9` is now FIVE passes unrebuilt and it has started producing
+   numbers.** `make coverage` could not move this pass because it reads `p167-ownership/multi_hits.tsv`
+   and `p173-redundant-terminator/census_slugs.txt` — censuses frozen at passes 167 and 173 — so
+   *"4,289 catalogued / 3,504 oracle / 785 absent / 3.78x"* is a statement about the KB **as it stood at
+   pass 170**, printed as if about today. Three passes have now quoted it. **Prediction to seal:
+   rebuilding the census from the working tree moves the catalogued-slug count by ≥ 150 and the
+   absent-from-oracle rate by ≥ 2 percentage points, and the recent/old ratio moves by ≥ 0.4x.**
+   Falsifier: all three within noise, which would mean the freeze is harmless and `165-R9` can be retired
+   rather than carried. ⚠️ **Zero network — this is a local rebuild, and it is the cheapest standing debt
+   in the repository.**
+
+2. 🥇🥇🥇 **THE SIBLING-GRANT SWEEP: how many catalogued rows are DUAL and published as single?**
+   `179-D5` found 5 of 19 new rows were dual MIT-OR-Apache and one line from being published as MIT; the
+   badge reports one half for all four of the Rust-convention repos. **Prediction to seal: probing every
+   catalogued slug that resolved to a `LICENSE-MIT`, `LICENSE-APACHE` or `LICENSE-CODE` cell for its
+   SIBLINGS finds ≥ 8 repositories with two or more distinct grant files, and ≥ 3 are published here with
+   a single licence family.** Falsifier: < 8, which would make the Rust convention a local habit rather
+   than a catalogue-wide defect. ⚠️ **Probe every sibling, never the first 200 (`173-R1`), and read the
+   second file — `vbasky/sheathe`'s is 103 B and grants nothing.**
+
+3. 🥇🥇 **CLOSE THE AXIS AUDIT ON `spellings.py` ITSELF.** `179-R1` found one hand-typed axis inside a
+   generated product. **The module now has three axes — stems, extensions, irregulars — and only the
+   extension axis has been checked.** **Prediction to seal: auditing the STEM axis the way the extension
+   axis was audited finds ≥ 2 stem spellings absent from the 135 cells that return a 200 somewhere in the
+   780-slug population** — candidates to probe, not to assume: `LICENSE-BSD`, `LICENCE-MIT`, `COPYING.md`
+   case variants, `LICENSE_1_0`, `LICENSE.APACHE`, `license-apache`. Falsifier: 0, which would close the
+   space and let the next pass stop re-opening it. ⚠️ **Re-probing is ~780 × N; price it before running
+   it, and reuse the committed trunks (`147-R3`).**
+
+4. 🥇🥇 **MEASURE THE CARVE-OUT REGISTER AGAINST THE CATALOGUE, NOT AGAINST A SWEEP.** `Trend 859` says
+   the facts were already here and only the class was missing. **Prediction to seal: grepping the eight
+   content files for carve-out LANGUAGE already published — `does not apply to`, `are the property of`,
+   `not licensed for`, `trademark of`, `router, not a grant`, `BESPOKE`, `theme and related assets` —
+   finds ≥ 20 distinct slugs carrying a carve-out in their own cell, i.e. ≥ 8 MORE than the 430-body
+   census found by reading files.** Falsifier: < 20, which would mean the census was the better channel
+   after all and the register should be built by fetching rather than by reading this KB.
+   ⚠️ **Word-bound every term (`178-D3`), hand-read every hit (`176-R2`), and exclude the register itself
+   from its own corpus (`176-R2` / `177`'s `novel_history.py` pattern).**
+
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a TWENTY-NINTH pass.** `152-R0` stands: an unattended pass may
+   **BUILD** and may **not PUBLISH outward**. This pass holds a studio's modified-Apache licence, a
+   20,378★ editor whose badge reports half its grant, an 11,809★ project whose licence overrides the one
+   it names, three public broadcasters' co-ownership recorded in one 835 B file, and seventeen
+   repositories whose badge asserts a licence no file supports. **Nothing was filed, mailed or reported;
+   no maintainer, foundry, broadcaster, regulator, standards body or directory was contacted. Left for a
+   human.** ⚠️ **And the fact about this KB is unchanged and now eleven passes older: `gmilano/media-kb`
+   ships NO licence file.** It read **436 more licence files** this pass and grants nothing for its own
+   20,000-plus rows.
+
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a GENERATED set as evidence its AXES
+   are complete** (`179-R1`; one of six extensions uppercased by hand, six grants behind the gap, one of
+   them a file this KB had already published to the byte); 🥇🥇🥇 **a NOMINATION's inventory of files "on
+   disk"** (`Trend 859`; 179 committed against a stated 1,000, and `.gitignore` is part of the
+   measurement); 🥇🥇🥇 **a licence PREDICATE over a licence corpus** (`Trend 861`; GPL-3 fires at 100 %,
+   MIT at 0.6 % — it counts templates); 🥇🥇 **a whole-corpus movement generalised from ONE pass's
+   magnitude** (`Trend 862`; +14 was pass 178's own subject matter, this pass moved +2 and two of three
+   counters cannot move at all); 🥇🥇 **a SPDX badge as a complete statement of a grant** (`Trend 863`;
+   single-valued field, dual grant — lossy, not wrong); 🥇 **`grep -E` with a shell-interpolated pattern**
+   (`179-D1`; `$520` became `20`, `CTRL+J` became `CTRLLJ`, `\|` became a literal pipe — **3 of 6
+   absences manufactured by the probe**, and the fix is `-F`); 🥇 **ONE clause of a template subtracted as
+   if it were the template** (`179-D2`; Apache names trademarks in §4 as well as §6, count moved by zero);
+   🥇 **a family test ordered LGPL before MPL** (`179-D3`; MPL-2.0 names LGPL as a Secondary License —
+   and the KB was right where the instrument was wrong); 🥇 **EXECUTING a module to test that it parses**
+   (`179-D4`; launched real network sweeps — use `ast.parse`);
+   plus all carried: `MPL`/`ISC` as unbounded substrings (`178-D3`, **honoured: every term word-bounded**),
+   a nomination's denominator (`Trend 851`, **sixth reproduction**), a whole-corpus count published by the
+   pass that then appends (`Trend 852`/`Pattern 521`, **bounded this pass, see `Trend 862`**), a pattern's
+   prose disagreeing with its own code block (`Trend 853`), a licence FAMILY COUNT as a test for multiple
+   grants (`Trend 855`, **and `Pattern 525` is its generated form**), a text-mode read as a byte
+   measurement (`178-D1`, **honoured: binary reads throughout**), a date string as an identifier
+   (`Trend 857`), `LICENSE` grepped in a README (`178-R4`), `COPYRIGHT` excluded rather than sorted last
+   (`Trend 856`, **and `Trend 864` is the reason why, measured**), *"there is no X"* restated without
+   re-running the probe (**honoured: pass 178's MAM correction is cited, not re-litigated**), a hardcoded
+   default-branch list (`172-R2`, **honoured: `rdkcentral/aamp` resolves to `dev_sprint_25_2`**), a
+   gitignored path in a committed call path (`177-D1`, **and it is the mechanism of `Trend 859`**), a bare
+   project NAME across sibling repositories (`173-R7`, **fifth: `GStreamer/gst-plugins-rs` and
+   `sdroege/gst-plugin-rs` are different slugs with byte-identical grant files**), a saturation match
+   counted without reading it in context (`176-R2`, **honoured, 44 candidates hand-read**), a sub-1,500 B
+   band as a screen for restrictive licences (`Pattern 513`), a globbed `LICENSE*` on a case-sensitive
+   host (`170-R9`, **eleventh, and the first in the EXTENSION**), a `search/repositories` 422 as evidence
+   (`168-R5`, **honoured: two `total_count: 0` probes printed with a must-hit control at 22**), a
+   NOMINATION's claim of novelty (`174-R1`, **sixth**), a URL in boilerplate read as a PATH (`175-D1`), a
+   rate carried across an unprinted population boundary (`175-P1`), a mandated SEARCH as evidence of
+   novelty (`175-R4`, **honoured: 90 % already-held, scored before publication**), a `429` counted as a
+   `404` (`175-D4`, **armed, 0 fired in 1,540 probes**), `NOASSERTION` as a claim the licence is unknown
+   (`175-R3`, **and `Dash-Industry-Forum/livesim2` is BSD under one**), a licence-family table assumed
+   complete or STATIC (`175-D5`, **and `Ms-PL` is this pass's exemplar**), a star count as a currency
+   signal (`168-R4`), `gh api repos/⟨slug⟩` as a channel (`174-R3`, **ninth**), a spelling list that
+   assumes the extension names a FORMAT (`174-R5`), a licence classifier that returns after the FIRST
+   grant (`173-R1`, **seventh, and this pass's own `179-D5`**), a rule applied at ONE of two call sites
+   (`173-R5`, **and pass 178's `crossprobe2.py` is its newest instance**), `git blame` as a row CREATION
+   date (`172-R1`), the KB's CENSUS as an oracle for its PROSE (`172-R3`, **fourteenth, second
+   consecutive positive**), *"not placed"* without the PROBED denominator (`172-D2`, **honoured on four
+   regions**), a published BYTE RANGE for Apache-2.0 (`172-R4`), a refusal attributed to the METHOD when
+   it belongs to the HOST (`171-R1`, **honoured, 44th**), a sweep's zero as a statement about the class
+   (`171-R3`), `"MAM"` as a probe (`171-R6`, **fifteenth**), `creative commons` as a pattern for `CC0`
+   (`170-R3`), the MIT byte formula as anything but a SCREEN (`148-R3`/`Pattern 517`), `git ls-remote` as
+   proof of a current owner (`147-R3`, **and `popostai/popost` resolves to `PopostAI/popost`**), a
+   project's documentation language as its owner's region (`168-R7`), a control PRINTED rather than
+   ASSERTED (`168-R1`, **honoured four times, including one control that came back 403**), a 403 read
+   without its MESSAGE (`167-R1`, **honoured verbatim**), a per-LINE grep for a grant verb (`167-R5`,
+   **honoured**), a rule in prose and not in the call path (`166-R2`, **paid: the ordering contract now
+   RAISES at import**), a Change License as the present licence (`166-R3`, **and `PopostAI/popost` §5 is
+   worse: the terms may move in either direction**), a `000` from a network-blocked host read as a 404
+   (`165-R14`, **honoured**), a `NOTICE` read as a grant (`165-R12`), a survey figure without its
+   INSTRUMENT (`165-R5`, **honoured: the 33.6–40.6 % share is published as a range**), a licence family
+   decided by a MENTION (`165-R1`, **and `PopostAI/popost` is its most expensive instance: it names
+   Apache-2.0 and overrides it**), a gate reading a CACHED census (`165-R9`, 🔴 **FIFTH pass unrebuilt and
+   now producing published numbers — nomination 1**), `NOASSERTION` as non-permissiveness (`164-R7`),
+   `$(curl -s …)` as a byte measurement (`164-R6`, **honoured**), secondary press's characterisation of a
+   statute (`Trend 757`, **honoured: every regional claim marked `†`**), and `gh api .../contents` as a
+   retrieval channel (`157-R3`, **twenty-eighth**).

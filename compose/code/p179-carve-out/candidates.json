@@ -1,0 +1,1020 @@
+[
+ {
+  "slug": "0xsline/openchatcut",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 34523,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "airensoft/ovenmediaengine",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 34453,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "akaunting/akaunting",
+  "path": "LICENSE.txt",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 3654,
+  "first": "License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved.",
+  "pred": {
+   "trademark": 3,
+   "logo": 3
+  },
+  "pred_no_apache6": {
+   "trademark": 3,
+   "logo": 3
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "bbc/audiowaveform",
+  "path": "COPYING",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 35147,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "borealsystems/director",
+  "path": "license.md",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 32473,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "celestegau/publielectoral-mobile-app",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 35141,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "cgwire/awesome-cg-vfx-pipeline",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 21581,
+  "first": "License: CC-BY-SA-3.0",
+  "pred": {
+   "except_the": 1,
+   "trademark": 4,
+   "logo": 1
+  },
+  "pred_no_apache6": {
+   "except_the": 1,
+   "trademark": 4,
+   "logo": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 3
+ },
+ {
+  "slug": "cvlab-kaist/videomama",
+  "path": "License.md",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 17688,
+  "first": "# Attribution-NonCommercial 4.0 International",
+  "pred": {
+   "except_the": 1,
+   "trademark": 3,
+   "logo": 1
+  },
+  "pred_no_apache6": {
+   "except_the": 1,
+   "trademark": 3,
+   "logo": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 3
+ },
+ {
+  "slug": "europeana/metis-framework",
+  "path": "LICENSE.MD",
+  "ref": "develop",
+  "http": "200",
+  "read": true,
+  "bytes": 13675,
+  "first": "# European Union Public Licence v. 1.2",
+  "pred": {
+   "trademark": 2
+  },
+  "pred_no_apache6": {
+   "trademark": 2
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 1
+ },
+ {
+  "slug": "faisalman/ua-parser-js",
+  "path": "LICENSE.md",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 32095,
+  "first": "# GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "frappe/erpnext",
+  "path": "license.txt",
+  "ref": "develop",
+  "http": "200",
+  "read": true,
+  "bytes": 35149,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "frappe/hrms",
+  "path": "license.txt",
+  "ref": "develop",
+  "http": "200",
+  "read": true,
+  "bytes": 34916,
+  "first": "### GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "globaleaks/globaleaks",
+  "path": "LICENSE",
+  "ref": "stable",
+  "http": "200",
+  "read": true,
+  "bytes": 41172,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "logo": 2,
+   "font": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "logo": 2,
+   "font": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": true,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 4
+ },
+ {
+  "slug": "hehehai/audiosmith",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 34523,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "inertia42/omegat-openaitrans-plugin",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 35146,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "infoamazonia/amazonia-minada",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 34523,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "jbm-home/rustle3d",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 35149,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "jocketf/fimfarchive",
+  "path": "license.md",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 34893,
+  "first": "# GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "jorensix/panako",
+  "path": "license.txt",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 32385,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "mrtero22/9eye",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 34523,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "mtg/essentia",
+  "path": "COPYING.txt",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 31773,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "muckrock/documentcloud",
+  "path": "license.md",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 34520,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "muckrock/muckrock",
+  "path": "license.md",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 34520,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "ndl-lab/ndlkotenocr_cli",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 18656,
+  "first": "Attribution 4.0 International",
+  "pred": {
+   "except_the": 1,
+   "trademark": 3,
+   "logo": 1
+  },
+  "pred_no_apache6": {
+   "except_the": 1,
+   "trademark": 3,
+   "logo": 1
+  },
+  "apache6": false,
+  "has_rule_split": true,
+  "tail_len": 1067,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 3
+ },
+ {
+  "slug": "ndl-lab/ndlocr_cli",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 18574,
+  "first": "Copyright (c) 2023, National Diet Library, Japan.",
+  "pred": {
+   "except_the": 1,
+   "trademark": 3,
+   "logo": 1
+  },
+  "pred_no_apache6": {
+   "except_the": 1,
+   "trademark": 3,
+   "logo": 1
+  },
+  "apache6": false,
+  "has_rule_split": true,
+  "tail_len": 944,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 3
+ },
+ {
+  "slug": "papermanu/splash",
+  "path": "License.md",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 34940,
+  "first": "# GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "podcastindex-org/podcast-namespace",
+  "path": "COPYING.txt",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 7048,
+  "first": "Creative Commons Legal Code",
+  "pred": {
+   "trademark": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 1
+ },
+ {
+  "slug": "popostai/popost",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 3132,
+  "first": "# Popost License",
+  "pred": {
+   "does_not_apply_to": 1,
+   "logo": 1,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "does_not_apply_to": 1,
+   "logo": 1,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 3
+ },
+ {
+  "slug": "renakoni/voicebag",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 34020,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "sigil-ebook/sigil",
+  "path": "COPYING.txt",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 35147,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "solvespace/solvespace",
+  "path": "COPYING.txt",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 35148,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "stewlg/craftservices",
+  "path": "LICENSE",
+  "ref": "public-github-stewlg",
+  "http": "200",
+  "read": true,
+  "bytes": 35147,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "sushant354/lawsofindia",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 35141,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "thecoldblooded/openmontage",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 34523,
+  "first": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "tugkanboz/awesome-ai-testing",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 7169,
+  "first": "Creative Commons Legal Code",
+  "pred": {
+   "trademark": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 1
+ },
+ {
+  "slug": "weareavp/fixity",
+  "path": "License.md",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 35935,
+  "first": "# Fixity Copyright",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "yoyicue/omegat-tencent-plugin",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 35147,
+  "first": "GNU GENERAL PUBLIC LICENSE",
+  "pred": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "trademark": 2,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "Ramo212121/diyarbakir-sinema-ofisi",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 726,
+  "first": "Copyright (c) 2026 Ramazan Karahan and Diyarbak\u0131r Sinema Ofisi. All rights reserved.",
+  "pred": {
+   "property_of": 1,
+   "logo": 1
+  },
+  "pred_no_apache6": {
+   "property_of": 1,
+   "logo": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "RyanDsilva/segue",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 1108,
+  "first": "Copyright \u00a9 2026 Ryan Rony Dsilva. All rights reserved.",
+  "pred": {
+   "except_the": 1,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "except_the": 1,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 2
+ },
+ {
+  "slug": "blackbeardred/props-inventory",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 692,
+  "first": "Copyright \u00a9 2026 Arjun Allen Bhatkhande, doing business as Propolis.",
+  "pred": {
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 1
+ },
+ {
+  "slug": "guardian/frontend",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 723,
+  "first": "Copyright 2015-2020 Guardian News & Media Ltd",
+  "pred": {
+   "property_of": 1,
+   "may_not_be_reproduced": 1,
+   "font": 1
+  },
+  "pred_no_apache6": {
+   "property_of": 1,
+   "may_not_be_reproduced": 1,
+   "font": 1
+  },
+  "apache6": false,
+  "has_rule_split": true,
+  "tail_len": 145,
+  "tail_has_signal": true,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 3
+ },
+ {
+  "slug": "o3de/o3de",
+  "path": "LICENSE.txt",
+  "ref": "development",
+  "http": "200",
+  "read": true,
+  "bytes": 1475,
+  "first": "OPEN 3D ENGINE LICENSING",
+  "pred": {
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": false,
+  "tail_len": 0,
+  "tail_has_signal": false,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 1
+ },
+ {
+  "slug": "openownership/lib-cove-bods",
+  "path": "LICENSE",
+  "ref": "master",
+  "http": "200",
+  "read": true,
+  "bytes": 990,
+  "first": "Cove - COnvert Validate & Explore",
+  "pred": {
+   "logo": 1,
+   "theme": 1,
+   "assets": 1
+  },
+  "pred_no_apache6": {
+   "logo": 1,
+   "theme": 1,
+   "assets": 1
+  },
+  "apache6": false,
+  "has_rule_split": true,
+  "tail_len": 920,
+  "tail_has_signal": true,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 3
+ },
+ {
+  "slug": "videojs/video.js",
+  "path": "LICENSE",
+  "ref": "main",
+  "http": "200",
+  "read": true,
+  "bytes": 870,
+  "first": "Copyright 2025-present Video.js contributors",
+  "pred": {
+   "trademark": 2
+  },
+  "pred_no_apache6": {
+   "trademark": 2
+  },
+  "apache6": false,
+  "has_rule_split": true,
+  "tail_len": 198,
+  "tail_has_signal": true,
+  "bespoke_signal": true,
+  "n_pred_no_boiler": 1
+ }
+]

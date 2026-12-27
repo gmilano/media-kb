@@ -5,6 +5,16 @@ spelling, because COPYRIGHT is an attribution file, not a grant file (165-R12 / 
 167-R5 honoured: whitespace is FLATTENED before matching a grant verb (the GitHub template breaks
 `to deal in the Software` at column 76). 165-R14: a 000 is never read as a 404.
 """
+# ---- pass 179, nomination 3: THE SPELLING SPACE IS IMPORTED, NOT TYPED ----------------------
+# The list below is kept as PROVENANCE -- it is what this script ran with when its committed JSON
+# was produced -- and is no longer the live space. `compose/code/spellings.py` is the single
+# definition; it fixes 176-D2 (COPYRIGHT sorted last, asserted at import) and 179-R1 (the
+# extension-case asymmetry: the old EXTS uppercased `.MD` and nothing else, so `LICENSE.TXT` was
+# not a cell of the "complete" product and six grants were sitting behind it).
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..")))
+from spellings import SPELL as _SPELL_SHARED, assert_ordering as _assert_ordering
+
 import json, os, subprocess, sys, re
 from concurrent.futures import ThreadPoolExecutor
 
@@ -15,7 +25,7 @@ STEMS_GRANT = ["LICENSE","LICENCE","License","Licence","license","licence","COPY
 EXTS = ["", ".md", ".txt", ".html", ".rst", ".adoc", ".markdown", ".MD"]
 IRREGULAR = ["LICENSE-MIT","LICENSE-APACHE","LICENSE-CODE","COPYING.LESSER","LICENSE.APACHE2"]
 # 176-D2 FIX: COPYRIGHT last, after every grant-file spelling.
-SPELL = [s+e for s in STEMS_GRANT for e in EXTS] + IRREGULAR + ["COPYRIGHT"+e for e in EXTS]
+_SPELL_AS_RUN = [s+e for s in STEMS_GRANT for e in EXTS] + IRREGULAR + ["COPYRIGHT"+e for e in EXTS]
 assert len(SPELL) == 85, len(SPELL)
 
 CAND = [l.strip() for l in open(os.path.join(HERE, "candidates.txt")) if l.strip() and not l.startswith("#")]
@@ -96,3 +106,9 @@ with ThreadPoolExecutor(max_workers=5) as ex:
         res.append(r); print("   ", json.dumps(r)[:200]); sys.stdout.flush()
 json.dump(res, open(os.path.join(HERE,"verify_new.json"),"w"), indent=1)
 print(f"\n  read a licence file for {sum(1 for r in res if r.get('spelling'))} of {len(res)}")
+
+
+# the LIVE space (pass 179+). The as-run list above is provenance only.
+SPELL = _SPELL_SHARED
+_assert_ordering(SPELL)
+_AS_RUN = _SPELL_AS_RUN

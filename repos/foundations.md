@@ -16276,3 +16276,76 @@ byte band does not separate them from MIT: `VoxTree` is 1,188 B and `Gesture-fol
 both inside or beside the MIT template's range. **`Pattern 513`'s sub-1,500 B band is a screen for
 *read this*, and this population is why — it is not a screen for *restrictive*.**
 <!-- as-of-scope: END pass 178 -->
+
+## Pass 179 (2026-12-27) — the UNFETCHED-BODY plane: 🥇🥇🥇 **the generated 85-cell spelling space was still hand-typed where it counted — it uppercased exactly ONE extension, and six grants were sitting behind `LICENSE.TXT`**
+
+<!-- as-of-scope: BEGIN pass 179 -->
+**As-of for every row in this section: 2026-12-27.** Licence by **file read**, over the 135-cell space
+below. Bytes by binary read (`164-R6`). Trunks by `ls-remote --symref`, never guessed (`173-R2`).
+
+### `179-R1` — the asymmetry
+
+`Pattern 516` exists *so that the licence-spelling space is generated rather than hand-typed*. Pass 178
+ran its 28,032-probe sweep against the generated product and reported the space resolved. The product:
+
+```python
+STEMS = ["LICENSE","LICENCE","License","Licence","license","licence","COPYING","COPYRIGHT",
+         "UNLICENSE","MIT-LICENSE"]
+EXTS  = ["", ".md", ".txt", ".html", ".rst", ".adoc", ".markdown", ".MD"]
+#                                                                   ^^^^ the ONLY uppercase one
+```
+
+**`LICENSE.MD` is a cell of the "complete" space. `LICENSE.TXT` is not.** Nor is `LICENCE.TXT`,
+`COPYING.TXT`, `LICENSE.RST` or `LICENSE.HTML`. One extension out of six was uppercased, by hand, and
+the generation inherited it — so `Pattern 516`, written to end hand-enumeration, **shipped a hand-typed
+axis inside a generated set**. `170-R9`'s **eleventh** exemplar and the first in which the case sits in
+the **extension** rather than the stem.
+
+### What was behind it — 1,540 probes over the 22 badge-without-file slugs, 404×1,534 / 200×6 / 429×0
+
+| repo | cell recovered | bytes | family (file read) | what this KB already published |
+|---|---|---|---|---|
+| [project-osrm/osrm-backend](https://github.com/project-osrm/osrm-backend) | **`LICENSE.TXT`** | **1,297 B** | **BSD** (*"Copyright (c) 2017, Project OSRM contributors"*) | 🥇 *"BSD-2-Clause — `LICENSE.TXT`, **1,297 B raw** / 1,293 B norm, sha `45a06380adb0`"* — **byte-exact match** |
+| [pencil2d/pencil](https://github.com/pencil2d/pencil) | **`LICENSE.TXT`** | 17,984 B | **GPL-2** | *"GPL-2.0"* — agrees |
+| [ip2location/ip2location-go](https://github.com/ip2location/ip2location-go) | **`LICENSE.TXT`** | **1,077 B** | **MIT** | *"MIT (**1,077** → 859 / `ff77843f5056`)"* — **byte-exact match** |
+| [mautilus/sdk](https://github.com/mautilus/sdk) | **`LICENSE.TXT`** | 1,516 B | **BSD** (*"Copyright (c) 2013, Mautilus, s.r.o."*) | *"BSD-3-Clause"* — agrees |
+| [ebu/ear-production-suite](https://github.com/ebu/ear-production-suite) | **`LICENSE.TXT`** | 35,149 B | **GPL-3** | *"GPL-3.0-or-later"* — agrees |
+| [ebu/ear-production-suite](https://github.com/ebu/ear-production-suite) | **`COPYRIGHT.TXT`** | **835 B** | GPL-3-or-later grant **naming three rights holders** | 🥇 **not catalogued — see below** |
+
+🥇 **The badge was right, the file was there, and this KB's published cell was right — including to the
+byte, twice. The only thing wrong was the probe.** Two of these rows cite a byte count the KB could only
+have obtained by reading the very file the sweep then declared absent: the catalogue knew, and the
+instrument built to check the catalogue could not reach it.
+
+### 🥇🥇 And the `COPYRIGHT` file is where the rights holders are
+
+`ebu/ear-production-suite` ships `LICENSE.TXT` as the **bare GPL-3 template** (35,149 B — the canonical
+count) and puts everything specific to the project in `COPYRIGHT.TXT`, 835 B:
+
+> Copyright (C) 2019-2026 **British Broadcasting Corporation (BBC)**
+> Copyright (C) 2020-2021 **European Broadcasting Union (EBU)**
+> Copyright (C) 2019-2021 **Institut für Rundfunktechnik GmbH (IRT)**
+
+**Three broadcasters co-hold the EMEA object-audio production suite, and that fact exists in exactly one
+file — the one `176-D2` was about sorting last.** `Trend 856` said `COPYRIGHT` must be sorted after every
+grant spelling and **never excluded**; this is why. Sorted last it costs nothing; excluded, the only
+statement of who owns a BBC/EBU/IRT work disappears. `165-R12` holds in both directions: a `COPYRIGHT`
+file is not a grant, **and it is not noise**.
+
+### The space, now generated once and imported — `compose/code/spellings.py`
+
+| | before (pass 178) | after (pass 179) |
+|---|---|---|
+| definitions in the call path | **6 hand-typed lists → 4 distinct sets** (20, 26, 31, 85) | **1 module, imported at 6 sites** |
+| cells | 85 | **135** |
+| extension case | `.MD` only | `.MD .TXT .HTML .RST .Md .Txt` — explicit and symmetric |
+| `COPYRIGHT` ordering | 🔴 **violated in 3 of the 6 lists** | asserted at import; raises, never warns |
+| published cells changed | — | **0** (`make gate`: DEFECTS 0, ACCUSATIONS 0) |
+
+⚠️ **The ordering defect was live inside pass 178's own `crossprobe2.py`** — the pass that published
+*"`COPYRIGHT` sorted last at **both** call sites"* as `178-P3` HIT. True of the two **gate** call sites;
+false of its own probe script, where the five `IRREGULAR` cells were appended **after** `COPYRIGHT.*`.
+**`173-R5` reproducing inside a single pass's own new code, on the very rule that pass honoured.**
+Each as-run list is kept beside its script as provenance (`_SPELL_AS_RUN`), so every committed JSON
+still reproduces from the list that produced it.
+<!-- as-of-scope: END pass 179 -->

@@ -10,6 +10,16 @@ Measured: 48 cells remain, over 584 slugs.
 147-R3 honoured: trunks are reused from the committed fingerprint, no ls-remote re-spent.
 168-R1 honoured: both controls are PRINTED -- a known grant at a known spelling, and an invented slug.
 """
+# ---- pass 179, nomination 3: THE SPELLING SPACE IS IMPORTED, NOT TYPED ----------------------
+# The list below is kept as PROVENANCE -- it is what this script ran with when its committed JSON
+# was produced -- and is no longer the live space. `compose/code/spellings.py` is the single
+# definition; it fixes 176-D2 (COPYRIGHT sorted last, asserted at import) and 179-R1 (the
+# extension-case asymmetry: the old EXTS uppercased `.MD` and nothing else, so `LICENSE.TXT` was
+# not a cell of the "complete" product and six grants were sitting behind it).
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..")))
+from spellings import SPELL as _SPELL_SHARED, assert_ordering as _assert_ordering
+
 import json, os, subprocess, collections, time, sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -20,7 +30,7 @@ OUT = os.path.join(HERE, "bodies_cross2"); os.makedirs(OUT, exist_ok=True)
 STEMS = ["LICENSE","LICENCE","License","Licence","license","licence","COPYING","COPYRIGHT","UNLICENSE","MIT-LICENSE"]
 EXTS  = ["", ".md", ".txt", ".html", ".rst", ".adoc", ".markdown", ".MD"]
 IRREGULAR = ["LICENSE-MIT","LICENSE-APACHE","LICENSE-CODE","COPYING.LESSER","LICENSE.APACHE2"]
-SPELL = [s+e for s in STEMS for e in EXTS] + IRREGULAR          # 85, generated (Pattern 516)
+_SPELL_AS_RUN = [s+e for s in STEMS for e in EXTS] + IRREGULAR          # 85, generated (Pattern 516)
 P176 = ["LICENSE","LICENSE.md","LICENSE.txt","COPYING","LICENCE","license","LICENSE.rst","UNLICENSE",
         "COPYING.txt","LICENSE-MIT","LICENSE-APACHE","LICENSE.MIT","LICENCE.md","licence","license.txt",
         "license.md","COPYRIGHT","LICENSE.APACHE2","LICENSE-CODE","COPYING.md","LICENSE.html","Licence",
@@ -103,3 +113,9 @@ json.dump([list(r) for r in found], open(os.path.join(HERE,"crossprobe2_found.js
 json.dump({"codes":dict(codes),"cells":REMAIN,"n_targets":len(targets),
            "control_pos":list(c_pos),"control_neg":list(c_neg)},
           open(os.path.join(HERE,"crossprobe2_meta.json"),"w"), indent=1)
+
+
+# the LIVE space (pass 179+). The as-run list above is provenance only.
+SPELL = _SPELL_SHARED
+_assert_ordering(SPELL)
+_AS_RUN = _SPELL_AS_RUN

@@ -36392,3 +36392,159 @@ lawyer and must be satisfied once per FILE** — and it is the only obligation o
 are scoped by the relationship to the audience (pass 172); this one is scoped by the relationship to
 an asset, which is why none of the four reach it.**
 <!-- as-of-scope: END pass 178 -->
+
+## Opportunities by region — pass 179 (2026-12-27): the UNFETCHED-BODY plane, **where the mandated protocol's three novel names are all vendors and none is a repository, and the only new rights-holders in the pass come out of an 835 B file**
+
+<!-- as-of-scope: BEGIN pass 179 -->
+† = characterisation from secondary press, not read in the primary instrument (`Trend 757`).
+**As-of: 2026-12-27.** `eur-lex.europa.eu` → **`000`**, proxy message printed verbatim:
+`HTTP/1.1 403 Forbidden (agent proxy: no rule or network setting allows this host)` /
+`eur-lex.europa.eu:443 — connect_rejected, HTTP 403 (this session's network settings don't allow this
+host)` — a **44th** consecutive pass, attributed to the **host**, never read as a 404 (`165-R14`,
+`171-R1`). **Controls printed, both of them, including the one that is not positive:**
+`raw.githubusercontent.com/videojs/video.js/main/LICENSE` → **200**; `api.github.com/zen` → **403**
+(the direct API host is blocked in this session; `gh api` reaches it through its own channel). **One
+positive control, not two** — stated rather than rounded up.
+
+### 🔴 `179-D1` — the saturation probe manufactured three of its own six absences
+
+`175-R4` requires the mandated regional probes be scored for novelty **before** being published. Scored
+with `grep -E` and shell interpolation, 6 of 30 factual tokens came back as absent. Re-scored with
+`grep -F`, **three of those six were the instrument**:
+
+| token | as scored with `-E` | with `-F` | what broke |
+|---|---|---|---|
+| `CTRL+J` | **0** | **14** | ERE: `L+` is a quantifier, so the pattern matched `CTRLLJ`, never `CTRL+J` |
+| `Latam-GPT` | **0** | **20** | `\|` under `-E` is a literal pipe, not alternation |
+| `$520` | **0** | **29** | the shell expanded `$5` to empty inside double quotes; the pattern searched for `20` |
+| `Veritone` | 0 | **0** | genuinely absent |
+| `Red Bee` | 0 | **0** | genuinely absent |
+| `MediaPlan` | 0 | **0** | genuinely absent |
+
+**Controls printed (`168-R1`):** `media` → 3,101, `LICENSE` → 3,099, `zzz-must-miss-zzz` → **0**.
+
+🥇 **Honest saturation: 27 of 30 tokens already held = 90.0 %** (`179-P6` clause 1 HIT at ≥ 80 %).
+**All three genuine novelties are vendors or listings — `Veritone`, `Red Bee Media`, `MediaPlan` — and
+not one is a repository.** Meanwhile `search/repositories`, re-pointed one level down onto sub-layers
+(SCTE-35, CEA-608/708, XMLTV, CMAF, MoQ, C2PA, MAM), returned **125 novel slugs in the same hour**, of
+which **19 were verified by reading the licence file**. `Trend 850` holds a third time: **saturation is a
+property of the channel, not of the industry.** ⚠️ Two probes returned `total_count: 0` and are printed
+as themselves, not as absence (`168-R5`): `IMF IMP package media in:name,description` and
+`newsroom CMS headless editorial in:name,description`; the must-hit control in the same batch,
+`MAM media asset management in:name,description`, returned **22**.
+
+### North America
+
+- **Adoption is wide and shallow, and the gap is now the published finding.** Forrester's North America
+  spotlight: M&E firms there are *"bullish on genAI but bogged down in early experimentation"*†, while
+  Akamai's 2026 report frames the whole industry as past the adoption question and stuck on
+  *"turning widespread experimentation into meaningful business value"*†. Regional share of the AI-in-media
+  market is put between **33.6 %** and **40.6 %** depending on scope and vintage† — **a range, not a
+  number**, and it is published as a range here.
+- **Regulation is labour-shaped, not statute-shaped.** Chambers' *Media & Entertainment 2026* (USA–New York)
+  puts the US concerns as **ownership, consent and compensation** plus reduced labour demand, worked out
+  through the **WGA, SAG-AFTRA and DGA** agreements and **state-level** protection against unauthorised AI
+  voice clones†. **No federal instrument is named in any of the eight probes.**
+- 🔑 **Opportunity (North America).** The carve-out census says what an engagement actually trips over
+  here: **`medusajs/medusa` carves out an Enterprise Edition**, **`idaholab/Malcolm` (Battelle Energy
+  Alliance) carves out the JA4+ algorithms to the FoxIO License**, **`o3de/o3de` elects between Apache-2.0
+  and MIT and points at a third-party asset tree**, and **`duckduckgo/tracker-radar` and
+  `tracker-blocklists` are CC BY-NC-SA — non-commercial, 250–251 B, badge `NOASSERTION`.**
+  **The deliverable is the pre-fork artefact inventory (`Pattern 522`, extended by `Pattern 524`), not a
+  licence audit** — four of those five are permissively licensed and still constrain the work.
+- ⚠️ **Gap stated as a gap:** nothing in the eight probes named **Canada** or **Mexico** media-AI
+  regulation. Mexico appears only through the LATAM probe, below. That is an informed gap, not coverage.
+
+### EMEA
+
+- **The framing moved from adoption to control.** The **imec-SMIT (Vrije Universiteit Brussel)** study of
+  May 2026 puts the challenge as *"shifting from adoption to governed value capture"*, with value going to
+  whoever controls **infrastructure, data, models, interfaces, rights and business arrangements**†. The
+  **DPP**'s *European Media Trends 2026* names AI the dominant driver and reports a growing appetite for
+  **digital sovereignty**†, with the concrete complaint that standard cloud DAM relies on third-party
+  public AI engines aggregating data on **extra-European servers**†.
+- **Instruments:** the European Parliament's **569–45** vote adopting its AI Act Omnibus position (already
+  held, 12 occurrences), **DIGITALEUROPE** arguing for technology-neutral horizontal rules in its AVMSD
+  evaluation response (11 occurrences), and the **Council of Europe** key-trends report placing Netflix,
+  YouTube and Meta in Europe's top-10 AV players (held). **MENA**: media and telecoms at 96 % adoption,
+  spread **UAE 75 % → Lebanon 35 %**, **$520 M** 2026 Arab-media AI spend — all three already held.
+- 🥇 🔑 **Opportunity (EMEA) — the only genuinely new rights-holders in this pass are European, and they
+  are in an 835-byte file.** `ebu/ear-production-suite`'s `COPYRIGHT.TXT` names **British Broadcasting
+  Corporation (2019-2026), European Broadcasting Union (2020-2021) and Institut für Rundfunktechnik GmbH
+  (2019-2021)** as co-holders of the EMEA object-audio production suite — recoverable **only** at a cell
+  the previous spelling space could not reach. **Three public broadcasters co-hold the reference
+  implementation of the ADM audio standard, and that fact lives in one file this KB nearly excluded.**
+  Add `guardian/frontend`'s fonts (Schwartzco / Commercial Type, London foundry) and the shape is
+  consistent: **in EMEA the rights that bite are held by institutions, and they are recorded outside the
+  grant.**
+- ⚠️ **And the region's thinnest axis is permissive code.** The Turkish row found this pass,
+  [`Ramo212121/diyarbakir-sinema-ofisi`](https://github.com/Ramo212121/diyarbakir-sinema-ofisi), is a
+  **726 B refusal**: *"No permission is granted […] The Diyarbakır Sinema Ofisi name and logo, the
+  photographs, the film posters and all written content are the property of […] and are not licensed for
+  any use."* A city cinema office publishing its codebase as a portfolio piece, **ungranted**.
+
+### APAC
+
+- **Regulation diverges by design, and it is now mapped.** Latham & Watkins (September 2026) sorts the
+  region into **binding risk-based frameworks** (**South Korea**'s comprehensive AI law, **Vietnam**),
+  **targeted rules** (**China**), and the rest†. A nine-country comparison puts the media-relevant centre
+  of gravity on **disclosure and labelling of generative content**†. **ASEAN** policymakers acknowledge the
+  need for regional cooperation in media regulation and describe progress as **slow**†.
+- **Players and money:** **Tencent Video** and **iQIYI** investing in generative AI (both already held);
+  the **Asia-Pacific Broadcasting Union** reports public broadcasters in **Australia and Singapore**
+  exploring AI for newsroom workflows, archiving and verification†; **APOS 2026** (Bali) frames the field
+  as global streamers, Indian conglomerates, Chinese platforms and *"a wave of AI and microdrama
+  upstarts"*†; Variety puts the Asia-Pacific screen economy on a path to **$200 billion**†.
+- 🔑 **Opportunity (APAC).** The licence layer here is **institutional and Creative Commons**, which is a
+  different procurement conversation from permissive code: **`ndl-lab/ndlocr_cli` and
+  `ndl-lab/ndlkotenocr_cli`** (Japan's **National Diet Library** OCR, including classical Japanese) are
+  **CC-licensed with the standard CC trademark trailer** — read and classified this pass, and the trailer
+  is boilerplate, not a carve-out. **`rdkcentral/aamp`** is the counterweight: **Apache-2.0, 15,157 B**, the
+  adaptive player inside a large operator set-top estate, **and its trunk is `dev_sprint_25_2`** — a
+  repository a `main`-defaulting probe reports as empty (`172-R2`).
+
+### LATAM
+
+- **Institutional method is the region's strongest axis, a third consecutive pass.** Colombia's **FLIP**
+  and Argentina's **ADEPA** have both researched AI adoption in media while tracking their own countries'
+  regulatory debates, and **ADEPA has published a guide with tool and workflow recommendations for
+  newsrooms**†. **IFPIM**'s **CTRL+J** convenings deliberately run as **South-South** learning across
+  media, civil society, academics, regulators and technologists†. Aspen Digital's *Mind the Gap*
+  (January 2026) places **LATAM GPT** as an open regional LLM built with public institutions,
+  universities, archives and media organisations†. Argentina's **La Gaceta** has been running
+  **Scuore Editorial**, a data-driven editorial decision platform, since 2021†.
+- **Instruments, and they are enacted:** **Peru's Law No. 31814** regulation **took effect January 2026**
+  with a risk-based structure and prohibited practices† — already held (32 occurrences). **Mexico passed
+  AI-related amendments to its copyright, labour and audiovisual laws in April 2026, still pending
+  publication in the official gazette**† — the newest instrument named in any of the eight probes.
+  Baker McKenzie's regional survey is blunt that *"no Latin American country currently has a fully mature,
+  harmonized AI regime"*†, and that **deepfakes and synthetic-media labelling are the enforcement
+  priorities for media and brands**†.
+- 🔑 **Opportunity (LATAM).** Two repositories read this pass sit in the region's characteristic shape —
+  **public-interest journalism under copyleft**: [`infoamazonia/amazonia-minada`](https://github.com/infoamazonia/amazonia-minada)
+  (**AGPL-3.0**, 34,523 B — the canonical count) and
+  [`celestegau/publielectoral-mobile-app`](https://github.com/celestegau/publielectoral-mobile-app)
+  (**GPL-3.0**, 35,141 B). 🔴 **Both are copyleft, and that is the regional licence risk in one line: the
+  LATAM civic-media layer is reusable for public-interest work and unusable as a base for proprietary
+  client delivery.** The Globant-shaped opportunity is the **agentic layer alongside**, not a fork.
+
+### Where the regions actually stand, per axis (`179-P7`, a NINETEENTH consecutive pass)
+
+Probed denominator printed for every axis (`172-D2`). Axis winners are stated, not implied.
+
+| axis | probed denominator | 1st | last | LATAM |
+|---|---|---|---|---|
+| **novel named projects from the mandated channel** | 30 tokens / 8 probes | **North America** (1: Veritone) & **EMEA** (1: Red Bee) | **APAC & LATAM, 0 each** | 🔴 tied last, **not alone** |
+| **enacted instruments named** | 8 probes | **APAC** (3: South Korea, Vietnam, China) | North America (0 federal) | **2nd (2: Peru in force, Mexico passed)** |
+| **newest instrument** | 8 probes | **LATAM** — Mexico, **April 2026, pending gazette** | — | 🥇 **1st** |
+| **institutional method** | 8 probes | 🥇 **LATAM** (FLIP + ADEPA + ADEPA's guide + CTRL+J + Latam-GPT + Scuore) | APAC | 🥇 **1st, 3rd consecutive pass** |
+| **repositories read and verified this pass** | 19 verified + 430 census | **North America** | **LATAM (2)** | 🔴 last |
+| **permissively licensed repositories in-region** | 19 verified | **North America / global** | 🔴 **EMEA and LATAM tie at 0 new permissive rows** | tied last with EMEA |
+
+🥇 **LATAM is first on two axes and last-alone on one — a nineteenth consecutive pass in which it is not
+thinnest on every axis.** And the axis it shares last place on this pass, *"permissively licensed
+repositories in-region"*, **it shares with EMEA** — the region with the 569–45 vote, the sovereignty
+agenda and three co-holding public broadcasters produced **zero** new permissive rows this pass, exactly
+as LATAM did. **The thinness is in the permissive-code layer of both, and calling it a LATAM property
+would be a measurement error.**
+<!-- as-of-scope: END pass 179 -->

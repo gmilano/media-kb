@@ -25173,3 +25173,134 @@ that reports a miss.**
 point: a **fork of a Meta project that adds its own copyright line** is an unmodified MIT template
 with two holders, and the screen must flag it **for reading** — not withdraw the MIT claim, which is
 correct.
+
+## Pattern 524 — The artefact-class register: collect carve-outs as a CLASS, because the catalogue already holds them scattered
+
+**Measured at pass 179.** A 430-body census found twelve repositories whose grant excludes or re-licenses
+a named artefact class. **Ten were already catalogued in this KB** — four with the carve-out quoted
+verbatim in the cell — and a thirteenth was already printed inside `make gate`'s own waiver text. **The
+class was never missing; it was never collected.** A per-row note cannot answer *"what must we inventory
+before forking?"*, because the question is asked of a class and the answers live in eight files.
+
+**The register, keyed by what is excluded rather than by licence name:**
+
+| artefact class | instrument that creates it | exemplars read at pass 179 |
+|---|---|---|
+| **typefaces / fonts** | a rule-separated paragraph **below** an Apache header | `guardian/frontend` → Schwartzco, Inc. t/a Commercial Type |
+| **trademark held by a third party** | a `Trademark Notice` block below the grant | `videojs/video.js` → **Brightcove Inc.**, project community-governed |
+| **the grant's own trademark section, REWRITTEN** | *"and the following modification to it: Section 6 Trademarks. deleted and replaced with"* | `wdas/SeExpr` (**Disney Enterprises**, 583 B) |
+| **a named algorithm under a third-party licence** | a paragraph naming the component and its licence URL | `idaholab/Malcolm` → **JA4+ / FoxIO License** |
+| **a feature set (open core)** | *"Except for the Enterprise Edition materials identified in …"* **above** a byte-canonical MIT | `medusajs/medusa` → `ENTERPRISE-LICENSE.md` |
+| **theme / logo of a data standard** | a one-line note **above** the grant | `openownership/lib-cove-bods`, `opendataservices/cove` (BODS, OCDS, 360Giving) |
+| **brand marks in a non-commercial data set** | a trailing sentence in a 250 B file | `duckduckgo/tracker-radar`, `tracker-blocklists` |
+| **icons** | a sibling `LICENSE-ICON` | `spkane/freecad-addon-robust-mcp-server` → CC-BY-SA-4.0 |
+| **firmware / schematic** | prose split, 219 B | `mike-ady/Stenokey` → GPL-3 for firmware, CC-SA for the rest |
+| **the specification and its logo** | a router file that grants nothing | `SigmaHQ/sigma` → spec+logo public domain, rules DRL-1.1 |
+| **the product's own branding, under hosting gates** | a bespoke licence that **names** Apache-2.0 and overrides it | `PopostAI/popost` → CLIPCAT AI LTD, §3 |
+
+**How to run it before a fork:**
+
+1. Resolve the trunk with `git ls-remote --symref` — never default to `main` (`172-R2`; `rdkcentral/aamp`
+   is on `dev_sprint_25_2`).
+2. Fetch **every** cell of `compose/code/spellings.py` that answers 200, **not the first** (`173-R1`, and
+   `179-D5` is this KB's own violation of it: five dual MIT-OR-Apache repositories were one line from
+   being published as MIT).
+3. Read each body **flattened** (`167-R5`) and **binary** (`164-R6`).
+4. **Subtract the template before you count.** See `Pattern 525`.
+5. For every surviving hit, record the **artefact class**, the **named holder** and **where in the file**
+   it sits (above the grant, below a rule, in a sibling file). Hand-read it (`176-R2`).
+6. Check the published cell **before** writing an accusation (`172-R3`).
+
+🔴 **The commercial point: four of the twelve are permissively licensed and still constrain delivery.**
+Fork `guardian/frontend` and you ship the code legally and the fonts illegally. Fork `medusajs/medusa`
+and the Enterprise directory is not yours. Build multi-tenant on `PopostAI/popost` and §2(a) applies
+whether or not you charge.
+
+## Pattern 525 — Subtract the template before counting a licence predicate, because five templates carry the words
+
+**Measured at pass 179 over 430 licence bodies.** `trademark` fires in **69**. By family:
+
+| family | bodies | predicate fires | rate | why |
+|---|---|---|---|---|
+| **GPL-3 / AGPL-3** | 28 | **28** | 🔴 **100.0 %** | §7(e) *"declining to grant rights under trademark law"* **and** §10 *"transfer of all assets"* |
+| Apache-2.0 | 56 | 31 | 55.4 % | §6 *Trademarks* **and** §4 *"copyright, patent, trademark, and attribution notices"* |
+| CC (all) | 15 | 7 | 46.7 % | the closing *"Creative Commons does not authorize the use of the trademark"* trailer |
+| EUPL-1.2, BSL-1.1, Ms-PL | 5 | 3 | — | each has its own trademark clause |
+| **MIT** | 158 | **1** | **0.6 %** | 🥇 the template contains none of the predicates |
+| BSD | 42 | **0** | 0.0 % | likewise |
+
+**A count of `trademark` over a licence corpus is a count of GPL-3 and Apache files.** The usable form:
+
+```python
+# WRONG: fires on the canonical body of five templates
+hits = [b for b in bodies if re.search(r"\btrademark\b", b, re.I)]
+
+# RIGHT: classify the family first, then ask whether the hit survives the template
+#   (a) the SHORT-FORM test -- an Apache *header* under ~2 KB contains no trademark clause at all,
+#       so any predicate hit inside one is necessarily OUTSIDE the template. 4 of 4 true at pass 179.
+#   (b) the ZERO-PREDICATE families -- MIT and BSD carry none, so a hit is pure signal (1 of 200).
+#   (c) the RESIDUE test -- bytes materially above the family's canonical count (Apache 11,357,
+#       GPL-3 35,149, AGPL-3 34,523, CC0 7,048, MPL-2.0 16,725, MIT 1,057+len(holder)).
+```
+
+⚠️ **`179-D2`: this pass's first stripper removed only the Apache §6 clause and the count did not move by
+one.** A template is not a clause — subtract the whole body or classify by residue, never by one phrase.
+**And word-bound every term (`178-D3`).**
+
+## Pattern 526 — Generate the spelling space, then check the axis you generated it over
+
+**`Pattern 516` replaced 31 hand-typed spellings with a generated cross product so that a short list could
+not manufacture absences. At pass 179 the generated product was measured and it uppercased exactly one
+extension:**
+
+```python
+EXTS = ["", ".md", ".txt", ".html", ".rst", ".adoc", ".markdown", ".MD"]   # <-- 1 of 6, by hand
+```
+
+`LICENSE.MD` was a cell. **`LICENSE.TXT` was not.** 1,540 probes at the absent cells over 22 slugs
+recovered **6 grants, every one at `.TXT`**, including `project-osrm/osrm-backend` — **a file this KB had
+already read and published with its byte count and sha**.
+
+**The rule: generating a set does not validate its axes. Check each axis for a hand-typed exception.**
+`compose/code/spellings.py` is the committed form — 135 cells, one definition, imported at six call
+sites, with two properties asserted rather than documented:
+
+```python
+from spellings import SPELL, assert_ordering
+assert_ordering()        # raises if COPYRIGHT* precedes any COPYING*/LICEN[CS]E* cell -- 176-D2
+```
+
+⚠️ **Why the assertion and not a comment:** the ordering rule was published as fixed at pass 178 and was
+**live in pass 178's own `crossprobe2.py`** — the five `IRREGULAR` cells sat after `COPYRIGHT.*`.
+**`166-R2`/`173-R5`: a rule in prose is not in the call path.** Applied to the six lists that were in the
+call path, **3 of 6 violated it**; re-running `make gate` against the shared space changed **0 published
+cells** (DEFECTS 0, ACCUSATIONS 0).
+
+🥇 **And sort `COPYRIGHT` last — never exclude it.** `ebu/ear-production-suite` ships the bare GPL-3
+template in `LICENSE.TXT` and the **only** statement of its three rights holders — **BBC, EBU and IRT** —
+in `COPYRIGHT.TXT`, 835 B. Excluded, the owners of the reference ADM audio implementation vanish; sorted
+last, it costs nothing. `tmeiczin/opendcp` is the other half of the same rule: 31,703 B of GPL-3 **in**
+`COPYRIGHT.txt`.
+
+## Pattern 527 — Price a nomination against a population you have rebuilt, and say so in the seal
+
+**Pass 179 is the sixth consecutive pass in which `177-R1` reproduced**, and the first where the
+unreproducible figure was an **inventory of files on disk**:
+
+| nomination's figure | what it reproduced as | how it was wrong |
+|---|---|---|
+| *"≥ 1,000 already-fetched bodies"* | **179 committed, ceiling 593** | `.gitignore:29` keeps bodies **re-fetchable**, not fetched — by policy, deliberately |
+| *"the 272 and the 780"* as one population | **0 members in common** | two separate censuses summed |
+| *"≥ 12 further, ≥ 3 published as cleanly permissive"* | **12 found, 2 novel, 0 published as permissive** | the class was already catalogued |
+| *"four hand-typed lists"* | **six lists, four distinct sets** | undercounted, and the live defect was in none of the four |
+
+**The procedure, now standing:** before the seal, and with **zero network**, (1) rebuild every population
+a nomination prices against and print the figure both ways; (2) `grep` the repository for the number and
+say where it comes from — *"one hit, in README prose"* is an answer; (3) **check whether the artefacts the
+nomination assumes are on disk actually are**, because `.gitignore` is part of the measurement; (4) freeze
+the rebuilt population in a committed JSON **inside the seal commit**, so it cannot be re-chosen once the
+result is known.
+
+⚠️ **A nomination written by a pass that has just published the rule against unreproducible denominators
+is not exempt.** All four of pass 178's nominations were priced against figures that do not reproduce, and
+pass 178 is the pass that published `Trend 851`.

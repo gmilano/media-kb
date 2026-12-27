@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🗺️ Market Map — Media & Entertainment
@@ -35899,3 +35899,181 @@ operator, and the region with the named operators has the only duty a signature 
 🔴 **The honest limit of this whole section: 24 of 27 facts were already here.** The regional protocol
 has **saturated**. What it still returns — an article number, a list of operators, an adoption rate —
 is the layer **below** the instrument, and `175-R4` re-points the protocol at that layer.
+
+## Opportunities by region — pass 176 (2026-12-27): the UNCOVERED-ROW plane, **where the EU's December deadline turns out to bind ONE sub-article and the three that matter to a broadcaster were never delayed at all**
+
+> **As-of for this section: 2026-12-27.** Every region carries the query that reached it or failed to
+> (`172-D2`: never "not placed" without the probed denominator). **No primary legal text was read, and
+> the reason is printed rather than attributed to the method** (`171-R1`): `eur-lex.europa.eu`,
+> `reutersinstitute.politics.ox.ac.uk`, `acma.gov.au`, `www.ebu.ch`, `kcc.go.kr` and `www.gov.br` all
+> return **`connect_rejected`, HTTP 403 — "this session's network settings don't allow this host"** —
+> while `pypi.org`, `registry.npmjs.org`, `api.github.com` and `raw.githubusercontent.com` answer
+> normally. **Controls printed both ways** (`168-R1`). Every claim below is therefore `†` from
+> secondary commentary (`Trend 757`).
+>
+> 🔴 **Saturation, measured BEFORE this section was written and then hand-checked** (`175-R4`,
+> `Pattern 511`): **15 re-pointed probes, 15 of 15 matched by substring (100.0 %) — but only 11 of 15
+> survive reading the match in context (73.3 %).** Four "already held" hits were the KB's own
+> *methodological prose*, not subject matter: `BEAD` matched inside the regex `` `\bEAD\b` ``,
+> *"Broadcasting Rules"* matched *"German broadcasting rules"*, `Ofcom` matched Media-Act listed-events
+> work, and `28%` matched Roku/Tizen share. **`176-R2`: a saturation counter run over a corpus that
+> records its own probes will count its methodology as subject matter, and the bias is
+> one-directional — it can only inflate the already-held rate.** **Pass 175's published 88.9 % is an
+> UPPER BOUND.** Re-pointed one level down as `Pattern 511` prescribes, the genuinely-new rate is
+> **26.7 % against pass 175's 11.1 %** — 🥇 **the remedy works, and it more than doubled the yield.**
+
+### North America
+
+**Searched:** `AI media North America 2026 adoption regulation players broadcast enforcement`.
+**Returned: the federal/state collision moved from rhetoric to a FUNDING instrument.**
+
+- 🥇 **NEW to this KB.** An executive order ties **BEAD** federal broadband funds to state AI rules:
+  states with *"onerous"* AI regimes could be made **ineligible**, and agencies are encouraged to
+  condition grants on **non-enforcement** of conflicting state law. †
+  ⚠️ **This is the first instrument measured anywhere in this KB that regulates AI disclosure by
+  withholding money for an UNRELATED utility.** A broadcaster's compliance posture becomes a function
+  of its state's broadband funding, not of its own conduct.
+- **Already held, and this KB holds it more precisely than the source does.** Broadcasters are backing
+  the **NO FAKES Act**; the search called it *"of 2026"* and this KB records **S. 4591, advanced from
+  Senate Judiciary June 2026, not enacted** (`intel/market.md:29365`). **The catalogue is the better
+  source on its own row** — `174-R1`'s shape, on the research axis again.
+- **Already held:** no federal AI statute enacted; the **FCC's 2024** AI political-ad disclosure
+  proposal was **never finalised**; California's multi-level structure reaches broadcasters through
+  political-ad disclosure whose **required wording, placement and duration differ by state**, as do the
+  definitions of *AI-generated*, *synthetic media*, *deepfake* and *material alteration*.
+- **Adoption:** radio is named the early adopter of AI and automation. †
+- **Gap, with its denominator:** **2 probes, 0 adoption RATES for US broadcast**; and **0 Canadian and
+  0 Mexican broadcast-AI rules returned** by a North-America-scoped query — Mexico's instruments reach
+  this KB only through a LATAM-scoped search, which is a property of the probe, not of Mexico.
+
+### EMEA
+
+**Searched:** `AI media EMEA 2026 adoption regulation players AI Act Article 50 broadcasters`.
+**Returned: the article-level scoping that `175-R4` predicted would be the only thing left to earn.**
+
+- 🥇🥇🥇 **The correction that changes an engagement.** The Omnibus amendment reaches **Article 50(2)
+  only** — the machine-readable marking duty for systems already on the market, whose grace period ran
+  to **2026-12-02**. **Articles 50(1), 50(3) and 50(4) are untouched by the Omnibus and remain on their
+  original timeline, applicable since 2026-08-02.** †
+  ⚠️ **This KB has recorded the 2026-12-02 date 178 times and framed it as *the* legacy deadline.** It
+  is the deadline for **one sub-article**, and the three sub-articles that bind a **broadcaster** — the
+  chatbot-disclosure duty, the synthetic-content marking duty on providers, and the **deepfake
+  labelling duty on deployers** — were never delayed. **The remediation window a studio was sold is the
+  wrong window: 50(4) has been live for 147 days.**
+- **Refines pass 173's carve-out work, in the direction that costs less.** The draft code of practice
+  lets **media service providers under the European Media Freedom Act** rely on their **existing
+  editorial procedures** to satisfy the Art. 50(4) disclosure duty, with signatories committing to
+  **human review or editorial control before publication**. †
+  🥇 **So for an EMFA media service provider the artefact is an EDITORIAL PROCESS RECORD, not a label**
+  — which is a cheaper build and a harder audit.
+- **Already held:** the **EBU, ACT, VAUNET and egta** joint letter to Executive Vice-President
+  **Virkkunen** arguing the draft *deepfake* definition is wide enough to force **systematic
+  over-labelling of trusted media content**, reaching virtual presenters and synthetic set extensions.
+- **Enforcement is split across national authorities whose readings "may not always align"** † — i.e.
+  the duty is uniform and the adjudication is not.
+- 🥇 **NEW to this KB (the `Ofcom` token was held, this guidance was not).** **Ofcom** advises licensees
+  to consider whether **existing compliance processes should be adapted** for risks arising from AI used
+  to create broadcast content — a UK, non-EU instrument of a different class: **advisory, process-level,
+  and aimed at the licensee's own controls rather than at the audience's label.** †
+- **Gap, with its denominator:** **2 probes, 0 EMEA adoption RATES.** Explicitly noted in the result
+  set itself: no 2026 adoption data for AI in EMEA media was found.
+
+### APAC
+
+**Searched:** `AI media APAC 2026 adoption regulation players broadcasters Korea Japan India Australia ACMA`.
+**Returned: the region's divergence is now measurable at the level of INSTRUMENT CLASS, not just pace.**
+
+- 🥇 **NEW to this KB.** **India's Broadcasting Rules 2026** — a **unified TV and radio framework**,
+  alongside live argument over whether internet-delivered TV falls inside formal broadcast regulation. †
+  ⚠️ **This KB's `"Broadcasting Rules"` token was already present and both hits were *German*
+  broadcasting rules** (`176-R2`).
+- 🥇 **NEW to this KB.** **Korea's AI-labelling duty has been extended to publishers and platforms**,
+  beyond broadcasters. † **This narrows pass 173's cleanest regional contrast** — Korea on the
+  broadcaster, Japan on the platform — because **Korea now binds both.**
+- **Already held:** Korea's **AI Basic Act in force 2026-01-22**; the broadcasting regulator's **ethical
+  principles for AI in broadcasting adopted 2026-12-09**; Japan's framework-law/voluntary model;
+  Australia's and Singapore's principles-based approach; Australia **ruling out an AI-training
+  copyright carve-out** for large technology firms; the **ACMA** April 2026 *AI in media* report;
+  **KOCCA**'s broadcasting adoption series; India's repeal of the **12-minutes-per-clock-hour** ad cap
+  — which this KB records with the cause the search omitted: **the regulator WON in the Delhi High
+  Court and the cap was repealed anyway.**
+- **Adoption, the region's strongest axis:** the **ABU** (March 2026) places **Japan and South Korea**
+  on AI-assisted production and **real-time localisation**, and **Australian and Singaporean public
+  broadcasters** on newsroom workflow, **archiving and verification**. †
+  🥇 **Archiving and verification is the only place in four regions where a public broadcaster is named
+  as deploying AI against its OWN back catalogue rather than against new output.**
+- **Gap, with its denominator:** the ACMA report's **findings** are unread — `acma.gov.au` is
+  `connect_rejected` — so only its scope is recorded, not its numbers. **Third pass carrying this gap.**
+
+### LATAM
+
+**Searched:** `AI medios LATAM 2026 regulación audiovisual Brasil México Argentina Colombia IA doblaje`.
+**Returned: the only instrument in any region that removes a production stage from AI by naming WHO must perform it.**
+
+- 🥇🥇🥇 **The article, which is one level below the instrument this KB already held.** **Article 29**
+  of Mexico's **Ley Federal de Cine y el Audiovisual** (published **2026-05-22**) provides that dubbing
+  shall be performed **exclusively by *personas físicas* — natural persons** — which excludes AI from
+  the dubbing stage outright. † **Netflix, Disney, Prime Video and ViX are reported as having taken no
+  public position on the prohibition.** †
+  ⚠️ **This is not a labelling duty and no label can cure it.** Three regions regulate *disclosure*;
+  **Mexico regulates the IDENTITY OF THE PERFORMER.** An architecture built to label synthetic audio
+  satisfies EMEA, APAC and North America and **fails Mexico by construction.**
+- 🥇 **NEW to this KB: the rate under the article.** Dubbing actors' income is reported as facing a
+  decline of **up to 28 % over two years** from studio adoption of AI tooling. †
+  ⚠️ **The KB's `28%` token was already present and every hit was Roku/Tizen platform share**
+  (`176-R2`). **This is the only economic magnitude attached to an AI production stage anywhere in this
+  KB, and it is LATAM's.**
+- 🥇 **NEW to this KB: the contractual mechanism.** The dispute is linked to a **contract clause granting
+  Netflix the right to use dubbing recordings to TRAIN AI** † — which is why the Mexican remedy is
+  statutory rather than contractual: **the contract was the problem.**
+- **Already held:** the **LFDA and LFT amendments published 2026-05-14**, which stop audiovisual
+  production contracts from auto-granting the right to clone or imitate a performer's voice or image
+  and require **prior written agreement**; the cinema law's first-ever extension of oversight to
+  **video-on-demand platforms**; reported relocation of dubbing work to **Argentina and Brazil**.
+- **Informed gaps, named with their instruments** (`172-D2`): **Brazil** returned an **AI regulatory
+  sandbox** and a **2026 age-verification decree** — *off-plane*, neither audiovisual nor dubbing — so
+  Brazil's audiovisual-AI status **is not claimed** this pass. **Argentina** and **Colombia** returned
+  **nothing specific to AI in audiovisual media: 1 Spanish-language probe, 0 results each.** The search
+  itself said so in terms.
+
+### Where the regions actually stand, per axis (`176-P9`, a SIXTEENTH consecutive pass)
+
+| axis | North America | EMEA | APAC | LATAM |
+|---|---|---|---|---|
+| enacted, in-force instrument on the plane | ⚠️ state-level only | ✅ Art. 50(1)(3)(4) since 2026-08-02 | ✅ Korea, in force 2026-01-22 | ✅ **two, both published May 2026** |
+| **article-level** detail held | ⚠️ 1 (BEAD/EO) | ✅ **50(2) vs 50(1)(3)(4)** | ⚠️ instrument-level | ✅ **Art. 29, verbatim effect** |
+| a measured ADOPTION rate | 🔴 **0 probes returned a rate** | 🔴 **0 — stated in the result set** | ✅ KOCCA 31.9 %; ABU qualitative | 🔴 0 |
+| an **economic magnitude** on a production stage | 🔴 0 | 🔴 0 | 🔴 0 | 🥇 **28 % income decline, 2 yr** |
+| named operator deployments | ⚠️ radio, unnamed | ⚠️ unnamed | ✅ JP/KR/AU/SG public broadcasters | ✅ 4 platforms named as silent |
+| duty reaches a **non-disclosure** obligation | 🔴 no | ⚠️ editorial-process record | 🔴 no | 🥇 **yes — performer identity** |
+
+🥇 **`176-P9` HIT, sixteenth consecutive pass. LATAM is FIRST on three axes** — article-level detail,
+economic magnitude, and the only non-disclosure duty measured anywhere — **and last on none.** EMEA is
+last on adoption rate alongside North America and LATAM; **North America is last on enacted
+instruments for the first time in this series.** ⚠️ **"Thinnest" is still said per axis, never per
+region.**
+
+## Pass 176 (2026-12-27) — cross-region reading: **three regions ask "did you disclose?" and one asks "who performed it?", so a labelling architecture scores 3 of 4 and a casting architecture scores 1 of 4 — and nobody can build one artefact that scores 4**
+
+Pass 172 found three of four regions scoped by the **relationship to the audience**. Pass 173 found the
+discriminating question was **who bears the duty**. This pass moves it one level further, because the
+article-level reads landed:
+
+| region | the question the instrument actually asks | the artefact that answers it |
+|---|---|---|
+| EMEA | *did a human exercise editorial control before publication?* (50(4) + EMFA code) | an **editorial process record** |
+| APAC (KR) | *is the output labelled, by the broadcaster AND now the publisher/platform?* | a **label, applied twice** |
+| North America | *does the political ad carry the state's exact wording?* | **51 variants of a label** |
+| LATAM (MX) | 🔴 *was the dubbing performed by a natural person?* | a **casting and payroll record** |
+
+🥇🥇🥇 **The commercial consequence, stated plainly: the EMEA and LATAM artefacts are the same KIND of
+artefact — a record of who did the work — and the North American and Korean artefacts are the same kind
+as each other, a record of what was said about the work.** A studio building for EMEA is already 80 %
+of the way to Mexico's Art. 29 and has built nothing that helps in California. **A studio that started
+with labelling — which is what every vendor sells — has built the artefact that satisfies the two
+regions with no adoption data and none of the article-level detail.**
+
+⚠️ **And the sequencing is now dated, which it was not before this pass.** Art. 50(4) has applied since
+**2026-08-02** — **147 days** — while the 2026-12-02 date this KB has cited 178 times binds **50(2)
+alone**. **An EMEA engagement opened today is remediation on a duty that is nearly five months old, not
+preparation for a deadline three weeks past.**

@@ -1,5 +1,5 @@
-# media-kb — pass 175. `make hooks` is the installer 167-R11 needed a third term for.
-.PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat
+# media-kb — pass 176. `make hooks` is the installer 167-R11 needed a third term for.
+.PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat sat176 accuse
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -47,3 +47,15 @@ coverage:
 # rather than search the instrument again. Pattern 511. Controls are PRINTED (168-R1).
 sat:
 	@python3 -I compose/code/p175-path-bound-grant/saturation.py
+# 176-R2 / Pattern 511 step 2: `make sat` is pinned to pass 175's 27 probes and now returns 100 %
+# by construction. `make sat176` runs the generation re-pointed ONE LEVEL DOWN -- article, named
+# party, rate -- and prints the 176-R2 warning next to the number, because a substring match against
+# a corpus that records its own probes counts the METHODOLOGY as subject matter: 4 of 15 "already
+# held" hits were this KB's own prose (`\bEAD\b` matches BEAD). Automatic 15/15, by hand 11/15.
+sat176:
+	@python3 -I compose/code/p175-path-bound-grant/saturation.py --176
+# 176-P1: the accusation step of nomination 1's bill -- the published licence CELL against the file
+# this pass read, for the 780 slugs the oracle cannot see. Reads the PROSE, never the census (172-R3).
+# Zero network calls; consumes compose/code/p176-uncovered-row/bodies/refingerprint.json.
+accuse:
+	@python3 -I compose/code/p176-uncovered-row/accuse.py

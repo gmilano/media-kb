@@ -19,7 +19,42 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 FILES = ["agents/top.md", "agents/trending.md", "repos/foundations.md", "repos/trending.md",
          "verticals/solutions.md", "intel/market.md", "intel/trends.md", "compose/patterns.md"]
 corpus = {f: open(os.path.join(ROOT, f), encoding="utf-8", errors="replace").read() for f in FILES}
-PROBES = [
+# ---------------------------------------------------------------------------------------------
+# PASS 176 RE-POINT (Pattern 511 step 2, wired in the CALL PATH per 166-R2, not described in prose).
+#
+# Pass 175's 27 probes are pass 175's probes. Re-run after that pass wrote its sections they return
+# 27/27 by construction -- which is the tool working, and also the tool having stopped measuring.
+# Pattern 511 says re-point ONE LEVEL DOWN: instrument -> article -> named parties -> rate ->
+# enforcement count. PROBES_176 below is that re-pointing, and it is kept SEPARATE so the two
+# generations can be scored against each other instead of silently merged.
+#
+# 176-R2, and it is the reason this file now prints a WARNING: a substring match against a corpus
+# that records its own probes counts the METHODOLOGY as subject matter. Four of these fifteen
+# matched this KB's own prose about probing -- `BEAD` inside the regex `\bEAD\b`, "Broadcasting
+# Rules" inside "German broadcasting rules", `Ofcom` inside Media-Act listed-events work, and `28%`
+# inside Roku/Tizen platform share. The bias is ONE-DIRECTIONAL: a false match can only add to
+# "already held". So the automatic figure is an UPPER BOUND and the hand-checked figure is the
+# measurement. Pass 176 measured 15/15 automatic (100.0 %) against 11/15 by hand (73.3 %).
+# ---------------------------------------------------------------------------------------------
+PROBES_176 = [
+ ("EMEA",  "the Omnibus reaches Art. 50(2) ONLY",            ["50(2) only", "Omnibus only affects"]),
+ ("EMEA",  "Art. 50(1)/(3)/(4) never delayed, live 2026-08-02", ["never delayed", "untouched by the Omnibus"]),
+ ("EMEA",  "EMFA editorial-procedure route to Art. 50(4)",   ["editorial procedures", "editorial process record"]),
+ ("EMEA",  "Ofcom guidance on AI in broadcast content",      ["Ofcom advises", "existing compliance processes"]),
+ ("NA",    "BEAD broadband funds conditioned on state AI rules", ["BEAD", "broadband funds"]),
+ ("NA",    "NO FAKES Act S. 4591 not enacted",               ["S. 4591"]),
+ ("APAC",  "India Broadcasting Rules 2026, unified TV+radio", ["Broadcasting Rules 2026"]),
+ ("APAC",  "Korea labelling extended to publishers/platforms", ["publishers and platforms"]),
+ ("APAC",  "ABU: JP/KR production, AU/SG archiving+verification", ["archiving", "Asia-Pacific Broadcasting Union"]),
+ ("LATAM", "Mexico Art. 29 -- dubbing by personas fisicas only", ["personas f", "natural person"]),
+ ("LATAM", "up to 28 % dubbing-income decline over two years", ["28 % over two years", "28 % of dubbing"]),
+ ("LATAM", "the Netflix AI-training clause in dubbing contracts", ["train AI", "training clause"]),
+ ("LATAM", "Brazil audiovisual-AI status NOT claimed",        ["is not claimed"]),
+ ("Global","SMPTE ST 2110 spec repos forbid reproduction",    ["by any means whatsoever"]),
+ ("Global","W3C Patent Policy on a spec, Apache on its code", ["W3C Patent Policy"]),
+]
+
+PROBES_175 = [
  ("EMEA",   "Regulation (EU) 2026/1744 (the Omnibus)",        ["2026/1744"]),
  ("EMEA",   "the 2026-12-02 legacy marking deadline",          ["2026-12-02", "2 December 2026"]),
  ("EMEA",   "Art. 111(4), the article the Omnibus INSERTED",   ["111(4)"]),
@@ -52,6 +87,13 @@ print("— make sat: did this pass's regional research return anything the catal
 print(f"  corpus: 8 content files, {sum(len(v) for v in corpus.values()):,} chars, read BEFORE this pass wrote\n")
 have = absent = 0
 by_region = collections.Counter(); new_by_region = collections.Counter()
+import sys
+GEN = "176" if "--176" in sys.argv else ("both" if "--both" in sys.argv else "175")
+PROBES = PROBES_175 if GEN == "175" else (PROBES_176 if GEN == "176" else PROBES_175 + PROBES_176)
+print(f"  probe generation: {GEN}  (--176 re-points one level down per Pattern 511; --both scores the two generations together)")
+# 176-R2: the automatic figure is an UPPER BOUND on what is already held.
+print("  WARNING (176-R2): a substring match is NOT a held fact -- read every ALREADY-HELD\n           match in context before counting it. Pass 176 measured 15/15 automatic against\n           11/15 by hand, because `\\bEAD\\b` in this KB's own prose matches BEAD.")
+
 for region, label, keys in PROBES:
     n = sum(corpus[f].count(k) for f in FILES for k in keys)
     by_region[region] += 1

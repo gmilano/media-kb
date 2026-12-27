@@ -5,3 +5,11 @@ compose/code/p160-gated-score/corpus/
 compose/code/p160-gated-score/gen/
 compose/code/p160-gated-score/vlop-dsa.json
 compose/code/p166-licence-time/lic/
+
+# pass 176: fetched licence BODIES are re-fetchable by refingerprint.py / small_sweep.py.
+# The JSON summaries (json/) and the quoted exhibits (exhibits/) are committed; the 4 MB of raw
+# third-party licence text is not.
+compose/code/p176-uncovered-row/bodies/
+compose/code/p176-uncovered-row/bodies_n3/
+compose/code/p176-uncovered-row/bodies_n4/
+compose/code/p176-uncovered-row/bodies_reprobe/

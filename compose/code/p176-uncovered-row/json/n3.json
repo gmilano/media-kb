@@ -1,0 +1,582 @@
+[
+ {
+  "slug": "5g-mag/rt-dvb-i-application",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "(may not|not permitted to|prohibited from) (use|copy|modify|distribute|redistribute)"
+    ],
+    "grant": [
+     "hereby grants? to you a",
+     "you may obtain a copy of the license"
+    ],
+    "names": [],
+    "quotes": [],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 11956,
+    "title": "5G-MAG Public License (v1.0)"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "5g-mag/rt-dvb-i-service-list-registry",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "(may not|not permitted to|prohibited from) (use|copy|modify|distribute|redistribute)"
+    ],
+    "grant": [
+     "hereby grants? to you a",
+     "you may obtain a copy of the license"
+    ],
+    "names": [],
+    "quotes": [],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 11956,
+    "title": "5G-MAG Public License (v1.0)"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "a-und-b/comfyui_eu_ai_label",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "permission is hereby granted"
+    ],
+    "names": [
+     "MIT"
+    ],
+    "quotes": [
+     "MIT"
+    ],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 1330,
+    "title": "MIT License"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "aegitox/aegitox",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "proprietary"
+    ],
+    "grant": [],
+    "names": [],
+    "quotes": [],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 998,
+    "title": "Copyright (c) 2025-2026 Aegitox. All rights reserved."
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "aiyusherry/data-compliance-review",
+  "trunk": "main",
+  "files": [],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "bsm/openrtb",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "permission is hereby granted"
+    ],
+    "names": [
+     "MIT"
+    ],
+    "quotes": [
+     "MIT"
+    ],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 1199,
+    "title": "Copyright (c) 2015 Black Square Media Ltd. All rights reserved."
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "clientblue553/camera-bits-photo-mechanic",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [],
+    "names": [
+     "CC"
+    ],
+    "quotes": [],
+    "byref": [
+     "CC"
+    ],
+    "path": "LICENSE",
+    "bytes": 724,
+    "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "dividuum/info-beamer",
+  "trunk": "master",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "redistribution and use"
+    ],
+    "names": [
+     "BSD"
+    ],
+    "quotes": [
+     "BSD"
+    ],
+    "byref": [],
+    "path": "LICENSE.txt",
+    "bytes": 2393,
+    "title": "This program is licensed under the BSD 2-Clause License:"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "globalradio/python-dabmot",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "(may not|not permitted to|prohibited from) (use|copy|modify|distribute|redistribute)"
+    ],
+    "grant": [
+     "you may obtain a copy of the license"
+    ],
+    "names": [
+     "Apache"
+    ],
+    "quotes": [],
+    "byref": [
+     "Apache"
+    ],
+    "path": "LICENSE.txt",
+    "bytes": 564,
+    "title": "Copyright 2016 This is Global Limited"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "globalradio/python-mot-epg",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "(may not|not permitted to|prohibited from) (use|copy|modify|distribute|redistribute)"
+    ],
+    "grant": [
+     "you may obtain a copy of the license"
+    ],
+    "names": [
+     "Apache"
+    ],
+    "quotes": [],
+    "byref": [
+     "Apache"
+    ],
+    "path": "LICENSE.txt",
+    "bytes": 564,
+    "title": "Copyright 2016 This is Global Limited"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "guillegar/show_designer",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "(may not|not permitted to|prohibited from) (use|copy|modify|distribute|redistribute)"
+    ],
+    "grant": [],
+    "names": [],
+    "quotes": [],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 1806,
+    "title": "Prosperity Public License 3.0.0"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "iptc/newsml-g2",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [],
+    "names": [
+     "CC"
+    ],
+    "quotes": [],
+    "byref": [
+     "CC"
+    ],
+    "path": "LICENSE",
+    "bytes": 901,
+    "title": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "jeremiaa/magic-frame",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [],
+    "names": [
+     "PolyForm"
+    ],
+    "quotes": [],
+    "byref": [
+     "PolyForm"
+    ],
+    "path": "LICENSE.md",
+    "bytes": 5556,
+    "title": "# Magic Frame License"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "kebabkenraali/super8-fixer",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "permission is hereby granted"
+    ],
+    "names": [
+     "MIT"
+    ],
+    "quotes": [
+     "MIT"
+    ],
+    "byref": [],
+    "path": "LICENSE.md",
+    "bytes": 1534,
+    "title": "MIT License"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "niklasjordan/meteoalarm",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "permission is hereby granted"
+    ],
+    "names": [
+     "MIT"
+    ],
+    "quotes": [
+     "MIT"
+    ],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 1179,
+    "title": "Unless otherwise specified, the contents of this repository are distributed"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "opendigitalradio/qt-drmplus",
+  "trunk": "master",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [],
+    "names": [
+     "LGPL",
+     "GPL"
+    ],
+    "quotes": [],
+    "byref": [
+     "LGPL",
+     "GPL"
+    ],
+    "path": "COPYING",
+    "bytes": 589,
+    "title": "libdrmplus and Qt-DRM+ application"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "openpreserve/jhove",
+  "trunk": "integration",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [],
+    "names": [
+     "LGPL"
+    ],
+    "quotes": [],
+    "byref": [
+     "LGPL"
+    ],
+    "path": "LICENSE",
+    "bytes": 880,
+    "title": "JHOVE - JSTOR/Harvard Object Validation Environment"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "openpreserve/jpylyzer",
+  "trunk": "master",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "permission is hereby granted"
+    ],
+    "names": [
+     "LGPL"
+    ],
+    "quotes": [],
+    "byref": [
+     "LGPL"
+    ],
+    "path": "LICENSE",
+    "bytes": 2273,
+    "title": "Copyright:"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "raydeoliveira/luxdmx",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "permission is hereby granted"
+    ],
+    "names": [
+     "MIT"
+    ],
+    "quotes": [
+     "MIT"
+    ],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 1076,
+    "title": "MIT License"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "screenly/anthias",
+  "trunk": "master",
+  "files": [
+   {
+    "refusal": [
+     "(may not|not permitted to|prohibited from) (use|copy|modify|distribute|redistribute)",
+     "proprietary"
+    ],
+    "grant": [],
+    "names": [
+     "LGPL",
+     "GPL"
+    ],
+    "quotes": [
+     "LGPL",
+     "GPL"
+    ],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 18232,
+    "title": "Project is licensed under dual license: GPLv2 and Commercial License"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "setarehc/diffusion-motion-inbetweening",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "permission is hereby granted"
+    ],
+    "names": [
+     "MIT"
+    ],
+    "quotes": [
+     "MIT"
+    ],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 1113,
+    "title": "MIT License"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "skyworkai/skyreels-v1",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "(may not|not permitted to|prohibited from) (use|copy|modify|distribute|redistribute)"
+    ],
+    "grant": [
+     "hereby grants? to you a",
+     "you may obtain a copy of the license"
+    ],
+    "names": [
+     "Apache"
+    ],
+    "quotes": [
+     "Apache"
+    ],
+    "byref": [],
+    "path": "LICENSE.txt",
+    "bytes": 12131,
+    "title": "Copyright (c) 2025 SkyReels. All rights reserved."
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "skyworkai/skyreels-v2",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [],
+    "names": [],
+    "quotes": [],
+    "byref": [],
+    "path": "LICENSE.txt",
+    "bytes": 3179,
+    "title": "---"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "sunyifeisb-art/legalwork",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [],
+    "names": [
+     "PolyForm"
+    ],
+    "quotes": [],
+    "byref": [
+     "PolyForm"
+    ],
+    "path": "LICENSE",
+    "bytes": 5361,
+    "title": "PolyForm Noncommercial License 1.0.0"
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "tencentarc/gfpgan",
+  "trunk": "master",
+  "files": [
+   {
+    "refusal": [],
+    "grant": [
+     "to deal in the software without restriction",
+     "hereby grants? to you a",
+     "permission is hereby granted",
+     "redistribution and use"
+    ],
+    "names": [
+     "Apache",
+     "MIT",
+     "MPL",
+     "BSD",
+     "CC"
+    ],
+    "quotes": [
+     "Apache",
+     "MIT",
+     "BSD"
+    ],
+    "byref": [
+     "MPL",
+     "CC"
+    ],
+    "path": "LICENSE",
+    "bytes": 22990,
+    "title": "Tencent is pleased to support the open source community by making GFPGAN available."
+   }
+  ],
+  "trunk_how": "resolved"
+ },
+ {
+  "slug": "yahyarahhawi/spotless-film",
+  "trunk": "main",
+  "files": [
+   {
+    "refusal": [
+     "no (licen[cs]e|permission) is (hereby )?granted"
+    ],
+    "grant": [],
+    "names": [],
+    "quotes": [],
+    "byref": [],
+    "path": "LICENSE",
+    "bytes": 265,
+    "title": "Copyright (c) 2026 Yahya Rahhawi"
+   }
+  ],
+  "trunk_how": "resolved"
+ }
+]

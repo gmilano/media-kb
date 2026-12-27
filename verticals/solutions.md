@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🏭 Vertical Platforms — Media & Entertainment
@@ -8980,3 +8980,62 @@ explicit refusal produces.** On 2 of 2 cases here, `NOASSERTION` meant **"no".**
 row.** `make gate` prints `ACCUSATIONS: 0` over 5,158 rows while declining to adjudicate 285
 repositories, **11 of which grant nothing at all and 10 of which say so in terms.** Withholding was
 sold as caution; it is **deferral**, and it defers exactly the rows where the answer is "no".
+
+## Pass 176 (2026-12-27) — the UNCOVERED-ROW plane: **the platform layer's worst licence shape is not copyleft and not source-available — it is a grant that points somewhere else**
+
+> **As-of for this section: 2026-12-27.** Every licence below was read as a file this pass. No badge
+> was used as a licence fact, in either direction (`164-R7`, and `175-R3` corrected — see
+> `agents/trending.md`).
+
+### The one new platform row, and it is a licence this KB already read correctly
+
+| platform | licence — **file read** | ★ | pushed | what it is |
+|---|---|---|---|---|
+| [akaunting/akaunting](https://github.com/akaunting/akaunting) | 🔴 **BUSL-1.1** — `LICENSE.txt` **3,654 B**, *"License text copyright (c) 2020 MariaDB Corporation Ab"*, **Additional Use Grant limits production use** | **10,414** | 2026-12-18 | self-hostable accounting/ERP — the back-office layer of a small production company |
+| [stukenov/broadcast-erp](https://github.com/stukenov/broadcast-erp) | **MIT** — `LICENSE` 1,070 B | 0 | 2026-12-02 | Laravel ERP **built for broadcast and media companies** |
+
+⚠️ **Read these two together and the M&E platform problem is in one line.** The only
+permissively-licensed thing in this industry that calls itself a *broadcast ERP* has **0 stars and one
+fork**; the 10,414★ platform a studio would actually deploy is **BUSL-1.1 with production use
+withheld**. **This is the same shape `repos/foundations.md` has recorded for 175 passes — permissive
+at the pipeline layer, restricted at the turnkey layer — and the gap is now measurable in stars:
+10,414 to 0.**
+
+### 🥇🥇🥇 The licence shape this layer actually hides: a grant that is a POINTER
+
+Nomination 4 predicted that sweeping for files which **name a licence they do not quote** would turn up
+**≥ 40 of them** and **≥ 5 source-available licences** (PolyForm, BUSL, Elastic, SSPL, Commons Clause).
+Measured over the oracle's 1,730 sub-1,500 B rows:
+
+- **31 confirmed grant-by-reference** — under the nomination's own ≥ 40 bar.
+- 🥇 **0 source-available licences among them**, against a ≥ 5 bar. **Not because they are absent from
+  the catalogue, but because of a population boundary the nomination did not print:** the three
+  source-available files this pass *did* find are **1,806 B (Prosperity), 3,654 B (BUSL), 5,361 and
+  5,556 B (PolyForm)** — *every one of them LONGER than an MIT grant.* **A bespoke restrictive licence
+  is a byte EXCESS, and the screen looks for a byte DEFICIT.** This is `175-P1`'s lesson exactly,
+  reproduced one pass later on a different axis by the pass that sealed against it.
+- 🔴 **8 of the 9 "pointer" candidates were `175-D1` false positives** — a URL inside the *copyright
+  line* of an otherwise complete grant (`rclone/rclone`, `sveltejs/svelte`, `silnrsi/pysilfont`,
+  `ETCLabs/OSCRouter`, `yasslab/konjak` and the three comScore SDKs). **The one real pointer among
+  them is `video-dev/hls.js`** — 1,338 B naming Apache-2.0 without quoting it, in the most widely
+  deployed HLS player on the web.
+
+### What a pointer grant costs, in three real platform shapes
+
+| shape | exemplar | what a reader that stops at the file concludes | what is actually true |
+|---|---|---|---|
+| **pointer to a sibling file** | `rdkcentral/Thunder`, `COPYING` = **7 B**, the literal string `LICENSE` | "no grant" | Apache-2.0 lives in `LICENSE`; the set-top-box middleware is permissive |
+| **pointer to a URL** | `creator-assertions/*`, `license.md` **880 B** | "no grant" | **two** grants: W3C Patent Policy (2004) on the spec, Apache-2.0 on the code |
+| **pointer to a licence agreement off-platform** | three comScore SDKs, **145–154 B**, *"Please refer to the license agreement document on the following URL"* | "no grant" | **correct — there is no open grant**, and the audience-measurement SDKs are licensed off GitHub |
+
+🥇 **The third row is why this class cannot be waved through.** Two of the three shapes are benign
+bookkeeping and the third is a genuine commercial boundary, and **all three are indistinguishable at
+the byte level and at the title line.** The only reader that separates them is one that **follows the
+pointer** — and in this session, every pointer that leaves GitHub is unreachable (`intel/market.md`).
+
+> **Platform-layer gap, with its denominator** (`172-D2`): still **no permissively-licensed turnkey M&E
+> platform comparable to Odoo**, a tenth consecutive pass. Probed this pass as *"open source media
+> asset management platform MAM MIT Apache self-hosted 2026"* — **1 search, 0 permissive MAM
+> platforms.** MediaCMS is reported as GPL-2.0, GPL-3.0 **and** AGPL-3.0 by three sources in one result
+> set (a conflict in the SOURCES, not the file); ResourceSpace, Pimcore, Nuxeo and Phraseanet are all
+> already catalogued here with their real licences read.

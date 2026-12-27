@@ -160,8 +160,15 @@ def main():
     if TOKENS:
         # A corpus query, not a per-nomination one: printed once.
         for w in TOKENS:
-            st = stem(w)
-            raw = sum(t.count(w.lower()) for t in corpus.values())
+            # 176-D1: layer 2 was CASE-SENSITIVE on the query and case-FOLDED on the corpus, so an
+            # UPPERCASE claim term read as ABSENT: `NOASSERTION` returned token x0 beside raw x1534,
+            # `PolyForm` 0 beside 70, `BUSL` 0 beside 49, `SSPL` 0 beside 11 -- precisely the licence
+            # identifiers this KB writes in capitals. The raw counter was broken the other way,
+            # lowercasing the QUERY and not the CORPUS (`commons`: token x355 beside raw x265).
+            # Both are fixed here; both are still PRINTED, because printing both is the only reason
+            # the defect was visible at all (168-R1).
+            st = stem(w.lower())
+            raw = sum(t.lower().count(w.lower()) for t in corpus.values())
             print(f"    “{w}”: token×{stem_count[st]} in {df[st]}/{len(corpus)} files "
                   f"(raw substring ×{raw})")
     print()

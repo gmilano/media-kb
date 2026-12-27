@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🎯 AI Agents & Generative Media Models — Media & Entertainment
@@ -14752,3 +14752,91 @@ demanded.** `grep` returns **56 mentions across all eight content files**, the e
 1. ✅ **The catalogue's byte figure is confirmed by an independent fetch 33 passes later** — 11,946 B both times, and the patent grant re-read.
 2. **The star count is the only thing that moved: 6,855 (pass 142) → 6,856 → 6,866 (today), +11 in 33 passes.** On a 6,866★ repository that is **0.16 %** — ⚠️ **a star count is not a currency signal at this magnitude, and `168-R4` now has a measured floor.**
 3. 🥇 **`174-R1` reproduces on the RESEARCH axis, which no pass had tested.** Pass 174 proved a *nomination* can ask for what the catalogue holds. **A SEARCH can do it too, and it is harder to notice, because a search result arrives with no pass number on it.** `make sat` is this pass's answer and it is wired into the Makefile, not described here (`166-R2`).
+
+## Pass 176 (2026-12-27) — the UNCOVERED-ROW plane: **ten agents verified by file, the MIT byte formula hits 10 of 10, and the 780 rows `make gate` has never been able to see turn out to be RIGHT**
+
+> **As-of for this section: 2026-12-27.** Every row below was verified in this pass: existence by
+> `git ls-remote --symref`, stars/forks/last-push by GitHub `search/repositories`, and licence by
+> **reading the `LICENSE` file over `raw.githubusercontent.com`** — never the badge. Novelty of every
+> slug was checked against all eight content files before writing (`174-R1`): **all ten return 0 prior
+> occurrences.**
+
+| agent | repo | licence — **file read** | ★ | forks | pushed | what it does |
+|---|---|---|---|---|---|---|
+| lumreels | [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | **MIT** — `LICENSE` 1,063 B | **1,025** | 306 | 2026-12-23 | Text → vertical video in 160+ styles; the AI **codes each scene** as HTML/SVG rather than diffusing it |
+| voxadub | [kadirb4rut/voxadub](https://github.com/kadirb4rut/voxadub) | **MIT** — `LICENSE` 1,068 B | 71 | 13 | 2026-11-25 | Local-first AI video **and live broadcast** dubbing (Hy-MT2) |
+| rhema | [openbezal/rhema](https://github.com/openbezal/rhema) | **MIT** — `LICENSE` 1,066 B | 367 | **246** | 2026-11-02 | Real-time scripture detection for **live sermon broadcast**; Tauri desktop app |
+| model-compose | [hanyeol/model-compose](https://github.com/hanyeol/model-compose) | **MIT** — `LICENSE` 1,068 B | 136 | 22 | 2026-12-26 | Declarative AI pipelines in one YAML file — tokens, **audio chunks and video** as first-class stream types |
+| Voxa | [akshinmrv/Voxa](https://github.com/akshinmrv/Voxa) | **MIT** — `LICENSE` 1,071 B | 27 | 3 | 2026-12-25 | Video dubbing that **stays in lip-sync with the speaker** |
+| ai-media-editor | [open201miles/ai-media-editor](https://github.com/open201miles/ai-media-editor) | **MIT** — `LICENSE` 1,069 B | 10 | 1 | 2026-12-24 | Local media editor for video, audio and podcasts with local transcription |
+| launchxd | [rishabh21g/launchxd](https://github.com/rishabh21g/launchxd) | **MIT** — `LICENSE` 1,067 B | 7 | 0 | 2026-12-26 | Agentic video editor that runs **on your own Claude subscription** |
+| voice-studio | [POMXARK/voice-studio](https://github.com/POMXARK/voice-studio) | **MIT** — `LICENSE` 1,064 B | 0 | 0 | 2026-11-10 | Local dubbing studio for **games**: voice-clone every line with Qwen3-TTS |
+| podwise-cli | [hardhackerlabs/podwise-cli](https://github.com/hardhackerlabs/podwise-cli) | **MIT** — `LICENSE` 1,064 B | 424 | 17 | 2026-12-21 | CLI that turns a podcast episode into structured notes |
+| video-lingo | [superai-fan/superai-03-video-lingo](https://github.com/superai-fan/superai-03-video-lingo) | **MIT** — `LICENSE` 1,086 B | 0 | 0 | 2026-12-26 | 译影大师 — word-level video localisation pipeline |
+
+**Ten rows, ten licence files read, zero padding.** Six of the ten are **dubbing or localisation**, which
+is the densest single cluster this plane has produced — and three of those six are **local-first**,
+which matters commercially because Mexico's Art. 29 (see `intel/market.md`) puts the dubbing
+*performer* at the centre of a statutory duty.
+
+### 🥇🥇🥇 Finding 1 — the 780 rows the gate cannot see are RIGHT, and that is the finding
+
+Nomination 1 of pass 175 called `175-P6` a **bill**: `make coverage` measures **785 of 4,289**
+catalogued slugs absent from the pass-170 oracle (**18.3 %**, rising to **65.6 %** over the last ten
+passes), and `make gate` has printed `ACCUSATIONS: 0` five times since over rows it **cannot see**.
+This pass paid the bill — **780 slugs re-fingerprinted, 23,088 object probes**, and the result is the
+one the seal named as the publishable falsifier:
+
+| | |
+|---|---|
+| absent slugs re-fingerprinted | **780** |
+| `git ls-remote` refused (gone / renamed / private) | **26** |
+| licence **file** found and read | **157** |
+| **no licence file at 31 spellings on the resolved trunk** | 🔴 **597** |
+| published licence cell **agrees** with the file | **189** |
+| 🥇 **accusations against a published cell** | ✅ **1 raised — 0 upheld** |
+
+**The single accusation was my own reader.** `jgm/pandoc` was accused of publishing `GPL-2.0` over an
+`MIT` file — because my spelling list ranks `COPYRIGHT` (position 17) above `COPYING.md` (position 20)
+and stops at the first `200`. Read by hand: **`COPYING.md` is 17,763 B of GPL-2.0, exactly as
+`repos/foundations.md:2212` publishes it**, and `COPYRIGHT` is a 9,965 B third-party attribution
+notice listing bundled MIT components. **`176-D2`: `COPYRIGHT` is an ATTRIBUTION file, not a grant
+file, and belongs in no licence-spelling list** — `165-R12` said the same of `NOTICE` and the list
+carried it anyway. It 200s on exactly the mature projects whose real grant is named something else.
+
+🥇 **So `172-R3` reproduces for an ELEVENTH pass, on the largest population yet measured: this KB's
+PROSE is a better licence oracle than the CENSUS that audits the prose.** The gap is **bookkeeping,
+not correctness** — and that is the first time this KB has had positive evidence that its curated
+rows are right *without* the gate, rather than merely unaccused by it.
+
+### 🥇🥇 Finding 2 — the MIT byte formula is now 17 of 17, and 10 of those are this pass's own rows
+
+`175-R5` corrected `148-R3` to **`1,052 + len(everything after "Copyright (c) ")`**, measured in
+BYTES (`172-R5`), and scored 7 of 7. Re-tested on all ten rows above:
+
+| repo | bytes | holder field | len | 1,052 + len | Δ |
+|---|---|---|---|---|---|
+| lumtekvn/lumreels | 1,063 | `2026 Lumtek` | 11 | 1,063 | **0** |
+| kadirb4rut/voxadub | 1,068 | `2026 Kadir Barut` | 16 | 1,068 | **0** |
+| openbezal/rhema | 1,066 | `2025 OpenBezal` | 14 | 1,066 | **0** |
+| hanyeol/model-compose | 1,068 | `2025 Hanyeol Cho` | 16 | 1,068 | **0** |
+| the other six | 1,064–1,086 | — | — | — | **0 each** |
+
+✅ **10 of 10 exact, 17 of 17 across two passes.** ⚠️ **It remains a SCREEN and not an identity test**
+(`148-R3`): it says the file is an unmodified GitHub MIT template with a holder of that byte length,
+and says nothing about a second grant below a horizontal rule (`173-R1`).
+
+### Finding 3 — a licence badge disagreed with a licence file on two catalogued rows, and the KB was right on both
+
+- **`akaunting/akaunting`** — **10,414★**, pushed 2026-12-18. **Badge: `NOASSERTION`. File:
+  `LICENSE.txt` 3,654 B of BUSL-1.1**, opening *"License text copyright (c) 2020 MariaDB Corporation
+  Ab"*. `repos/foundations.md:3166` already publishes it as BUSL with the Additional Use Grant quoted.
+- **`SMPTE/st2110-10` / `st2110-30` / `st2021-4`** — **badge `NOASSERTION` on all three. File:
+  `LICENSE.md`, 269 B, byte-identical across the three, and it is an EXPLICIT REFUSAL.**
+  `repos/foundations.md:4954` already publishes **"All rights reserved"** with the sentence quoted.
+
+🥇 **Both cases are counter-examples to the generalisation `175-R3` drew from a sample of two.** That
+rule read `NOASSERTION` as meaning **"no"**. Measured over a named population of 26 in this pass
+(`agents/trending.md`), it means "no" **twice**, a **permissive grant nine times**, and a
+**source-available licence three times**. **`NOASSERTION` is a statement about GitHub's SPDX matcher,
+and in this catalogue its commonest cause is a permissive grant in a non-canonical wrapper.**

@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🏗️ Foundational Repos — Media & Entertainment
@@ -15992,3 +15992,81 @@ removes the appendix removes it too. Re-tested on section 9, over the full 123:
 **file-header boilerplate** — *"you may not use this file except in compliance with the License"* —
 as their entire `LICENSE`, pointing at a URL and granting nothing themselves (**`175-P4` HIT**);
 **`Bilbycast/bilbycast-mxl-rs` (10,631 B)** stops before section 9.
+
+## Pass 176 (2026-12-27) — the UNCOVERED-ROW plane: **the broadcast standards layer does not carry a licence any classifier in this KB can read — and on SMPTE ST 2110 the unreadable file is a REFUSAL**
+
+> **As-of for this section: 2026-12-27.** Licence bytes and titles below were fetched this pass over
+> `raw.githubusercontent.com`; stars and last-push come from `search/repositories`. `gh api
+> repos/⟨slug⟩` and `repos/⟨slug⟩/license` are **403 per-repository SCOPE** in this session, measured
+> before the seal — a single API call would have replaced this whole method and is not available
+> (`174-R3`, sixth reproduction).
+
+### 🥇🥇🥇 The finding: 92 sub-band rows name NO licence family in their title line, and that is where the standards layer lives
+
+Nomination 4 asked whether the grant-by-reference class **scales** and whether it **hides
+source-available licences**. Measured over the oracle's **1,730 rows under 1,500 B**:
+
+| screen | rows |
+|---|---|
+| title line names a family whose canonical text **cannot fit** in the file | **40** |
+| of those, **confirmed** grant-by-reference on a file read | **31** |
+| of those, naming a **source-available / non-OSI** licence | ✅ **0** |
+| 🔴 title line names **no family at all** — never screened by any pass | 🔴 **92** |
+
+**The 40 were the easy half.** A file whose first line is `# LICENSE`, `# Licenses`, `Licensing` or
+`LICENSE INFORMATION` announces nothing, so a title-line screen cannot see it — and **that is exactly
+where this industry's standards repositories sit.** Read in full this pass:
+
+| repo | grant file | bytes | what the file actually says |
+|---|---|---|---|
+| [SMPTE/st2110-10](https://github.com/SMPTE/st2110-10) | `LICENSE.md` | **269** | 🔴 **"All rights reserved. No part of this material may be reproduced, by any means whatsoever, without the prior written permission of the Society of Motion Picture and Television Engineers."** |
+| [SMPTE/st2110-30](https://github.com/SMPTE/st2110-30) | `LICENSE.md` | **269** | 🔴 byte-identical refusal |
+| [SMPTE/st2021-4](https://github.com/SMPTE/st2021-4) | `LICENSE.md` | **269** | 🔴 byte-identical refusal |
+| [w3c/imsc](https://github.com/w3c/imsc) | `LICENSE.md` | **152** | **W3C Document License** by URL — permits reproduction, **forbids modification of the document** |
+| [creator-assertions/identity-assertion](https://github.com/creator-assertions/identity-assertion) | `license.md` | **880** | **TWO grants in one file**: specification under the **W3C Patent Policy (2004)**, sample code under **Apache-2.0**, both by URL; terms inherited from the DIF Project Charter |
+| [lottie/lottie-spec](https://github.com/lottie/lottie-spec) | `License.md` | **1,107** | specification under **Community Specification License 1.0**, code under **MIT**, both by URL |
+| [rdkcentral/Thunder](https://github.com/rdkcentral/Thunder) | `COPYING` | **7** | the literal string `LICENSE` — a pointer to a sibling file |
+| [valhalla/valhalla](https://github.com/valhalla/valhalla) | `LICENSE.md` | **44** | `For license information see [here](COPYING)` |
+| [lianemeth/bandrehearsal](https://github.com/lianemeth/bandrehearsal) | `LICENSE` | **0** | 🔴 **an empty file** |
+
+🥇🥇🥇 **The commercial reading, and it is the inverse of what this file has said for 175 passes.**
+`repos/foundations.md` opens by saying the permissive open source in M&E **is** the pipeline and
+standards layer. That is true of the **tooling** the standards bodies publish. It is **not** true of
+the **standards themselves**: **SMPTE ST 2110 — the IP transport the entire modern broadcast plant is
+built on — publishes its specification repositories under an explicit prohibition on reproduction**,
+and the W3C/IPTC/Lottie/Creator-Assertions class publishes a **document or patent licence for the
+spec and a software licence for the sample code, in one file, both by URL.**
+
+**So a studio forking a spec repository to build a product takes on two different obligations from one
+`LICENSE` file, and the one attached to the SPECIFICATION is not a copyright licence at all.** This is
+`173-R1`'s class (a classifier that returns after the first grant) and `174-R4`'s class (one Apache
+file, two grants) arriving together — but here **neither grant is quoted**, so a reader that looks for
+grant TEXT finds nothing and a reader that looks for a family NAME finds nothing either.
+
+### Five foundation rows added this pass — all verified by reading the file
+
+| repo | licence — **file read** | ★ | pushed | layer |
+|---|---|---|---|---|
+| [quentinfuxa/whisperlivekit](https://github.com/quentinfuxa/whisperlivekit) | **Apache-2.0** — `LICENSE` **11,925 B** | **11,499** | 2026-12-24 | streaming ASR with speaker diarisation — local, real-time |
+| [yaofanguk/video-subtitle-extractor](https://github.com/yaofanguk/video-subtitle-extractor) | **Apache-2.0** — `LICENSE` 11,357 B *(canonical)* | **9,834** | 2026-12-04 | burned-in subtitle extraction to SRT, no third-party API |
+| [diffusionstudio/editor](https://github.com/diffusionstudio/editor) | **MPL-2.0** — `LICENSE` **16,725 B** *(canonical MPL)* | — | — | browser-native video compositing engine |
+| [addictedcs/soundfingerprinting](https://github.com/addictedcs/soundfingerprinting) | **MIT** — `license.txt` 1,054 B | 1,046 | 2026-11-29 | audio fingerprinting in .NET — broadcast monitoring / ACR |
+| [luxcorerender/luxcore](https://github.com/luxcorerender/luxcore) | **Apache-2.0** — `COPYING.txt` **11,358 B** | 1,377 | 2026-12-26 | physically based render core |
+
+⚠️ **`172-R4` breaks again, in the SAME direction as pass 172 and on a row this pass read itself.**
+This KB's published Apache-2.0 band is **11,298–11,925 B**. `quentinfuxa/whisperlivekit` sits **exactly
+on the ceiling at 11,925 B**, and `dameikle/okapi-maven-plugin` — read in the same batch — is
+**10,757 B, 541 B UNDER the floor**. **A byte band is not a licence test; it is a test of which
+edition of the template the project copied.**
+
+> **Informed gap, stated with its denominator** (`172-D2`): the **broadcast MAM** layer is measured as
+> empty for a **TENTH** consecutive pass. `"MAM"` is not a usable probe (`171-R6`, twelfth pass — it
+> captures Mam, mammal, mammography and a Vietnamese surname). Probed instead this pass as
+> *"open source media asset management platform MAM MIT Apache self-hosted 2026"*: **one search, zero
+> permissively-licensed MAM platforms returned.** The named results are **MediaCMS** (reported
+> variously as GPL-2.0, GPL-3.0 and AGPL-3.0 by three different sources — a licence-cell conflict in
+> the SOURCES, not in the file), **ResourceSpace** (BSD-3-Clause plus a trademark clause, already
+> published here), **Nuxeo**, **Pimcore** (`LICENSE.md` 24,927 B of Pimcore Open Core, `composer.json`
+> declaring `"license": "proprietary"` — already published here as a licence trap) and
+> **Phraseanet**. **Lychee is MIT and is a photo manager, not a MAM.** The gap is real and it is now
+> ten passes old.

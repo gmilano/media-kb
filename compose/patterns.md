@@ -1,7 +1,7 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🧩 Composition Patterns — Media & Entertainment
@@ -24779,3 +24779,139 @@ already held; the **RATE** (**under 1 %** of news visuals carrying C2PA) under a
 5. 🥇 **Record the saturation figure in the pass itself.** A protocol that returns 88.9 % known
    material is not a research protocol any more, and the only way that becomes visible is if somebody
    publishes the percentage.
+
+## Pattern 512 — Read a specification repository's licence as TWO grants, and assume neither is quoted
+
+**Why.** Pass 176 read the M&E standards layer's licence files and found the grant is a **URL**, not a
+text, and that there are usually **two of them**: one for the specification, one for the sample code.
+`173-R1` (a classifier that returns after the first grant) and `174-R4` (one Apache file, two grants)
+both assumed the grants are *written down*. In this class they are not.
+
+**Recipe — run this before forking any spec repo.**
+
+1. Fetch the grant file. **Do not glob `LICENSE*`** — `raw.githubusercontent.com` is case-sensitive and
+   `license.txt` / `license.md` / `License.md` carry **36 of 157 grants (22.9 %)** in this KB's own
+   measured sample (`repos/trending.md`, pass 176).
+2. If the file is **under ~1,500 B** and its first line is a bare heading — `# LICENSE`, `# Licenses`,
+   `Licensing`, `LICENSE INFORMATION` — **stop treating it as a grant** and treat it as an index.
+   **92 sub-1,500 B rows in this oracle are of exactly this shape** and no pass before 176 screened them.
+3. Extract **every** URL and **every** licence name in the file, and bind each to the artefact class it
+   governs. Worked examples, all read in full by pass 176:
+   - `creator-assertions/identity-assertion`, `license.md` **880 B** → specification = **W3C Patent
+     Policy (2004)**; sample code = **Apache-2.0**; terms inherited from the **DIF Project Charter**.
+   - `lottie/lottie-spec`, `License.md` **1,107 B** → specification = **Community Specification License
+     1.0**; code = **MIT**.
+   - `w3c/imsc`, `LICENSE.md` **152 B** → **W3C Document License**: reproduction permitted,
+     **modification of the document forbidden**.
+4. 🔴 **Check whether the specification grant is a copyright licence at all.** A **patent policy** and a
+   **document licence** are not software licences, and neither lets you ship a modified specification.
+5. 🔴 **Assume nothing from the file name.** `SMPTE/st2110-10`, `st2110-30` and `st2021-4` ship a
+   **269 B, byte-identical `LICENSE.md`** reading *"All rights reserved. No part of this material may be
+   reproduced, by any means whatsoever, without the prior written permission of the Society of Motion
+   Picture and Television Engineers."* **The IP transport standard the modern broadcast plant is built
+   on publishes its spec repositories under a prohibition, in a file called `LICENSE.md`.**
+6. Record which of the three pointer shapes you have, because two are benign and one is a boundary:
+   **pointer to a sibling file** (`rdkcentral/Thunder`, `COPYING` = the 7-byte string `LICENSE`),
+   **pointer to a URL** (the W3C/Lottie/C2PA class), or **pointer off-platform to a licence agreement**
+   (the three comScore SDKs, 145–154 B — *"Please refer to the license agreement document on the
+   following URL"*, and there genuinely is no open grant).
+
+**Falsifier for this pattern:** a spec repository in this industry whose `LICENSE` quotes a single
+complete software grant covering both the specification and the code. Pass 176 found none in 9 read.
+
+## Pattern 513 — Screen a restrictive licence by byte EXCESS, never by byte deficit
+
+**Why.** Pass 175 (`175-P1`) established that a rate measured on a byte-excess population must not be
+carried onto a byte-deficit population. Pass 176 walked into the mirror image of that error while
+*testing* it: nomination 4 asked for source-available licences among files **under 1,500 B**, and the
+answer is **0 of 31** — not because they are absent, but because **a bespoke restrictive licence is
+LONGER than MIT, not shorter.**
+
+**Measured, pass 176:**
+
+| licence found | bytes | where the sub-1,500 B screen put it |
+|---|---|---|
+| Prosperity Public License 3.0.0 | 1,806 | 🔴 **above the ceiling — invisible** |
+| BUSL-1.1 (`akaunting`) | 3,654 | 🔴 **invisible** |
+| PolyForm Noncommercial 1.0.0 (`legalwork`) | 5,361 | 🔴 **invisible** |
+| PolyForm Noncommercial 1.0.0 (`magic-frame`) | 5,556 | 🔴 **invisible** |
+| 5G-MAG Public License v1.0 | 11,956 | 🔴 **inside the APACHE band — reads as Apache-2.0** |
+
+**Recipe.**
+
+1. Screen for restrictive and source-available licences in the band **1,500–7,000 B** and again in
+   **11,300–12,500 B**, not below 1,500 B.
+2. In the Apache band, **never decide family by byte count** — `5g-mag/rt-dvb-i-application` at
+   **11,956 B** is a bespoke grant by a broadcast standards body that reproduces Apache's section
+   structure under its own name, and it is **31 B above this KB's published Apache ceiling.**
+3. Read the **title line first** (`165-R1` ordering), and then read the **grant verb** with whitespace
+   squeezed (`167-R5`: `tr -s '[:space:]' ' '` — the GitHub MIT template breaks `to deal in the
+   Software` across column 76).
+4. 🔴 **Do not use "may not" as a refusal signal.** `176-D3`: it fires on Apache-2.0's own sentence
+   *"you may not use this file except in compliance with the License"* and flagged **35 of 156** files
+   as refusals when the genuine count was a small fraction of that.
+
+## Pattern 514 — Before quoting a saturation figure, check whether the corpus records its own probes
+
+**Why.** `176-R2`. Pass 175 shipped `make sat` and published **88.9 % already held**. Pass 176 re-pointed
+the probes one level down as `Pattern 511` prescribes and the substring counter returned **15 of 15,
+100.0 %** — until four of the fifteen matches were read in context:
+
+| probe | substring hits | what the hits actually were |
+|---|---|---|
+| `BEAD` *(the broadband-fund executive order)* | 2 | 🔴 the regex `` `\bEAD\b` `` in this KB's own prose about **Encoded Archival Description** |
+| `Broadcasting Rules` *(India, 2026)* | 2 | 🔴 *"German broadcasting rules"* |
+| `Ofcom` *(AI-in-broadcasting guidance)* | 113 | 🔴 Media Act 2024 **listed-events** work |
+| `28%` *(Mexican dubbing income)* | 9 | 🔴 **Roku OS / Tizen platform share** |
+
+**The bias is one-directional: it can only inflate the already-held rate**, because a false match adds
+to "held" and never to "new". **Pass 175's 88.9 % is therefore an upper bound.** Corrected by hand,
+pass 176's figure is **73.3 % held / 26.7 % new** — 🥇 **which vindicates `Pattern 511`: re-pointing one
+level below the instrument more than doubled the genuinely-new yield, 26.7 % against 11.1 %.**
+
+**Recipe.**
+
+1. Run the saturation probe **before** the pass writes a line (`Pattern 511` step 1 — unchanged).
+2. 🔴 **New step: read every "already held" match in context before counting it.** A KB that writes
+   down its own tokens, regexes and unusable-probe lists will match them.
+3. Prefer a probe that **cannot** appear in methodological prose: an instrument number, a date, a named
+   party. Avoid bare acronyms (`BEAD`, `MAM`, `CAM`, `AHA`, `EAD`) — this KB has now been bitten by
+   five of them across three industries.
+4. Keep both controls printed (`168-R1`), and **publish the hand-corrected figure next to the automatic
+   one.** The gap between them is the measurement you actually wanted.
+
+## Pattern 515 — The regional artefact matrix, dated: build the record-of-who, not the record-of-what
+
+**Why.** Pass 176's article-level reads split the four regions by the **kind of artefact** that
+discharges the duty, and gave the EMEA one a **date**.
+
+| region | question the instrument asks | artefact | live since |
+|---|---|---|---|
+| EMEA | did a human exercise editorial control before publication? | **editorial process record** (Art. 50(4) + EMFA code) | **2026-08-02 — 147 days** |
+| LATAM (MX) | was the dubbing performed by a natural person? | **casting + payroll record** (Art. 29) | 2026-05-22 |
+| APAC (KR) | is the output labelled — by broadcaster *and* publisher/platform? | **label, applied twice** | 2026-01-22 |
+| North America | does the political ad carry this state's exact wording? | **per-state label variants** | state-by-state |
+
+**Recipe.**
+
+1. 🥇 **Build the record-of-WHO first.** EMEA's editorial-process record and Mexico's casting record are
+   the **same kind of artefact** — provenance of human labour — and together they cover the two regions
+   holding every article-level detail this KB has. A labelling build covers the two regions with **no
+   adoption rate and no article-level detail.**
+2. Wire the EMEA artefact to the **EMFA carve-out**, not to a label: a media service provider may
+   discharge Art. 50(4) through **existing editorial procedures** with **human review before
+   publication**. Emit a signed, append-only record per publication: who reviewed, when, against which
+   editorial standard. Reuse the provenance substrate already catalogued here (**C2PA / Creator
+   Assertions**, Apache-2.0 on the code — see `Pattern 512` for the spec-side obligation).
+3. **Correct the deadline in the statement of work.** Art. 50(2)'s machine-readable marking grace period
+   ended **2026-12-02**; **Art. 50(1), 50(3) and 50(4) were never delayed by the Omnibus.** A proposal
+   that frames EMEA as "preparing for December" is **five months late on the duty that binds a
+   broadcaster.**
+4. For Mexico, do **not** ship a label. Ship **attestation that no synthetic voice entered the dubbing
+   stage**, plus the payroll linkage. **No label cures Art. 29** — and the economic stake under it is
+   the only one measured anywhere in this KB: **up to 28 % of dubbing income over two years.**
+5. 🔴 **Do not promise a primary-source citation from an unattended pass.** Every regulator host this
+   session needs — `eur-lex.europa.eu`, `acma.gov.au`, `kcc.go.kr`, `www.gov.br`, `www.ebu.ch`,
+   `reutersinstitute.politics.ox.ac.uk` — is **`connect_rejected`, HTTP 403** by the session's own
+   network settings, while `pypi.org` and `api.github.com` answer. **The allowlist is shaped for a
+   build, not for research**, and everything above is `†` secondary.

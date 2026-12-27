@@ -1,7 +1,91 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-26
+updated: 2026-12-27
+---
+
+## 2026-12-27 (pass 176) — 🥇🥇🥇 **597 of 780 catalogued repositories the gate cannot see have no licence file at all — and the 189 whose cells it could finally check all AGREE**
+
+The pass-170 oracle has never been rebuilt. `make coverage` prints **785 of 4,289** catalogued slugs
+absent from it (**18.3 %**; **65.6 %** over the last ten passes, **3.78×** the older rate), and
+`make gate` has printed `ACCUSATIONS: 0` five times since over rows it **cannot see**. Pass 175's
+nomination 1 called that a bill. **Paid: 780 slugs, 23,088 object probes, two stages.**
+
+| | |
+|---|---|
+| probes issued | **23,088** (`404`×22,865, `200`×159, `429`×64) |
+| `git ls-remote` refused — gone, renamed or private | **26** |
+| licence file found | **157** |
+| 🔴 **no licence file, 31 spellings, resolved trunk** | 🔴 **597 (76.6 %)** |
+| published cell agreed with the file | **189** |
+| accusations raised / upheld | **1 / 0** |
+
+**`176-P2` HIT at 597 against a ≥ 50 bar — twelve times the bar.** But the number that matters is the
+other one: 🥇 **zero upheld accusations.** The one raised was my own spelling precedence
+(`176-D2`, `jgm/pandoc`). **Nomination 1 named 0 accusations as the publishable falsifier precisely
+because it would be the first evidence that curated rows are right WITHOUT the gate. That is the
+result.**
+
+### Two stages, because a short spelling list manufactures absences
+
+`170-R9` and `174-R5` both say a licence census that reads too few spellings invents gaps. So the
+sweep spends its budget where a false absence would actually be published:
+
+- **Stage A** — the 8 spellings that carry this catalogue, on the trunk resolved by
+  `git ls-remote --symref` (`173-R3`, never a guessed branch first).
+- **Stage B** — **658 slugs** that stage A called ungranted were re-probed with **23 further
+  spellings**, and only then with `master`/`main` as guesses, and only where HEAD had **not** already
+  resolved to one of them (`173-R2`: a `200` from a guessed branch is not evidence the branch exists).
+
+**What stage B bought: 57 of the 157 grants — 36.3 % — were found by a spelling outside the top eight**,
+and **3 were found only on a guessed trunk.** The winning spellings, measured:
+
+| spelling | grants found | | spelling | grants found |
+|---|---|---|---|---|
+| `LICENSE` | **84** | | `LICENCE.md` | 4 |
+| `license.txt` | **17** | | `COPYRIGHT` | 4 ⚠️ *(all four are `176-D2` — not grants)* |
+| `license.md` | **13** | | `LICENSE.txt` / `.rst` / `.md` | 3 each |
+| `COPYING.txt` | 8 | | `COPYING.md` / `COPYING` | 2 each |
+| `License.md` / `UNLICENSE` | 4 each | | 5 more spellings | 1 each |
+
+⚠️ 🥇 **The lower-case spellings are the story: `license.txt` + `license.md` + `licence` + `License.md`
+account for 36 of 157 grants (22.9 %).** A reader that globs `LICENSE*` on a case-sensitive host —
+which `raw.githubusercontent.com` is — **loses better than one grant in five.** That is `48-L3`'s rule from another
+industry, reproduced here with a rate attached.
+
+### What the 157 files said
+
+| family read from the file | n | | family | n |
+|---|---|---|---|---|
+| **MIT** | **53** | | Unlicense | 8 |
+| **Apache** | **28** | | **CC** | 8 |
+| **GPL** | 23 | | BSD | 3 |
+| **AGPL** | **14** | | LGPL | 2 |
+| no family readable | 15 | | **BUSL** / MPL | 1 each |
+
+**37 of 157 (23.6 %) are copyleft (GPL + AGPL + LGPL)** and one is **source-available (BUSL-1.1,
+`akaunting/akaunting`, 10,414★)**. ⚠️ **The 15 unreadable ones are not noise — they are the
+specification-repository class**, where the grant is a URL rather than a text
+(`repos/foundations.md`).
+
+### 🔴 `search/repositories`' `repo:` qualifier carries no information about existence — now with BOTH controls
+
+Pass 175 recorded `repo:ErsatzTV/ErsatzTV` returning **422** and printed the positive control only.
+This pass printed the negative one too:
+
+| query | result |
+|---|---|
+| `repo:rclone/rclone` *(live, indexed)* | **1** |
+| `repo:ErsatzTV/ErsatzTV` *(live — pass 175 read it by `ls-remote` and `raw`)* | **422** |
+| `repo:getstream/vision-agents` *(live — this pass read its 11,357 B Apache file)* | **422** |
+| `repo:liuff19/video-t1` *(live — this pass read its 1,069 B MIT file)* | **422** |
+| `repo:zarquon-bd/zarquon-bd` *(invented)* | **422**, body **byte-identical** to the three live ones |
+
+🥇 **A live repository and an invented one produce the same 422 with the same message, while a third
+live repository answers 1.** `168-R5` / `174-D3`, now proved rather than suspected: **the 422 is a
+statement about the search index's visibility to this token, not about the repository.** Three of the
+422s this pass are repositories whose **licence bytes it holds in hand.**
+
 ---
 
 ## 2026-12-26 (pass 175) — 🥇🥇🥇 **`make gate`'s `ACCUSATIONS: 0` does not cover the newest rows: two thirds of the slugs added in the last ten passes are not in the oracle at all**

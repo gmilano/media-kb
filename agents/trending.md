@@ -1,7 +1,105 @@
 ---
 industry: media
 region: Global
-updated: 2026-12-26
+updated: 2026-12-27
+---
+
+## 2026-12-27 (pass 176) — 🥇🥇🥇 **the bare `NOASSERTION` cell does not mean "no": read over a named population of 26 it means a PERMISSIVE grant nine times, a refusal twice, and a source-available licence three times**
+
+Nomination 3 asked for the **legacy hourly auto-pipeline tables** at the tail of the two trending
+files — the only place in this KB where a licence cell is a bare, unadjudicated `NOASSERTION`.
+Population fixed **before** the seal: the string occurs **1,534 times across the eight content files**,
+but almost all of that is **adjudicated prose**; the cells where the licence column is *exactly*
+`NOASSERTION` number **26 distinct slugs**. All 26 were read this pass.
+
+| what the cell turned out to mean | n | share |
+|---|---|---|
+| a **permissive grant** the pipeline failed to detect | 🥇 **9** | **34.6 %** |
+| a grant **plus** a clause my own matcher read as refusal (`176-D3`) | 5 | 19.2 % |
+| 🔴 an **explicit refusal** | **2** | **7.7 %** |
+| a **source-available / non-commercial** licence | 🔴 **3** | **11.5 %** |
+| CC / model-card / spec-split, no single family | 6 | 23.1 % |
+| no licence file at any spelling | 1 | 3.8 % |
+
+**`175-P3` HIT, `175-R3` REFUTED as a generalisation.** Pass 175 found the only two mis-stated cells
+among 285 withheld repositories were both `NOASSERTION` and concluded *"`NOASSERTION` meant **no** in
+2 of 2 cases."* **On a population of 26 it means "no" 7.7 % of the time.** The dominant cause is
+visible in the file that produced it:
+
+> `niklasjordan/meteoalarm`, `LICENSE` 1,179 B —
+> *"**Unless otherwise specified**, the contents of this repository are distributed by Niklas Jordan
+> under an MIT License…"* followed by the **complete, unmodified MIT grant**.
+
+🥇 **A prefix above the canonical text is enough to make GitHub's SPDX matcher abstain.** That is
+`169-R3`'s preamble class exactly — and it means **`NOASSERTION` in this catalogue most often marks a
+permissive licence wearing a sentence of its own.** `164-R7` already forbade reading it as
+non-permissive; `175-R3` read it as "no"; **both directions are wrong and the cell carries no licence
+information at all.**
+
+### The three that cost a client money
+
+| repo | cell published | file, read in full |
+|---|---|---|
+| [guillegar/show_designer](https://github.com/guillegar/show_designer) | `NOASSERTION` | 🔴 **Prosperity Public License 3.0.0**, 1,806 B — *"lets you use and share this software for noncommercial purposes for free and to **try this software for commercial purposes for thirty days**"* |
+| [jeremiaa/magic-frame](https://github.com/jeremiaa/magic-frame) | `NOASSERTION` | 🔴 **PolyForm Noncommercial 1.0.0**, 5,556 B, self-described as *"an **open-source-style** license that permits everything except commercial use"* |
+| [sunyifeisb-art/legalwork](https://github.com/sunyifeisb-art/legalwork) | `NOASSERTION` | 🔴 **PolyForm Noncommercial 1.0.0**, 5,361 B |
+
+⚠️ **A thirty-day commercial trial published in a column that reads `NOASSERTION` is the single most
+expensive cell shape this KB has found**, because nothing about it looks wrong: the badge is honest
+(GitHub really did fail to match it), the repo really is public, and the refusal only surfaces at
+procurement.
+
+### The two genuine refusals, and one of them is an agent row
+
+- [aegitox/aegitox](https://github.com/aegitox/aegitox) — `LICENSE` **998 B**: *"PROPRIETARY AND
+  CONFIDENTIAL … **Under no circumstances is any entity permitted to** use, copy, modify, or distribute
+  the software or its architectural logic."* It grants a **"TRANSPARENCY GRANT"** — the right to *read
+  the repository on the GitHub platform*, nothing more. 🥇 **It is catalogued in this very file's
+  legacy tail as an AI moderation agent with a `NOASSERTION` cell.**
+- [yahyarahhawi/spotless-film](https://github.com/yahyarahhawi/spotless-film) — 265 B, *"No permission
+  is granted to use, copy, modify, distribute, sublicense, **train, deploy**"*. Already published here
+  by pass 175, and the row's own note correctly redirects to the MIT fork.
+
+### 🥇 And a bespoke licence from a broadcast standards body, sitting inside the Apache byte band
+
+[5g-mag/rt-dvb-i-application](https://github.com/5g-mag/rt-dvb-i-application) and
+[5g-mag/rt-dvb-i-service-list-registry](https://github.com/5g-mag/rt-dvb-i-service-list-registry) both
+ship **`LICENSE`, 11,956 B, titled "5G-MAG Public License (v1.0)"** — a bespoke grant by the **5G Media
+Action Group** that reproduces Apache-2.0's section structure and definitions under its own name.
+**11,956 B is 31 B above this KB's published Apache ceiling and 599 B above the canonical 11,357 B.**
+⚠️ **Any classifier deciding family by byte band calls this Apache-2.0. It is not Apache-2.0, and the
+repositories are the DVB-I reference client and service-list registry** — i.e. the two pieces of
+software a European broadcaster would actually start a DVB-I deployment from.
+
+### Instrument breaks this pass — five, and the KB is right in all five
+
+1. 🥇🥇 **`176-D1`, found in my own advisor BEFORE the seal.** `make novel`'s layer 2 is **case-sensitive
+   on the query and case-folded on the corpus**: `--token=NOASSERTION` returns **token×0** beside
+   **raw substring ×1,534**; `PolyForm` → 0 beside 70; `BUSL` → 0 beside 49; `SSPL` → 0 beside 11.
+   **The terms it silences are exactly the licence identifiers this KB writes in capitals.** The
+   inverse sits in the same line: `commons` → **token×355 beside raw ×265**, because the raw counter
+   lowercases the *query* and not the *corpus*. **Two counters broken in opposite directions, and the
+   only reason either is visible is that `168-R1` made the tool print both.**
+2. **`176-D2`** — `COPYRIGHT` ranked above `COPYING.md` in a spelling list manufactured this pass's only
+   accusation, against `jgm/pandoc`, which was right (`agents/top.md`).
+3. **`176-D3`** — an explicit-refusal detector keyed to *"may not use"* fires on **Apache-2.0's own
+   compliance sentence**, *"you may not use this file except in compliance with the License"*. It
+   flagged **35 of 156** files as refusals; hand-read, the genuine count is far smaller. **Same shape as
+   `175-D3`: a phrase inside the permissive grant read as evidence against it.**
+4. 🥇 **`176-D4` — I reproduced `173-R7` one pass after reading it.** `swax/dub-anything`'s second grant
+   names *VoiceStudio*; I matched it to **`POMXARK/voice-studio`** (MIT, 1,064 B) and briefly had a
+   licence disagreement. The repo it actually names is **`debpalash/VoiceStudio`** — **136,092★,
+   `LICENSE` 34,523 B of AGPL-3.0**, verified this pass. **`dub-anything`'s composite claim is TRUE and
+   pass 173's row is right.** A bare project NAME is not a key, and *dubbing* is a field with two
+   projects called VoiceStudio.
+5. **`176-D5`** — the title-line family screen misses the **92** rows whose title names no family
+   (`repos/foundations.md`). My own screen's 40 is a floor, not a census.
+
+**`175-D4` honoured:** the 780-slug sweep logged **64 raw `429`s** touching 30 slugs, 25 of which read
+as no-grant. All 25 were **re-probed serially** — **1 verdict flipped** (`zeta-loop/subvela`, MIT,
+1,077 B). A 429 is not a 404, and this pass has a measured price for pretending otherwise: **one row
+in 780.**
+
 ---
 
 ## 2026-12-26 (pass 175) — 🥇🥇🥇 **the advisor shipped to stop a nomination restating the catalogue caught the RESEARCH restating it instead: 24 of 27 regional facts found this pass were already here**

@@ -1,0 +1,1264 @@
+[
+ {
+  "file": "agents/top.md",
+  "line": 46,
+  "slugs": [
+   "OpenMontageInc/OpenMontage"
+  ],
+  "text": "| OpenMontage | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **AGPL-3.0** | 81,978 | 2026-11-16 | Agentic video production suite, and the biggest M&E agent after MoneyPrinterTurbo \u2014 but AGPL-3.0 (34,522-byte license file read to confirm). Network copyleft: deploy unmodified and integrate over its API, or the client's own code becomes disclosable. Listicles describi"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 370,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| **Blender** \u2014 free DCC, mass individual user base | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | \ud83d\udd34 **GPL-3.0-or-later** (`pyproject.toml`; `LICENSE` 35,149 B) \u2014 *this cell said `MIT`; `LICENSE-MIT` 1,410 B opens \"**was** released under the MIT License\"* | **35,788\u2605** / 3,298f | 2026-11-18 |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 397,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | \ud83d\udd34 **GPL-3.0-or-later** (read 2026-12-26) \u2014 *said `MIT`* | 35,788\u2605 / 3,298f | 2026-11-18 | The reference implementation of DCC-over-MCP, and the proof the pattern works. Community project, **not** Blender Foundation. |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 1020,
+  "slugs": [],
+  "text": "| **2. PLUGIN / HOST** (code that must load *inside* a proprietary DAW) | VSTs, plugin frameworks, engines | **DUAL OR COPYLEFT, 6/6 \u2014 no exception** | `JUCE` **AGPL-3.0 or commercial** \u00b7 `tracktion_engine` **GPL-3.0 or commercial** \u00b7 `libspatialaudio` **LGPL-2.1+ or commercial** \u00b7 `Spatial_Audio_Framework` **ISC core / GPL-2.0 once optional modules are enabled** \u00b7 `ear-production-suite` GPL-3.0 \u00b7"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 1208,
+  "slugs": [
+   "zitadel/zitadel"
+  ],
+  "text": "| ZITADEL | [zitadel/zitadel](https://github.com/zitadel/zitadel) | **AGPL-3.0** | 15,654 | 2026-11-25 | Identity infrastructure. Capable, but AGPL at the identity tier \u2014 Keycloak is the Apache-2.0 equivalent. |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 1661,
+  "slugs": [],
+  "text": "| `stripboard` | **112** | **0** | **Every hit is electronics.** `golkit1/Stripboard-Layouts` (46\u2605, GPL-3.0) is modular-synthesizer perfboard; `rogerdahl/striprouter-cpp` (27\u2605, MIT) is a PCB autorouter; `KarloFunke/stripboard-editor` (19\u2605, GPL-3.0) is a circuit layout editor |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 1860,
+  "slugs": [
+   "ColinGPT9/clips-studio"
+  ],
+  "text": "| Clips Studio (\"Clips Kitty\") | https://github.com/ColinGPT9/clips-studio | **Apache-2.0** (file-verified `LICENSE`, 11,358 B, title `Apache License`; badge agrees; `AGPL` appears **0 times** in its 55,303 B README, which states Apache-2.0 in its own `## License`) | 936 | 149 | 2026-12-26 | Local Opus Clip alternative, actively developed. **Corrected pass 170:** this row read `AGPL-3.0` for four "
+ },
+ {
+  "file": "agents/top.md",
+  "line": 3021,
+  "slugs": [
+   "gfargo/lights-pi"
+  ],
+  "text": "| lights-pi | [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | \ud83d\udd34 **AGPL-3.0** (`LICENSE`, 34,523 B, READ 2026-12-26; badge `AGPL-3.0`) \u2014 **this cell said `MIT` until pass 163** | 1\u2605 | 2026-03-05 | 2026-11-26 | Headless Raspberry Pi DMX controller with natural-language scene generation; MCP over Streamable HTTP, built on QLC+ and an ENTTEC DMX USB Pro. **Pushed the day before this pass \u2014 t"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 3421,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| **mcp-for-blender** | https://github.com/ahujasid/mcp-for-blender | \ud83d\udd34 **GPL-3.0-or-later** (read 2026-12-26) \u2014 *said `MIT`* | 35,944 | 2026-11-26 | Drives Blender from any LLM over MCP. The 2D relevance is Grease Pencil: an agent that can build and re-time strokes in a 3D scene graph. Renamed from `blender-mcp` \u2014 the old slug 404s |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 3810,
+  "slugs": [],
+  "text": "| 2 | Fill a grid | Algorithmic | `blacksquare` MIT (2026-09-01), `croiseur` GPL-3.0 (2026-10-31), `crossword-composer` MIT (dormant since 2020-04-18) | Solved; permissive half is thinner |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 4889,
+  "slugs": [
+   "beenuar/AiSOC"
+  ],
+  "text": "| AiSOC | https://github.com/beenuar/AiSOC | \ud83d\udd34 **AGPL-3.0** (`LICENSE`, **34,523 B**, READ 2026-12-26; badge `AGPL-3.0`) \u2014 **this cell said `MIT` (1,083 B) until pass 163**; the 1,083 B reading was right when taken and the project relicensed | **8.3k** | 898 | not captured | Alert fusion, LLM-agent triage, MITRE ATT&CK investigation. **Ships its own MCP server** (Claude/Cursor/Continue), runs agai"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 5102,
+  "slugs": [],
+  "text": "| **1. SUBSTRATE** \u2014 geometry, solvers, optical flow, image IO, plugin ABI | Maths and plumbing, far from the artist | **Excellent.** OpenCV 91,749\u2605, COLMAP 13,316\u2605, Meshroom 13,118\u2605 \u2014 most pushed this week | **Apache-2.0 / BSD / MPL-2.0** \u2014 safe |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 5405,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| mcp-for-blender | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | \ud83d\udd34 **GPL-3.0-or-later** (read 2026-12-26) \u2014 *said `MIT`* | **36,054\u2605** / 3,324f | 2026-11-26 | LLM control of Blender over MCP. **Already in this KB** (passes 36, 57); re-measured here for the trend \u2014 35,788\u2605 (2026-11-18) \u2192 35,944\u2605 (2026-11-26) \u2192 **36,054\u2605 today**. Community project, self-declared *not* af"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 8827,
+  "slugs": [
+   "acoustid/chromaprint"
+  ],
+  "text": "| Chromaprint | [acoustid/chromaprint](https://github.com/acoustid/chromaprint) | \u26a0\ufe0f **LGPL-2.1 as a whole** (first-hand read \u2014 see `T96-6`) | 1,447 | 2026-10-15 | The AcoustID fingerprint library, the most widely deployed open ACR primitive. **Its own LICENSE file says \"As a whole, Chromaprint should be therefore considered to be licensed under the LGPL 2.1 license\"** because it bundles FFmpeg co"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 8906,
+  "slugs": [
+   "alexbyrnes/FCC-Political-Ads"
+  ],
+  "text": "| https://github.com/alexbyrnes/FCC-Political-Ads | 21 | **CC0-1.0** | 2017-10-25 | The *data* companion to the above \u2014 and note the licence split: the author put the **code under AGPL-3.0 and the data under CC0**. Same owner, same week, two opposite licence modes, chosen per artefact type. |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 10133,
+  "slugs": [
+   "inovector/mixpost"
+  ],
+  "text": "| Mixpost | `github.com/inovector/mixpost` | \ud83d\udd34 **AGPL-3.0** (`LICENSE.md` 34,523 B, re-read 2026-12-26, badge `AGPL-3.0`) \u2014 *this cell said `MIT`; repaired pass 165* | 4,029 | 619 | 2026-12-16 |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 10257,
+  "slugs": [
+   "jacostag/kprompter"
+  ],
+  "text": "| **kprompter** | https://github.com/jacostag/kprompter | \ud83d\udd34 **GPL-3.0** (`LICENSE`, **34,674 B**, read 2026-12-26) \u2014 *said `MIT`; and this KB's own correction row said **AGPL-3.0**, which is also wrong (`164-R3`)* | 0 | 2026-12-16 | Rust, **native Wayland**, built for KDE Plasma 6 \u2014 the only Wayland-native artefact found |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 11328,
+  "slugs": [
+   "WildlifeDatasets/wildlife-datasets"
+  ],
+  "text": "| wildlife-datasets | [WildlifeDatasets/wildlife-datasets](https://github.com/WildlifeDatasets/wildlife-datasets) | \u26a0\ufe0f **AGPL-3.0** (5,545 w) | 226 | 2026-12-22 | \ud83d\udd34 **Same organisation as `wildlife-tools`, opposite licence.** The tools are MIT; the DATASETS are AGPL |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 11510,
+  "slugs": [],
+  "text": "| `Springwald/AnimatronicWorkbench-AWB` | `NOASSERTION` | \u2705 **MIT** | **2,104** | MIT grant + an appended `## Third party material` **SBOM of 7 dependencies** (waveshare, M5Stack, MIDI-Keyboard, MD_YX5300 **LGPL-3.0**, taglib-sharp **LGPL-2.1**, M5Unit-MiniJoyC). Template matching fails on the appendix |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 12854,
+  "slugs": [
+   "OpenMontageInc/OpenMontage"
+  ],
+  "text": "| `calesthio/OpenMontage`, **MIT**, 26.5k\u2605 | **EXISTS** | [`OpenMontageInc/OpenMontage`](https://github.com/OpenMontageInc/OpenMontage) \u2014 **AGPL-3.0 (34,523 B)**, **91,025\u2605** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13577,
+  "slugs": [
+   "calesthio/OpenMontage"
+  ],
+  "text": "| [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | MIT, 26.5k | \ud83d\udd34 **AGPL-3.0** (34,523 B) | *unreadable* | \u2014 | video montage/editing agent |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13578,
+  "slugs": [
+   "ahujasid/blender-mcp"
+  ],
+  "text": "| [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | MIT | \ud83d\udd34 **GPL-3.0-or-later** (35,149 B) | *unreadable* | \u2014 | MCP bridge between Blender and an agent |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13649,
+  "slugs": [
+   "brave/transparency-report-generator"
+  ],
+  "text": "| [brave/transparency-report-generator](https://github.com/brave/transparency-report-generator) | **MPL-2.0** | 7\u2605 | 2026-12-12 | Brave's own generator. \u26a0\ufe0f **MPL-2.0 is file-level copyleft** \u2014 usable, but modified files stay MPL. The only row in this table that is not MIT/Apache |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13775,
+  "slugs": [],
+  "text": "| \ud83d\udd34 **genuine defective row** | **11** | `ahujasid/mcp-for-blender` \u2014 cell says `MIT`, file is **GPL-3.0** (35,149 B) |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13787,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | `MIT` | GPL-3.0 | **GPL-3.0** 35,149 B | 41,456 | \ud83d\udd34 copyleft as MIT |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13788,
+  "slugs": [
+   "ahujasid/blender-mcp"
+  ],
+  "text": "| [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | `MIT` | \u2014 | **GPL-3.0** 35,149 B (byte-identical) | \u2014 | \ud83d\udd34 copyleft as MIT **+ duplicate identity of the row above** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13790,
+  "slugs": [
+   "beenuar/AiSOC"
+  ],
+  "text": "| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | `MIT` (`LICENSE`, **1,083 B**) | AGPL-3.0 | **AGPL-3.0** 34,523 B | 9,616 | \ud83d\udd34 **DRIFT** \u2014 KB's own byte count was right when taken |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13791,
+  "slugs": [
+   "inovector/mixpost"
+  ],
+  "text": "| [inovector/mixpost](https://github.com/inovector/mixpost) | `MIT` | AGPL-3.0 | **AGPL-3.0** 34,523 B | 4,077 | \ud83d\udd34 copyleft as MIT |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13796,
+  "slugs": [
+   "gfargo/lights-pi"
+  ],
+  "text": "| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | `MIT` | AGPL-3.0 | **AGPL-3.0** 34,523 B | 2 | \ud83d\udd34 copyleft as MIT |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13797,
+  "slugs": [
+   "jacostag/kprompter"
+  ],
+  "text": "| [jacostag/kprompter](https://github.com/jacostag/kprompter) | `MIT` (1,020 B norm.) | GPL-3.0 | **GPL-3.0** 34,674 B \ud83d\udd34 *(this cell read `AGPL-3.0` until pass 164; the badge cell was right \u2014 `164-R3`)* | 0 | \ud83d\udd34 **DRIFT** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13863,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | **41,470** | **`MIT`** | `LICENSE` **35,149 B GPL-3.0** + `LICENSE-MIT` 1,410 B whose text pins MIT to **\u2264 v2.3.4, commit `6105436`** | \ud83d\udd34\ud83d\udd34 **temporal** (`162-R5`) |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13867,
+  "slugs": [
+   "ColinGPT9/clips-studio"
+  ],
+  "text": "| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | 932 | **AGPL-3.0**, *\"AGPL reaches a hosted clipping service\"* | **`LICENSE`, 11,358 B, canonical Apache-2.0** | \ud83d\udd34 **plain wrong, and it cost inventory** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13868,
+  "slugs": [
+   "gfargo/lights-pi"
+  ],
+  "text": "| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | 2 | **`MIT`** | **`LICENSE`, 34,523 B, AGPL-3.0** | \ud83d\udd34 wrong |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13958,
+  "slugs": [],
+  "text": "| `pyproject.toml` | **`license = \"GPL-3.0-or-later\"`**, `license-files = [\"LICENSE\", \"LICENSE-MIT\"]` |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13982,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | `MIT` \u00d79 rows | **GPL-3.0-or-later** (35,149 B + historical `LICENSE-MIT` 1,410 B) | **41,491** | \ud83d\udd34 **new this pass, never named by 163** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13983,
+  "slugs": [
+   "beenuar/AiSOC"
+  ],
+  "text": "| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | `MIT` (1,083 B) | **AGPL-3.0**, 34,523 B | 9,616 | \ud83d\udd34 **found by passes 161, 162, 163 AND 164** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 13985,
+  "slugs": [
+   "jacostag/kprompter"
+  ],
+  "text": "| [jacostag/kprompter](https://github.com/jacostag/kprompter) | `MIT` (1,020 B) | **GPL-3.0**, 34,674 B | 0 | \ud83d\udd34 and **the correction row itself said `AGPL-3.0`** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14062,
+  "slugs": [
+   "digital-services-act/transparency-database"
+  ],
+  "text": "| [digital-services-act/transparency-database](https://github.com/digital-services-act/transparency-database) | **GPL-2.0** | **GPL-2.0**, `LICENCE.txt` **15,170 B**, title *GNU GENERAL PUBLIC LICENSE Version 2, June 1991* | `composer.json`: `MIT` | \u2705 **KB right** \u2014 and this is the most-cited repo in this KB, carrying **20 rows** |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14063,
+  "slugs": [
+   "meetecho/janus-gateway"
+  ],
+  "text": "| [meetecho/janus-gateway](https://github.com/meetecho/janus-gateway) | **GPL-3.0** | **GPL-3.0**, `COPYING` 35,695 B | `package.json`: `MIT` | \u2705 KB right |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14064,
+  "slugs": [
+   "openpanel-dev/openpanel"
+  ],
+  "text": "| [openpanel-dev/openpanel](https://github.com/openpanel-dev/openpanel) | **AGPL-3.0** | **AGPL-3.0**, `LICENSE.md` 34,523 B | `package.json`: `MIT` | \u2705 KB right |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14444,
+  "slugs": [
+   "ColinGPT9/clips-studio"
+  ],
+  "text": "| `170-D2` | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | `AGPL-3.0` + prose *\"AGPL reaches a hosted clipping service\"* | **Apache-2.0** | `LICENSE` 11,358 B, title `Apache License`; badge `Apache-2.0`; **`AGPL` occurs 0 times in its 55,303 B README**, whose own `## License` reads *\"**Apache License 2.0**\"* and whose comparison table advertises *\"Yes, Apache-2.0\"* | **UNDE"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14524,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | `GPL-3.0-or-later` *(said MIT)* | `LICENSE` 35,149 B **GPL-3.0** + `LICENSE-MIT` 1,410 B **dated to \u2264 v2.3.4** | \u2705 **KB right** \u2014 and the repo ships its own as-of |"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14554,
+  "slugs": [
+   "diffusionstudio/editor"
+  ],
+  "text": "| Diffusion Studio Editor | [diffusionstudio/editor](https://github.com/diffusionstudio/editor) | **MPL-2.0** \u2014 file-verified `LICENSE`, 16,725 B, title `Mozilla Public License Version 2.0`; badge agrees | 3,711 | 2026-12-26 | UNPLACED-BY-PROBE (`167-R2`) | A programmable video editor built to be driven by agents rather than by a timeline UI. **MPL-2.0 is the class this KB's agent layer was missin"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14587,
+  "slugs": [
+   "swax/dub-anything"
+  ],
+  "text": "| dub-anything | [swax/dub-anything](https://github.com/swax/dub-anything) | \ud83d\udd34 **COMPOSITE \u2014 MIT *and* AGPL-3.0 in ONE file.** File-verified `LICENSE`, **1,260 B**: MIT (holder `swax`) for the work, then after a `---` rule a second grant putting **`patches/voicestudio-local-fixes.patch` under AGPL-3.0**, because it patches `debpalash/VoiceStudio`. Badge reads **NOASSERTION** | 108 | 2026-12-26 | U"
+ },
+ {
+  "file": "agents/top.md",
+  "line": 14660,
+  "slugs": [],
+  "text": "| **141** | a composite **audit**: 12 repositories fetched, **2 COMPOSITE** \u2014 `opencats/OpenCATS` (MPL-2.0 + CATS Public License 1.1a) and `hpcaitech/Open-Sora` (bundles OpenAI CLIP under MIT) | `compose/code/p141-licence-split/` |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 715,
+  "slugs": [
+   "OpenMontageInc/OpenMontage"
+  ],
+  "text": "| *\"**OpenMontage**, MIT License, ~26.5k / 32.3k / 55,047\u2605\"* | \ud83d\udd34 **Wrong on licence, stars and slug.** This KB byte-verified [`OpenMontageInc/OpenMontage`](https://github.com/OpenMontageInc/OpenMontage) as **AGPL-3.0, 34,523 B, 88,861\u2605**. The cited slug `calesthio/OpenMontage` is the **old name**: `git ls-remote` resolves it by **redirect** while `search/repositories` 422s on it (`147-R3` \u2014 `ls-re"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 759,
+  "slugs": [
+   "swax/dub-anything"
+  ],
+  "text": "| [swax/dub-anything](https://github.com/swax/dub-anything) | \ud83d\udd34 **MIT + AGPL-3.0 composite**, 1,260 B | 108 | 80 d | See the section above. |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 789,
+  "slugs": [],
+  "text": "| the accusing commit | `0d5d442` = pass 170, which **corrected** that row's licence from `AGPL-3.0` to file-verified `Apache-2.0` | \u2014 |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 801,
+  "slugs": [
+   "diffusionstudio/editor"
+  ],
+  "text": "| Diffusion Studio Editor | [diffusionstudio/editor](https://github.com/diffusionstudio/editor) | **MPL-2.0** (file-verified `LICENSE`, 16,725 B, title `Mozilla Public License Version 2.0`; badge agrees) | 3,711 | 2026-12-26 | UNPLACED-BY-PROBE (`167-R2`) | \"The VS Code of video editing, built for agents.\" **Weak copyleft is PER FILE**: a studio may wrap it in proprietary code and must publish cha"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 902,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | **MIT \u2192 GPL-3.0-or-later** at v2.4.0 | \ud83d\udd34 **yes** | \u2705 yes \u2014 recorded as `GPL-3.0-or-later`, *\"said MIT\"* |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 2516,
+  "slugs": [
+   "OpenMontageInc/OpenMontage"
+  ],
+  "text": "| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | \ud83d\udd34 **AGPL-3.0** (34,523 B) | **91,025** | \u2014 | New \u2014 **and published elsewhere as \"MIT, 26.5k\u2605\"**. Both the licence and the star count were wrong |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 5300,
+  "slugs": [],
+  "text": "| **109-P9** | \ud83d\udd34 **FAIL on the letter, by my own taxonomy** | No-licence share **38.5 %** \u2014 below the sealed 41.1 % bar \u2705. But **no-licence (10) is the largest single bucket** against MIT (9) and GPL-3.0 (7), and this KB established that absence of a licence file **is a state**. Scored by my own doctrine, the mode is NO LICENCE |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 5558,
+  "slugs": [],
+  "text": "| **107-P13** | \u2705 **HOLD on both halves \u2014 the first licence prediction to hold in three passes** | Modal strictly-on-plane licence is **permissive: 12 of 22 (54.5 %)** \u2014 MIT 9, Apache-2.0 3. No-licence share **8 of 22 (36.4 %)** against a sealed floor of 30 %. Copyleft is a rump of 2 (AGPL-3.0 1, EUPL-1.2 1) |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 7377,
+  "slugs": [],
+  "text": "| SCTE-35 parse (Python) | `futzu/threefive` \u2014 **165\u2605, MIT, dead since 2024-11-27** | `superkabuki/threefive_is_scte35` \u2014 **26\u2605, GPL-2.0, pushed 2026-12-09** |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 10257,
+  "slugs": [
+   "beenuar/AiSOC"
+  ],
+  "text": "| AiSOC | https://github.com/beenuar/AiSOC | \ud83d\udd34 **AGPL-3.0** (`LICENSE`, **34,523 B**, read 2026-12-26; badge `AGPL-3.0`) \u2014 *this cell said `MIT` (1,083 B); pass 163 repaired `agents/top.md:4884` and left THIS row live* | **8.3k** | 898 | not captured |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 10501,
+  "slugs": [],
+  "text": "| 4. RDS, the analogue data channel | Station name + text on an FM receiver | **Transmit side 100% GPL-3.0, no exceptions** | 7 encoders, every one GPL-3.0; only the *decoder* is MIT |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 11175,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| **mcp-for-blender** | https://github.com/ahujasid/mcp-for-blender | \ud83d\udd34 **GPL-3.0-or-later** (read 2026-12-26) \u2014 *said `MIT`* | 35,944 | 2026-11-26 | Renamed from `blender-mcp` \u2014 **the old slug 404s**; LLM control of Blender incl. Grease Pencil |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 11540,
+  "slugs": [
+   "gfargo/lights-pi"
+  ],
+  "text": "| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | \ud83d\udd34 **AGPL-3.0** (`LICENSE` 34,523 B, re-read 2026-12-26, badge `AGPL-3.0`) \u2014 *this cell said `MIT`; repaired pass 165* | 1\u2605 | 2026-03-05 | 2026-11-26 | Pushed the day before this pass; **the only one wired to QLC+** |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 12909,
+  "slugs": [],
+  "text": "| leomccormack/Spatial_Audio_Framework | `NOASSERTION` | **ISC by default, GPL-2.0 once optional modules are enabled** | **Second instance of pass 5's \"licence decided by your build\"** (Chromaprint was the first) \u2014 so it is a category, not an anecdote |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 13457,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| Blender \u2014 free DCC, mass individual base | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | \ud83d\udd34 **GPL-3.0-or-later** (read 2026-12-26) \u2014 *said `MIT`* | **35,788\u2605** | 2026-11-18 |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 13490,
+  "slugs": [
+   "ahujasid/mcp-for-blender"
+  ],
+  "text": "| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | \ud83d\udd34 **GPL-3.0-or-later** (read 2026-12-26) \u2014 *said `MIT`* | 35,788\u2605 / 3,298f | 2026-11-18 | Bigger than Blender's own repo star count (22,543\u2605). Self-declared: *\"Not affiliated with the official Blender Foundation.\"* |"
+ },
+ {
+  "file": "agents/trending.md",
+  "line": 13855,
+  "slugs": [
+   "OpenMontageInc/OpenMontage"
+  ],
+  "text": "| OpenMontage | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | AGPL-3.0 | 81,978 | 2026-11-16 | Fastest-growing agentic video production suite \u2014 but **AGPL-3.0**, which the coverage calling it \"63k stars, MIT-ish\" gets wrong. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 118,
+  "slugs": [
+   "Sofie-Automation/sofie-quantel-gateway"
+  ],
+  "text": "| [Sofie-Automation/sofie-quantel-gateway](https://github.com/Sofie-Automation/sofie-quantel-gateway) | GPL-2.0 | 3 | 3 | 1.0 | 2026-03-20 | Quantel bridge \u2014 **the single copyleft component** in an otherwise MIT stack. Separate process. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 344,
+  "slugs": [
+   "bbc/peaks.js"
+  ],
+  "text": "| [bbc/peaks.js](https://github.com/bbc/peaks.js) | **LGPL-3.0** | 3413\u2605 / 292f | 2026-10-21 | BBC waveform visualization UI. LGPL is workable for a linked front-end component; it is not MIT, and vendor roundups routinely say it is. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 399,
+  "slugs": [
+   "acoustid/chromaprint"
+  ],
+  "text": "| [acoustid/chromaprint](https://github.com/acoustid/chromaprint) | \u26a0\ufe0f **LGPL-2.1 as a whole** (`LICENSE.md`, 1800 B) | 1,432\u2605 / 180f | 2026-10-15 | The industry-standard audio fingerprinter; generates the codes behind AcoustID/MusicBrainz. **Read the licence note below \u2014 this is not an MIT repo.** |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 824,
+  "slugs": [
+   "Unleash/unleash"
+  ],
+  "text": "| [Unleash/unleash](https://github.com/Unleash/unleash) | **AGPL-3.0** (`LICENSE`, 34,523 B \u2014 verified) | 14,342 | 933 | 2026-11-25 | Feature flags and gradual rollout. **See the licence correction below \u2014 this is not Apache-2.0.** |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 844,
+  "slugs": [
+   "umami-software/umami"
+  ],
+  "text": "| [umami-software/umami](https://github.com/umami-software/umami) | **MIT** | 40,358 | 8,656 | 2026-11-25 | **The only large self-hosted web analytics platform that is actually MIT** \u2014 Matomo is GPL-3.0, Plausible AGPL-3.0, PostHog MIT-with-carve-out. For a publisher that wants to *modify* its analytics, this is the one. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 1606,
+  "slugs": [
+   "leomccormack/Spatial_Audio_Framework"
+  ],
+  "text": "| https://github.com/leomccormack/Spatial_Audio_Framework | **ISC core, GPL-2.0 with optional modules** | 771 | 2026-05-30 | The licence **is decided by your build configuration** \u2014 second instance of this category after Chromaprint (p5) |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 3521,
+  "slugs": [
+   "h5p/h5p-php-library"
+  ],
+  "text": "| [h5p/h5p-php-library](https://github.com/h5p/h5p-php-library) | **GPL-3.0** | 156\u2605 | 2026-11-26 | \u26a0\ufe0f The **core host library**. The content types are MIT; the thing that runs them is copyleft. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 3610,
+  "slugs": [],
+  "text": "| permissive self-hosted analytics | **two only**: `umami` MIT, `goaccess` MIT | `plausible` is **AGPL-3.0**, `matomo` **GPL-3.0**, `matomo-org/device-detector` **LGPL-3.0** (3,562\u2605). The default choices are all copyleft. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 5375,
+  "slugs": [
+   "mysociety/alaveteli"
+  ],
+  "text": "| [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | **AGPL-3.0-or-later + documented MIT carve-out** (file read, 36,128 B) | 421 / 209 | 2026-11-26 | The international FOI-request platform. Licence is **not uniform** \u2014 see below |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 5571,
+  "slugs": [
+   "tsduck/tsduck"
+  ],
+  "text": "| https://github.com/tsduck/tsduck | **BSD-2-Clause** (`LICENSE.txt`, 1,331 B) | 1,103 / 245 | 2026-11-24 | **The anchor of this plane and the only permissive asset in it.** TS analysis, PSI/SI generation, remux, injection, 100+ `tsp` plugins. **But see `OTHERS.txt`:** the build downloads Dektec **DTAPI (proprietary, binary-only)** and the installers bundle it with libsrt (MPL-2.0) and librist (BS"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 5668,
+  "slugs": [
+   "NatronGitHub/Natron"
+  ],
+  "text": "| [NatronGitHub/Natron](https://github.com/NatronGitHub/Natron) | **GPL-2.0** | 5,778 | 461 | **2026-11-27** | Node-graph compositor and **OFX host** \u2014 the free Nuke-alike that runs the MIT dirt-removal plugin. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 6012,
+  "slugs": [
+   "vercel/satori"
+  ],
+  "text": "| https://github.com/vercel/satori | **MPL-2.0** (**not MIT** \u2014 commonly misreported) | **14,222** | 408 | 2026-11-25 | **HTML/CSS \u2192 SVG.** Deterministic templated render; the closest thing to a brand-template engine |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 6179,
+  "slugs": [
+   "raymondyfei/libWetHair",
+   "digital-salon/Digital-Salon"
+  ],
+  "text": "| **Hair / groom** | [raymondyfei/libWetHair](https://github.com/raymondyfei/libWetHair) \u00b7 [digital-salon/Digital-Salon](https://github.com/digital-salon/Digital-Salon) | **MPL-2.0** \u00b7 MIT | 314\u2605 \u00b7 82\u2605 | 2026-10-18 \u00b7 2025-07-14 | Research code. MPL-2.0 is file-level copyleft \u2014 workable, but it is not a grooming tool. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 6288,
+  "slugs": [
+   "AcademySoftwareFoundation/openvdb"
+  ],
+  "text": "| [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb) | **Apache-2.0** | 3,559\u2605 / 810f | 2026-11-25 | Sparse volumes \u2014 the substrate for rendering smoke, cloud and fire. **Correction to earlier cycles of this KB: the API reports Apache-2.0, not MPL-2.0.** |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 6684,
+  "slugs": [
+   "transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader"
+  ],
+  "text": "| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** (read by bytes) | 1\u2605 / 0f | 2026-09-14 | **New to this KB.** Downloads and converts the EU DSA **Statement of Reasons** data. The permissive companion to the Commission's GPL-2.0 database \u2014 it is how a c"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 6693,
+  "slugs": [],
+  "text": "| **MATCH** a claim at scale | similarity | alegre (MIT) + feluda (GPL-3.0) | **112\u2605** |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 7421,
+  "slugs": [
+   "mysociety/alaveteli"
+  ],
+  "text": "| [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | **AGPL-3.0 with a documented MIT carve-out** (`LICENSE.txt`, 36,128 B, sha `c20f65f39ea3`) | 423\u2605 / 209f | 2026-12-03 | 162,607 KB | Records-access platform. **This KB already held both the licence and the 36,128 B figure \u2014 I re-confirmed them a week later and claim no discovery.** |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 11255,
+  "slugs": [
+   "inovector/mixpost"
+  ],
+  "text": "| [`inovector/mixpost`](https://github.com/inovector/mixpost) | \ud83d\udd34 **AGPL-3.0** (`LICENSE.md`, 34,523 B, READ 2026-12-26; badge `AGPL-3.0`) \u2014 **this cell said `MIT` until pass 163**; the Lite edition is NOT permissive | 4,029 | The permissive **self-hostable product** baseline (Lite edition). Laravel; an engagement can fork it without copyleft reach. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 11893,
+  "slugs": [
+   "OwenYou/DCP_Misc_Tools"
+  ],
+  "text": "| [OwenYou/DCP_Misc_Tools](https://github.com/OwenYou/DCP_Misc_Tools) | **MIT** \u2014 1,067 B \u2192 **859 / `ff77843f5056`** | 3\u2605 / 0f | 2023-11-05 | Small tools to create and modify DCPs. Composes with pass 10's `cth103/dcpomatic` (GPL-2.0, 175\u2605) |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 13890,
+  "slugs": [
+   "ossrs/srs"
+  ],
+  "text": "| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** (1,086 B) | 29,541 | 2026-12-24 | \ud83e\udd47 **Re-verified against a secondary source that called it GPL-2.0.** A 2026 platform roundup reached this pass asserting GPL-2.0 for SRS; the grant verb says MIT. **This KB's existing row was right and the roundup is wrong** \u2014 recorded because the verification channel is the asset. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 13938,
+  "slugs": [
+   "OpenMontageInc/OpenMontage"
+  ],
+  "text": "| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **91,025** | published elsewhere as **\"MIT, 26.5k\u2605\"** | **AGPL-3.0** (34,523 B) |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 15120,
+  "slugs": [
+   "Dolibarr/dolibarr"
+  ],
+  "text": "| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | \ud83d\udd34 **GPL-3.0**, `COPYING` **35,151 B** | 8,015 / 3,689 | **2026-12-26** | Catalogued **because an aggregator listed it as Apache-2.0**. Deploy unmodified, integrate over its API; do not vendor it. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 15613,
+  "slugs": [
+   "exiv2/exiv2"
+  ],
+  "text": "| [exiv2/exiv2](https://github.com/exiv2/exiv2) | `COPYING` 17,986 B (GPL-2.0) **with an empty title line**, plus `LICENSE.txt` 1,117 B titled *\"This program is part of the Exiv2 distribution.\"* | the GPL file's blank title made `family()` return `None`, so the **only** value entering the oracle came from a 1,117 B header file inside the MIT span | \u2705 **GPL-2.0** |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 15615,
+  "slugs": [
+   "Meshcapade/SMPL_blender_addon"
+  ],
+  "text": "| [Meshcapade/SMPL_blender_addon](https://github.com/Meshcapade/SMPL_blender_addon) | `LICENSE.md` **1,057 B** titled `# License` \u2014 bare boilerplate, so the fallback still applies | 1,057 B is **the MIT base constant itself**, and this file is GPL-3.0 | \u2705 **GPL-3.0 + a separate `models_license.md`, 8,995 B** \u2014 the row already carried both, and the byte count |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 15785,
+  "slugs": [
+   "ebu/ograf"
+  ],
+  "text": "| [ebu/ograf](https://github.com/ebu/ograf) | **MIT** \u2014 file-verified `LICENSE`, **1,090 B** | 161 | 2026-12-02 | `main` | Open specification for HTML-based on-air graphics. Re-verified: the spec is MIT, and the ecosystem around it is **split by grant** \u2014 `SuperFlyTV/ograf-server` is **MIT (1,068 B)** while `zerodensity/ograf-studio`, the vendor's AI-assisted authoring tool, is **AGPL-3.0 (34,523 "
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 15786,
+  "slugs": [
+   "Netflix/photon"
+  ],
+  "text": "| [Netflix/photon](https://github.com/Netflix/photon) | **Apache-2.0** \u2014 file-verified `LICENSE`, **11,343 B** | 259 | 2026-12-15 | `master` | Java implementation of IMF \u2014 the mastering/interchange format a studio delivers in. Re-verified live; still the most-pushed permissive IMF implementation, against `IMFTool/IMFTool` at GPL-3.0. |"
+ },
+ {
+  "file": "repos/foundations.md",
+  "line": 16233,
+  "slugs": [
+   "Opendigitalradio/ODR-DabMux"
+  ],
+  "text": "| [Opendigitalradio/ODR-DabMux](https://github.com/Opendigitalradio/ODR-DabMux) | `LICENCE` | 1,327 | \u26a0\ufe0f **GPL-3.0-or-later overall** \u2014 this KB's existing cell is RIGHT. The file is a **path-bound sub-grant index**: `lib/edi/PFT.{hpp,cpp}` **Apache-2.0**, `lib/charset` **BSD**, `lib/zmq.hpp` **BSD**, `lib/farsync` **GPLv2+**, `lib/fec/` \u2192 *points at* `lib/fec/LICENSING`. See `178-R5` |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 448,
+  "slugs": [],
+  "text": "| `License.txt` | 4 \u2014 `collectiveaccess/providence` (GPL-3.0, 35,146 B), `xLightsSequencer/xLights` (GPL-3.0, 35,143 B), `garglk/garglk` (aggregate, 2,894 B), `tsukumijima/jikkyo-api` (**MIT**, 1,079 B) |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 449,
+  "slugs": [],
+  "text": "| `LICENCE.txt` | 3 \u2014 `Zulko/moviepy` (**MIT**, 1,071 B), `ebu/ebu-tt-live-toolkit` (**BSD-3-Clause**, 1,473 B), `digital-services-act/transparency-database` (GPL-2.0, 15,170 B) |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 1445,
+  "slugs": [
+   "Dolibarr/dolibarr"
+  ],
+  "text": "| [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | \ud83d\udd34 **GPL-3.0**, 35,151 B | 8,015 / 3,689 | **2026-12-26** | **An aggregator published this as Apache-2.0.** |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 2623,
+  "slugs": [
+   "ossrs/srs"
+  ],
+  "text": "| [ossrs/srs](https://github.com/ossrs/srs) | **MIT** (1,086 B, grant verb) | 29,541 | \ud83e\udd47 **Re-verified against a secondary source that called it GPL-2.0 this pass.** This KB's row was right. |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 3983,
+  "slugs": [
+   "FashionFreedom/Seamly2D",
+   "maria-korosteleva/GarmentCode",
+   "freesewing/freesewing"
+  ],
+  "text": "| **pattern CAD** | \ud83e\udd47 **mature, with a copyleft incumbent** | [`FashionFreedom/Seamly2D`](https://github.com/FashionFreedom/Seamly2D) **GPL-3.0, 1,083\u2605**, pushed 2026-12-14 \u00b7 [`maria-korosteleva/GarmentCode`](https://github.com/maria-korosteleva/GarmentCode) MIT 564\u2605 \u00b7 [`freesewing/freesewing`](https://github.com/freesewing/freesewing) **MIT 492\u2605 / 337f** |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 4657,
+  "slugs": [],
+  "text": "| `sort=updated` | the artefacts being **built now** \u2014 a different duty entirely | local-first pre-LLM redactors: `ragbase-shield` (Apache-2.0), `docupriv` (AGPL-3.0), `yunmo-redactor`, `ContextSafe`, all pushed within 14 days |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 7943,
+  "slugs": [
+   "mysociety/alaveteli"
+  ],
+  "text": "| [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | `NOASSERTION` | **AGPL-3.0 + MIT carve-out** | 36,128 B / `c20f65f39ea3` | Composite \"mySociety.org Software Licensing\" explainer; MIT carve-out for `acts_as_xapian` \u26a0\ufe0f **this KB already held this licence and this exact byte count \u2014 re-confirmed a week later, claimed as no discovery** |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 8688,
+  "slugs": [],
+  "text": "| **MATCH** a claim at scale | similarity | alegre (MIT) + feluda (GPL-3.0) | **112\u2605** |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 8725,
+  "slugs": [
+   "transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader"
+  ],
+  "text": "| [transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader](https://github.com/transparency-in-content-moderation/eu-dsa-transparency-db-sor-data-downloader) | **Apache-2.0** | 1 / 0 | 2026-09-14 | **New to this KB.** Ingests the regulator's Statement-of-Reasons data **permissively** \u2014 depend on this rather than vendoring the GPL-2.0 application. |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 8968,
+  "slugs": [
+   "AcademySoftwareFoundation/openvdb"
+  ],
+  "text": "| [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb) | Apache-2.0 | 3,559\u2605 / 810f | 2026-11-25 | Sparse volumes (**correction: Apache-2.0, not MPL-2.0 as earlier cycles recorded**) |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 9203,
+  "slugs": [
+   "vercel/satori"
+  ],
+  "text": "| [vercel/satori](https://github.com/vercel/satori) | **MPL-2.0** (**not MIT**) | **14,222** | 2026-11-25 | **HTML/CSS \u2192 SVG**: deterministic brand-template rendering |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 9381,
+  "slugs": [],
+  "text": "| Typical licence | MIT / Apache-2.0 / BSD-3 | **GPL-2.0, GPL-3.0, AGPL-3.0** \u2014 one BSD-2 exception in the whole chain |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 9461,
+  "slugs": [
+   "mysociety/alaveteli"
+  ],
+  "text": "| https://github.com/mysociety/alaveteli | **AGPL-3.0-or-later + MIT carve-out** (file read, 36,128 B) | 421 / 209 | 2026-11-26 | Licence is **not uniform across the repo** \u2014 `lib/acts_as_xapian` is MIT |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 12241,
+  "slugs": [],
+  "text": "| leomccormack/Spatial_Audio_Framework | ISC core / GPL-2.0 optional | 771 | 2026-05-30 |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 12416,
+  "slugs": [],
+  "text": "| Authoring | `dcpomatic` 175\u2605, `libdcp` 29\u2605, `libsub` 9\u2605, `opendcp` 134\u2605, `DcpToolkit` 3\u2605 | **GPL-2.0 / GPL-3.0**, one MIT outlier | `dcpomatic` pushed **2026-11-24**; `opendcp` dormant since **2020-04-28** |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 12420,
+  "slugs": [],
+  "text": "| IMF bridge | `Netflix/photon` 259\u2605, `IMFTool` 145\u2605 | Apache-2.0 / GPL-3.0 | both active |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 12822,
+  "slugs": [
+   "Unleash/unleash"
+  ],
+  "text": "| [Unleash/unleash](https://github.com/Unleash/unleash) | **AGPL-3.0** (file read \u2014 *not* Apache-2.0) | 14,342 | 933 | **2026-11-25** |"
+ },
+ {
+  "file": "repos/trending.md",
+  "line": 13111,
+  "slugs": [],
+  "text": "| bbc/peaks.js | **LGPL-3.0** | 3413\u2605/292f | 2026-10-21 | Routinely misreported as MIT. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 48,
+  "slugs": [
+   "OvenMediaLabs/OvenMediaEngine"
+  ],
+  "text": "| OvenMediaEngine | AGPL-3.0 | [OvenMediaLabs/OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) | 3,306 | 2026-11-18 | C++ | Sub-second latency streaming (WebRTC/LLHLS). **Correction: AGPL-3.0, not Apache-2.0** as an earlier cycle recorded \u2014 34,452-byte license file read to confirm. Also **renamed from `AirenSoft/`**. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 396,
+  "slugs": [
+   "umami-software/umami"
+  ],
+  "text": "| Umami | **MIT** | [umami-software/umami](https://github.com/umami-software/umami) | 40,358 | 8,656 | 2026-11-25 | **The only large self-hosted analytics platform that is genuinely MIT** \u2014 Matomo is GPL-3.0, Plausible AGPL-3.0, PostHog MIT-with-carve-out. For a publisher that needs to *modify* its analytics platform, this is the one row in this file that permits it. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 399,
+  "slugs": [
+   "Unleash/unleash"
+  ],
+  "text": "| Unleash | **AGPL-3.0** (`LICENSE` read, 34,523 B) | [Unleash/unleash](https://github.com/Unleash/unleash) | 14,342 | 933 | 2026-11-25 | Feature flags and staged rollout. **Widely mis-described as Apache-2.0 \u2014 it is not.** Run unmodified behind its API or choose Flagsmith. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 1009,
+  "slugs": [
+   "ChrisTempel/CineSched",
+   "ChrisTempel/CineSpend"
+  ],
+  "text": "| CineSched + CineSpend | GPL-3.0-or-later / **MIT** | [ChrisTempel/CineSched](https://github.com/ChrisTempel/CineSched) \u00b7 [ChrisTempel/CineSpend](https://github.com/ChrisTempel/CineSpend) | 15\u2605 / 8\u2605 | 2026-10-11 / 2026-10-06 | macOS only, and they are two separate apps \u2014 scheduling and budgeting do not share a model. CineSpend is **MIT** and is the only permissive budgeting code located anywhere "
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 1596,
+  "slugs": [
+   "frappe/erpnext"
+  ],
+  "text": "| **ERPNext** | [frappe/erpnext](https://github.com/frappe/erpnext) | GPL-3.0 | 41,661\u2605 / 13,646f | 2026-11-26 | Full ERP: GL, AP/AR, purchase orders, projects, timesheets, multi-currency, multi-company. The general ledger posts automatically from every submitted transaction. **The strongest starting point in the tier** \u2014 and its framework is separately MIT |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 1894,
+  "slugs": [
+   "webrecorder/browsertrix-crawler"
+  ],
+  "text": "| [webrecorder/browsertrix-crawler](https://github.com/webrecorder/browsertrix-crawler) | **AGPL-3.0** (34,522 B) | 2026-11-26 | High-fidelity WACZ crawling \u2014 better capture quality than ArchiveBox, worse licence. **If the archive must ship inside the product, use ArchiveBox (MIT); if it is an internal service, use this.** |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 2107,
+  "slugs": [
+   "blender/blender"
+  ],
+  "text": "| **Blender** (Grease Pencil) | https://github.com/blender/blender | GPL-2.0-or-later | 22,610 | Harmony + After Effects, partially | 2D strokes living in a 3D scene graph \u2014 the practical answer for 2D/3D hybrid series. Agent-reachable today via `mcp-for-blender` (MIT, 35,944\u2605) |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 2109,
+  "slugs": [
+   "cgwire/kitsu"
+  ],
+  "text": "| **Kitsu** (CGWire) | https://github.com/cgwire/kitsu | **AGPL-3.0** | 779 | ShotGrid / Autodesk Flow, ftrack | **The production-tracking platform of record for animation studios**, and the licence that most often surprises a delivery team: AGPL-3.0 reaches network use. Stand it up as a service the client operates; do not link it into a product, and do not embed its code in a closed web app. Agen"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 2678,
+  "slugs": [
+   "mysociety/alaveteli"
+  ],
+  "text": "| **Alaveteli** | **AGPL-3.0-or-later + MIT carve-out** (file read, 36,128 B) | [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | 421 / 209 | 2026-11-26 | Turnkey Freedom-of-Information request platform, designed to be stood up per jurisdiction |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 2785,
+  "slugs": [
+   "NatronGitHub/Natron"
+  ],
+  "text": "| **Natron** | [NatronGitHub/Natron](https://github.com/NatronGitHub/Natron) | **GPL-2.0** | 5,778 | **2026-11-27** | A full node-graph compositor and **OFX host**. Runs `Advanced-Dirt-Removal` (MIT) as a plugin. This is the closest thing to a free restoration workstation. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 2832,
+  "slugs": [
+   "wazuh/wazuh"
+  ],
+  "text": "| **Wazuh** | **GPL-2.0**, with **AGPL-3.0-or-later** for `src/engine/` (`LICENSE` 26,121 B) | https://github.com/wazuh/wazuh | 17.9k | Yes, fully | Splunk / Sentinel / QRadar at the SIEM-XDR layer | **MCP bridge exists today**: `gensecaihq/Wazuh-MCP-Server` (MIT) or read-only `Letos01/Mcp-wazuh` (MIT) |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 3126,
+  "slugs": [
+   "blender/cycles"
+  ],
+  "text": "| **Blender + Cycles** | [blender/cycles](https://github.com/blender/cycles) | **Apache-2.0** (Cycles standalone) / **GPL-2.0+** (Blender app) | 686\u2605 / 163f | 2026-11-16 | The whole DCC, free, with the renderer available **separately under Apache-2.0**. **The licence split is the usable fact: ship Cycles inside a proprietary service; ship Blender only as a separate GPL application.** Alpha support"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 3608,
+  "slugs": [
+   "acoustid/acoustid-server"
+  ],
+  "text": "| AcoustID Server | [acoustid/acoustid-server](https://github.com/acoustid/acoustid-server) | MIT \u2014 1,057 B / `1235c998c9f8` | 93\u2605 | 2026-12-01 | Fingerprint lookup service. MIT itself \u2014 but it is fed by `chromaprint`, which ships as **LGPL-2.1 as a whole** |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 3708,
+  "slugs": [
+   "Netflix/photon",
+   "IMFTool/IMFTool"
+  ],
+  "text": "| **IMF tooling** | [Netflix/photon](https://github.com/Netflix/photon) \u00b7 [IMFTool/IMFTool](https://github.com/IMFTool/IMFTool) | Apache-2.0 11,343 B `26be8d78f6dc` \u00b7 GPL-3.0 35,147 B `8ceb4b9ee5ad` | library \u00b7 desktop app | Package-level validation and CPL versioning. Photon is the permissive one and the one to embed. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 3990,
+  "slugs": [
+   "mysociety/alaveteli"
+  ],
+  "text": "| [mysociety/alaveteli](https://github.com/mysociety/alaveteli) | **AGPL-3.0 + documented MIT carve-out** (`LICENSE.txt`, 36,128 B, sha `c20f65f39ea3`) | 423\u2605 / 209f | 2026-12-03 | Records-access platform deployed in many countries. \u26a0\ufe0f Licence and byte count **already held in this KB**; re-confirmed, not discovered. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 5675,
+  "slugs": [
+   "tolgee/tolgee-platform"
+  ],
+  "text": "| **Tolgee** | https://github.com/tolgee/tolgee-platform | \ud83d\udd34 **MULTI-LICENCE MONOREPO \u2014 BYTES (11,865 B); the API field says `NOASSERTION`. Apache-2.0 by default, with `ee/` and `webapp/src/ee` under a SEPARATE enterprise licence** | 4,173 | Developer-friendly localisation platform. \ud83d\udccc **A seventh licence-metadata disagreement, and a new shape: the split is PER DIRECTORY, like MPL-2.0's per-file co"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 6218,
+  "slugs": [
+   "Comfy-Org/ComfyUI"
+  ],
+  "text": "| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | GPL-3.0 | 153,111 | 2026-12-26 | Node-graph runtime for diffusion models, the de-facto artist-facing surface | **The delivery vehicle.** Two make-up nodes already exist \u2014 `smthemex/ComfyUI_Stable_Makeup` (**Apache-2.0**) and `ywythu/ComfyUI_SHMT` (**MIT wrapper around a NON-COMMERCIAL model** \u26a0\ufe0f). A make-up pipeline shipped as ComfyUI n"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 6246,
+  "slugs": [],
+  "text": "| **ERPNext** | Frappe | \ud83d\udd34 **GPL-3.0** | Full ERP; the Frappe app ecosystem includes `efeone/beams` (**MIT**), the broadcaster back-office **already censused at `verticals/solutions.md:1504`**, whose doctypes include `vehicle_log_detail`, `fuel_card_log` and `key_log` | \ud83e\udd47 **The only place in open source where production vehicle logs are already modelled for a MEDIA organisation \u2014 found by `seal_v2"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 6332,
+  "slugs": [
+   "blender/blender"
+  ],
+  "text": "| **Blender** | [blender/blender](https://github.com/blender/blender) | \u26a0\ufe0f GPL (API `NOASSERTION`) | 23,879 | Yes \u2014 `mcp-for-blender` (GPL-3.0, 39,725\u2605), `blender-skills` (MIT, 8,438\u2605) |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 6839,
+  "slugs": [],
+  "text": "| Format readers | MIT (`pyaaf2`, 179\u2605) | \ud83d\udd34 **LGPL-2.1 and bespoke-zlib** (OMF) |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 6840,
+  "slugs": [],
+  "text": "| Platform layer | Apache-2.0 / MIT throughout | \ud83d\udd34 **GPL-2.0, GPL-3.0, AGPL-3.0, dual-commercial** |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 6841,
+  "slugs": [],
+  "text": "| Most-adopted artefact | MIT | \ud83d\udd34 **AGPL-3.0** |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 7413,
+  "slugs": [
+   "ossrs/srs",
+   "owncast/owncast"
+  ],
+  "text": "| [ossrs/srs](https://github.com/ossrs/srs) / [owncast/owncast](https://github.com/owncast/owncast) | **MIT** / **MIT** | 29,541 / 11,780 | Unchanged and still the two permissive streaming bases. **SRS re-verified MIT this pass** against a roundup that called it GPL-2.0. |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 8514,
+  "slugs": [
+   "KDE/kdenlive"
+  ],
+  "text": "| [KDE/kdenlive](https://github.com/KDE/kdenlive) | **GPL-3.0**, `COPYING`, **34,670 B** | `LICENSES/MIT.txt`, 1,078 B | a **reference copy** for MIT-licensed files inside the tree, bound per-file by SPDX headers |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 8515,
+  "slugs": [
+   "KDE/krita"
+  ],
+  "text": "| [KDE/krita](https://github.com/KDE/krita) | **GPL-3.0**, `COPYING`, **35,147 B** | `LICENSES/MIT.txt`, 1,108 B | an **unfilled template** \u2014 *\"Copyright (c) `<year>` `<copyright holders>`\"* |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 8876,
+  "slugs": [
+   "apache/tika"
+  ],
+  "text": "| [apache/tika](https://github.com/apache/tika) | Apache-2.0, `LICENSE.txt` 33,976 B | \ud83d\udd34 **MPL-2.0 and EPL** sections, plus BSD and MIT | Weak copyleft on named bundled components \u2014 **file-level reciprocity if you modify those files**, none if you only call Tika |"
+ },
+ {
+  "file": "verticals/solutions.md",
+  "line": 9236,
+  "slugs": [
+   "Dolibarr/dolibarr"
+  ],
+  "text": "| **Dolibarr** ([Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)) | \ud83d\udd34 GitLab's ERP category states **Apache-2.0** | \ud83d\udd34 **GPL-3.0** \u2014 `COPYING`, **35,151 B**, trunk **`develop`** | \ud83d\udd34 **The directory's field is wrong.** Copyleft |"
+ },
+ {
+  "file": "intel/market.md",
+  "line": 20352,
+  "slugs": [],
+  "text": "| **H5P / Joubel + Lumi Education** | The platform through which branching narrative actually ships at scale \u2014 content types MIT, **hosts GPL-3.0**. |"
+ },
+ {
+  "file": "intel/market.md",
+  "line": 20416,
+  "slugs": [],
+  "text": "| **Matomo / Umami / GoAccess (allinurl)** | The open measurement substrate. Only **Umami and GoAccess are MIT**; Matomo is GPL-3.0. The licence line runs straight through this tier. |"
+ },
+ {
+  "file": "intel/market.md",
+  "line": 20604,
+  "slugs": [],
+  "text": "| **Media Cloud (MIT / UMass / Northeastern)** | The academic counterweight and **the only mature permissive index**: `story-indexer` **Apache-2.0** and alive (2026-08-28); `web-tools` Apache-2.0 and **dormant since 2023-12-14**. \u26a0\ufe0f Widely mis-reported as AGPL-3.0 from a 2015-era fork \u2014 corrected in `repos/foundations.md` pass 33. |"
+ },
+ {
+  "file": "intel/market.md",
+  "line": 21570,
+  "slugs": [],
+  "text": "| Threat intelligence | ThreatConnect, Anomali, Recorded Future | `OpenCTI-Platform/opencti` **Apache-2.0** 10.5k\u2605; `MISP/MISP` **AGPL-3.0** 6.7k\u2605 | OpenCTI is the permissive one \u2014 build on it |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 1759,
+  "slugs": [],
+  "text": "| **BREAK DOWN & SCHEDULE** | judgment | `OpenShotDesigner` GPL-3.0 47\u2605, `CineSched` GPL-3.0 15\u2605, `FilmOrganizer` MIT 1\u2605, `method-scheduling` Apache-2.0 1\u2605, `opengate` GPL-3.0 1\u2605, two unlicensed at 0\u2605 | **73\u2605 across eight repos** |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 3728,
+  "slugs": [],
+  "text": "| 1 | Licence of the **compilation**, not the repo | `chromaprint` \u2014 MIT code, LGPL-2.1 as a whole, plus the linked FFT library's terms (pass 5) |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 3731,
+  "slugs": [],
+  "text": "| 4 | Licence present but **archived/dead** project | `enve` (GPL-3.0, archived 2022); `SVGAPlayer-Android` (Apache-2.0, archived 2023) |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 3848,
+  "slugs": [],
+  "text": "| `googlefonts/fontations` (read-fonts/skrifa) | **Apache-2.0** | 857 | 2026-11-25 | font parsing inside FreeType/HarfBuzz | FTL/GPL-2.0 dual; \"old MIT\" |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 5296,
+  "slugs": [],
+  "text": "| The leading open roto GUI | **Sammie-Roto \u2014 Apache-2.0**, 147\u2605 | **Sammie-Roto 2 \u2014 GPL-3.0**, 525\u2605 | v1 **archived**; v2 pushed **2026-11-27** |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 6318,
+  "slugs": [],
+  "text": "| Licence | **AGPL-3.0** (35,935 B) | **Apache-2.0** (11,358 B) |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 6877,
+  "slugs": [],
+  "text": "| Open tooling | **Exists and is maintained**: the Commission's own repo pushed 2026-11-29, plus an **Apache-2.0** third-party bulk downloader | **Graveyard**: 4 archived, 1 unlicensed, 1 permissive-and-dead, 1 alive and GPL-3.0 |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 9779,
+  "slugs": [],
+  "text": "| SCTE-35 parsing (Python) | `superkabuki/threefive_is_scte35` \u2014 **26\u2605, GPL-2.0, pushed 2026-12-09** (alive) | `futzu/threefive` \u2014 **165\u2605, MIT**, pushed **2024-11-27** (dead 25 months) |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 11196,
+  "slugs": [],
+  "text": "| **Platform** (deployable systems you customise) | 2 \u2014 `alephdata/aleph` MIT, `OpenRefine` BSD-3 | **4** \u2014 `ckan/ckan` AGPL-3.0, `openownership/register` AGPL-3.0, `openaleph/ftm-lakehouse` AGPL-3.0, `OpenDataServices/cove` AGPL-3.0+ | **majority copyleft** |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 17194,
+  "slugs": [],
+  "text": "| `calesthio/OpenMontage` | **EXISTS** | `OpenMontageInc/OpenMontage` (**91,025\u2605**) | \"MIT, 26.5k\u2605\" | \ud83d\udd34 **AGPL-3.0** (34,523 B) |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 20467,
+  "slugs": [],
+  "text": "| `calesthio/OpenMontage` | MIT, 26.5k\u2605 | \ud83d\udd34 **AGPL-3.0**, 34,523 B |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 20468,
+  "slugs": [],
+  "text": "| `ahujasid/blender-mcp` | MIT | \ud83d\udd34 **GPL-3.0-or-later**, 35,149 B |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 21431,
+  "slugs": [
+   "ColinGPT9/clips-studio"
+  ],
+  "text": "| [`ColinGPT9/clips-studio`](https://github.com/ColinGPT9/clips-studio) | **932** | **AGPL-3.0**, with the note *\"AGPL reaches a hosted clipping service\"* | **`LICENSE`, 11,358 B, canonical Apache-2.0** | \ud83d\udd34 plain wrong label |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 21580,
+  "slugs": [
+   "beenuar/AiSOC"
+  ],
+  "text": "| [`beenuar/AiSOC`](https://github.com/beenuar/AiSOC) | `agents/top.md:4884` \u2014 ***MIT** (`LICENSE`, 1,083 B)* | `agents/top.md:13785` \u2014 *\ud83d\udd34 **DRIFT**, **AGPL-3.0** 34,523 B* |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 21838,
+  "slugs": [],
+  "text": "| `pyproject.toml` | **`license = \"GPL-3.0-or-later\"`**, `license-files = [\"LICENSE\", \"LICENSE-MIT\"]` |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 21855,
+  "slugs": [],
+  "text": "| `beenuar/AiSOC` | `agents/top.md:4884` | **`agents/trending.md:8786`** \u2014 bare `MIT` (1,083 B), file is **AGPL-3.0 34,523 B** |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 22162,
+  "slugs": [
+   "gfargo/lights-pi"
+  ],
+  "text": "| [gfargo/lights-pi](https://github.com/gfargo/lights-pi) | **AGPL-3.0**, `LICENSE` **34,523 B**, title *GNU AFFERO GENERAL PUBLIC LICENSE Version 3*, `remote network interaction` present, badge `AGPL-3.0` | `agents/trending.md:10174` \u2014 bare `MIT` |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 22163,
+  "slugs": [
+   "inovector/mixpost"
+  ],
+  "text": "| [inovector/mixpost](https://github.com/inovector/mixpost) | **AGPL-3.0**, `LICENSE.md` **34,523 B**, same title, same discriminant, badge `AGPL-3.0` | `agents/top.md:10128` \u2014 `**MIT**, 1,120 B \u2192 1,020 B` |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 24062,
+  "slugs": [],
+  "text": "| `171-P1` | re-reading the 50 most-cited finds \u2265 2 relicensings, \u2265 1 crossing permissive \u2194 copyleft | \u26a0\ufe0f **SPLIT** \u2014 **2 found** (`mcp-for-blender` MIT\u2192GPL-3.0 **crosses**; `directus` \u2192 Monospace SCL 1.0), so the letter HITS \u2014 **but this KB had already caught BOTH**, and the class was named in pass 162 and retired in 163 (**Trend 801**). 0 new defects in 47 live re-reads |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 24739,
+  "slugs": [],
+  "text": "| `calesthio/OpenMontage` \u2014 MIT, 26.5k\u2605 | **AGPL-3.0**, 34,523 B; canonical owner at **91,218\u2605** | \ud83d\udd34 **wrong on licence and on owner** |"
+ },
+ {
+  "file": "intel/trends.md",
+  "line": 24782,
+  "slugs": [],
+  "text": "| `173-P9` | a roundup is wrong about licence, stars or last-push again | **HIT on three columns across three projects** \u2014 AGPL-3.0 sold as MIT, 11,607\u2605 understated, and a *2026* list recommending a project last pushed **2025-02-10** |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 771,
+  "slugs": [
+   "acoustid/chromaprint",
+   "beetbox/pyacoustid"
+  ],
+  "text": "| Audio fingerprint (default) | [acoustid/chromaprint](https://github.com/acoustid/chromaprint) + [beetbox/pyacoustid](https://github.com/beetbox/pyacoustid) | \u26a0\ufe0f **LGPL-2.1 as a whole** / MIT | The industry standard, and what `beets` already calls. **Read \u00a728 of `intel/trends.md` first: its licence depends on which FFT library you link.** |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 1096,
+  "slugs": [],
+  "text": "| Contribution | `Haivision/srt` (MPL-2.0) or `Eyevinn/whip` (Apache-2.0, RFC 9725) | weak/permissive |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 3256,
+  "slugs": [
+   "libvips/libvips",
+   "lovell/sharp"
+  ],
+  "text": "| Pixel normalisation | [libvips/libvips](https://github.com/libvips/libvips) via [lovell/sharp](https://github.com/lovell/sharp) | LGPL-2.1 / Apache-2.0 |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 5190,
+  "slugs": [],
+  "text": "| feedparser (BSD-2), rss-bridge (Unlicense), miniflux (Ap-2), changedetection.io (Ap-2), trafilatura (Ap-2), fundus (MIT), newspaper4k (MIT), tika (Ap-2), scrapy (BSD-3), stanza (Ap-2), story-indexer (Ap-2), meilisearch (MIT), faster-whisper (MIT), auto-archiver (MIT), ArchiveBox (MIT), huginn (MIT), NewsMTSC (MIT, new files only) | FreshRSS (AGPL-3.0), RSSHub (AGPL-3.0), searxng (AGPL-3.0), brow"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 5355,
+  "slugs": [],
+  "text": "| | | No | `crawler-user-agents` (MIT) + `isbot` (Unlicense) + `device-detector` (LGPL-3.0) + CrowdSec (MIT). Free. |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 5356,
+  "slugs": [],
+  "text": "| 7 | Will this be hosted **for** the client? | Yes | \u26a0\ufe0f Remove **rudder-server** (Elastic License 2.0 \u2014 managed service is the prohibited use) and **ua-parser-js** (AGPL-3.0). Check `ee/` if PostHog is in scope. **Resolve licences per component, not per organisation: `snowplow/snowplow` is Apache-2.0 and `snowplow/enrich` is the Snowplow Limited Use License.** |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 5924,
+  "slugs": [
+   "mpcabd/python-arabic-reshaper",
+   "MeirKriheli/python-bidi"
+  ],
+  "text": "| 4c. Last resort | [mpcabd/python-arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) **452\u2605** + [MeirKriheli/python-bidi](https://github.com/MeirKriheli/python-bidi) **127\u2605** | MIT + **LGPL-3.0** | Pre-shape and pre-order the string yourself. **`python-bidi` is LGPL-3.0 \u2014 the only copyleft link in the chain.** Prefer 4; use 4c only where no shaper is reachable, and never shape twi"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 8602,
+  "slugs": [
+   "openMVG/openMVG",
+   "mapillary/OpenSfM"
+  ],
+  "text": "| Alternative solve | [`openMVG/openMVG`](https://github.com/openMVG/openMVG) \u00b7 [`mapillary/OpenSfM`](https://github.com/mapillary/OpenSfM) | **MPL-2.0** \u00b7 **BSD-2-Clause** | 6,609 \u00b7 3,826 |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 8603,
+  "slugs": [
+   "opencv/opencv",
+   "lensfun/lensfun"
+  ],
+  "text": "| Lens undistort | [`opencv/opencv`](https://github.com/opencv/opencv) `calib3d` + [`lensfun/lensfun`](https://github.com/lensfun/lensfun) profiles | **Apache-2.0** + **LGPL-3.0** | 91,749 \u00b7 898 |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 23509,
+  "slugs": [],
+  "text": "| 1 | **the package manifest** \u2014 `pyproject.toml`, `package.json`, `Cargo.toml`, `composer.json` | \ud83d\udccc **the one source the byte-reader has never consulted.** `mcp-for-blender` states `license = \"GPL-3.0-or-later\"` and `license-files = [\"LICENSE\", \"LICENSE-MIT\"]` \u2014 unambiguous, machine-readable, and it names *every* licence file, which is how you learn a second one exists. |"
+ },
+ {
+  "file": "compose/patterns.md",
+  "line": 23911,
+  "slugs": [
+   "URUWorks/TeroSubtitler",
+   "m-bain/whisperX"
+  ],
+  "text": "| 6 | **Subtitling pipeline** (the lawful limb) | Art. 29 reaches **`doblaje` only**; the incentive article treats *\"copiado, **subtitulaje** o doblaje\"* as separate acts | [URUWorks/TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) (MPL-2.0, 16,725 B) for authoring/QC + [m-bain/whisperX](https://github.com/m-bain/whisperX) (BSD-2-Clause, 1,297 B) for word-level timing |"
+ }
+]

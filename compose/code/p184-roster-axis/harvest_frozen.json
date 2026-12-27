@@ -1,0 +1,2962 @@
+[
+ {
+  "branch": "master",
+  "desc": "Deployment scripts for SBS infrastructure",
+  "lic": "MIT",
+  "org": "SBSdev",
+  "push": "2026-12-22",
+  "region": "APAC",
+  "slug": "sbsdev/sbs-infrastructure",
+  "stars": 1
+ },
+ {
+  "branch": "main",
+  "desc": "ebraille-sample-books",
+  "lic": "CC0-1.0",
+  "org": "SBSdev",
+  "push": "2026-10-15",
+  "region": "APAC",
+  "slug": "sbsdev/ebraille-sample-books",
+  "stars": 0
+ },
+ {
+  "branch": "main",
+  "desc": "",
+  "lic": "CC0-1.0",
+  "org": "SBSdev",
+  "push": "2021-06-21",
+  "region": "APAC",
+  "slug": "sbsdev/aria-roles-matrix",
+  "stars": 0
+ },
+ {
+  "branch": "main",
+  "desc": "",
+  "lic": "CC0-1.0",
+  "org": "SBSdev",
+  "push": "2026-03-04",
+  "region": "APAC",
+  "slug": "sbsdev/epub-sample-book",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "FOP plugin to add support for using PDF images in fo:external-graphic. Inofficial port of the official svn repo",
+  "lic": "Apache-2.0",
+  "org": "SBSdev",
+  "push": "2016-05-24",
+  "region": "APAC",
+  "slug": "sbsdev/fop-pdf-images",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "R package for computing customer lifetime value",
+  "lic": "Apache-2.0",
+  "org": "WarnerBros",
+  "push": "2021-06-01",
+  "region": "North America",
+  "slug": "warnerbros/clovers",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "Wraith \u2014 A responsive screenshot comparison tool",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-01-16",
+  "region": "EMEA",
+  "slug": "bbc/wraith",
+  "stars": 4816
+ },
+ {
+  "branch": "master",
+  "desc": "Responsive images while we wait for srcset to finish cooking",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-01-16",
+  "region": "EMEA",
+  "slug": "bbc/Imager.js",
+  "stars": 3813
+ },
+ {
+  "branch": "develop",
+  "desc": "An experimental HTML5 & WebGL video composition and rendering API.",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-12-04",
+  "region": "EMEA",
+  "slug": "bbc/VideoContext",
+  "stars": 1355
+ },
+ {
+  "branch": "master",
+  "desc": "Basic Real-time AV Editor - allowing you to preview, mix, and route live audio and video streams on the cloud",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2023-09-01",
+  "region": "EMEA",
+  "slug": "bbc/brave",
+  "stars": 693
+ },
+ {
+  "branch": "master",
+  "desc": "Find the offset of an audio file within another audio file",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-10-02",
+  "region": "EMEA",
+  "slug": "bbc/audio-offset-finder",
+  "stars": 241
+ },
+ {
+  "branch": "master",
+  "desc": "Monitor datasets, gets alerts when something happens",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2018-12-06",
+  "region": "EMEA",
+  "slug": "bbc/newslabs-datastringer",
+  "stars": 211
+ },
+ {
+  "branch": "master",
+  "desc": "This is the BBC Research & Development UX Team's experimental shader based video composition engine for the browser. For new projects please consider ",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2016-10-24",
+  "region": "EMEA",
+  "slug": "bbc/html5-video-compositor",
+  "stars": 204
+ },
+ {
+  "branch": "master",
+  "desc": "BBC Grandstand is a collection of common CSS abstractions and utility helper classes",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2024-11-27",
+  "region": "EMEA",
+  "slug": "bbc/grandstand",
+  "stars": 191
+ },
+ {
+  "branch": "main",
+  "desc": "BBC Accessibility Guidelines Checker",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2025-04-11",
+  "region": "EMEA",
+  "slug": "bbc/bbc-a11y",
+  "stars": 153
+ },
+ {
+  "branch": "main",
+  "desc": "A flexible code implementation of the GEL Grid Guidelines",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2026-12-22",
+  "region": "EMEA",
+  "slug": "bbc/gel-grid",
+  "stars": 132
+ },
+ {
+  "branch": "main",
+  "desc": "To facilitate the introduction of ITU-R BT.2100 Hybrid Log-Gamma (HLG) production, BBC R&D have created a package of look-up tables (LUTs) that implem",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-12-16",
+  "region": "EMEA",
+  "slug": "bbc/bbc_hdr_television_production_luts",
+  "stars": 129
+ },
+ {
+  "branch": "main",
+  "desc": "Time Addressable Media Store API",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-12-21",
+  "region": "EMEA",
+  "slug": "bbc/tams",
+  "stars": 126
+ },
+ {
+  "branch": "main",
+  "desc": "A flexible code implementation of the GEL Typography Guidelines",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2026-12-22",
+  "region": "EMEA",
+  "slug": "bbc/gel-typography",
+  "stars": 119
+ },
+ {
+  "branch": "master",
+  "desc": "Simplified media playback for bigscreen devices",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-12-19",
+  "region": "EMEA",
+  "slug": "bbc/bigscreen-player",
+  "stars": 110
+ },
+ {
+  "branch": "master",
+  "desc": "An accessibility checker tool for validating the color contrast based on WCAG 2.0 and WCAG 2.1 standards.",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-12-01",
+  "region": "EMEA",
+  "slug": "bbc/color-contrast-checker",
+  "stars": 107
+ },
+ {
+  "branch": "master",
+  "desc": "Left, Right, Up, Down. A spatial navigation library for devices with input via directional controls.",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2023-07-19",
+  "region": "EMEA",
+  "slug": "bbc/lrud",
+  "stars": 104
+ },
+ {
+  "branch": "master",
+  "desc": "Ruby gem that provides access to audio waveform data files generated by audiowaveform",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2024-03-01",
+  "region": "EMEA",
+  "slug": "bbc/audio_waveform-ruby",
+  "stars": 86
+ },
+ {
+  "branch": "master",
+  "desc": "JavaScript time series spike detection for Node.js and the browser; like the Octave findpeaks function.",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2024-11-27",
+  "region": "EMEA",
+  "slug": "bbc/slayer",
+  "stars": 79
+ },
+ {
+  "branch": "master",
+  "desc": "Left, Right, Up, Down. A spatial navigation library for devices with input via directional controls.",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-07-09",
+  "region": "EMEA",
+  "slug": "bbc/lrud-spatial",
+  "stars": 71
+ },
+ {
+  "branch": "master",
+  "desc": "An implementation of Multicast QUIC https://tools.ietf.org/html/draft-pardue-quic-http-mcast-07",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2024-11-27",
+  "region": "EMEA",
+  "slug": "bbc/nghq",
+  "stars": 70
+ },
+ {
+  "branch": "master",
+  "desc": "A language agnostic BDD framework.",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2016-02-04",
+  "region": "EMEA",
+  "slug": "bbc/ShouldIT",
+  "stars": 55
+ },
+ {
+  "branch": "master",
+  "desc": "Send metrics to InfluxDB from Cloudwatch",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2016-06-14",
+  "region": "EMEA",
+  "slug": "bbc/news-gem-cloudwatch-sender",
+  "stars": 52
+ },
+ {
+  "branch": "master",
+  "desc": "A Javascript implementation of the Unicode 9.0.0 Bidirectional Algorithm",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2019-04-03",
+  "region": "EMEA",
+  "slug": "bbc/unicode-bidirectional",
+  "stars": 50
+ },
+ {
+  "branch": "master",
+  "desc": "VS Code's editor shipped as a browser extension.",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2023-04-17",
+  "region": "EMEA",
+  "slug": "bbc/codext",
+  "stars": 50
+ },
+ {
+  "branch": "master",
+  "desc": "We want to be the most accessible news website in the world. This is how.",
+  "lic": "MIT",
+  "org": "bbc",
+  "push": "2025-05-28",
+  "region": "EMEA",
+  "slug": "bbc/accessibility-news-and-you",
+  "stars": 47
+ },
+ {
+  "branch": "main",
+  "desc": "Started life at BBC News - BUG enables control and monitoring of broadcast kit from a single web interface.",
+  "lic": "Apache-2.0",
+  "org": "bbc",
+  "push": "2026-12-24",
+  "region": "EMEA",
+  "slug": "bbc/bug",
+  "stars": 44
+ },
+ {
+  "branch": "master",
+  "desc": "Open Source AI Benchmarking toolkit for benchmarking speech to text services",
+  "lic": "MIT",
+  "org": "ebu",
+  "push": "2024-04-17",
+  "region": "EMEA",
+  "slug": "ebu/benchmarkstt",
+  "stars": 59
+ },
+ {
+  "branch": "master",
+  "desc": "Generate two channels transport stream using FFMpeg and Opencaster",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2014-09-30",
+  "region": "EMEA",
+  "slug": "ebu/hbbtv-dvbstream",
+  "stars": 50
+ },
+ {
+  "branch": "master",
+  "desc": "A C++ library to render ADM content according to Recommendation ITU-R BS.2127",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2024-04-10",
+  "region": "EMEA",
+  "slug": "ebu/libear",
+  "stars": 40
+ },
+ {
+  "branch": "master",
+  "desc": "Broadcast to IP conversion for Wifi indoor coverage",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2016-03-21",
+  "region": "EMEA",
+  "slug": "ebu/dtt2ip",
+  "stars": 26
+ },
+ {
+  "branch": "master",
+  "desc": "Small tools and scripts for the EBU test engine platform.",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2015-03-30",
+  "region": "EMEA",
+  "slug": "ebu/test-engine-live-tools",
+  "stars": 18
+ },
+ {
+  "branch": "master",
+  "desc": "Example implementations using the MCMA Node.js libraries",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2022-04-09",
+  "region": "EMEA",
+  "slug": "ebu/mcma-projects",
+  "stars": 17
+ },
+ {
+  "branch": "main",
+  "desc": "A set of tools for processing ADM (Audio Definition Model) files.",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2026-06-24",
+  "region": "EMEA",
+  "slug": "ebu/ebu-adm-toolbox",
+  "stars": 12
+ },
+ {
+  "branch": "master",
+  "desc": "This is the OpenMobileRadioInterface API project. Goal is to develop a Java/Android API for application level access to integrated tuner hardware. Thi",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2018-01-31",
+  "region": "EMEA",
+  "slug": "ebu/OpenMobileRadioInterface",
+  "stars": 12
+ },
+ {
+  "branch": "main",
+  "desc": "MCMA libraries for Node.js",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2026-12-17",
+  "region": "EMEA",
+  "slug": "ebu/mcma-libraries",
+  "stars": 11
+ },
+ {
+  "branch": "master",
+  "desc": "EBU-LIBMXF : EBU unofficial LibMXF fork",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2013-07-29",
+  "region": "EMEA",
+  "slug": "ebu/ebu-libmxf",
+  "stars": 11
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2021-07-13",
+  "region": "EMEA",
+  "slug": "ebu/ebu-tt-d-xsd",
+  "stars": 9
+ },
+ {
+  "branch": "master",
+  "desc": "EBU-LIBMXFPP : EBU unofficial LibMXF++ fork",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2013-07-29",
+  "region": "EMEA",
+  "slug": "ebu/ebu-libmxfpp",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "EBU-BMX : EBU unofficial BMX fork",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2013-07-29",
+  "region": "EMEA",
+  "slug": "ebu/ebu-bmx",
+  "stars": 7
+ },
+ {
+  "branch": "master",
+  "desc": "RadioTag client library",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2015-09-09",
+  "region": "EMEA",
+  "slug": "ebu/radiotag.js",
+  "stars": 6
+ },
+ {
+  "branch": "develop",
+  "desc": "Demonstrator of the Cross-Platform Authentication protocol. (ETSI TS 103 407)",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2016-04-15",
+  "region": "EMEA",
+  "slug": "ebu/cpa-client",
+  "stars": 5
+ },
+ {
+  "branch": "develop",
+  "desc": "iOS library for the Cross-Platform Authentication Protocol (ETSI TS 103 407)",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2016-04-15",
+  "region": "EMEA",
+  "slug": "ebu/cpa-ios",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "PlugIt is a framework enhancing the portability and integration of web services requiring a user interface. The framework enables fast creation and in",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2021-06-10",
+  "region": "EMEA",
+  "slug": "ebu/PlugIt",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "This project contains reference implementations of Cross-Platform Authentication client library. (ETSI TS 103 407)",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2016-04-15",
+  "region": "EMEA",
+  "slug": "ebu/cpa.js",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "Example implementations using the MCMA .NET libraries",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2020-11-12",
+  "region": "EMEA",
+  "slug": "ebu/mcma-projects-dotnet",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "Docker container which runs jupyter with ijavascript enabled",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2015-08-17",
+  "region": "EMEA",
+  "slug": "ebu/jupyter-ijavascript",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "EBU on-demand test engine",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2015-01-19",
+  "region": "EMEA",
+  "slug": "ebu/test-engine-ondemand",
+  "stars": 3
+ },
+ {
+  "branch": "develop",
+  "desc": "Reference implementation of an ETSI 103 407: Cross Platform Authentication Service Provider",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2016-04-15",
+  "region": "EMEA",
+  "slug": "ebu/cpa-service-provider",
+  "stars": 3
+ },
+ {
+  "branch": "main",
+  "desc": "Reference implementation for building on top of an MCMA infrastructure.",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2023-06-16",
+  "region": "EMEA",
+  "slug": "ebu/mcma-media-asset-management-tool",
+  "stars": 3
+ },
+ {
+  "branch": "main",
+  "desc": "HLG Display Adaptation Calculator in HTML/CSS/JavaScript and Python",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2026-09-28",
+  "region": "EMEA",
+  "slug": "ebu/r167",
+  "stars": 3
+ },
+ {
+  "branch": "main",
+  "desc": "EBU metadata reference data and classification schemes",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2025-12-01",
+  "region": "EMEA",
+  "slug": "ebu/ebu_cs",
+  "stars": 3
+ },
+ {
+  "branch": "release",
+  "desc": "MCMA libraries for .NET framework",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2026-06-15",
+  "region": "EMEA",
+  "slug": "ebu/mcma-libraries-dotnet",
+  "stars": 2
+ },
+ {
+  "branch": "master",
+  "desc": "This repository contains the material for the react tutorial at EBU DevCon 2015",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2015-10-07",
+  "region": "EMEA",
+  "slug": "ebu/react-tutorial",
+  "stars": 2
+ },
+ {
+  "branch": "master",
+  "desc": "A public repository with EBU-TT XML Schemas",
+  "lic": "BSD-3-Clause",
+  "org": "ebu",
+  "push": "2026-02-11",
+  "region": "EMEA",
+  "slug": "ebu/ebu-tt-xsd",
+  "stars": 2
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2020-01-28",
+  "region": "EMEA",
+  "slug": "ebu/mcma-launch-control",
+  "stars": 2
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "ebu",
+  "push": "2024-03-14",
+  "region": "EMEA",
+  "slug": "ebu/mcma-module-repository",
+  "stars": 2
+ },
+ {
+  "branch": "master",
+  "desc": "Arquivo de dados que alimenta o \u2018Monitor Bolsonaro\u2019",
+  "lic": "MIT",
+  "org": "estadao",
+  "push": "2019-12-31",
+  "region": "LATAM",
+  "slug": "estadao/bolsonaro-monitor-de-projetos",
+  "stars": 4
+ },
+ {
+  "branch": "main",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2026-08-25",
+  "region": "EMEA",
+  "slug": "francetv/puppet-victoriametrics",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "Simple Swift project demonstrating how the custom transition from the playlists screen to the player screen was made for francetv zoom, by implementin",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-zoom-ios-view-controller-transition",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "Simple Swift project demonstrating how the more menu was made for francetv zoom, using CAShapeLayer and CABasicAnimation.",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-zoom-ios-more-menu",
+  "stars": 3
+ },
+ {
+  "branch": "develop",
+  "desc": "Common classes for creating PHP CLI Tools @FTVEN",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2015-01-14",
+  "region": "EMEA",
+  "slug": "francetv/php-cli-common",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "Simple Swift project demonstrating how the loader was made for francetv zoom, using CALayer and CABasicAnimation.",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-zoom-ios-loader-view",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/mongodb-aggregation-helper",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "Swift String extension with numerous practical methods, among which there is the slugify() method that transforms a string into a proper slug.",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-zoom-ios-utils-string-extension",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-timebar",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "NodeJS request wrapper with ftven-style authent tokens",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2015-03-20",
+  "region": "EMEA",
+  "slug": "francetv/node-auth-sdk",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2023-01-18",
+  "region": "EMEA",
+  "slug": "francetv/mongoid_delorean",
+  "stars": 1
+ },
+ {
+  "branch": "main",
+  "desc": "Libs for thumbor",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2022-08-22",
+  "region": "EMEA",
+  "slug": "francetv/thumbor_ftvnum_libs",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/liip-imagine-color-filter",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/build-script",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-svg",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2022-01-18",
+  "region": "EMEA",
+  "slug": "francetv/thumbor_mongodb_storage",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/merger",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "Angular module to make popin easily. It provide a service to build popin with a basic style.",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-popin-generic",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2020-10-21",
+  "region": "EMEA",
+  "slug": "francetv/thumbor_url_signer",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "Swift UIColor extension allowing to initialize a color with a hexadecimal string.",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-zoom-ios-utils-uicolor-hex-extension",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-likebox",
+  "stars": 0
+ },
+ {
+  "branch": "develop",
+  "desc": "Common classes for creating PHP CLI Tools @FTVEN",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2014-08-10",
+  "region": "EMEA",
+  "slug": "francetv/php-common-lib",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2020-11-23",
+  "region": "EMEA",
+  "slug": "francetv/thumbor_file_loader_pic",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2017-11-09",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-notif",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-touchevents",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-cnil",
+  "stars": 0
+ },
+ {
+  "branch": "develop",
+  "desc": "Common classes for PHP SDK @FTVEN",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2014-07-09",
+  "region": "EMEA",
+  "slug": "francetv/php-sdk-common",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2017-06-29",
+  "region": "EMEA",
+  "slug": "francetv/mongoid-history",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "Thumbor loader MongoDB GridFS",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2022-01-18",
+  "region": "EMEA",
+  "slug": "francetv/thumbor_mongodb_loader",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2015-07-24",
+  "region": "EMEA",
+  "slug": "francetv/puppet-mongodb-automation",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2015-12-03",
+  "region": "EMEA",
+  "slug": "francetv/varnish-wrapper",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/meta-builder",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "Android custom loader lib",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-zoom-android-loader-view",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "A reverse proxy for RESTful services",
+  "lic": "Apache-2.0",
+  "org": "francetv",
+  "push": "2013-05-21",
+  "region": "EMEA",
+  "slug": "francetv/node-rproxy",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2020-10-22",
+  "region": "EMEA",
+  "slug": "francetv/thumbor_mongodb_storage_webp",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-speaker",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-angular-lazyload",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "Cross-domain iframe communication, the FTVEN way",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2015-03-10",
+  "region": "EMEA",
+  "slug": "francetv/iframe-crossdomain-communication",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "NodeJS server use to generate AngularJS page.",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2016-05-11",
+  "region": "EMEA",
+  "slug": "francetv/ftv-node-angular-pregen",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "francetv",
+  "push": "2019-10-08",
+  "region": "EMEA",
+  "slug": "francetv/thumbor_nr",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "A laboratory for learning secure web and mobile development in a practical manner.",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2024-09-25",
+  "region": "LATAM",
+  "slug": "globocom/secDevLabs",
+  "stars": 982
+ },
+ {
+  "branch": "main",
+  "desc": "Performing security tests inside your CI",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2024-05-15",
+  "region": "LATAM",
+  "slug": "globocom/huskyCI",
+  "stars": 597
+ },
+ {
+  "branch": "master",
+  "desc": "Database as a service (DBaaS) that allows users to quickly and easily deploy and manage database instances using cloud infrastructure",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2023-06-19",
+  "region": "LATAM",
+  "slug": "globocom/database-as-a-service",
+  "stars": 366
+ },
+ {
+  "branch": "master",
+  "desc": "A simple dashboard for monitoring GitLab CI builds. Alpha version.",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2023-03-02",
+  "region": "LATAM",
+  "slug": "globocom/gitlab-ci-monitor",
+  "stars": 174
+ },
+ {
+  "branch": "master",
+  "desc": "Conhe\u00e7a os projetos Open Source na Globo.com",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2023-04-20",
+  "region": "LATAM",
+  "slug": "globocom/opensource",
+  "stars": 139
+ },
+ {
+  "branch": "main",
+  "desc": "Easy setup a service level objective using prometheus",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2026-07-03",
+  "region": "LATAM",
+  "slug": "globocom/slo-generator",
+  "stars": 135
+ },
+ {
+  "branch": "master",
+  "desc": "Destaque is a simple slideshow plugin with built-in parallax effect.",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2020-10-09",
+  "region": "LATAM",
+  "slug": "globocom/destaque",
+  "stars": 122
+ },
+ {
+  "branch": "master",
+  "desc": "Dojos realizados na Globo.com ao longo dos \u00faltimos anos.",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2024-06-26",
+  "region": "LATAM",
+  "slug": "globocom/dojo",
+  "stars": 121
+ },
+ {
+  "branch": "master",
+  "desc": "A tornado-powered python library that provides asynchronous access to elasticsearch",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2018-10-09",
+  "region": "LATAM",
+  "slug": "globocom/tornado-es",
+  "stars": 95
+ },
+ {
+  "branch": "master",
+  "desc": "API to automate IP Networking management, resource allocation and provisioning.",
+  "lic": "Apache-2.0",
+  "org": "globocom",
+  "push": "2026-12-10",
+  "region": "LATAM",
+  "slug": "globocom/GloboNetworkAPI",
+  "stars": 90
+ },
+ {
+  "branch": "master",
+  "desc": "Logs for human beings",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2023-10-11",
+  "region": "LATAM",
+  "slug": "globocom/prettylog",
+  "stars": 71
+ },
+ {
+  "branch": "master",
+  "desc": "It retrieves metrics, periodically, from Redis (or sentinel) and send them to Logstash",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2018-06-21",
+  "region": "LATAM",
+  "slug": "globocom/redis-healthy",
+  "stars": 60
+ },
+ {
+  "branch": "master",
+  "desc": "[separated fork] Async JavaScript loader & dependency manager in ~600B [gziped]",
+  "lic": "Apache-2.0",
+  "org": "globocom",
+  "push": "2019-10-07",
+  "region": "LATAM",
+  "slug": "globocom/nautilus.js",
+  "stars": 59
+ },
+ {
+  "branch": "master",
+  "desc": "Adds JSON Schema support to LoopBack",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2020-08-28",
+  "region": "LATAM",
+  "slug": "globocom/loopback-jsonschema",
+  "stars": 55
+ },
+ {
+  "branch": "master",
+  "desc": "Middleware for echo v4 to instrument all handlers as metrics",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2023-02-25",
+  "region": "LATAM",
+  "slug": "globocom/echo-prometheus",
+  "stars": 53
+ },
+ {
+  "branch": "master",
+  "desc": "DEPRECATED: An Open Source Serverless Platform",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2026-05-04",
+  "region": "LATAM",
+  "slug": "globocom/functions",
+  "stars": 49
+ },
+ {
+  "branch": "master",
+  "desc": "A Proxy Caching plugin for Kong makes it fast and easy to configure caching of responses and serving of those cached responses in Redis",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2018-11-13",
+  "region": "LATAM",
+  "slug": "globocom/kong-plugin-proxy-cache",
+  "stars": 48
+ },
+ {
+  "branch": "master",
+  "desc": "An easy way to get external content with two cache levels. The first is a performance cache and second is the stale",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2022-02-11",
+  "region": "LATAM",
+  "slug": "globocom/content-gateway-ruby",
+  "stars": 44
+ },
+ {
+  "branch": "master",
+  "desc": "A JSON Hyper Schema client that allows hypermedia navigation and resource validation",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2017-03-27",
+  "region": "LATAM",
+  "slug": "globocom/pluct",
+  "stars": 38
+ },
+ {
+  "branch": "master",
+  "desc": "React Native module for Urban Airship",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2018-03-21",
+  "region": "LATAM",
+  "slug": "globocom/react-native-ua",
+  "stars": 37
+ },
+ {
+  "branch": "master",
+  "desc": "Elixir metrics reporter and collector",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2021-12-01",
+  "region": "LATAM",
+  "slug": "globocom/alchemetrics",
+  "stars": 35
+ },
+ {
+  "branch": "master",
+  "desc": "JavaScript goodies for Responsive Design",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2015-03-25",
+  "region": "LATAM",
+  "slug": "globocom/responsive-hub",
+  "stars": 34
+ },
+ {
+  "branch": "main",
+  "desc": "A m3u8 parser in Go for HTTP Live Streaming (HLS).",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2026-11-24",
+  "region": "LATAM",
+  "slug": "globocom/go-m3u8",
+  "stars": 34
+ },
+ {
+  "branch": "master",
+  "desc": "Python OAuth2 Client",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2016-10-14",
+  "region": "LATAM",
+  "slug": "globocom/alf",
+  "stars": 32
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "globocom",
+  "push": "2023-10-04",
+  "region": "LATAM",
+  "slug": "globocom/glog-cli",
+  "stars": 28
+ },
+ {
+  "branch": "master",
+  "desc": "Asynchronous data buffer for Go applications",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2025-11-04",
+  "region": "LATAM",
+  "slug": "globocom/go-buffer",
+  "stars": 28
+ },
+ {
+  "branch": "master",
+  "desc": "Javascript library for playing video files with gif fallback",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2015-06-08",
+  "region": "LATAM",
+  "slug": "globocom/gifv-player",
+  "stars": 26
+ },
+ {
+  "branch": "master",
+  "desc": "Golang client for Thumbor Image Service",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2023-11-07",
+  "region": "LATAM",
+  "slug": "globocom/gothumbor",
+  "stars": 24
+ },
+ {
+  "branch": "master",
+  "desc": "Frontend to display data from huskyCI analyses",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2023-01-04",
+  "region": "LATAM",
+  "slug": "globocom/huskyCI-dashboard",
+  "stars": 24
+ },
+ {
+  "branch": "main",
+  "desc": "go-redis hook to export Prometheus metrics",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2020-11-27",
+  "region": "LATAM",
+  "slug": "globocom/go-redis-prometheus",
+  "stars": 24
+ },
+ {
+  "branch": "master",
+  "desc": "GSH is an OpenID Connect-compatible authentication system for systems using OpenSSH servers",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2022-11-14",
+  "region": "LATAM",
+  "slug": "globocom/gsh",
+  "stars": 22
+ },
+ {
+  "branch": "master",
+  "desc": "GSenha is a password manager designed to avoid information leakage in the case of a compromise.",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2022-07-29",
+  "region": "LATAM",
+  "slug": "globocom/gsenha",
+  "stars": 22
+ },
+ {
+  "branch": "master",
+  "desc": "Admin webapp for Openstack's Keystone and Swift",
+  "lic": "Apache-2.0",
+  "org": "globocom",
+  "push": "2025-05-26",
+  "region": "LATAM",
+  "slug": "globocom/vault",
+  "stars": 21
+ },
+ {
+  "branch": "master",
+  "desc": "Web UI to GloboNetworkAPI",
+  "lic": "Apache-2.0",
+  "org": "globocom",
+  "push": "2026-12-14",
+  "region": "LATAM",
+  "slug": "globocom/GloboNetworkAPI-WebUI",
+  "stars": 21
+ },
+ {
+  "branch": "master",
+  "desc": "An open source gitlab linting utility",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2022-10-31",
+  "region": "LATAM",
+  "slug": "globocom/gitlab-lint",
+  "stars": 21
+ },
+ {
+  "branch": "master",
+  "desc": "HTTP metrics for a tornado application",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2021-05-05",
+  "region": "LATAM",
+  "slug": "globocom/tornado-prometheus",
+  "stars": 21
+ },
+ {
+  "branch": "main",
+  "desc": "go-redis hook to collect OpenTracing spans",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2020-11-27",
+  "region": "LATAM",
+  "slug": "globocom/go-redis-opentracing",
+  "stars": 21
+ },
+ {
+  "branch": "master",
+  "desc": "CLI for Azkaban 3 API access and flow upload.",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2023-10-04",
+  "region": "LATAM",
+  "slug": "globocom/azkaban-cli",
+  "stars": 20
+ },
+ {
+  "branch": "master",
+  "desc": "Go OAuth2 Client",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2025-06-23",
+  "region": "LATAM",
+  "slug": "globocom/galf",
+  "stars": 19
+ },
+ {
+  "branch": "master",
+  "desc": "An open source gitlab linting utility",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2023-10-05",
+  "region": "LATAM",
+  "slug": "globocom/gitlab-lint-react",
+  "stars": 19
+ },
+ {
+  "branch": "master",
+  "desc": "A collection of scripts to ease Zabbix administration",
+  "lic": "BSD-3-Clause",
+  "org": "globocom",
+  "push": "2019-03-15",
+  "region": "LATAM",
+  "slug": "globocom/zabbix-scripts",
+  "stars": 18
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2012-10-03",
+  "region": "LATAM",
+  "slug": "globocom/mugshot",
+  "stars": 18
+ },
+ {
+  "branch": "master",
+  "desc": "Tornado Oauth 2 client",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2022-12-20",
+  "region": "LATAM",
+  "slug": "globocom/tornado-alf",
+  "stars": 17
+ },
+ {
+  "branch": "master",
+  "desc": " :closed_lock_with_key: encryption for humans",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2023-01-03",
+  "region": "LATAM",
+  "slug": "globocom/gcrypt",
+  "stars": 17
+ },
+ {
+  "branch": "master",
+  "desc": "Backstage Measure",
+  "lic": "MIT",
+  "org": "globocom",
+  "push": "2026-11-01",
+  "region": "LATAM",
+  "slug": "globocom/measures",
+  "stars": 17
+ },
+ {
+  "branch": "master",
+  "desc": "Python client for GloboNetworkAPI",
+  "lic": "Apache-2.0",
+  "org": "globocom",
+  "push": "2024-08-27",
+  "region": "LATAM",
+  "slug": "globocom/GloboNetworkAPI-client-python",
+  "stars": 16
+ },
+ {
+  "branch": "master",
+  "desc": "DEPRECATED: A rich text editor framework for the web platform",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2020-03-08",
+  "region": "EMEA",
+  "slug": "guardian/scribe",
+  "stars": 3479
+ },
+ {
+  "branch": "main",
+  "desc": "The Guardian\u2019s image management system",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-26",
+  "region": "EMEA",
+  "slug": "guardian/grid",
+  "stars": 1461
+ },
+ {
+  "branch": "main",
+  "desc": "A tool to help you debug TransactionTooLargeExceptions on Android 7+",
+  "lic": "MIT",
+  "org": "guardian",
+  "push": "2026-08-02",
+  "region": "EMEA",
+  "slug": "guardian/toolargetool",
+  "stars": 1216
+ },
+ {
+  "branch": "main",
+  "desc": "Blowing the whistle through a news app",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-14",
+  "region": "EMEA",
+  "slug": "guardian/coverdrop",
+  "stars": 345
+ },
+ {
+  "branch": "main",
+  "desc": "Even if you\u2019re the right typer, couldn\u2019t hurt to use Typerighter!",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-17",
+  "region": "EMEA",
+  "slug": "guardian/typerighter",
+  "stars": 277
+ },
+ {
+  "branch": "main",
+  "desc": "answering: who are all these users in my GitHub org?",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2025-02-26",
+  "region": "EMEA",
+  "slug": "guardian/gu-who",
+  "stars": 223
+ },
+ {
+  "branch": "master",
+  "desc": "the data journalism platform",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2020-07-17",
+  "region": "EMEA",
+  "slug": "guardian/swarmize",
+  "stars": 158
+ },
+ {
+  "branch": "main",
+  "desc": "Looks after your pull requests, tells you when they're live",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-23",
+  "region": "EMEA",
+  "slug": "guardian/prout",
+  "stars": 148
+ },
+ {
+  "branch": "master",
+  "desc": "ELK Stack ... based on Elastic Stack 5.x",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2020-11-21",
+  "region": "EMEA",
+  "slug": "guardian/elk-stack",
+  "stars": 145
+ },
+ {
+  "branch": "main",
+  "desc": "The client-side companion to Typerighter. Match ranges with spellchecker-like semantics in Prosemirror documents. ",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-11-16",
+  "region": "EMEA",
+  "slug": "guardian/prosemirror-typerighter",
+  "stars": 123
+ },
+ {
+  "branch": "main",
+  "desc": "Source: a component library for the Guardian's Design System",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2022-12-06",
+  "region": "EMEA",
+  "slug": "guardian/source",
+  "stars": 98
+ },
+ {
+  "branch": "master",
+  "desc": "Presto-like CLI tool for AWS Athena",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2022-10-11",
+  "region": "EMEA",
+  "slug": "guardian/athena-cli",
+  "stars": 84
+ },
+ {
+  "branch": "main",
+  "desc": "Platform for journalists to search, analyse, categorise and share unstructured data",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-18",
+  "region": "EMEA",
+  "slug": "guardian/giant",
+  "stars": 62
+ },
+ {
+  "branch": "main",
+  "desc": "The Guardian Engineering performance framework",
+  "lic": "MIT",
+  "org": "guardian",
+  "push": "2026-11-17",
+  "region": "EMEA",
+  "slug": "guardian/engineering-performance-framework",
+  "stars": 58
+ },
+ {
+  "branch": "main",
+  "desc": "Prosemirror plugin that adds the ability to have ranges added to the document that expand and contract around dependent on the input.",
+  "lic": "MIT",
+  "org": "guardian",
+  "push": "2026-12-23",
+  "region": "EMEA",
+  "slug": "guardian/prosemirror-noting",
+  "stars": 57
+ },
+ {
+  "branch": "master",
+  "desc": "Scribe module - DO NOT DELETE",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2019-02-12",
+  "region": "EMEA",
+  "slug": "guardian/html-janitor",
+  "stars": 52
+ },
+ {
+  "branch": "master",
+  "desc": "API layer that exposes ganglia data in a RESTful JSON manner",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2018-10-23",
+  "region": "EMEA",
+  "slug": "guardian/ganglia-api",
+  "stars": 48
+ },
+ {
+  "branch": "main",
+  "desc": "Monorepo for Guardian UIs",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-23",
+  "region": "EMEA",
+  "slug": "guardian/csnx",
+  "stars": 47
+ },
+ {
+  "branch": "main",
+  "desc": "A Scala client library for the Guardian's Content API",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-24",
+  "region": "EMEA",
+  "slug": "guardian/content-api-scala-client",
+  "stars": 45
+ },
+ {
+  "branch": "main",
+  "desc": "LOGBack Appender for writing data into a Kinesis Stream",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2023-12-04",
+  "region": "EMEA",
+  "slug": "guardian/kinesis-logback-appender",
+  "stars": 40
+ },
+ {
+  "branch": "main",
+  "desc": "Simple play module for authenticating against Google",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-11",
+  "region": "EMEA",
+  "slug": "guardian/play-googleauth",
+  "stars": 39
+ },
+ {
+  "branch": "main",
+  "desc": "Teamcity plugin for uploading artifacts to S3",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2022-09-12",
+  "region": "EMEA",
+  "slug": "guardian/teamcity-s3-plugin",
+  "stars": 36
+ },
+ {
+  "branch": "master",
+  "desc": "This project is now deprecated. Future development on the Guardian's design language can be found in dotcom-rendering",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2018-07-24",
+  "region": "EMEA",
+  "slug": "guardian/pasteup",
+  "stars": 36
+ },
+ {
+  "branch": "main",
+  "desc": " A simple implementation of invisible characters in ProseMirror.",
+  "lic": "MIT",
+  "org": "guardian",
+  "push": "2026-11-13",
+  "region": "EMEA",
+  "slug": "guardian/prosemirror-invisibles",
+  "stars": 23
+ },
+ {
+  "branch": "main",
+  "desc": "Brotli filter for the playframework ",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-10-30",
+  "region": "EMEA",
+  "slug": "guardian/play-brotli-filter",
+  "stars": 22
+ },
+ {
+  "branch": "main",
+  "desc": "ssh replacement: CLI program that wraps SSM's EC2 Run Command",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-07",
+  "region": "EMEA",
+  "slug": "guardian/ssm-scala",
+  "stars": 21
+ },
+ {
+  "branch": "main",
+  "desc": "Guardian advertising business logic",
+  "lic": "Apache-2.0",
+  "org": "guardian",
+  "push": "2026-12-24",
+  "region": "EMEA",
+  "slug": "guardian/commercial",
+  "stars": 20
+ },
+ {
+  "branch": "master",
+  "desc": " \ud83d\udcca Re-usable, easy interface JavaScript chart library based on D3.js, with SVG and Canvas rendering support",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2026-12-22",
+  "region": "APAC",
+  "slug": "naver/billboard.js",
+  "stars": 6032
+ },
+ {
+  "branch": "master",
+  "desc": "\ud83c\udfa0 \u267b\ufe0f Everyday 30 million people experience. It's reliable, flexible and extendable carousel.",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2026-10-29",
+  "region": "APAC",
+  "slug": "naver/egjs-flicking",
+  "stars": 2922
+ },
+ {
+  "branch": "master",
+  "desc": "A module used to arrange card elements including content infinitely on a grid layout.",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2026-10-30",
+  "region": "APAC",
+  "slug": "naver/egjs-infinitegrid",
+  "stars": 2364
+ },
+ {
+  "branch": "develop",
+  "desc": "enterprise level performance testing solution",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2024-10-10",
+  "region": "APAC",
+  "slug": "naver/ngrinder",
+  "stars": 2097
+ },
+ {
+  "branch": "main",
+  "desc": "Let Fixture Monkey generates fully-customizable, randomly populated instance. Focus on the properties of the class that really matter in your test.",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2026-12-23",
+  "region": "APAC",
+  "slug": "naver/fixture-monkey",
+  "stars": 699
+ },
+ {
+  "branch": "master",
+  "desc": "End-to-end learning of deep visual representations for image retrieval",
+  "lic": "BSD-3-Clause",
+  "org": "naver",
+  "push": "2021-05-19",
+  "region": "APAC",
+  "slug": "naver/deep-image-retrieval",
+  "stars": 686
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2020-07-29",
+  "region": "APAC",
+  "slug": "naver/sqlova",
+  "stars": 644
+ },
+ {
+  "branch": "master",
+  "desc": "360 integrated viewing solution",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2024-01-24",
+  "region": "APAC",
+  "slug": "naver/egjs-view360",
+  "stars": 559
+ },
+ {
+  "branch": "main",
+  "desc": "kapture is a file format as well as a set of tools for manipulating datasets, and in particular Visual Localization and Structure from Motion data.",
+  "lic": "BSD-3-Clause",
+  "org": "naver",
+  "push": "2026-11-18",
+  "region": "APAC",
+  "slug": "naver/kapture",
+  "stars": 547
+ },
+ {
+  "branch": "develop",
+  "desc": "A runtime dead code analysis tool",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2026-12-22",
+  "region": "APAC",
+  "slug": "naver/scavenger",
+  "stars": 468
+ },
+ {
+  "branch": "master",
+  "desc": "Project hosting software - Deprecated",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2016-02-04",
+  "region": "APAC",
+  "slug": "naver/yobi",
+  "stars": 376
+ },
+ {
+  "branch": "master",
+  "desc": "ARCUS is the NAVER memcached with lists, sets, maps and b+trees. http://naver.github.io/arcus",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2026-10-15",
+  "region": "APAC",
+  "slug": "naver/arcus",
+  "stars": 317
+ },
+ {
+  "branch": "main",
+  "desc": "Spring JDBC Plus",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2025-12-22",
+  "region": "APAC",
+  "slug": "naver/spring-jdbc-plus",
+  "stars": 293
+ },
+ {
+  "branch": "main",
+  "desc": "Provide mapping and localization pipelines based on kapture format",
+  "lic": "BSD-3-Clause",
+  "org": "naver",
+  "push": "2024-03-28",
+  "region": "APAC",
+  "slug": "naver/kapture-localization",
+  "stars": 290
+ },
+ {
+  "branch": "develop",
+  "desc": "android image crop library",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2022-02-28",
+  "region": "APAC",
+  "slug": "naver/android-imagecropview",
+  "stars": 255
+ },
+ {
+  "branch": "main",
+  "desc": "Fast & customizable 3D model viewer for everyone",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2023-02-28",
+  "region": "APAC",
+  "slug": "naver/egjs-view3d",
+  "stars": 224
+ },
+ {
+  "branch": "master",
+  "desc": "Tamgu (\ud0d0\uad6c), a FIL programming language: Functional, Imperative, Logical all in one for annotation and data augmentation",
+  "lic": "BSD-3-Clause",
+  "org": "naver",
+  "push": "2026-05-06",
+  "region": "APAC",
+  "slug": "naver/tamgu",
+  "stars": 224
+ },
+ {
+  "branch": "master",
+  "desc": "Naver JavaScript Coding Conventions rules for eslint",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2023-11-16",
+  "region": "APAC",
+  "slug": "naver/eslint-config-naver",
+  "stars": 223
+ },
+ {
+  "branch": "master",
+  "desc": "OOV\uc5c6\uc774 \ube60\ub974\uace0 \uc815\ud655\ud55c \ud55c\uad6d\uc5b4 Embedding \ub77c\uc774\ube0c\ub7ec\ub9ac",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2018-10-10",
+  "region": "APAC",
+  "slug": "naver/kor2vec",
+  "stars": 222
+ },
+ {
+  "branch": "master",
+  "desc": "CLaF: Open-Source Clova Language Framework",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2021-03-26",
+  "region": "APAC",
+  "slug": "naver/claf",
+  "stars": 216
+ },
+ {
+  "branch": "main",
+  "desc": "PR\uc5d0 \ub300\ud55c \uc720\uc6a9\ud55c \ud1b5\uacc4\ub97c \uc0b0\ucd9c\ud558\ub294 GitHub Actions",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2024-12-10",
+  "region": "APAC",
+  "slug": "naver/pr-stats",
+  "stars": 203
+ },
+ {
+  "branch": "master",
+  "desc": "A module used to change the information of user action entered by various input devices such as touch screen or mouse into the logical virtual coordin",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2026-09-16",
+  "region": "APAC",
+  "slug": "naver/egjs-axes",
+  "stars": 190
+ },
+ {
+  "branch": "master",
+  "desc": "nbase-arc is an open source distributed memory store based on Redis",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2023-04-12",
+  "region": "APAC",
+  "slug": "naver/nbase-arc",
+  "stars": 181
+ },
+ {
+  "branch": "master",
+  "desc": "Combination of Multiple Global Descriptors for Image Retrieval",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2020-04-23",
+  "region": "APAC",
+  "slug": "naver/cgd",
+  "stars": 150
+ },
+ {
+  "branch": "main",
+  "desc": "Add useful features to spring batch",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2026-12-24",
+  "region": "APAC",
+  "slug": "naver/spring-batch-plus",
+  "stars": 131
+ },
+ {
+  "branch": "main",
+  "desc": "Conveyer adds Drag gestures to your Native Scroll.",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2026-09-29",
+  "region": "APAC",
+  "slug": "naver/egjs-conveyer",
+  "stars": 126
+ },
+ {
+  "branch": "master",
+  "desc": "Extracts browser and operating system information from the user agent string or user agent object(userAgentData).",
+  "lic": "MIT",
+  "org": "naver",
+  "push": "2024-08-23",
+  "region": "APAC",
+  "slug": "naver/egjs-agent",
+  "stars": 124
+ },
+ {
+  "branch": "master",
+  "desc": "\ub124\uc774\ubc84 \uc544\uc774\ub514\ub85c \ub85c\uadf8\uc778 SDK (\uc548\ub4dc\ub85c\uc774\ub4dc)",
+  "lic": "Apache-2.0",
+  "org": "naver",
+  "push": "2026-12-16",
+  "region": "APAC",
+  "slug": "naver/naveridlogin-sdk-android",
+  "stars": 123
+ },
+ {
+  "branch": "master",
+  "desc": "The Objective-C Style Guide used by The New York Times",
+  "lic": "MIT",
+  "org": "nytimes",
+  "push": "2023-05-09",
+  "region": "North America",
+  "slug": "nytimes/objective-c-style-guide",
+  "stars": 5804
+ },
+ {
+  "branch": "master",
+  "desc": "A Microservice Toolkit from The New York Times",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2026-03-18",
+  "region": "North America",
+  "slug": "nytimes/gizmo",
+  "stars": 3767
+ },
+ {
+  "branch": "feature/rx2",
+  "desc": "Android Library for Async Data Loading and Caching",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2019-12-06",
+  "region": "North America",
+  "slug": "nytimes/Store",
+  "stars": 3491
+ },
+ {
+  "branch": "master",
+  "desc": "Backbone data binding, model binding plugin. The real logic-less templates.",
+  "lic": "MIT",
+  "org": "nytimes",
+  "push": "2018-05-07",
+  "region": "North America",
+  "slug": "nytimes/backbone.stickit",
+  "stars": 1621
+ },
+ {
+  "branch": "main",
+  "desc": "A collaborative documentation site, powered by Google Docs.",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2026-08-12",
+  "region": "North America",
+  "slug": "nytimes/library",
+  "stars": 1189
+ },
+ {
+  "branch": "master",
+  "desc": "A tool for generating Protobuf v3 schemas and gRPC service definitions from OpenAPI specifications",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2023-05-21",
+  "region": "North America",
+  "slug": "nytimes/openapi2proto",
+  "stars": 1001
+ },
+ {
+  "branch": "master",
+  "desc": "Go middleware to gzip HTTP responses",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2024-08-15",
+  "region": "North America",
+  "slug": "nytimes/gziphandler",
+  "stars": 895
+ },
+ {
+  "branch": "gh-pages",
+  "desc": "Extracts an SVG node and accompanying styles from an HTML document and allows you to download it all as an SVG file.",
+  "lic": "MIT",
+  "org": "nytimes",
+  "push": "2017-02-28",
+  "region": "North America",
+  "slug": "nytimes/svg-crowbar",
+  "stars": 842
+ },
+ {
+  "branch": "main",
+  "desc": "A library for safely integrating ProseMirror and React.",
+  "lic": "MIT",
+  "org": "nytimes",
+  "push": "2026-10-02",
+  "region": "North America",
+  "slug": "nytimes/react-prosemirror",
+  "stars": 571
+ },
+ {
+  "branch": "master",
+  "desc": "A collection of Docker containers for running Blender headless or distributed \u2728",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2022-12-29",
+  "region": "North America",
+  "slug": "nytimes/rd-blender-docker",
+  "stars": 460
+ },
+ {
+  "branch": "frontend",
+  "desc": "The NYTimes Document Viewer",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2010-07-07",
+  "region": "North America",
+  "slug": "nytimes/document-viewer",
+  "stars": 313
+ },
+ {
+  "branch": "master",
+  "desc": "A go-kit HTTP server for the App Engine Standard Environment",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2019-03-18",
+  "region": "North America",
+  "slug": "nytimes/marvin",
+  "stars": 175
+ },
+ {
+  "branch": "master",
+  "desc": "Docker image for nginx with Kaltura's VoD module used by The New York Times",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2023-07-04",
+  "region": "North America",
+  "slug": "nytimes/nginx-vod-module-docker",
+  "stars": 169
+ },
+ {
+  "branch": "main",
+  "desc": "Drone plugin for deploying containers to Google Kubernetes Engine (GKE)",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2026-11-23",
+  "region": "North America",
+  "slug": "nytimes/drone-gke",
+  "stars": 166
+ },
+ {
+  "branch": "master",
+  "desc": " A better way to write your release notes.",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2026-04-11",
+  "region": "North America",
+  "slug": "nytimes/Chronicler",
+  "stars": 161
+ },
+ {
+  "branch": "master",
+  "desc": "The API Specs (in OpenAPI/Swagger) for the APIs available from developer.nytimes.com",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2019-03-06",
+  "region": "North America",
+  "slug": "nytimes/public_api_specs",
+  "stars": 149
+ },
+ {
+  "branch": "master",
+  "desc": "Files from the NYT data training program, available for public use. ",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2019-07-22",
+  "region": "North America",
+  "slug": "nytimes/data-training",
+  "stars": 126
+ },
+ {
+  "branch": "main",
+  "desc": "A client for securely retrieving secrets from Vault in Google Cloud infrastructure",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2024-05-13",
+  "region": "North America",
+  "slug": "nytimes/gcp-vault",
+  "stars": 118
+ },
+ {
+  "branch": "main",
+  "desc": "Drone plugin for managing deployments and services on Google App Engine (GAE)",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2026-11-30",
+  "region": "North America",
+  "slug": "nytimes/drone-gae",
+  "stars": 96
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2023-08-04",
+  "region": "North America",
+  "slug": "nytimes/mock-ec2-metadata",
+  "stars": 94
+ },
+ {
+  "branch": "master",
+  "desc": "Collection of Go wrappers for Video encoding cloud providers (moved to @video-dev)",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2019-07-29",
+  "region": "North America",
+  "slug": "nytimes/encoding-wrapper",
+  "stars": 85
+ },
+ {
+  "branch": "main",
+  "desc": "Agnostic API to generate captions for media assets across different transcription services. ",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2022-04-22",
+  "region": "North America",
+  "slug": "nytimes/video-captions-api",
+  "stars": 62
+ },
+ {
+  "branch": "master",
+  "desc": "A cron-based alternative to running daemons",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2010-04-15",
+  "region": "North America",
+  "slug": "nytimes/lifeline",
+  "stars": 56
+ },
+ {
+  "branch": "master",
+  "desc": "Tool for proxying and mapping HTTP requests to Google Cloud Storage (GCS).",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2021-04-29",
+  "region": "North America",
+  "slug": "nytimes/gcs-helper",
+  "stars": 55
+ },
+ {
+  "branch": "main",
+  "desc": "A simple concurrent HTTP testing tool",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2026-09-22",
+  "region": "North America",
+  "slug": "nytimes/httptest",
+  "stars": 53
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2019-06-17",
+  "region": "North America",
+  "slug": "nytimes/logrotate",
+  "stars": 53
+ },
+ {
+  "branch": "master",
+  "desc": "Vault plugin to generate short lived Fastly API tokens",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2026-08-27",
+  "region": "North America",
+  "slug": "nytimes/vault-fastly-secret-engine",
+  "stars": 37
+ },
+ {
+  "branch": "master",
+  "desc": "Docker image for Thumbor smart imaging service",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2017-07-26",
+  "region": "North America",
+  "slug": "nytimes/thumbor-docker-image",
+  "stars": 26
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "nytimes",
+  "push": "2021-05-14",
+  "region": "North America",
+  "slug": "nytimes/prosemirror-change-tracking-prototype",
+  "stars": 25
+ },
+ {
+  "branch": "main",
+  "desc": "Python module to read/write popular video caption formats",
+  "lic": "Apache-2.0",
+  "org": "pbs",
+  "push": "2026-12-03",
+  "region": "North America",
+  "slug": "pbs/pycaption",
+  "stars": 272
+ },
+ {
+  "branch": "master",
+  "desc": "Python module to generate I-frame playlists for HLS video",
+  "lic": "Apache-2.0",
+  "org": "pbs",
+  "push": "2015-06-16",
+  "region": "North America",
+  "slug": "pbs/iframe-playlist-generator",
+  "stars": 60
+ },
+ {
+  "branch": "main",
+  "desc": "",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-09-16",
+  "region": "North America",
+  "slug": "pbs/django-heartbeat",
+  "stars": 37
+ },
+ {
+  "branch": "master",
+  "desc": "An advanced snippets system for django-cms",
+  "lic": "BSD-3-Clause",
+  "org": "pbs",
+  "push": "2019-10-04",
+  "region": "North America",
+  "slug": "pbs/django-cms-smartsnippets",
+  "stars": 25
+ },
+ {
+  "branch": "master",
+  "desc": "Add page grouping capabilities to django-cms for easier page list management.",
+  "lic": "BSD-3-Clause",
+  "org": "pbs",
+  "push": "2019-10-04",
+  "region": "North America",
+  "slug": "pbs/django-cms-pagetags",
+  "stars": 20
+ },
+ {
+  "branch": "main",
+  "desc": "django-atris",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-09-09",
+  "region": "North America",
+  "slug": "pbs/django-atris",
+  "stars": 15
+ },
+ {
+  "branch": "master",
+  "desc": "Contains some flood fill algorithm tools, plus more tools for finding bounding polygons for a colored region of a canvas.",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2017-11-15",
+  "region": "North America",
+  "slug": "pbs/fuzzy-select",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "Agora is a batch analyzer of video stream logs. It heavily uses Amazon Web Services and is built using the open-source mrjob python module. It leverag",
+  "lic": "Apache-2.0",
+  "org": "pbs",
+  "push": "2021-03-31",
+  "region": "North America",
+  "slug": "pbs/agora-proc",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "PBS KIDS Digital Halloween Decoration",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2016-11-01",
+  "region": "North America",
+  "slug": "pbs/spookyfish",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "Simple feature flagging client",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2023-01-03",
+  "region": "North America",
+  "slug": "pbs/vanna-js-client",
+  "stars": 4
+ },
+ {
+  "branch": "main",
+  "desc": "",
+  "lic": "CC0-1.0",
+  "org": "pbs",
+  "push": "2026-07-20",
+  "region": "North America",
+  "slug": "pbs/test-streams",
+  "stars": 3
+ },
+ {
+  "branch": "main",
+  "desc": "Media Chrome <slot=\"preview\"> add-on that renders hls.js I-frame trick-play previews on time-range hover.",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-06-13",
+  "region": "North America",
+  "slug": "pbs/media-preview-hls-iframe",
+  "stars": 1
+ },
+ {
+  "branch": "main",
+  "desc": "experimental library for AWS multi-factor-authentication",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-04-15",
+  "region": "North America",
+  "slug": "pbs/redyl",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2019-05-21",
+  "region": "North America",
+  "slug": "pbs/vanna-python-client",
+  "stars": 1
+ },
+ {
+  "branch": "main",
+  "desc": "experiment with go and aws ssm parameter store",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-09-08",
+  "region": "North America",
+  "slug": "pbs/gorson",
+  "stars": 1
+ },
+ {
+  "branch": "main",
+  "desc": "Video.js v10 slider thumbnail drawn from HLS I-frame playlists with hls.js",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-10-05",
+  "region": "North America",
+  "slug": "pbs/videojs-hlsjs-iframe-thumbnail",
+  "stars": 1
+ },
+ {
+  "branch": "main",
+  "desc": "HLS Playlist Archives (EXT-X-ARCHIVE) for AWS MediaPackage or Unified Origin live streams, made at the edge, with a demo player",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-10-11",
+  "region": "North America",
+  "slug": "pbs/hls-archives-edge-proxy",
+  "stars": 0
+ },
+ {
+  "branch": "develop",
+  "desc": "",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2023-07-18",
+  "region": "North America",
+  "slug": "pbs/imagesizecheck",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2017-09-28",
+  "region": "North America",
+  "slug": "pbs/archive-pymental",
+  "stars": 0
+ },
+ {
+  "branch": "main",
+  "desc": "PBS utilities plugin for the asdf version manager",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2022-10-06",
+  "region": "North America",
+  "slug": "pbs/asdf-pbs",
+  "stars": 0
+ },
+ {
+  "branch": "main",
+  "desc": "Chapters and clock time for live HLS in Video.js v10",
+  "lic": "MIT",
+  "org": "pbs",
+  "push": "2026-10-05",
+  "region": "North America",
+  "slug": "pbs/videojs-hlsjs-live-timeline",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "A flexible UI framework for Haxe",
+  "lic": "MIT",
+  "org": "rakuten",
+  "push": "2018-02-24",
+  "region": "APAC",
+  "slug": "rakuten/FairyGUI-haxe",
+  "stars": 43
+ },
+ {
+  "branch": "master",
+  "desc": "ActionScript 3.0 Bitmap Render Engine",
+  "lic": "MIT",
+  "org": "rakuten",
+  "push": "2016-07-12",
+  "region": "APAC",
+  "slug": "rakuten/MovieSheet",
+  "stars": 12
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "rakuten",
+  "push": "2024-09-06",
+  "region": "APAC",
+  "slug": "rakuten/Startups-And-Docker",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "Some Demo For MovieSheet Render Engine",
+  "lic": "MIT",
+  "org": "rakuten",
+  "push": "2014-08-08",
+  "region": "APAC",
+  "slug": "rakuten/MovieSheet-Demo",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "rakuten",
+  "push": "2016-12-13",
+  "region": "APAC",
+  "slug": "rakuten/FairyGUI-haxe-demo",
+  "stars": 2
+ },
+ {
+  "branch": "main",
+  "desc": "",
+  "lic": "MIT",
+  "org": "rakuten",
+  "push": "2020-12-16",
+  "region": "APAC",
+  "slug": "rakuten/Dockerfile",
+  "stars": 0
+ },
+ {
+  "branch": "main",
+  "desc": "",
+  "lic": "MIT",
+  "org": "rakuten",
+  "push": "2021-10-07",
+  "region": "APAC",
+  "slug": "rakuten/docker-apt-cacher-ng",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": "Meme generator",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2022-03-15",
+  "region": "North America",
+  "slug": "voxmedia/meme",
+  "stars": 2003
+ },
+ {
+  "branch": "master",
+  "desc": "Platform for reusable news tools",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2024-04-22",
+  "region": "North America",
+  "slug": "voxmedia/autotune",
+  "stars": 409
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2014-11-02",
+  "region": "North America",
+  "slug": "voxmedia/metronome",
+  "stars": 171
+ },
+ {
+  "branch": "master",
+  "desc": "Middleman extension for loading content from Google Drive",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2015-08-06",
+  "region": "North America",
+  "slug": "voxmedia/middleman-google_drive",
+  "stars": 136
+ },
+ {
+  "branch": "master",
+  "desc": "Asset budget auditing library - for internet site webpages",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2017-10-10",
+  "region": "North America",
+  "slug": "voxmedia/lightbike",
+  "stars": 66
+ },
+ {
+  "branch": "master",
+  "desc": "Constraint based article layout system",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2015-04-12",
+  "region": "North America",
+  "slug": "voxmedia/gliss",
+  "stars": 63
+ },
+ {
+  "branch": "master",
+  "desc": "A tool for generating world and US-state choropleth maps",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2015-04-17",
+  "region": "North America",
+  "slug": "voxmedia/mapper",
+  "stars": 51
+ },
+ {
+  "branch": "master",
+  "desc": "NWJS os x desktop based application that given a video/audio file returns a transcription using IBM Watson Speech to text API",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2017-01-09",
+  "region": "North America",
+  "slug": "voxmedia/Transcriber",
+  "stars": 41
+ },
+ {
+  "branch": "master",
+  "desc": "GUI for ai2html",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2023-11-28",
+  "region": "North America",
+  "slug": "voxmedia/viz-app",
+  "stars": 37
+ },
+ {
+  "branch": "master",
+  "desc": "Themed CSS stylesheet generator for Sass assets",
+  "lic": "MIT",
+  "org": "voxmedia",
+  "push": "2016-01-11",
+  "region": "North America",
+  "slug": "voxmedia/sass-theme-template-loader",
+  "stars": 13
+ },
+ {
+  "branch": "master",
+  "desc": "Maestro - the BigQuery Orchestrator",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2021-04-26",
+  "region": "North America",
+  "slug": "voxmedia/maestro",
+  "stars": 13
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2014-10-09",
+  "region": "North America",
+  "slug": "voxmedia/ad-server-proxy",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "NWJS os x desktop app that given a srt and a video burns the captions onto the video. Can also export as gif.",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2016-06-03",
+  "region": "North America",
+  "slug": "voxmedia/captions_burner",
+  "stars": 8
+ },
+ {
+  "branch": "master",
+  "desc": "Format for representing rich text documents and changes, ported from https://github.com/ottypes/rich-text",
+  "lic": "MIT",
+  "org": "voxmedia",
+  "push": "2023-02-20",
+  "region": "North America",
+  "slug": "voxmedia/rich-text-ruby",
+  "stars": 5
+ },
+ {
+  "branch": "master",
+  "desc": "Singer Tap for the Instagram Graph API",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2024-07-05",
+  "region": "North America",
+  "slug": "voxmedia/tap-instagram",
+  "stars": 5
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "voxmedia",
+  "push": "2015-06-24",
+  "region": "North America",
+  "slug": "voxmedia/canonical_domain",
+  "stars": 4
+ },
+ {
+  "branch": "main",
+  "desc": "Automation for TLS requests through Lets Encrypt and Fastly. Because life\u2019s too short to manually renew certs.",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2025-09-03",
+  "region": "North America",
+  "slug": "voxmedia/AutoTLS",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "Bongo is a responsive tool that quickly enables people to make type pairings, color, branding and photo choices in a live, responsive environment with",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2016-07-28",
+  "region": "North America",
+  "slug": "voxmedia/bongo",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "WTFEngine for Autotune",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2016-10-28",
+  "region": "North America",
+  "slug": "voxmedia/autotune-wtfengine",
+  "stars": 4
+ },
+ {
+  "branch": "master",
+  "desc": "A ruby client for Kinto(kinto.readthedocs.io)",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2019-03-04",
+  "region": "North America",
+  "slug": "voxmedia/kinto_box",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "voxmedia",
+  "push": "2017-11-09",
+  "region": "North America",
+  "slug": "voxmedia/varniphite",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "Eslint config for js projects",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2023-07-18",
+  "region": "North America",
+  "slug": "voxmedia/eslint-config-voxproduct",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "Script for setting up your Mac OS X system to make Vox Media middleman apps (should be public)",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2020-01-08",
+  "region": "North America",
+  "slug": "voxmedia/setup-vox-rig",
+  "stars": 3
+ },
+ {
+  "branch": "master",
+  "desc": "Vax project 2016 - Rethinking Visual Narratives ",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2016-07-13",
+  "region": "North America",
+  "slug": "voxmedia/ida",
+  "stars": 2
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2015-09-11",
+  "region": "North America",
+  "slug": "voxmedia/image_compression_experiments",
+  "stars": 2
+ },
+ {
+  "branch": "main",
+  "desc": "Singer Tap for Firestore built with the Meltano SDK",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2023-07-25",
+  "region": "North America",
+  "slug": "voxmedia/tap-firestore",
+  "stars": 2
+ },
+ {
+  "branch": "main",
+  "desc": "meltano extractor for elastic search",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2025-09-24",
+  "region": "North America",
+  "slug": "voxmedia/tap-elasticsearch",
+  "stars": 2
+ },
+ {
+  "branch": "main",
+  "desc": "Meltano extractor for organic data from the Twitter API",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2022-11-15",
+  "region": "North America",
+  "slug": "voxmedia/tap-twitter",
+  "stars": 2
+ },
+ {
+  "branch": "main",
+  "desc": "Simple JavaScript library to generate private identifiers",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2021-03-31",
+  "region": "North America",
+  "slug": "voxmedia/identity-library",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "An HTTP loader which rewrites matches from a list, with a single canonical domain.",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2017-11-21",
+  "region": "North America",
+  "slug": "voxmedia/thumbor_rewrite_loader",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "Cross-origin iframe messaging client",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2018-08-10",
+  "region": "North America",
+  "slug": "voxmedia/iframe-client",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "MIT",
+  "org": "voxmedia",
+  "push": "2018-07-17",
+  "region": "North America",
+  "slug": "voxmedia/omniauth_service",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "Guidelines and code of conduct for contributing to Vox Media open source projects.",
+  "lic": "BSD-3-Clause",
+  "org": "voxmedia",
+  "push": "2014-06-26",
+  "region": "North America",
+  "slug": "voxmedia/open-source-contribution-guidelines",
+  "stars": 1
+ },
+ {
+  "branch": "main",
+  "desc": "Meltano extractor for Google Sheets",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2025-09-23",
+  "region": "North America",
+  "slug": "voxmedia/tap-google-sheets",
+  "stars": 1
+ },
+ {
+  "branch": "master",
+  "desc": "",
+  "lic": "Apache-2.0",
+  "org": "voxmedia",
+  "push": "2019-06-12",
+  "region": "North America",
+  "slug": "voxmedia/environment-owlpaper-production",
+  "stars": 0
+ },
+ {
+  "branch": "master",
+  "desc": " Single slack message notifications for Github workflows with more than one job. Updates as your jobs run.",
+  "lic": "MIT",
+  "org": "voxmedia",
+  "push": "2023-07-18",
+  "region": "North America",
+  "slug": "voxmedia/gh-action-multi-job-slack",
+  "stars": 0
+ }
+]

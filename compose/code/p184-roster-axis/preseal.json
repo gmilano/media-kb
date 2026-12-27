@@ -1,0 +1,213 @@
+{
+ "apache_bodies": 283,
+ "apache_placeholder_bodies": 91,
+ "apache_placeholder_pct": 32.2,
+ "band517_source_used_bytes": true,
+ "band517_source_used_title_term": true,
+ "band_population": {
+  "band": 235,
+  "fresh_half": 85,
+  "older_half": 150
+ },
+ "band_scores": {
+  "P517 as WRITTEN (holder in CHARACTERS, no title term)": {
+   "band": {
+    "exact": 101,
+    "nonascii_exact": 0,
+    "nonascii_rate": 0.0,
+    "nonascii_scoreable": 6,
+    "rate": 50.5,
+    "scoreable": 200,
+    "unscoreable": 35
+   },
+   "older": {
+    "exact": 32,
+    "nonascii_exact": 0,
+    "nonascii_rate": 0.0,
+    "nonascii_scoreable": 5,
+    "rate": 26.7,
+    "scoreable": 120,
+    "unscoreable": 30
+   }
+  },
+  "P544 (holder in BYTES + title delta)": {
+   "band": {
+    "exact": 102,
+    "nonascii_exact": 1,
+    "nonascii_rate": 16.7,
+    "nonascii_scoreable": 6,
+    "rate": 51.0,
+    "scoreable": 200,
+    "unscoreable": 35
+   },
+   "older": {
+    "exact": 32,
+    "nonascii_exact": 0,
+    "nonascii_rate": 0.0,
+    "nonascii_scoreable": 5,
+    "rate": 26.7,
+    "scoreable": 120,
+    "unscoreable": 30
+   }
+  },
+  "P544 without the trailing-byte term": {
+   "band": {
+    "exact": 101,
+    "nonascii_exact": 1,
+    "nonascii_rate": 16.7,
+    "nonascii_scoreable": 6,
+    "rate": 50.5,
+    "scoreable": 200,
+    "unscoreable": 35
+   },
+   "older": {
+    "exact": 32,
+    "nonascii_exact": 0,
+    "nonascii_rate": 0.0,
+    "nonascii_scoreable": 5,
+    "rate": 26.7,
+    "scoreable": 120,
+    "unscoreable": 30
+   }
+  },
+  "holder in BYTES only": {
+   "band": {
+    "exact": 102,
+    "nonascii_exact": 1,
+    "nonascii_rate": 16.7,
+    "nonascii_scoreable": 6,
+    "rate": 51.0,
+    "scoreable": 200,
+    "unscoreable": 35
+   },
+   "older": {
+    "exact": 32,
+    "nonascii_exact": 0,
+    "nonascii_rate": 0.0,
+    "nonascii_scoreable": 5,
+    "rate": 26.7,
+    "scoreable": 120,
+    "unscoreable": 30
+   }
+  }
+ },
+ "bodies_nomination_said": 828,
+ "bodies_on_disk": 828,
+ "both_token_rows": 170,
+ "both_token_slugs": 72,
+ "catalogued_slugs_distinct": 4460,
+ "control_largest_body_bytes": 155036,
+ "control_must_hit_permission_opener": 305,
+ "control_must_miss_both_mit_markers": 517,
+ "control_smallest_body_bytes": 7,
+ "copyleft_token_rows": 2352,
+ "harvest_already_catalogued_now": 17,
+ "harvest_by_org": {
+  "SBSdev": {
+   "count": 5,
+   "region": "APAC"
+  },
+  "WarnerBros": {
+   "count": 1,
+   "region": "North America"
+  },
+  "bbc": {
+   "count": 26,
+   "region": "EMEA"
+  },
+  "ebu": {
+   "count": 30,
+   "region": "EMEA"
+  },
+  "elpais": {
+   "count": 0,
+   "region": "LATAM"
+  },
+  "estadao": {
+   "count": 1,
+   "region": "LATAM"
+  },
+  "francetv": {
+   "count": 39,
+   "region": "EMEA"
+  },
+  "globocom": {
+   "count": 46,
+   "region": "LATAM"
+  },
+  "guardian": {
+   "count": 27,
+   "region": "EMEA"
+  },
+  "lanacion": {
+   "count": 0,
+   "region": "LATAM"
+  },
+  "naver": {
+   "count": 28,
+   "region": "APAC"
+  },
+  "nhk": {
+   "count": 0,
+   "region": "APAC"
+  },
+  "nytimes": {
+   "count": 29,
+   "region": "North America"
+  },
+  "pbs": {
+   "count": 21,
+   "region": "North America"
+  },
+  "rakuten": {
+   "count": 7,
+   "region": "APAC"
+  },
+  "voxmedia": {
+   "count": 36,
+   "region": "North America"
+  },
+  "zdf": {
+   "count": 0,
+   "region": "EMEA"
+  }
+ },
+ "harvest_nomination_said": 296,
+ "harvest_population": 296,
+ "harvest_still_absent": 279,
+ "newest_pass_section": 183,
+ "noise_field_in_rotation_json": 198,
+ "noise_max_in_files": 742,
+ "noise_next": 743,
+ "nomination1_said_slugs": 4430,
+ "nomination1_said_slugs_with_lic": 3736,
+ "nomination2_said_copyleft_rows": 1974,
+ "nomination2_said_rows": 134,
+ "nomination2_said_slugs": 56,
+ "nomination4_said": {
+  "apache": 279,
+  "pct": 31.9,
+  "placeholder": 89
+ },
+ "pattern_headings": 592,
+ "pattern_max": 546,
+ "roster_rule": {
+  "bar": ">= 20 names generated, >= 90 % resolve (pass 183 guessed 23 and got 73.9 %)",
+  "sources": [
+   "EBU member list (tech.ebu.ch / ebu.ch members)",
+   "ABU (Asia-Pacific Broadcasting Union) member list",
+   "NABA (North American Broadcasters Association) member list"
+  ],
+  "transform": [
+   "take the member's own short name as published on the roster",
+   "lowercase it; strip spaces, dots and legal-form suffixes (Trend 879 is DEAD as a region signal but the suffix is still noise in an ORG NAME)",
+   "probe that literal string as a GitHub org via search/repositories org: qualifier",
+   "a 422 is NOT evidence of absence (168-R5) -- print the org name"
+  ]
+ },
+ "slugs_with_url_and_licence_token": 3766,
+ "table_rows_total": 22804,
+ "table_rows_with_url_and_licence_token": 8192,
+ "trend_headings": 267,
+ "trend_max": 895
+}

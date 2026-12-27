@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "stukenov/tv-playout-backend",
+  "bytes": 1070,
+  "pred": 1070,
+  "exact": true,
+  "holder": "2025 Saken Tukenov"
+ },
+ {
+  "slug": "stukenov/casparcg-playlist-automation",
+  "bytes": 1065,
+  "pred": 1065,
+  "exact": true,
+  "holder": "2026 stukenov"
+ },
+ {
+  "slug": "GlobalBroadcastAutomation/GlobalBroadcastAutomation",
+  "bytes": 1096,
+  "pred": 1095,
+  "exact": false,
+  "holder": "2026 GlobalBroadcastAutomation Contributors"
+ },
+ {
+  "slug": "inikolax/remiqora",
+  "bytes": 1086,
+  "pred": 1086,
+  "exact": true,
+  "holder": "2026 Nikolay Cherkashin (inikolax)"
+ },
+ {
+  "slug": "ssmall256/demucs-mlx",
+  "bytes": 1117,
+  "pred": 1088,
+  "exact": false,
+  "holder": "Meta Platforms, Inc. and affiliates."
+ },
+ {
+  "slug": "Valkyra-Labs/charon-audio",
+  "bytes": 1076,
+  "pred": 1076,
+  "exact": true,
+  "holder": "2024\u20132026 Valkyra Labs"
+ },
+ {
+  "slug": "AlexanderLiteplo/stemdeck",
+  "bytes": 1074,
+  "pred": 1074,
+  "exact": true,
+  "holder": "2026 Alexander Liteplo"
+ },
+ {
+  "slug": "Tapetown-Audio/stream-norm",
+  "bytes": 1072,
+  "pred": 1072,
+  "exact": true,
+  "holder": "2026 Tapetown Studio"
+ },
+ {
+  "slug": "hojicha39/audio-loudness-master-mcp",
+  "bytes": 1071,
+  "pred": 1071,
+  "exact": true,
+  "holder": "2026 Andrian Alpery"
+ },
+ {
+  "slug": "PeakProductivity/audio-loudness-lufs-core",
+  "bytes": 1073,
+  "pred": 1073,
+  "exact": true,
+  "holder": "2026 PeakProductivity"
+ }
+]

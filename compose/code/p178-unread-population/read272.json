@@ -1,0 +1,5107 @@
+[
+ {
+  "slug": "0xfe/vexflow",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1131,
+  "bytes_tsv": 1131,
+  "first": "Vex Flow - A JavaScript library for rendering music notation.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "607011/sudokuplusplus",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright 2023 Oliver Lau",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "AMWA-TV/nmos",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 821,
+  "bytes_tsv": 821,
+  "first": "(c) AMWA 2017",
+  "prohibitions": [],
+  "lic_names": [
+   "CC BY-ND",
+   "CREATIVE COMMONS",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "http://creativecommons.org/licenses/by-nd/4.0/.",
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Ableton/link",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 801,
+  "bytes_tsv": 801,
+  "first": "# License",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.gnu.org/licenses/"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "AcademySoftwareFoundation/Imath",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1497,
+  "bytes_tsv": 1497,
+  "first": "Copyright Contributors to the OpenEXR Project. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "AcademySoftwareFoundation/OpenColorIO",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1485,
+  "bytes_tsv": 1485,
+  "first": "Copyright Contributors to the OpenColorIO Project.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "AcademySoftwareFoundation/OpenColorIO-Config-ACES",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1485,
+  "bytes_tsv": 1485,
+  "first": "Copyright Contributors to the OpenColorIO Project.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Chicago/food-inspections-evaluation",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1198,
+  "bytes_tsv": 1198,
+  "first": "Copyright, 2014 City of Chicago",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ClairMeta/ClairMeta",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1470,
+  "bytes_tsv": 1470,
+  "first": "Copyright \u00a9 2017 YMAGIS S.A.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Cristo-Conklin/AcroGraph",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 974,
+  "bytes_tsv": 974,
+  "first": "# AcroGraph \u2014 Luna Non-Commons License v1.2",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT"
+  ],
+  "n_urls": 3,
+  "urls": [
+   "https://github.com/OKCompressor/core/blob/main/docs/LICENSE.md",
+   "https://theacroguru.com/",
+   "https://theacroguru.com/contact/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "Cyan4973/xxHash",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1389,
+  "bytes_tsv": 1389,
+  "first": "xxHash Library",
+  "prohibitions": [],
+  "lic_names": [
+   "BSD 2",
+   "BSD-",
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.opensource.org/licenses/bsd-license.php"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ETCLabs/OSCRouter",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1104,
+  "bytes_tsv": 1104,
+  "first": "Copyright (c) 2018 Electronic Theatre Controls, Inc., http://www.etcconnect.com",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.etcconnect.com"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Exiv2/exiv2",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1117,
+  "bytes_tsv": 1117,
+  "first": "This program is part of the Exiv2 distribution.",
+  "prohibitions": [],
+  "lic_names": [
+   "GPL-2",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://spdx.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Eyevinn/test-adserver",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 572,
+  "bytes_tsv": 572,
+  "first": "Copyright 2021 Eyevinn Technology",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "GetStream/Winds",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1471,
+  "bytes_tsv": 1471,
+  "first": "Copyright 2018 Stream.io Inc",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "GantMan/nsfw_model",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1243,
+  "bytes_tsv": 1243,
+  "first": "This project contains third-party copyrighted material under different licenses.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "GodingWal/VoxTree",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1188,
+  "bytes_tsv": 1188,
+  "first": "Copyright (c) 2026 Goding Dak Wal / VoxTree. All rights reserved.",
+  "prohibitions": [
+   "is (strictly )?prohibited"
+  ],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "GoogleChrome/workbox",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1050,
+  "bytes_tsv": 1050,
+  "first": "Copyright 2018 Google LLC",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "IABTechLab/AAMP",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 197,
+  "bytes_tsv": 197,
+  "first": "This repository is a direfctory of Protocols and SDKs listed under AAMP initiati",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "IDEA-Research/Motion-X",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 765,
+  "bytes_tsv": 765,
+  "first": "License for Non-commercial Scientific Research Purposes",
+  "prohibitions": [
+   "is (strictly )?prohibited"
+  ],
+  "lic_names": [
+   "MIT"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.xiaohongshu.com/explore/618e6c7f000000000102e60b."
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "JimThatcher/sport-streamer",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1066,
+  "bytes_tsv": 1066,
+  "first": "Copyright (c) 2022 Jim Thatcher",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "JohannesBuchner/imagehash",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1302,
+  "bytes_tsv": 1302,
+  "first": "Copyright (c) 2013-2022, Johannes Buchner",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "KantaraInitiative/consent-receipt-v-next",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1186,
+  "bytes_tsv": 1186,
+  "first": "# Kantara Initiative - Intellectual Property Notice",
+  "prohibitions": [],
+  "lic_names": [
+   "EPL",
+   "ISC"
+  ],
+  "n_urls": 4,
+  "urls": [
+   "http://kantarainitiative.org/confluence/pages/viewpage.action?pageId=41025689",
+   "https://kantarainitiative.org",
+   "https://kantarainitiative.org/confluence/display/infosharing",
+   "https://kantarainitiative.org/confluence/pages/viewpage.action?pageId=41025689"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "LibraryOfCongress/concordia",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1327,
+  "bytes_tsv": 1327,
+  "first": "As a work of the United States Government, this project is in the",
+  "prohibitions": [],
+  "lic_names": [
+   "CC0",
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Meshcapade/SMPL_blender_addon",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "# License",
+  "prohibitions": [],
+  "lic_names": [
+   "CC-BY",
+   "GPL 3",
+   "GPL-3",
+   "MPL"
+  ],
+  "n_urls": 4,
+  "urls": [
+   "https://github.com/Meshcapade/SMPL_texture_samples",
+   "https://smpl-x.is.tue.mpg.de",
+   "https://smpl.is.tue.mpg.de/bodylicense.html",
+   "https://www.gnu.org/licenses/gpl-3.0.en.html"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "MontrealCorpusTools/Montreal-Forced-Aligner",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1066,
+  "bytes_tsv": 1066,
+  "first": "Copyright (c) 2016 Montreal Corpus Tools",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "MovieLabs/mddf",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1144,
+  "bytes_tsv": 1144,
+  "first": "Copyright Motion Picture Laboratories, Inc. 2015 - 2020",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "NVIDIA-AI-IOT/deepstream-occupancy-analytics",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1085,
+  "bytes_tsv": 1085,
+  "first": "Copyright (c) 2019, NVIDIA CORPORATION. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "NVIDIA-NeMo/Guardrails",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 654,
+  "bytes_tsv": 654,
+  "first": "SPDX-FileCopyrightText: Copyright (c) 2023 NVIDIA CORPORATION & AFFILIATES. All ",
+  "prohibitions": [],
+  "lic_names": [
+   "APACHE-2",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "NVIDIA/MDL-SDK",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1490,
+  "bytes_tsv": 1490,
+  "first": "Copyright (c) 2018-2026, NVIDIA CORPORATION. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "NatLibFi/Annif",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 606,
+  "bytes_tsv": 606,
+  "first": "Copyright (c) 2017-2025 University Of Helsinki (The National Library Of Finland)",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "NatLibFi/Annif-client",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 601,
+  "bytes_tsv": 601,
+  "first": "Copyright (c) 2017 University Of Helsinki (The National Library Of Finland)",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "NiklasJordan/meteoalarm",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1179,
+  "bytes_tsv": 1179,
+  "first": "Unless otherwise specified, the contents of this repository are distributed",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "NicolasHug/Surprise",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1495,
+  "bytes_tsv": 1495,
+  "first": "Copyright (c) 2016, Nicolas Hug",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "OCR-D/ocrd_all",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1156,
+  "bytes_tsv": 1156,
+  "first": "Copyright \u00a9 2019 Stefan Weil",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://github.com/OCR-D/ocrd_all/graphs/contributors"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Oberhauser-Dev/wrestling_scoreboard",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright 2021 August Oberhauser",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "OpenLightingProject/ola",
+  "path": "LICENCE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 539,
+  "bytes_tsv": 539,
+  "first": "Licencing Information for OLA",
+  "prohibitions": [],
+  "lic_names": [
+   "GPL",
+   "GPL ",
+   "LGPL",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Opendigitalradio/ODR-DabMux",
+  "path": "LICENCE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1327,
+  "bytes_tsv": 1327,
+  "first": "LICENSING",
+  "prohibitions": [],
+  "lic_names": [
+   "APACHE 2",
+   "BSD-",
+   "GPL",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "http://www.gnu.org/licenses/",
+   "http://www.opendigitalradio.org"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "Opendigitalradio/ODR-DabMod",
+  "path": "LICENCE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 968,
+  "bytes_tsv": 968,
+  "first": "LICENSING",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "http://mpb.li",
+   "http://www.gnu.org/licenses/"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "Opendigitalradio/ODR-EncoderManager",
+  "path": "LICENCE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 674,
+  "bytes_tsv": 674,
+  "first": "This file is part of ODR-EncoderManager.",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.gnu.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "Opendigitalradio/ODR-PadEnc",
+  "path": "LICENCE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 976,
+  "bytes_tsv": 976,
+  "first": "LICENSING",
+  "prohibitions": [],
+  "lic_names": [
+   "BOOST",
+   "MPL"
+  ],
+  "n_urls": 3,
+  "urls": [
+   "http://opendigitalradio.org",
+   "http://rd.csp.it/",
+   "http://www.gnu.org/licenses/"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "Ramo212121/diyarbakir-sinema-ofisi",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 726,
+  "bytes_tsv": 726,
+  "first": "Copyright (c) 2026 Ramazan Karahan and Diyarbak\u0131r Sinema Ofisi. All rights reser",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "Reyanda/uknpm",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 64,
+  "bytes_tsv": 64,
+  "first": "YEAR: 2026",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "Rikorose/DeepFilterNet",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 495,
+  "bytes_tsv": 495,
+  "first": "## License",
+  "prohibitions": [],
+  "lic_names": [
+   "APACHE-2",
+   "MIT"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "http://opensource.org/licenses/MIT",
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "RhetTbull/photosmeta",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1040,
+  "bytes_tsv": 1040,
+  "first": "### License ###",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "RyanDsilva/segue",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1108,
+  "bytes_tsv": 1108,
+  "first": "Copyright \u00a9 2026 Ryan Rony Dsilva. All rights reserved.",
+  "prohibitions": [
+   "without the prior written permission"
+  ],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "SMPTE/st2021-4",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 269,
+  "bytes_tsv": 269,
+  "first": "# LICENSE",
+  "prohibitions": [
+   "All rights reserved\\.\\s*No part",
+   "No part of this (material|publication|document)",
+   "without the prior written permission"
+  ],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "SMPTE/st2110-10",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 269,
+  "bytes_tsv": 269,
+  "first": "# LICENSE",
+  "prohibitions": [
+   "All rights reserved\\.\\s*No part",
+   "No part of this (material|publication|document)",
+   "without the prior written permission"
+  ],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "SMPTE/st2110-30",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 269,
+  "bytes_tsv": 269,
+  "first": "# LICENSE",
+  "prohibitions": [
+   "All rights reserved\\.\\s*No part",
+   "No part of this (material|publication|document)",
+   "without the prior written permission"
+  ],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "SageSELab/AidUI",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1062,
+  "bytes_tsv": 1062,
+  "first": "Copyright <2023> <SageSELab>",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Samsung/rlottie",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 690,
+  "bytes_tsv": 690,
+  "first": "Licensing",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "SigmaHQ/sigma",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 384,
+  "bytes_tsv": 384,
+  "first": "# Licenses",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 3,
+  "urls": [
+   "https://github.com/SigmaHQ",
+   "https://github.com/SigmaHQ/Detection-Rule-License",
+   "https://github.com/SigmaHQ/sigma-specification"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "SvFuentes19864/jack-rostro-animatronico",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1493,
+  "bytes_tsv": 1493,
+  "first": "Licencia de uso del c\u00f3digo del proyecto \"Rostro animatr\u00f3nico Jack\"",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "TravisWheelerLab/DIPLOMAT",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1452,
+  "bytes_tsv": 1452,
+  "first": "Copyright 2020 AUTHORS",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "Tracktion/tracktion_engine",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 748,
+  "bytes_tsv": 748,
+  "first": "# tracktion_engine license",
+  "prohibitions": [],
+  "lic_names": [
+   "GPL-3",
+   "GPL3",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "https://www.gnu.org/licenses/gpl-3.0.en.html",
+   "https://www.tracktion.com/develop/tracktion-engine"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "TryGhost/Ghost",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1065,
+  "bytes_tsv": 1065,
+  "first": "Copyright (c) 2013-2026 Ghost Foundation",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "TuomoKu/SPX-GC",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1077,
+  "bytes_tsv": 1077,
+  "first": "Copyright (c) 2020- Tuomo Kulomaa <tuomo@softpix.io>",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "UB-Mannheim/spacyopentapioca",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1072,
+  "bytes_tsv": 1072,
+  "first": "Copyright 2021 Universit\u00e4tsbibliothek Mannheim",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "VROOM-Project/vroom",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1296,
+  "bytes_tsv": 1296,
+  "first": "Copyright (c) 2015-2025, Julien Coupey",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "VinAIResearch/CPM",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1492,
+  "bytes_tsv": 1492,
+  "first": "Copyright (c) 2021, VinAI. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "WWBN/AVideo",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1155,
+  "bytes_tsv": 1155,
+  "first": "Copyright (c) 2002 JSON.org",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "YanjieZe/GMR",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1055,
+  "bytes_tsv": 1055,
+  "first": "Copyright 2025 Yanjieze",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ZeitOnline/wahltrend",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1499,
+  "bytes_tsv": 1499,
+  "first": "Copyright (c) 2021, ZEIT ONLINE GmbH",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "acoustid/acoustid-server",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1059,
+  "bytes_tsv": 1059,
+  "first": "Copyright (c) 2011 Lukas Lalinsky",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "adobe/trustmark",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1218,
+  "bytes_tsv": 1218,
+  "first": "Copyright 2023 Adobe",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "aegitox/aegitox",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 998,
+  "bytes_tsv": 998,
+  "first": "Copyright (c) 2025-2026 Aegitox. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "aimabel-ai/esrs-xbrl-parser",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 746,
+  "bytes_tsv": 746,
+  "first": "Copyright 2024 The Climate Action Agency AB",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "alvr-org/ALVR",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1093,
+  "bytes_tsv": 1093,
+  "first": "Copyright (c) 2018-2019 polygraphene",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "archivesspace/archivesspace",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 748,
+  "bytes_tsv": 748,
+  "first": "Copyright 2012 New York University, the Regents of the University",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://opensource.org/license/ecl-2-0/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ascmitc/mhl",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1046,
+  "bytes_tsv": 1046,
+  "first": "Copyright (c) 2020 ASC",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "atharvabankarsound/Gesture-foley",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1089,
+  "bytes_tsv": 1089,
+  "first": "Copyright (c) 2026 Atharva Bankar. All rights reserved.",
+  "prohibitions": [
+   "without the prior written permission",
+   "no (right|licen[cs]e) (is|are) granted"
+  ],
+  "lic_names": [],
+  "n_urls": 2,
+  "urls": [
+   "https://atharvabankarsound.github.io/Gesture-foley/",
+   "https://github.com/atharvabankarsound."
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "aws-samples/amazon-transcribe-comprehend-podcast",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 931,
+  "bytes_tsv": 931,
+  "first": "Copyright 2018 Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "baxtree/subaligner",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1074,
+  "bytes_tsv": 1074,
+  "first": "Copyright (c) 2019-present Xi Bai",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "basecamp/fizzy",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1439,
+  "bytes_tsv": 1439,
+  "first": "# O'Saasy License Agreement",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "bbc/audio-orchestrator",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 661,
+  "bytes_tsv": 661,
+  "first": "Audio Orchestrator",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.gnu.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "bbc/storyplayer",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 613,
+  "bytes_tsv": 613,
+  "first": "StoryPlayer is free software: you can redistribute it and/or modify",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.gnu.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "biglocalnews/civic-scraper",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 553,
+  "bytes_tsv": 553,
+  "first": "Copyright 2020 Big Local News",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "blackbeardred/props-inventory",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 692,
+  "bytes_tsv": 692,
+  "first": "Copyright \u00a9 2026 Arjun Allen Bhatkhande, doing business as Propolis.",
+  "prohibitions": [
+   "no (right|licen[cs]e) (is|are) granted"
+  ],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "blendogames/filmfester",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 853,
+  "bytes_tsv": 853,
+  "first": "\ufeffCopyright (c) 2020 Blendo Games",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "bminixhofer/nlprule",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "bsm/openrtb",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1199,
+  "bytes_tsv": 1199,
+  "first": "Copyright (c) 2015 Black Square Media Ltd. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://code.google.com/p/openrtb/wiki/OpenRTB_Examples"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "catachresis-colloquium/Reflexive-Choreographic-Studio",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 605,
+  "bytes_tsv": 605,
+  "first": "Reflexive AI Studio licensing policy",
+  "prohibitions": [],
+  "lic_names": [
+   "CC-BY-SA-",
+   "CREATIVE COMMONS",
+   "MOZILLA",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "cbs228/sameold",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1052,
+  "bytes_tsv": 1052,
+  "first": "Copyright (c) 2019 Colin S.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "changjun7539-maker/MangaTransStudio",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1290,
+  "bytes_tsv": 1290,
+  "first": "Manga Trans Studio",
+  "prohibitions": [],
+  "lic_names": [
+   "EPL",
+   "LGPL",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "https://github.com/jintigers/anis-trans,",
+   "https://krmod.anis.co.kr/ai-lab?section=download"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "clappr/clappr",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1492,
+  "bytes_tsv": 1492,
+  "first": "Copyright (c) 2014, Globo.com Player authors. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "comScore/ComScore-iOS-watchOS-tvOS",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 154,
+  "bytes_tsv": 154,
+  "first": "Please refer to the license agreement document on the following URL",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 1,
+  "urls": [
+   "https://github.com/comScore/ComScore-iOS-watchOS-tvOS/blob/master/LicenseAgreement.pdf"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "comScore/ComScore-Android",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 145,
+  "bytes_tsv": 145,
+  "first": "Please refer to the license agreement document on the following URL",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 1,
+  "urls": [
+   "https://github.com/comScore/ComScore-Android/blob/master/LicenseAgreement.pdf"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "comScore/Comscore-Swift-Package-Manager",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 154,
+  "bytes_tsv": 154,
+  "first": "Please refer to the license agreement document on the following URL",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 1,
+  "urls": [
+   "https://github.com/comScore/ComScore-iOS-watchOS-tvOS/blob/master/LicenseAgreement.pdf"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "conre3/pesqEle",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 37,
+  "bytes_tsv": 37,
+  "first": "YEAR: 2017",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "coralproject/talk",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 552,
+  "bytes_tsv": 552,
+  "first": "Copyright 2025 Vox Media, Inc",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "cpdt/gdtf-rs",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1065,
+  "bytes_tsv": 1065,
+  "first": "Copyright 2026 Tom Barham",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "crewAIInc/crewAI",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1055,
+  "bytes_tsv": 1055,
+  "first": "Copyright (c) 2025 crewAI, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "cta-wave/device-observation-framework",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1013,
+  "bytes_tsv": 1013,
+  "first": "The Software is provided to you by the Licensor under the License, as defined be",
+  "prohibitions": [],
+  "lic_names": [
+   "APACHE 2",
+   "MIT"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "cube-js/cube",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 254,
+  "bytes_tsv": 254,
+  "first": "Source code in this repository is covered by one of two licenses: (i) the",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "d3/d3",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 731,
+  "bytes_tsv": 731,
+  "first": "Copyright 2010-2026 Mike Bostock",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "dailymotion/vast-client-js",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1084,
+  "bytes_tsv": 1084,
+  "first": "Copyright (c) 2013 Olivier Poitrey <rs@dailymotion.com>",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "dfrg/swash",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1054,
+  "bytes_tsv": 1054,
+  "first": "Copyright (c) 2020 Chad Brokaw",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "digimarc-corp/c2pa-content-credentials-extension",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1065,
+  "bytes_tsv": 1065,
+  "first": "Copyright (c) 2023 Digimarc\u202fCorporation",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "dobiadi/bot-detect",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1054,
+  "bytes_tsv": 1054,
+  "first": "Copyright (c) 2023 Adam Dobos",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "duckdb/duckdb",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1072,
+  "bytes_tsv": 1072,
+  "first": "Copyright 2018-2026 Stichting DuckDB Foundation",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "duckduckgo/tracker-blocklists",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 250,
+  "bytes_tsv": 250,
+  "first": "Copyright 2022 Duck Duck Go, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "CC BY-NC-SA"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://creativecommons.org/licenses/by-nc-sa/4.0/."
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "duckduckgo/tracker-radar",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 251,
+  "bytes_tsv": 251,
+  "first": "Copyright 2020 Duck Duck Go, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "CC BY-NC-SA"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://creativecommons.org/licenses/by-nc-sa/4.0/."
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "ebu/smpte2110-analyzer",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 567,
+  "bytes_tsv": 567,
+  "first": "Copyright 2017 EBU Technology & Innovation",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "eeveetza/Py1812",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 835,
+  "bytes_tsv": 835,
+  "first": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "eeveetza/p1546",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 838,
+  "bytes_tsv": 838,
+  "first": "\ufeffTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "eeveetza/p452",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 835,
+  "bytes_tsv": 835,
+  "first": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ecmwf/eccodes",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 7,
+  "bytes_tsv": 7,
+  "first": "LICENSE",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "eliem08/likeness-license",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 697,
+  "bytes_tsv": 697,
+  "first": "Copyright (c) 2026 eliem08. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "eu-digital-identity-wallet/av-doc-technical-specification",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 227,
+  "bytes_tsv": 227,
+  "first": "The European Age Verification Solution technical specification \u00a9 2025",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 1,
+  "urls": [
+   "http://creativecommons.org/licenses/by/4.0/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "eurofurence/fursuit-reg-tool",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1093,
+  "bytes_tsv": 1093,
+  "first": "Copyright (c) 2026 Eurofurence e.V.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "faustomorales/pdqhash-python",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright (c) 2019 Fausto Morales",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "fhamborg/NewsMTSC",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1394,
+  "bytes_tsv": 1394,
+  "first": "This project uses code from various projects, who may have their own license or ",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "https://github.com/Bjarten/early-stopping-pytorch",
+   "https://github.com/songyouwei/ABSA-PyTorch"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "frab/frab",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1198,
+  "bytes_tsv": 1198,
+  "first": "Note that Kalua depends on and bundles software that might be",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "freelawproject/juriscraper",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1299,
+  "bytes_tsv": 1299,
+  "first": "Copyright (c) 2009, Free Law Project",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "futzu/threefive",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1074,
+  "bytes_tsv": 1074,
+  "first": "Copyright (c) 2018 The Python Packaging Authority",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "getredash/redash",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1320,
+  "bytes_tsv": 1320,
+  "first": "Copyright (c) 2013-2020, Arik Fraimovich.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "git-artes/gr-isdbt",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 973,
+  "bytes_tsv": 973,
+  "first": "Copyright 2015-2025",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "ghedo/loudgain",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1327,
+  "bytes_tsv": 1327,
+  "first": "Copyright (c) 2014, Alessandro Ghedini <alessandro@ghedini.me>",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "godotengine/godot",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1149,
+  "bytes_tsv": 1149,
+  "first": "Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "google/woff2",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1071,
+  "bytes_tsv": 1071,
+  "first": "Copyright (c) 2013-2017 by the WOFF2 Authors.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "googlefonts/fontations",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1065,
+  "bytes_tsv": 1065,
+  "first": "Copyright (c) 2019 Fontations Developers",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "gorules/zen",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright 2023 GoRules.io",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "grizzlypeak3d/DJV",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1482,
+  "bytes_tsv": 1482,
+  "first": "Copyright Contributors to the DJV project.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "guardian/frontend",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 723,
+  "bytes_tsv": 723,
+  "first": "Copyright 2015-2020 Guardian News & Media Ltd",
+  "prohibitions": [
+   "may not be reproduced"
+  ],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0",
+   "https://commercialtype.com/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "haoheliu/versatile_audio_super_resolution",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1072,
+  "bytes_tsv": 1072,
+  "first": "Copyright (c) 2012-2023 Scott Chacon and others",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "h3r2tic/dolly",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "harfbuzz/harfbuzzjs",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1079,
+  "bytes_tsv": 1079,
+  "first": "Copyright (c) 2019-2026 The harfbuzzjs project authors",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "hoene/libmysofa",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1453,
+  "bytes_tsv": 1453,
+  "first": "Copyright (c) 2016-2017, Symonics GmbH, Christian Hoene",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "huertatipografica/teclado-Guarani",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "idaholab/Malcolm",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 865,
+  "bytes_tsv": 865,
+  "first": "Copyright 2026 Battelle Energy Alliance, LLC",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 3,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0",
+   "https://github.com/FoxIO-LLC/ja4/blob/main/LICENSE,",
+   "https://github.com/FoxIO-LLC/ja4/blob/main/License%20FAQ.md."
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "iluvcapra/pycmx",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1056,
+  "bytes_tsv": 1056,
+  "first": "Copyright (c) 2026 Jamie Hardt.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ina-foss/amalia.js",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1096,
+  "bytes_tsv": 1096,
+  "first": "Copyright (c) 2015-2023 Institut National de l'Audiovisuel, INA",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "iory/labanotation",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1058,
+  "bytes_tsv": 1058,
+  "first": "Copyright (c) 2020 Iori Yanokura.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "iptc/python-newsmlg2",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1114,
+  "bytes_tsv": 1114,
+  "first": "Copyright (c) 2021 International Press Telecommunications Council (IPTC)",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "iptc/sports-newscodes",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 444,
+  "bytes_tsv": 444,
+  "first": "Copyright (c) 2016 IPTC",
+  "prohibitions": [],
+  "lic_names": [
+   "CC BY",
+   "CREATIVE COMMONS"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://creativecommons.org/licenses/by/4.0/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "iptc/sportsml-python",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1114,
+  "bytes_tsv": 1114,
+  "first": "Copyright (c) 2018 International Press Telecommunications Council (IPTC)",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "jarikomppa/soloud",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1170,
+  "bytes_tsv": 1170,
+  "first": "SoLoud contains various third party libraries which vary in licenses,",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL",
+   "ZLIB"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://soloud-audio.com/legal.html"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "jiixyj/libebur128",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1059,
+  "bytes_tsv": 1059,
+  "first": "Copyright (c) 2011 Jan Kokem\u00fcller",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "jorgedoiany/film-tax-credit-agent",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 817,
+  "bytes_tsv": 817,
+  "first": "Copyright (c) 2026 Jorge Doiany Peguero Almonte. All rights reserved.",
+  "prohibitions": [
+   "without the prior written permission"
+  ],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "juliuste/wahlrecht",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 730,
+  "bytes_tsv": 730,
+  "first": "Copyright (c) 2018, Julius Tens",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "jwagner/smartcrop.js",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1056,
+  "bytes_tsv": 1056,
+  "first": "Copyright (c) 2016 Jonas Wagner",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "kjhealy/nycsets",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 42,
+  "bytes_tsv": 42,
+  "first": "YEAR: 2026",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "kraboo-labs/dsa-data",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 466,
+  "bytes_tsv": 466,
+  "first": "The data in this repository is licensed under",
+  "prohibitions": [],
+  "lic_names": [
+   "CC BY",
+   "CREATIVE COMMONS",
+   "MIT"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "https://creativecommons.org/licenses/by/4.0/legalcode",
+   "https://github.com/kraboo-labs/dsa-data."
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "leev/ngx_http_geoip2_module",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1311,
+  "bytes_tsv": 1311,
+  "first": "Copyright (c) 2014, Lee Valentine <lee@leev.net>",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ledger/ledger",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1492,
+  "bytes_tsv": 1492,
+  "first": "Copyright (c) 2003-2025, John Wiegley.  All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "leomccormack/Spatial_Audio_Framework",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1202,
+  "bytes_tsv": 1202,
+  "first": "# Spatial_Audio_Framework License",
+  "prohibitions": [],
+  "lic_names": [
+   "BSD",
+   "BSD-2",
+   "GPL",
+   "GPL-2",
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 5,
+  "urls": [
+   "https://choosealicense.com/licenses/bsd-2-clause/",
+   "https://choosealicense.com/licenses/gpl-2.0/",
+   "https://choosealicense.com/licenses/isc/",
+   "https://choosealicense.com/licenses/mit/",
+   "https://dspguru.com/wide-open-license/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "lianemeth/bandrehearsal",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 0,
+  "bytes_tsv": 0,
+  "first": "",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "lightning-js/blits",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 9,
+  "bytes_tsv": 9,
+  "first": "./LICENSE",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "linebender/resvg",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright 2017 the Resvg Authors",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "lmparppei/Beat",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 507,
+  "bytes_tsv": 507,
+  "first": "This program is free software: you can redistribute it and/or modify",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.gnu.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "macchant/Riffdeck",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 350,
+  "bytes_tsv": 350,
+  "first": "### Repository Checklist",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "mapillary/OpenSfM",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1292,
+  "bytes_tsv": 1292,
+  "first": "Copyright (c) 2014, mapillary",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "markmcconnell/mai",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1494,
+  "bytes_tsv": 1494,
+  "first": "Copyright 2018 Mark Anthony McConnell <msg-mai@markmcconnell.us>",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "martineastwood/penaltyblog",
+  "path": "LICENCE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1055,
+  "bytes_tsv": 1055,
+  "first": "Copyright 2021 Martin Eastwood",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "mbloch/mapshaper",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 227,
+  "bytes_tsv": 227,
+  "first": "Copyright (c) 2026, Matthew Bloch",
+  "prohibitions": [],
+  "lic_names": [
+   "MOZILLA",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://mozilla.org/MPL/2.0/."
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "maxmind/MaxMind-DB",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "medusajs/medusa",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1402,
+  "bytes_tsv": 1402,
+  "first": "Except for the Enterprise Edition materials identified in",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "maxmind/mmdbinspect",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "maxmind/mm-geofeed-verifier",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "maxmind/mmdbwriter",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "meilisearch/meilisearch",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 468,
+  "bytes_tsv": 468,
+  "first": "# License",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "microsoft/PyRIT",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1074,
+  "bytes_tsv": 1074,
+  "first": "Copyright (c) Microsoft Corporation.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "microsoft/XLIFF2-Object-Model",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1122,
+  "bytes_tsv": 1122,
+  "first": "XLIFF-2.0-Object-Model",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "mike-ady/Stenokey",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 219,
+  "bytes_tsv": 219,
+  "first": "Except for the firmware and electrical schematic, the project is licensed",
+  "prohibitions": [],
+  "lic_names": [
+   "GPL "
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "minvws/gfmodules-pseudoniemendienst-stub",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 439,
+  "bytes_tsv": 439,
+  "first": "# License",
+  "prohibitions": [],
+  "lic_names": [
+   "CC0"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://reuse.software/spec-3.3/"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "muxinc/media-chrome",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1053,
+  "bytes_tsv": 1053,
+  "first": "Copyright (c) 2020 Mux, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "myshell-ai/OpenVoice",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright 2024 MyShell.ai",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "mypaint/libmypaint",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 792,
+  "bytes_tsv": 792,
+  "first": "libmypaint - The MyPaint Brush Library",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "nco/nco",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 769,
+  "bytes_tsv": 769,
+  "first": "All source code created by the NCO project and distributed with NCO is",
+  "prohibitions": [],
+  "lic_names": [
+   "BSD",
+   "BSD ",
+   "BSD-3",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://opensource.org/licenses/BSD-3-Clause"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "netarchivesuite/netarchivesuite",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 816,
+  "bytes_tsv": 816,
+  "first": "Netarchivesuite",
+  "prohibitions": [],
+  "lic_names": [
+   "LGPL",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.gnu.org/licenses/lgpl-2.1.html"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "newsdev/archieml-js",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 577,
+  "bytes_tsv": 577,
+  "first": "Copyright (c) 2015 The New York Times Company",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "newsdev/elex",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 585,
+  "bytes_tsv": 585,
+  "first": "Copyright (c) 2018 The New York Times Company and NPR.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "newsdev/ai2html",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 582,
+  "bytes_tsv": 582,
+  "first": "Copyright (c) 2011-2021 The New York Times Company",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "newsdev/archieml.org",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 577,
+  "bytes_tsv": 577,
+  "first": "Copyright (c) 2015 The New York Times Company",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "nflverse/nflfastR",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 57,
+  "bytes_tsv": 57,
+  "first": "YEAR: 2020",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "nflverse/nflreadr",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 46,
+  "bytes_tsv": 46,
+  "first": "YEAR: 2021",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "nprapps/pym.js",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1047,
+  "bytes_tsv": 1047,
+  "first": "Copyright (c) 2014 NPR",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "nyousefi/Fountain",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1082,
+  "bytes_tsv": 1082,
+  "first": "Copyright (c) 2012 Nima Yousefi & John August",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "observablehq/framework",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 735,
+  "bytes_tsv": 735,
+  "first": "Copyright 2023-2024 Observable, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "observablehq/plot",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 735,
+  "bytes_tsv": 735,
+  "first": "Copyright 2020-2025 Observable, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "o3de/o3de",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1475,
+  "bytes_tsv": 1475,
+  "first": "OPEN 3D ENGINE LICENSING",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 4,
+  "urls": [
+   "https://github.com/o3de/3p-package-source.",
+   "https://github.com/o3de/qt5/tree/5.15.1-o3de",
+   "https://github.com/qtproject/,",
+   "https://www.o3de.org/docs/user-guide/build/packages/#o3de-package-structure."
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "okfn-brasil/serenata-de-amor",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1064,
+  "bytes_tsv": 1064,
+  "first": "Copyright (c) 2017 Data Science Brigade",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ondyari/FaceForensics",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1142,
+  "bytes_tsv": 1142,
+  "first": "Copyright 2018",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "open-oni/open-oni",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 573,
+  "bytes_tsv": 573,
+  "first": "Copyright 2015 Open Online Newspaper Initiative",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "openaustralia/morph-cli",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1081,
+  "bytes_tsv": 1081,
+  "first": "Copyright (c) 2014 OpenAustralia Foundation",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "opencivicdata/scrapers-ca",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1058,
+  "bytes_tsv": 1058,
+  "first": "Copyright (c) 2013 Open North Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "openownership/lib-cove-bods",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 990,
+  "bytes_tsv": 990,
+  "first": "Cove - COnvert Validate & Explore",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.gnu.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "openpreserve/jhove",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 880,
+  "bytes_tsv": 880,
+  "first": "JHOVE - JSTOR/Harvard Object Validation Environment",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "openpreserve/fido",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 616,
+  "bytes_tsv": 616,
+  "first": "FIDO: Format Identifier for Digital Objects",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "opensanctions/zavod",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1065,
+  "bytes_tsv": 1065,
+  "first": "Copyright (c) 2022, Friedrich Lindenberg",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "overte-org/overte",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 920,
+  "bytes_tsv": 920,
+  "first": "Copyright (c) 2013-2019, High Fidelity, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0",
+   "https://overte.org"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "overvale/Textplay",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1495,
+  "bytes_tsv": 1495,
+  "first": "TEXTPLAY LICENSE",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "p55d2k/thegist",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1050,
+  "bytes_tsv": 1050,
+  "first": "Copyright (c) 2025 p55d2k",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "paulrosen/abcjs",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1135,
+  "bytes_tsv": 1135,
+  "first": "Copyright (c) 2009-2026 Paul Rosen and Gregory Dyke",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://opensource.org/licenses/MIT**"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "petercpark/The_Uni",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 211,
+  "bytes_tsv": 211,
+  "first": "Copyright \u00a9 2021 StenoKeyboards",
+  "prohibitions": [],
+  "lic_names": [
+   "CREATIVE COMMONS"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "pixiv/three-vrm",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1072,
+  "bytes_tsv": 1072,
+  "first": "Copyright (c) 2019-2026 pixiv Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "playcanvas/engine",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1064,
+  "bytes_tsv": 1064,
+  "first": "Copyright (c) 2011-2026 PlayCanvas Ltd.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "playcanvas/supersplat",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1064,
+  "bytes_tsv": 1064,
+  "first": "Copyright (c) 2011-2026 PlayCanvas Ltd.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "polarch/JSAmbisonics",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1487,
+  "bytes_tsv": 1487,
+  "first": "Copyright (c) 2016, Archontis Politis",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "policykit/policykit",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1050,
+  "bytes_tsv": 1050,
+  "first": "Copyright 2020 Amy Zhang",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "projectblacklight/blacklight",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 788,
+  "bytes_tsv": 788,
+  "first": "Copyright 2008-2016 Rector and Visitors of the University of Virginia, The Board",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "prof-spock/LilypondToBandVideoConverter",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright 2018, Dr. Thomas Tensi",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "pysentimiento/pysentimiento",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 338,
+  "bytes_tsv": 338,
+  "first": "# License",
+  "prohibitions": [],
+  "lic_names": [
+   "EPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://tass.sepln.org/tass_data/download.php"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "pwinckles/rocfl",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1057,
+  "bytes_tsv": 1057,
+  "first": "Copyright (c) 2020 Peter Winckles",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "rafaelcaricio/scte35",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1058,
+  "bytes_tsv": 1058,
+  "first": "Copyright \u00a9 2022 Rafael Caricio",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "rclone/rclone",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1095,
+  "bytes_tsv": 1095,
+  "first": "Copyright (C) 2012 by Nick Craig-Wood http://www.craig-wood.com/nick/",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.craig-wood.com/nick/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "rdkcentral/Lightning",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 7,
+  "bytes_tsv": 7,
+  "first": "LICENSE",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "rdkcentral/rdkservices",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 7,
+  "bytes_tsv": 7,
+  "first": "LICENSE",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "rdkcentral/Thunder",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 7,
+  "bytes_tsv": 7,
+  "first": "LICENSE",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "rdkcentral/Lightning-SDK",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 7,
+  "bytes_tsv": 7,
+  "first": "LICENSE",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "rdkcentral/ThunderJS",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 7,
+  "bytes_tsv": 7,
+  "first": "LICENSE",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": true,
+  "two_grant": false
+ },
+ {
+  "slug": "resend/react-email",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1059,
+  "bytes_tsv": 1059,
+  "first": "Copyright 2024 Plus Five Five, Inc",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "rokudev/automated-channel-testing",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 585,
+  "bytes_tsv": 585,
+  "first": "Roku Automated Channel Testing",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "ryanginn/rds-master",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 746,
+  "bytes_tsv": 746,
+  "first": "RDS Master Open Source RDS Encoder",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.gnu.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "sahana/eden",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1075,
+  "bytes_tsv": 1075,
+  "first": "Copyright (c) 2009-2026 Sahana Software Foundation",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sammdot/plover-maajik",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1095,
+  "bytes_tsv": 1095,
+  "first": "Copyright (c) 2022 Sammi de Guzman, Samuel Lo, and MaaJik contributors",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "salesforce/Merlion",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1482,
+  "bytes_tsv": 1482,
+  "first": "Copyright (c) 2021, Salesforce.com, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "salesforce/BLIP",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1482,
+  "bytes_tsv": 1482,
+  "first": "Copyright (c) 2022, Salesforce.com, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sandflow/imscJS",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1322,
+  "bytes_tsv": 1322,
+  "first": "Copyright (c) 2016, Pierre-Anthony Lemieux (pal@sandflow.com)",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sandflow/imscHRM",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1242,
+  "bytes_tsv": 1242,
+  "first": "Redistribution and use in source and binary forms, with or without",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sandflow/regxmllib",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1317,
+  "bytes_tsv": 1317,
+  "first": "Copyright (c) Pierre-Anthony Lemieux (pal@palemieux.com)",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sandflow/ttconv",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1287,
+  "bytes_tsv": 1287,
+  "first": "Copyright (c) 2020, Sandflow Consulting LLC",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sbosio/rla-es",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 991,
+  "bytes_tsv": 991,
+  "first": "# Licencia",
+  "prohibitions": [],
+  "lic_names": [
+   "GPL",
+   "GPL ",
+   "GPL-3",
+   "LGPL",
+   "MOZILLA",
+   "MPL"
+  ],
+  "n_urls": 4,
+  "urls": [
+   "https://www.gnu.org/licenses/gpl-3.0.en.html",
+   "https://www.gnu.org/licenses/lgpl-3.0.en.html",
+   "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html",
+   "https://www.mozilla.org/en-US/MPL/1.1/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "serge-community/serge",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 185,
+  "bytes_tsv": 185,
+  "first": "LICENSE INFORMATION",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 1,
+  "urls": [
+   "http://dev.perl.org/licenses/"
+  ],
+  "index_shape": true,
+  "two_grant": true
+ },
+ {
+  "slug": "servo/font-kit",
+  "path": "LICENSE-MIT",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "silnrsi/pysilfont",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1127,
+  "bytes_tsv": 1127,
+  "first": "Copyright (c) 2014-2026, SIL Global (https://www.sil.org)",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.sil.org"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "socialgravity/state-of-ai-identity-licensing-2026",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 607,
+  "bytes_tsv": 607,
+  "first": "# CC BY 4.0",
+  "prohibitions": [],
+  "lic_names": [
+   "CC BY",
+   "CREATIVE COMMONS"
+  ],
+  "n_urls": 3,
+  "urls": [
+   "https://creativecommons.org/licenses/by/4.0/",
+   "https://doi.org/10.5281/zenodo.24089413",
+   "https://socialgravity.ai/resources/state-of-ai-identity-licensing-2026"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sportsdataverse/cfbfastR",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 46,
+  "bytes_tsv": 46,
+  "first": "YEAR: 2026",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "sportsdataverse/hoopR",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 48,
+  "bytes_tsv": 48,
+  "first": "YEAR: 2020-2026",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "sportsdataverse/hoopR",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1418,
+  "bytes_tsv": 1418,
+  "first": "<!-- START doctoc generated TOC please keep comment here to allow auto update --",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://github.com/thlorenz/doctoc"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "stanfordnlp/stanza",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 603,
+  "bytes_tsv": 603,
+  "first": "Copyright 2019 The Board of Trustees of The Leland Stanford Junior University",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "streamlink/streamlink",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1350,
+  "bytes_tsv": 1350,
+  "first": "Copyright (c) 2011-2016, Christopher Rosell",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "stalwartlabs/stalwart",
+  "path": "LICENSES/MIT.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1023,
+  "bytes_tsv": 1023,
+  "first": "Permission is hereby granted, free of charge, to any",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "sveltejs/svelte",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1126,
+  "bytes_tsv": 1126,
+  "first": "Copyright (c) 2016-2026 [Svelte Contributors](https://github.com/sveltejs/svelte",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://github.com/sveltejs/svelte/graphs/contributors"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "techhat/openrecipeformat",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 612,
+  "bytes_tsv": 612,
+  "first": "Open Recipe Format",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-JTF-style",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1047,
+  "bytes_tsv": 1047,
+  "first": "Copyright (c) 2015 azu",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-ai-writing",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1047,
+  "bytes_tsv": 1047,
+  "first": "Copyright (c) 2025 azu",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-ja-technical-writing",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1047,
+  "bytes_tsv": 1047,
+  "first": "Copyright (c) 2016 azu",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "textlint/textlint",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1055,
+  "bytes_tsv": 1055,
+  "first": "Copyright (c) 2014-present azu",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "thegetty/scores",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 40,
+  "bytes_tsv": 40,
+  "first": "Copyright (c) 2022, J Paul Getty Trust.",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "theori-io/nrsc5",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 612,
+  "bytes_tsv": 612,
+  "first": "This program is free software: you can redistribute it and/or modify",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.gnu.org/licenses/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "tkarabela/pysubs2",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1063,
+  "bytes_tsv": 1063,
+  "first": "Copyright (c) 2014-2026 Tomas Karabela",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "tmedwards/sugarcube-2",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1341,
+  "bytes_tsv": 1341,
+  "first": "Copyright (c) 2013-2025, Thomas Michael Edwards <thomasmedwards@gmail.com>.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "tmedwards/tweego",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1341,
+  "bytes_tsv": 1341,
+  "first": "Copyright (c) 2014-2020, Thomas Michael Edwards <thomasmedwards@gmail.com>.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "topojson/topojson",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1429,
+  "bytes_tsv": 1429,
+  "first": "Copyright (c) 2012-2016, Michael Bostock",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "varnishcache/varnish-cache",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1457,
+  "bytes_tsv": 1457,
+  "first": "The compilation of software known as \"Varnish Cache\" is distributed",
+  "prohibitions": [],
+  "lic_names": [
+   "BSD-2",
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "valhalla/valhalla",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 44,
+  "bytes_tsv": 44,
+  "first": "For license information see [here](COPYING)",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "vega/altair",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1497,
+  "bytes_tsv": 1497,
+  "first": "Copyright (c) 2015-2025, Vega-Altair Developers",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "videojs/video.js",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 870,
+  "bytes_tsv": 870,
+  "first": "Copyright 2025-present Video.js contributors",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "video-dev/hls.js",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1338,
+  "bytes_tsv": 1338,
+  "first": "Copyright (c) 2017 Dailymotion (http://www.dailymotion.com)",
+  "prohibitions": [],
+  "lic_names": [
+   "APACHE 2",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 3,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0",
+   "http://www.dailymotion.com",
+   "https://github.com/videojs/videojs-contrib-hls"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "videojs/videojs-contrib-ads",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 552,
+  "bytes_tsv": 552,
+  "first": "Copyright Brightcove, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "vircadia/vircadia-native-core",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 925,
+  "bytes_tsv": 925,
+  "first": "Copyright (c) 2013-2019, High Fidelity, Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0",
+   "https://vircadia.com"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "visgl/deck.gl",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1055,
+  "bytes_tsv": 1055,
+  "first": "Copyright Vis.gl contributors.",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "vilcans/screenplain",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1075,
+  "bytes_tsv": 1075,
+  "first": "Copyright (c) 2019 Martin Vilcans and contributors",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "w3c-cg/tdm-reservation-protocol",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 434,
+  "bytes_tsv": 434,
+  "first": "All Reports in this Repository are licensed by Contributors",
+  "prohibitions": [],
+  "lic_names": [
+   "BSD ",
+   "BSD-",
+   "W3C SOFTWARE"
+  ],
+  "n_urls": 3,
+  "urls": [
+   "http://www.w3.org/Consortium/Legal/2015/copyright-software-and-document",
+   "https://www.w3.org/Consortium/Legal/2008/03-bsd-license.html",
+   "https://www.w3.org/community/about/agreements/cla/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "w3c/dnt",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 152,
+  "bytes_tsv": 152,
+  "first": "All documents in this Repository are licensed by contributors under the [W3C Doc",
+  "prohibitions": [],
+  "lic_names": [
+   "W3C DOCUMENT"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.w3.org/Consortium/Legal/copyright-documents"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "w3c/imsc",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 152,
+  "bytes_tsv": 152,
+  "first": "All documents in this Repository are licensed by contributors under the [W3C Doc",
+  "prohibitions": [],
+  "lic_names": [
+   "W3C DOCUMENT"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.w3.org/Consortium/Legal/copyright-documents"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "vslavik/poedit",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1062,
+  "bytes_tsv": 1062,
+  "first": "Copyright (c) 1999-2026 Vaclav Slavik",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "w3c/odrl",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 436,
+  "bytes_tsv": 436,
+  "first": "All Reports in this Repository are licensed by Contributors",
+  "prohibitions": [],
+  "lic_names": [
+   "BSD ",
+   "BSD-",
+   "W3C SOFTWARE"
+  ],
+  "n_urls": 3,
+  "urls": [
+   "https://www.w3.org/Consortium/Legal/2008/03-bsd-license.html",
+   "https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document",
+   "https://www.w3.org/community/about/agreements/cla/"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "w3c/publ-epub-revision",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 167,
+  "bytes_tsv": 167,
+  "first": "All documents in this Repository are licensed by contributors",
+  "prohibitions": [],
+  "lic_names": [
+   "W3C SOFTWARE"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://www.w3.org/Consortium/Legal/copyright-software"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "wdas/SeExpr",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 583,
+  "bytes_tsv": 583,
+  "first": "Copyright Disney Enterprises, Inc.  All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "EPL",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "web-push-libs/web-push",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 228,
+  "bytes_tsv": 228,
+  "first": "Copyright 2015 Marco Castelluccio",
+  "prohibitions": [],
+  "lic_names": [
+   "MOZILLA",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://mozilla.org/MPL/2.0/."
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "webmproject/libwebp",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1496,
+  "bytes_tsv": 1496,
+  "first": "Copyright (c) 2010, Google Inc. All rights reserved.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "windytan/redsea",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1071,
+  "bytes_tsv": 1071,
+  "first": "Copyright (c) 2007-2016 Oona R\u00e4is\u00e4nen OH2EIQ",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "windisch-paul/OFF-GBS",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 965,
+  "bytes_tsv": 965,
+  "first": "The OFF-GBS database consists of a code referencing a product in the Open Food F",
+  "prohibitions": [],
+  "lic_names": [
+   "MPL"
+  ],
+  "n_urls": 2,
+  "urls": [
+   "https://world.openfoodfacts.org/",
+   "https://world.openfoodfacts.org/terms-of-use"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "wradlib/wradlib",
+  "path": "LICENSE.txt",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 700,
+  "bytes_tsv": 700,
+  "first": "# Licensing Overview",
+  "prohibitions": [],
+  "lic_names": [
+   "CC BY-SA",
+   "CC-BY-SA-",
+   "CREATIVE COMMONS",
+   "MIT"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "xercode/metadata-onix-lib",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1083,
+  "bytes_tsv": 1083,
+  "first": "Copyright (c) 2021 Xercode Media Software <info@xercode.es>",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "yahyarahhawi/Spotless-Film",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 265,
+  "bytes_tsv": 265,
+  "first": "Copyright (c) 2026 Yahya Rahhawi",
+  "prohibitions": [],
+  "lic_names": [
+   "EPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": false
+ },
+ {
+  "slug": "yahoo/open_nsfw",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1266,
+  "bytes_tsv": 1266,
+  "first": "Copyright 2016, Yahoo Inc.",
+  "prohibitions": [],
+  "lic_names": [
+   "ISC",
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 0,
+  "urls": [],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "yasslab/konjak",
+  "path": "LICENSE.md",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 1098,
+  "bytes_tsv": 1098,
+  "first": "Copyright &copy; 2014-2017 [YassLab](https://yasslab.jp)",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "https://yasslab.jp"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "zappbrandigan/cwr-parser",
+  "path": "LICENSE",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 555,
+  "bytes_tsv": 555,
+  "first": "Copyright 2025 Brandon Johnson",
+  "prohibitions": [],
+  "lic_names": [
+   "MIT",
+   "MPL"
+  ],
+  "n_urls": 1,
+  "urls": [
+   "http://www.apache.org/licenses/LICENSE-2.0"
+  ],
+  "index_shape": false,
+  "two_grant": true
+ },
+ {
+  "slug": "zrythm/zrythm",
+  "path": "COPYING",
+  "http": "200",
+  "read": true,
+  "bytes_stat": 273,
+  "bytes_tsv": 273,
+  "first": "Zrythm is provided under:",
+  "prohibitions": [],
+  "lic_names": [],
+  "n_urls": 1,
+  "urls": [
+   "https://reuse.software/spec/"
+  ],
+  "index_shape": false,
+  "two_grant": false
+ }
+]

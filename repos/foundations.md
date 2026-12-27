@@ -16163,3 +16163,116 @@ have disagreed by 21 B inside the same repository for 35 passes, and nothing not
 is published as a header sentence and a row is published as data.** Same lesson as `177-R2`, same
 pass, different artefact: **a fact in prose does not constrain an instrument, and a fact in a header
 does not constrain a row.**
+
+## Pass 178 (2026-12-27) — the INHERITED-DENOMINATOR plane: 🥇🥇🥇 **the grant covers the code and the BRAND IS OUT — three independent instances in one pass, and a family classifier returns `Apache-2.0` and stops**
+
+<!-- as-of-scope: BEGIN pass 178 -->
+**As-of: 2026-12-27.** Licence by file read; bytes by `stat`; trunks resolved, never guessed.
+
+### 🥇 The asset carve-out class — the pass's best finding, and the web had none of it
+
+Nomination 1 sent this pass to read a population of sub-1,500 B licence files. **Three of them put a
+named asset class OUTSIDE the grant, in a sentence that names no licence family at all** — so every
+family classifier in this KB, and every badge, returns the software licence and stops.
+
+| Repo | Grant file | The software grant | 🔴 What is carved OUT |
+|---|---|---|---|
+| [guardian/frontend](https://github.com/guardian/frontend) | `LICENSE`, **723 B** | **Apache-2.0**, holder `Guardian News & Media Ltd`, 2015-2020 | **The typefaces.** Below a `----` rule: *"All fonts are the property of Schwartzco, Inc., t/a Commercial Type (https://commercialtype.com/), and may not be reproduced without permission."* |
+| [opendataservices/cove](https://github.com/opendataservices/cove) | `LICENCE.rst`, **2,237 B** | permissive body below | *"This license doesn't apply to the **360Giving theme and related assets (such as the logo)**."* |
+| [openownership/cove-bods](https://github.com/openownership/cove-bods) | `LICENCE.rst`, **1,002 B** | permissive body below | *"This license doesn't apply to the **OCDS or BODS theme and related assets (such as the logo)**."* |
+
+🔑 **Commercial consequence, stated plainly.** The Guardian's front end is one of the most-forked
+newsroom codebases in EMEA. **Fork it and you ship the code legally and the typefaces illegally** —
+and nothing in the repository's licence badge, its SPDX id, or any family classifier in this KB tells
+you so, because the carve-out names a **company** (Schwartzco / Commercial Type) rather than a
+licence. `Schwartzco` and `Commercial Type` occur **0 times** in this KB before this pass.
+
+🔴 **This is why `Pattern 512` is re-specified this pass as `Pattern 520`: count ARTEFACT CLASSES,
+not licence names.** Pass 176 built the two-grant class by counting licence *names* in a file. All
+three rows above have **exactly one** licence name. A name-counting census cannot see any of them.
+
+### 🥇 Nomination 2 — four grants recovered at cells no prior sweep had probed, and three of four are `LICENCE.rst`
+
+Re-swept the **584** no-grant slugs at **all 48** remaining cells of the generated space —
+**28,032 probes**, both controls printed (`Zulko/moviepy@master:LICENCE.txt` → 200, 1,071 B; invented
+slug → 404), `175-D4` armed and **0** 429s fired.
+
+| Repo | Cell | Bytes | What it is | What this KB published |
+|---|---|---|---|---|
+| [openownership/bodsdata](https://github.com/openownership/bodsdata) | `LICENCE.rst` | 431 B | permissive body | 🥇 `repos/foundations.md:7241` **"No LICENSE at `main` or `master` (API: `NOASSERTION`)"** — *and* `:9971` **"MIT — recovered from `setup.py`"**. **The prose was right from a non-file source, and the FILE was there all along.** |
+| [openownership/cove-bods](https://github.com/openownership/cove-bods) | `LICENCE.rst` | 1,002 B | permissive + asset carve-out | `:7242` "No LICENSE at `main` or `master`" |
+| [opendataservices/cove](https://github.com/opendataservices/cove) | `LICENCE.rst` | 2,237 B | permissive + asset carve-out | not previously catalogued |
+| [tmeiczin/opendcp](https://github.com/tmeiczin/opendcp) | `COPYRIGHT.txt` | **31,703 B** | ⚠️ **the full GPL-3 text, in a file named `COPYRIGHT`** | `:1370` **GPL-3.0** — **the published cell was already right** |
+
+⚠️ **`tmeiczin/opendcp` is scored honestly as a grant by CONTENT and not by NAME.** Nomination 3's
+own rule — `COPYRIGHT` is an attribution file, not a grant file (`165-R12`) — is what this pass just
+wired into the gate. It holds as an *ordering* rule and fails as an *exclusion* rule: here the
+`COPYRIGHT.txt` **is** the GPL. **Sorting it last is correct; dropping it would have lost a grant.**
+
+🥇 **`172-R3`, thirteenth reproduction and the second consecutive positive one: this KB's PROSE is a
+better licence oracle than the CENSUS that audits it.** Three of the four recovered grants belong to
+rows whose prose already stated the licence correctly — one of them from `setup.py`, a channel the
+census has no probe for at all.
+
+### Foundational rows added this pass
+
+| Layer | Repo | Licence (file read) | ★ | Last push | Why it is foundational |
+|---|---|---|---|---|---|
+| Loudness / R128 | [tphakala/go-audio-dsp](https://github.com/tphakala/go-audio-dsp) | **Apache-2.0** (`LICENSE`, 11,357 B) | 1 | 2026-12-25 | First pure-Go, **zero-cgo** R128 implementation this KB has found — removes FFmpeg from the loudness path, which is the dependency that forces a container rebuild in a broadcast plant. |
+| Loudness / BS.1770-4 | [PeakProductivity/audio-loudness-lufs-core](https://github.com/PeakProductivity/audio-loudness-lufs-core) | **MIT** (`LICENSE`, 1,073 B) | 0 | 2026-12-06 | Zero-dependency LUFS + LRA + 4× oversampled true peak. The measurement half, separable from the correction half. |
+| Transport | [go-streamkit/streamkit](https://github.com/go-streamkit/streamkit) | **BSD-3-Clause** (`LICENSE`, 1,511 B) | 0 | 2026-12-26 | Site-agnostic Go transport packages — HLS/DASH plumbing without a vendor packager. |
+| Stems / ONNX | [Valkyra-Labs/charon-audio](https://github.com/Valkyra-Labs/charon-audio) | **MIT** (`LICENSE-MIT`, 1,076 B) | 18 | 2026-09-26 | Rust + ONNX separation pipeline — runs the models the Python layer trains. Grant file at `LICENSE-MIT`, an **irregular** cell. |
+
+### The multi-grant specification rows this population actually contains — **9 of 272**, hand-read
+
+Not 221 (`178-D3`), not 15 (the nomination's bar). Nine, under `Pattern 512`'s own criteria:
+
+| Repo | File | Bytes | Grants bound to different artefact classes |
+|---|---|---|---|
+| [AMWA-TV/nmos](https://github.com/AMWA-TV/nmos) | `LICENSE` | 821 | **Apache-2.0** + **CC-BY** — the NMOS specification suite the IP broadcast plant is built on |
+| [Opendigitalradio/ODR-DabMux](https://github.com/Opendigitalradio/ODR-DabMux) | `LICENCE` | 1,327 | ⚠️ **GPL-3.0-or-later overall** — this KB's existing cell is RIGHT. The file is a **path-bound sub-grant index**: `lib/edi/PFT.{hpp,cpp}` **Apache-2.0**, `lib/charset` **BSD**, `lib/zmq.hpp` **BSD**, `lib/farsync` **GPLv2+**, `lib/fec/` → *points at* `lib/fec/LICENSING`. See `178-R5` |
+| [Rikorose/DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | `LICENSE` | 495 | **Apache-2.0** + **MIT**, first line `## License` — real-time speech enhancement |
+| [o3de/o3de](https://github.com/o3de/o3de) | `LICENSE.txt` | 1,475 | **Apache-2.0** + **MIT**, first line `OPEN 3D ENGINE LICENSING` |
+| [cube-js/cube](https://github.com/cube-js/cube) | `LICENSE` | 254 | *"covered by one of two licenses"* — **Apache-2.0** + **MIT** |
+| [OpenLightingProject/ola](https://github.com/OpenLightingProject/ola) | `LICENCE` | 539 | **GPL** + **LGPL**, first line `Licencing Information for OLA` — DMX / stage lighting |
+| [Meshcapade/SMPL_blender_addon](https://github.com/Meshcapade/SMPL_blender_addon) | `LICENSE.md` | 1,057 | **CC-BY** + **GPL**, first line `# License` — body-model Blender addon |
+| [wradlib/wradlib](https://github.com/wradlib/wradlib) | `LICENSE.txt` | 700 | **CC-BY** + **MIT**, first line `# Licensing Overview` |
+| [catachresis-colloquium/Reflexive-Choreographic-Studio](https://github.com/catachresis-colloquium/Reflexive-Choreographic-Studio) | `LICENSE` | 605 | **CC-BY** + **MPL**, first line `Reflexive AI Studio licensing policy` |
+
+🔴 **`178-R5` — the gate caught THIS PASS'S OWN ROW, and `172-R3` runs backwards for the first time
+in thirteen reproductions.** The first draft of the `ODR-DabMux` row above read *"Apache-2.0 + BSD"*,
+derived from the two family names in its `LICENCE`. **`make gate` refused the commit**, naming the
+contradiction against `repos/foundations.md:5102` and `repos/trending.md:9239`, which have carried
+**GPL-3.0 (`COPYING`, 35,147 B)** correctly for passes. Reading the file settles it: ODR-DabMux **is**
+GPL-3.0-or-later, and its `LICENCE` is an **index of path-bound exceptions**, not a statement of the
+project's licence.
+
+🥇 **And it is the richest single exemplar this KB holds**, because it stacks four classes at once:
+`Pattern 512` (an index, not a grant) · `175-P1`/`Pattern 504` (sub-grants bound to named paths) ·
+pass 176's *"a grant that points somewhere else"* (`lib/fec/` → `lib/fec/LICENSING`) · and one this
+KB has not recorded before — ⚠️ **a GPLv2+ component (`lib/farsync`) inside a GPLv3 project.** GPLv2
+**-only** would be incompatible; the `+` is what saves it, so **the version suffix is load-bearing and
+a family label of "GPL" erases it.**
+
+🔑 **For a studio: the Apache and BSD paths are reusable in isolation and the repository as a whole is
+not.** That distinction is worth money and no badge carries it — `search/repositories` reports one
+SPDX id for this repository.
+
+### Explicit prohibitions in this population — **10 of 272**, every one hand-read
+
+| Repo | File | Bytes | The refusal, verbatim where short |
+|---|---|---|---|
+| [SMPTE/st2110-10](https://github.com/SMPTE/st2110-10), [st2110-30](https://github.com/SMPTE/st2110-30), [st2021-4](https://github.com/SMPTE/st2021-4) | `LICENSE.md` | 269 each | *"All rights reserved. No part of this material may be reproduced … without the prior written permission of the Society of Motion Picture and Television Engineers."* — already published pass 176; **confirmed byte-identical across all three** |
+| [GodingWal/VoxTree](https://github.com/GodingWal/VoxTree) | `LICENSE` | 1,188 | 🔴 **Fully proprietary in a file named `LICENSE`.** *"proprietary and confidential … Unauthorized copying, modification, distribution, or use … is strictly prohibited."* **And its warranty paragraph is MIT's, verbatim** — an AI-voice project whose file reads MIT-shaped and grants nothing |
+| [IDEA-Research/Motion-X](https://github.com/IDEA-Research/Motion-X) | `LICENSE` | 765 | **Non-commercial scientific research only.** *"Any other use, in particular any use for commercial, pornographic, military, or surveillance, purposes is prohibited."* Motion-capture corpus — **unusable in a client engagement** |
+| [guardian/frontend](https://github.com/guardian/frontend) | `LICENSE` | 723 | the typeface carve-out above |
+| [atharvabankarsound/Gesture-foley](https://github.com/atharvabankarsound/Gesture-foley) | `LICENSE` | 1,089 | *"All rights reserved"* + no rights granted — gesture-driven Foley |
+| [RyanDsilva/segue](https://github.com/RyanDsilva/segue) | `LICENSE` | 1,108 | *"All rights reserved"*, prior written permission required |
+| [blackbeardred/props-inventory](https://github.com/blackbeardred/props-inventory) | `LICENSE` | 692 | no right or licence granted — props inventory for production |
+| [jorgedoiany/film-tax-credit-agent](https://github.com/jorgedoiany/film-tax-credit-agent) | `LICENSE` | 817 | prior written permission required — film tax-credit agent |
+
+🔑 **Six of the ten are 2026 projects that put "All rights reserved" in a file named `LICENSE`.** The
+byte band does not separate them from MIT: `VoxTree` is 1,188 B and `Gesture-foley` is 1,089 B,
+both inside or beside the MIT template's range. **`Pattern 513`'s sub-1,500 B band is a screen for
+*read this*, and this population is why — it is not a screen for *restrictive*.**
+<!-- as-of-scope: END pass 178 -->

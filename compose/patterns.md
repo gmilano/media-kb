@@ -25043,3 +25043,133 @@ into the client deliverable**. Compose it with the permissive layer for everythi
 authored **2026-10-07**, *after* the population that measured what `NOASSERTION` means was fixed
 (`175-D5`). **The platform layer is where new bespoke licences get written, so a family rate there
 ages faster than anywhere else in this KB.**
+
+## Pattern 520 — Read a grant by ARTEFACT CLASS, not by licence name
+
+**Problem it prevents.** `Pattern 512` built the multi-grant class by counting licence *names* in a
+file. Pass 178 read 272 grant files and found **three** whose permissive grant excludes a named asset
+class — **and all three contain exactly one licence name**, so a name-counting census sees none of
+them. The worst of the three is `guardian/frontend`: Apache-2.0 for the software, and below a `----`
+rule, *"All fonts are the property of Schwartzco, Inc., t/a Commercial Type … and may not be
+reproduced without permission."*
+
+**Recipe — run on the grant file, after the family is decided, never instead of it.**
+
+```python
+CARVE = [r"does not apply to", r"doesn't apply to", r"are the property of",
+         r"may not be reproduced", r"except(?:ing)? the\b", r"excluding the\b",
+         r"\btrademark", r"\blogos?\b", r"\bfonts?\b", r"\btypefaces?\b",
+         r"\bthemes?\b", r"related assets"]          # word-bound every one -- 178-D3
+import re
+flat = re.sub(r"\s+", " ", open(path, "rb").read().decode("utf-8", "replace"))
+carve = [c for c in CARVE if re.search(c, flat, re.I)]
+```
+
+1. A hit is **not** a finding. **Hand-read it** (`176-R2`): `trademark` and `logo` appear in
+   boilerplate that grants everything — Apache-2.0 §6 is exactly that.
+2. Bind each carve-out to the **artefact class** it names — fonts, logos, themes, sample media,
+   documentation — not to a licence, because it usually names none.
+3. 🔴 **The owner may be a company, not a licence.** `Schwartzco, Inc., t/a Commercial Type` is the
+   rights holder for the typefaces and appears in **no** SPDX identifier, **no** licence badge, and
+   **none** of the eleven classifiers this KB has built. Record the company.
+4. Ask the question every classifier here skips: **not "what licence is this repository under?" but
+   "which of its files does that licence cover?"**
+
+**Where it bites.** Anywhere a repository has a *brand*: newsroom and civic-data front ends, design
+systems, playout graphics templates. **A library has no theme; a platform does.**
+
+---
+
+## Pattern 521 — State the commit a corpus count is as-of, or measure it after your own appends
+
+**Problem it prevents.** Pass 177 published *"176 occurrences of `2026-12-02`, 101 of them bare."*
+Its own instrument, re-run unmodified on a fresh clone, says **181** and **105**. Nothing is wrong
+with the instrument: pass 177's ingest commit added **+649** lines across the eight content files
+*after* the audit ran and *before* the number was published. **A pass that counts its own corpus and
+then writes to it publishes a figure its own commit invalidates.**
+
+This is `172-P2` — *every append silently widens every unterminated claim above it* — applied to a
+**count** instead of a claim's **span**. Pass 172 shipped a terminator for spans and nobody applied
+the remedy to counts.
+
+**Recipe.** One of two, never neither:
+
+```bash
+# A -- measure last: run the corpus counters AFTER the pass's appends, before the ingest commit.
+make datescope asof coverage > compose/code/pNNN/counts_post_append.txt
+
+# B -- or print the as-of commit inside the gate's own output, so the number carries its scope.
+echo "as-of commit: $(git rev-parse --short HEAD)  (counts EXCLUDE this pass's appends)"
+```
+
+⚠️ **B is the weaker one and must say which way it is wrong.** A count taken before the appends is a
+**lower bound** on the committed corpus, and a nomination priced against it buys work scoped to a
+population that no longer exists — which is how pass 178 was commissioned to annotate "101" rows that
+are **105**.
+
+---
+
+## Pattern 522 — The pre-fork artefact inventory (EMEA/global; the obligation no AI instrument created)
+
+**When.** Before a studio forks any themed front end for a client — the newsroom reskin engagement.
+
+**Why this and not an Article 50 gate.** An Article 50 artefact answers a **regulator** and is
+satisfied once per market. An asset-provenance artefact answers a **foundry's lawyer** and is
+satisfied once per **file** — and it is the only obligation measured on this plane that predates every
+AI instrument, that none of them can retire, and that **survives a fork into a jurisdiction with no AI
+law at all.**
+
+**Recipe.**
+
+1. **Inventory before you build.** Enumerate every font, logo, theme file, icon set and sample media
+   asset in the fork. `find . \( -iname '*.woff*' -o -iname '*.otf' -o -iname '*.ttf' -o -iname '*.eot' \)`
+   is the font half; the theme half is whatever directory the carve-out names.
+2. **Run `Pattern 520` on the grant file** and bind each carved-out class to its owner.
+3. **Replace, don't re-license.** For `guardian/frontend` the remedy is a font swap, and the open
+   candidates are already catalogued in this KB's *Type & text rendering* section (pass 38). **The
+   deliverable is a list of files you must REPLACE before shipping** — the first plane in 178 passes
+   where that is the shape of the answer.
+4. **Fail the build, not the review.** A CI step that resolves every bundled typeface to a licence and
+   exits non-zero on an unresolved family. The grant file will not tell you it is missing; it already
+   told you once, below a horizontal rule, and no tooling read it.
+5. 🔴 **Do not infer the carve-out is narrow.** `guardian/frontend` says *"All fonts"* — not the brand
+   display face, **all of them**, including anything the build pulls in.
+
+**Wire it with:** `Pattern 520` (detection), `repos/foundations.md` pass 178 (the three exemplars and
+their byte counts), `intel/market.md` pass 178 EMEA (why the region owns this plane).
+
+---
+
+## Pattern 523 — The MIT byte screen needs a newline term and a copyright-line term, or it reports near-misses that are not near
+
+**Problem it prevents.** `Pattern 517` closed at *"10 of 10 exact"* on pass 177's population. Scored
+over pass 178's ten MIT rows it is **8 of 10** — and **both misses decompose to the byte**, so the
+screen is not weaker, it is **under-specified in two further terms**.
+
+| repo | file bytes | `Pattern 517` predicts | delta | cause, measured |
+|---|---|---|---|---|
+| `GlobalBroadcastAutomation` | **1,118** (`stat`) | 1,095 | **+23** | **+22** CRLF terminators (22 CR, 22 LF) **+1** trailing blank line — the file ends `.\r\n\r\n`, canonical MIT ends `.\n` |
+| `ssmall256/demucs-mlx` | 1,117 | 1,088 | **+29** | **a SECOND copyright line.** `Copyright (c) Meta Platforms, Inc. and affiliates.` then `Copyright (c) 2026 ssmall256` — and `len("Copyright (c) 2026 ssmall256\n") = 29` exactly |
+
+**Recipe — two additions, and one rule about where the bytes come from.**
+
+```python
+raw = open(path, "rb").read()                 # 164-R6 / 178-D1: NEVER a text-mode read
+n   = len(raw)                                # == stat; a text-mode read normalises CRLF silently
+crlf   = raw.count(b"\r\n")
+trail  = 1 if raw.endswith(b"\n\n") or raw.endswith(b"\r\n\r\n") else 0
+copies = len(re.findall(rb"Copyright \(c\)[^\n]*", raw))
+# predict from the FIRST holder, then add the terms the template does not contain:
+pred = mit_predict(raw) + crlf + trail + sum(len(c) + 1 for c in extra_copyright_lines)
+```
+
+🔴 **`178-D1` is why the byte source is a rule and not a detail.** Reading that file in text mode
+returned **1,096 B** — Python's universal-newline translation drops one byte per CRLF — so the row
+scored **+1** and read as a near-hit. Against the true 1,118 B it is **+23**. **"+1" was two
+differences cancelling, and a screen that reports a cancelled error as a near-hit is worse than one
+that reports a miss.**
+
+🔴 **What it is still not.** A screen, never an identity test (`148-R3`). The `demucs-mlx` case is the
+point: a **fork of a Meta project that adds its own copyright line** is an unmodified MIT template
+with two holders, and the screen must flag it **for reading** — not withdraw the MIT claim, which is
+correct.

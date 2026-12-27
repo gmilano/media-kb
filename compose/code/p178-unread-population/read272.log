@@ -1,0 +1,36 @@
+  population (frozen at seal): 272 rows / 271 slugs
+  trunks resolved: 271 / 271 via ls-remote  (+0 already in the fingerprint)
+   ... 60/272
+   ... 120/272
+   ... 180/272
+   ... 240/272
+
+  not read, by cause: {}
+
+  READ                              : 272 of 272
+  EXPLICIT PROHIBITIONS             : 10   (178-P1 clause 2 bar: >= 5)
+  TWO-GRANT SPECIFICATION class     : 221   (bar: >= 15)
+  of which bare-heading INDEX shape : 21
+  byte disagreements vs multi_hits  : 0
+
+  --- PROHIBITIONS ---
+   SMPTE/st2021-4                                 LICENSE.md       269 B  '# LICENSE'
+      ['All rights reserved\\.\\s*No part', 'No part of this (material|publication|document)', 'without the prior written permission']
+   SMPTE/st2110-10                                LICENSE.md       269 B  '# LICENSE'
+      ['All rights reserved\\.\\s*No part', 'No part of this (material|publication|document)', 'without the prior written permission']
+   SMPTE/st2110-30                                LICENSE.md       269 B  '# LICENSE'
+      ['All rights reserved\\.\\s*No part', 'No part of this (material|publication|document)', 'without the prior written permission']
+   atharvabankarsound/Gesture-foley               LICENSE         1089 B  'Copyright (c) 2026 Atharva Bankar. All rights '
+      ['without the prior written permission', 'no (right|licen[cs]e) (is|are) granted']
+   GodingWal/VoxTree                              LICENSE         1188 B  'Copyright (c) 2026 Goding Dak Wal / VoxTree. A'
+      ['is (strictly )?prohibited']
+   IDEA-Research/Motion-X                         LICENSE          765 B  'License for Non-commercial Scientific Research'
+      ['is (strictly )?prohibited']
+   RyanDsilva/segue                               LICENSE         1108 B  'Copyright © 2026 Ryan Rony Dsilva. All rights '
+      ['without the prior written permission']
+   blackbeardred/props-inventory                  LICENSE          692 B  'Copyright © 2026 Arjun Allen Bhatkhande, doing'
+      ['no (right|licen[cs]e) (is|are) granted']
+   guardian/frontend                              LICENSE          723 B  'Copyright 2015-2020 Guardian News & Media Ltd'
+      ['may not be reproduced']
+   jorgedoiany/film-tax-credit-agent              LICENSE          817 B  'Copyright (c) 2026 Jorge Doiany Peguero Almont'
+      ['without the prior written permission']

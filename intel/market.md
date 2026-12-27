@@ -36239,3 +36239,156 @@ rather than a content rule.**
 America is last on the novelty axis this pass** — the first time in this KB's regional scoring that
 the region with the deepest existing coverage is the one that returned nothing. 🥇 **That is not a
 statement about North America; it is the saturation finding showing up as a regional ranking.**
+
+## Opportunities by region — pass 178 (2026-12-27): the INHERITED-DENOMINATOR plane, **where the mandated regional protocol returns 0 novel facts across all four regions and the pass's only new rights-holder is named in a 723 B licence file**
+
+<!-- as-of-scope: BEGIN pass 178 -->
+† = characterisation from secondary press, not read in the primary instrument (`Trend 757`).
+**As-of: 2026-12-27.** `eur-lex.europa.eu` → **`000`**, proxy message:
+`eur-lex.europa.eu:443 — connect_rejected, HTTP 403 (this session's network settings don't allow this
+host)` — a **43rd** consecutive pass, attributed to the **host**, never read as a 404 (`165-R14`,
+`171-R1`). **Positive controls printed:** `api.github.com` → **200**,
+`raw.githubusercontent.com/Zulko/moviepy/master/LICENCE.txt` → **200**.
+
+### The mandated protocol, scored — and this time it is a clean zero
+
+`175-R4` requires the regional probes be scored for novelty before being published as findings.
+Scored, word-bounded, and read in context (`176-R2`):
+
+| fact the probes returned | occurrences already in the eight files |
+|---|---|
+| European Parliament adopted the AI Act Omnibus position **569–45** | **12** |
+| MENA media-AI spend **$520 M** in 2026 | **5** |
+| MENA institutional adoption **UAE 75 % → Lebanon 35 %** | **14** |
+| **CTRL+J** (IFPIM convenings, LATAM) | **11** |
+| **Latam-GPT** regional open LLM | **19** |
+| **Peru's Law No. 31814** regulation in force **January 2026** | **24** |
+| **iQIYI** / **Tencent Video** generative-AI investment | **13** / **14** |
+| Akamai *State of AI in Media 2026* | **56** |
+| Forrester North-America M&E genAI readiness | **23** |
+
+🔴 **0 of 9 novel. Across four mandated regional probes and four mandated global probes, this pass's
+web channel returned no fact this KB did not already hold** — the strongest form yet of `Trend 850`,
+which measured the agent probe at 8 of 8. **The channel is spent for a 178-pass KB, and the pass says
+so rather than re-publishing the nine rows as findings.**
+
+🥇 **The pass's one genuinely new EMEA rights-holder came out of a licence file: `Schwartzco, Inc.,
+t/a Commercial Type`, 0 prior occurrences, named in `guardian/frontend`'s 723 B `LICENSE` as the owner
+of typefaces the Apache-2.0 grant does not cover.** Eight web searches did not surface it; one
+`curl` of a grant file did.
+
+### North America
+
+- **Adoption is no longer the question; value is.** Akamai's 2026 report frames the task as turning
+  experimentation into business value†; Forrester finds North-American M&E *"bullish on genAI but
+  bogged down in early experimentation"*†. Both already held.
+- **Labour instruments remain the binding layer**, not statute: the WGA, SAG-AFTRA and DGA agreements
+  carry the AI terms, with state-level voice-clone protections layered on†.
+- 🔴 **North America is LAST on the novelty axis for a SECOND consecutive pass.** Pass 177 measured it
+  at 0 of 5. This pass: **0 of 5** again. The region with the deepest coverage in this KB returns
+  nothing — and `172-D2` is honoured: the denominator is *probed*, which here is 5, not "the region".
+
+🔑 **Opportunity (North America).** The **asset carve-out audit** is a North-America-shaped product
+because the fork-and-reskin engagement is where it bites. A studio inheriting a newsroom front end
+(`guardian/frontend` is the exemplar, but the class is every themed civic/news codebase) needs a
+**pre-fork artefact inventory**: fonts, logos, themes, sample media — each bound to the grant that
+actually covers it. **This is the first plane in 178 passes where the deliverable is a list of files
+you must REPLACE before shipping, rather than a disclosure you must make.**
+
+### EMEA
+
+- **Past the compliance date, and the simplification is still moving.** Article 50 has applied since
+  2026-08-02; the machine-readable marking transition for pre-existing systems expired **2026-12-02**,
+  now **25 days** ago. The Parliament's **569–45** Omnibus position is held. ⚠️ **Not read in EUR-Lex:
+  43rd pass.**
+- **Sovereignty is the procurement axis.** The DPP's *European Media Trends 2026* puts AI as the
+  dominant driver with digital sovereignty beside it, and reports **a quarter of 28 surveyed
+  broadcasters shifting toward in-house development**, enabled by AI coding tools†. Vendors argue that
+  standard DAM/MAM tooling leans on AI engines hosted outside Europe†.
+- **MENA is the adoption outlier inside the region**: ~96 % adoption across media and telecoms, media
+  AI spend ~**$520 M** in 2026, institutional adoption **75 % (UAE) → 35 % (Lebanon)**†. All held.
+
+🔑 **Opportunity (EMEA).** 🥇 **The typeface layer is a measured, unserved compliance surface.** EMEA
+is where the carve-out appeared (a UK publisher, a UK type foundry, two UK/EU civic-data front ends),
+and it intersects a section this KB has carried since pass 38 — *Type & text rendering*. **A font
+licence is not an open-source licence, it is not in SPDX, and no classifier in this KB or in GitHub's
+badge reads one.** The product is a **font-provenance gate in CI**: inventory every typeface in a
+fork, bind each to its foundry licence, and fail the build on an unlicensed family. **Nothing in the
+Article 50 work touches it — this obligation predates the AI Act by a century and survives it.**
+
+### APAC
+
+- **Three regulatory shapes, not one.** Latham & Watkins (September 2026) groups the region into
+  binding risk-based frameworks (**South Korea**, **Vietnam**), targeted rules (**China**), and a
+  third, lighter group†. The past twelve months show *"a significant acceleration in the enactment of
+  AI regulation"* across the region†.
+- **Adoption is second only to North America**†, with **Tencent Video** and **iQIYI** named as the
+  platform-side investors and the **ABU** reporting public broadcasters in Australia and Singapore
+  working on newsroom workflow, archiving and verification†.
+- ⚠️ **Japan and Korea are carried forward from pass 173 unchanged and are not re-claimed here**: the
+  **방송미디어통신위원회** AI broadcasting ethics principles (adopted 2026-12-09) and Japan's duty-on-
+  platforms structure (情報流通プラットフォーム対処法, in force 2027-03-01). **This pass added nothing to
+  either and says so.**
+
+🔑 **Opportunity (APAC).** The three-shape split means **a single compliance artefact cannot serve the
+region** — which is the same conclusion `Pattern 505` reached from the duty-bearer axis, now reached
+independently from the instrument-class axis. The sellable unit is a **jurisdiction matrix with a
+per-market switch**, not a labelling library.
+
+### LATAM
+
+- **Peru is still the furthest along** — Law No. 31814's regulation in force **January 2026**,
+  promoting AI while bounding risk in health, education, justice and citizen security†. **Held, 24
+  occurrences.**
+- **Mexico's LFDA/LFT amendments** (approved both chambers April 2026) and the cinema-law relocation
+  of the dubbing stage remain this KB's sharpest LATAM instruments; carried, not re-claimed.
+- **The institutional layer is the regional asset**: **IFPIM**'s CTRL+J convenings, Colombia's
+  **FLIP**, Argentina's **ADEPA** (which has published a guide for media using AI), and **Latam-GPT**
+  as a regional open LLM backed by public institutions, universities and archives†. All held.
+- ⚠️ **Informed gaps, named with their queries:** Brazil's status on *this* plane is **not claimed**;
+  Colombia's **CONPES 4144** and Argentina's successor bill **025 de 2026 Cámara** are carried from
+  pass 173 without new measurement. **`Scuore Editorial` (La Gaceta, Argentina) is novel at 0
+  occurrences but has no public repository**, so it is recorded here as an institutional fact and
+  **not** as a catalogue row.
+
+🔑 **Opportunity (LATAM).** LATAM is the only region whose media-AI institutions publish **method**
+(guides, convenings, a regional model) rather than only duties. **The engagement shape is therefore
+enablement, not compliance** — and the asset carve-out work lands here too, because a regional model
+trained on archive material inherits exactly the asset-by-asset rights question the typeface finding
+makes concrete.
+
+### Where the regions actually stand, per axis (`178-P7`, an EIGHTEENTH consecutive pass)
+
+| axis | first | last | note |
+|---|---|---|---|
+| enacted instruments on this plane | **LATAM** (Peru in force; Mexico published) | APAC (three shapes, one adopted 18 days ago) | LATAM first a **third** consecutive pass |
+| past its compliance date | **EMEA** (2026-12-02, 25 days ago) | North America (no statute) | |
+| novel facts returned this pass | **none — all four returned 0** | — | 🔴 first pass where the novelty axis has **no winner** |
+| permissive code found this pass | **EMEA** (`Opendigitalradio`, `guardian`, the two `cove` repos) | — | |
+| rights-holder discovery | **EMEA** (Schwartzco / Commercial Type) | — | from a file, not the web |
+
+🔴 **LATAM is not thinnest on every axis — an EIGHTEENTH consecutive pass.** It is **first** on enacted
+instruments and on institutional method, and last on none. **And this pass adds the honest inversion:
+the axis on which every region is equally thin is NOVELTY, because the channel is exhausted for all
+four.** `172-D2` honoured throughout — "not placed" is never written without the probed denominator.
+
+## Pass 178 (2026-12-27) — cross-region reading: **the one obligation on this plane that no AI regulation created, no AI regulation can retire, and no licence classifier can see**
+
+Every region above is measured against an AI-transparency instrument: Article 50 in EMEA, the labour
+agreements in North America, three instrument classes in APAC, Peru's and Mexico's statutes in LATAM.
+**This pass's best-evidenced commercial finding is governed by none of them.**
+
+A typeface licence, a theme licence, a logo's trademark: these bind in all four regions, predate every
+instrument in the table, and are **enforced by private parties rather than regulators**. They do not
+appear in SPDX, in a GitHub licence badge, in `search/repositories`' `license` object, or in any of
+the eleven licence classifiers this KB has built across 178 passes — **all of which answer the
+question "what licence is this repository under?" and none of which answer "which of its files does
+that licence cover?"**
+
+🥇 **The scoping consequence, stated as a studio would need it.** An Article 50 artefact answers a
+regulator and can be satisfied once per market. **An asset-provenance artefact answers a foundry's
+lawyer and must be satisfied once per FILE** — and it is the only obligation on this plane that
+*survives a fork into a jurisdiction with no AI law at all.* **Three of four regions' AI instruments
+are scoped by the relationship to the audience (pass 172); this one is scoped by the relationship to
+an asset, which is why none of the four reach it.**
+<!-- as-of-scope: END pass 178 -->

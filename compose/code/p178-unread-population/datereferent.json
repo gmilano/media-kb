@@ -1,0 +1,37 @@
+{
+ "total": 181,
+ "categories": {
+  "prose, no duty language": 73,
+  "TABLE ROW METADATA (last-push / size / stars)": 28,
+  "table row, other": 11,
+  "duty-prose (no sub-article)": 60,
+  "scoped-50(n)": 9
+ },
+ "examples": {
+  "prose, no duty language": [
+   "agents/top.md:5866  market falls due **2026-12-02\u2020 \u2014 four days after this measurement.** So the field layer that regulators and",
+   "agents/top.md:6393  ## Pass 70 (2026-12-02) \u2014 the recommender & feed-governance plane",
+   "agents/top.md:6395  Verified **2026-12-02**: existence via `git ls-remote` (24/24 resolved, 0 dead), stars/forks/push via"
+  ],
+  "TABLE ROW METADATA (last-push / size / stars)": [
+   "agents/top.md:6404  | **generative-recommenders** | [meta-recsys/generative-recommenders](https://github.com/meta-recsys/generative-rec",
+   "agents/top.md:6568  | **Rights statements app** | [rightsstatements/rights-app](https://github.com/rightsstatements/rights-app) | **EUP",
+   "agents/top.md:7112  | [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | **BSD-2-Clause** (`LICENSE`, 1,299 "
+  ],
+  "table row, other": [
+   "agents/top.md:7055  | [`jaystocks1982-stack/mexico-press-freedom-monitor`](https://github.com/jaystocks1982-stack/mexico-press-freedom-",
+   "agents/top.md:7235  | [mmrtonmoybd/newspaper-office-management](https://github.com/mmrtonmoybd/newspaper-office-management) | **No lice",
+   "agents/top.md:11314  | MegaDetector V6 | [microsoft/MegaDetector](https://github.com/microsoft/MegaDetector) | **MIT** (168 w) | 65 | 20"
+  ],
+  "duty-prose (no sub-article)": [
+   "agents/top.md:7335  | [recoupable/skills](https://github.com/recoupable/skills) | \u26d4 **AGPL-3.0 restricted to NON-COMMERCIAL use** \u2014 fie",
+   "agents/top.md:7599  2026-12-02, 27 open issues, 22,393 KB) \u2014 *\"A record label in a box: music industry skills for AI agents.\"*",
+   "agents/top.md:9095  | **Pass 99** | EU AI Act Art. 50 / C2PA labelling | \u2705 **yes** (C2PA manifest, IPTC `digitalSourceType`, `GB 45438-"
+  ],
+  "scoped-50(n)": [
+   "intel/market.md:4619  until 2026-12-02 to meet the Article 50(2) marking-and-detection duty.** That is **ten days** after",
+   "intel/market.md:30611  | **EMEA** | \u2705 EU AI Act Art. 50 \u2014 **Art. 50(2) transition ENDED 2026-12-02** | \u26a0\ufe0f a *transition* deadline, now exp",
+   "intel/market.md:31594  political agreement and the **2026-12-02** expiry of Article 50(2)'s grace period for pre-existing"
+  ]
+ }
+}

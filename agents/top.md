@@ -14918,3 +14918,61 @@ of exactly **four digits plus one space**. `tsukumijima/jikkyo-api` carries `202
 template. **It is still a SCREEN, not an identity test (`148-R3`), and it still says nothing about a
 second grant below a horizontal rule (`173-R1`) — but it is an exact screen, and it has been scored
 as a lossy one for 34 passes.**
+
+## Pass 178 (2026-12-27) — the INHERITED-DENOMINATOR plane: **twelve agents verified by file, and the licence-family screen that flagged 221 of 272 files was matching `IMPLIED` and `DISCLAIM`**
+
+<!-- as-of-scope: BEGIN pass 178 -->
+**As-of for every row in this section: 2026-12-27.** Existence by `git ls-remote --symref` (trunk
+resolved, never guessed — `173-R2`), stars/last-push via `search/repositories`, and **licence by
+reading the file** over the **generated 85-cell** spelling space (`Pattern 516`), with `COPYRIGHT`
+sorted **last** (`176-D2`, fixed this pass). Bytes by `stat`, never by a text-mode read (`164-R6`,
+and `178-D1` below is this pass's own violation of that rule).
+
+### The channel, measured again — and this time the web returned nothing at all
+
+`Trend 850` found the mandated roundup probe exhausted at **8 of 8 already held**. Re-run this pass
+across **all eight** mandated probes — the four global and the four regional — the figure is
+**0 novel named projects and 0 novel regional facts**. Every project the roundups named is already
+in this file or its siblings, including **`heygen-com/hyperframes`** (36 word-bounded occurrences,
+already carried with `Apache-2.0`, `LICENSE`, 10,763 B read). Every regional fact was already held:
+the European Parliament's **569–45** Omnibus vote (12), MENA's **$520 M** 2026 media-AI spend (5),
+the UAE-75 %/Lebanon-35 % spread (14), **CTRL+J** (11), **Latam-GPT** (19), **Peru's Law No. 31814
+regulation in force January 2026** (24), iQIYI (13), Tencent Video (14).
+
+🥇 **The only genuinely novel facts this pass found about the EMEA media stack came out of a 723 B
+licence file, not out of eight web searches** — see `guardian/frontend` in the carve-out table below.
+`search/repositories`, re-pointed one level down onto sub-layers, returned **14 novel slugs** in the
+same hour; **12** are verified by file here.
+
+### Tier 1 — verified this pass by reading the licence file
+
+| Agent / tool | Repo | Licence (file read) | ★ | Last push | What it is |
+|---|---|---|---|---|---|
+| **Remiqora** | [inikolax/remiqora](https://github.com/inikolax/remiqora) | **MIT** (`LICENSE`, 1,086 B, grant verb present, `Pattern 517` **exact**) | 423 | 2026-12-26 | Local AI music studio wrapping **ACE-Step 1.5** and **YuE2-3B** text-to-music. The most-starred novel row this pass. |
+| **demucs-mlx** | [ssmall256/demucs-mlx](https://github.com/ssmall256/demucs-mlx) | **MIT** (`LICENSE`, 1,117 B) ⚠️ **two copyright lines** — see `178-R2` | 53 | 2026-10-05 | Demucs stem separation on Apple MLX. Vocals/drums/bass/other on-device. |
+| **charon-audio** | [Valkyra-Labs/charon-audio](https://github.com/Valkyra-Labs/charon-audio) | **MIT** (`LICENSE-MIT`, 1,076 B, `Pattern 517` exact) | 18 | 2026-09-26 | Rust source-separation pipeline for **ONNX** models — the deployable half of the stem layer. |
+| **stemdeck** | [AlexanderLiteplo/stemdeck](https://github.com/AlexanderLiteplo/stemdeck) | **MIT** (`LICENSE`, 1,074 B, exact) | 8 | 2026-12-21 | Desktop DJ app with AI stem separation + keylock. ⚠️ **Not** `stemdeckapp/stemdeck` — see `178-R3`. |
+| **go-audio-dsp** | [tphakala/go-audio-dsp](https://github.com/tphakala/go-audio-dsp) | **Apache-2.0** (`LICENSE`, 11,357 B, `hereby grants`) | 1 | 2026-12-25 | Pure-Go, zero-cgo DSP: **EBU R128** loudness normalisation and streaming meters. No FFmpeg dependency. |
+| **stream-norm** | [Tapetown-Audio/stream-norm](https://github.com/Tapetown-Audio/stream-norm) | **MIT** (`LICENSE`, 1,072 B, exact) | 0 | 2026-12-24 | Browser-local **ITU-R BS.1770-4** / EBU R128 streaming loudness normaliser. Runs client-side. |
+| **audio-loudness-lufs-core** | [PeakProductivity/audio-loudness-lufs-core](https://github.com/PeakProductivity/audio-loudness-lufs-core) | **MIT** (`LICENSE`, 1,073 B, exact) | 0 | 2026-12-06 | Zero-dependency ESM + CLI for LUFS, **EBU R128 LRA** and 4× oversampled true peak. |
+| **audio-loudness-master-mcp** | [hojicha39/audio-loudness-master-mcp](https://github.com/hojicha39/audio-loudness-master-mcp) | **MIT** (`LICENSE`, 1,071 B, exact) | 0 | 2026-12-09 | **MCP connector** for deterministic two-pass EBU R128 via FFmpeg — the agent-callable form of the row above. |
+| **tv-playout-backend** | [stukenov/tv-playout-backend](https://github.com/stukenov/tv-playout-backend) | **MIT** (`LICENSE`, 1,070 B, exact) | 3 | 2026-12-02 | TV channel playout API: schedule, playlist automation, as-run. |
+| **casparcg-playlist-automation** | [stukenov/casparcg-playlist-automation](https://github.com/stukenov/casparcg-playlist-automation) | **MIT** (`LICENSE`, 1,065 B, exact) | 1 | 2026-12-02 | Playlist controller for **CasparCG** — the open playout server this KB already carries. |
+| **GlobalBroadcastAutomation** | [GlobalBroadcastAutomation/GlobalBroadcastAutomation](https://github.com/GlobalBroadcastAutomation/GlobalBroadcastAutomation) | **MIT** (`LICENSE`, **1,118 B by `stat`**, 1,096 B LF-normalised) ⚠️ **CRLF** — see `178-D1` | 0 | 2026-12-25 | Windows playout for small cable channels, folder-based. |
+| **streamkit** | [go-streamkit/streamkit](https://github.com/go-streamkit/streamkit) | **BSD-3-Clause** (`LICENSE`, 1,511 B, holder `the go-streamkit authors`) | 0 | 2026-12-26 | Site-agnostic Go transport packages for streaming media. |
+
+### Read and NOT published as licensed — the two that returned nothing at 85 spellings
+
+| Repo | What the channel claims | What the files say |
+|---|---|---|
+| [stukenov/broadcast-playout-engine](https://github.com/stukenov/broadcast-playout-engine) | `search/repositories`: **`spdx_id: MIT`, `name: MIT License`, `key: mit`** | 🔴 **No grant file at any of the 85 generated cells**, and none at 7 subdirectory paths (`docs/`, `LICENSES/`, `Documents/`, `license/`, `src/`, `.github/`, `legal/`). `package.json` has **no `license` field** (`['name','bin','dependencies','pkg']`). ⚠️ **And its README's six `LICENSE` hits are all `LICENSE_KEY` — an auth-token environment variable.** `178-R4` |
+| [dcrearer/scte-signal](https://github.com/dcrearer/scte-signal) | `NOASSERTION` | No grant file at any of the 85 cells. Badge and files **agree**; published as ungranted, not as unknown. |
+
+🔴 **`178-R4` — a new captor, and it is the inverse of `177-P6`'s.** Pass 177 broke a twenty-pass
+streak by publishing a red flag against `tsukumijima/jikkyo-api` whose licence file was there all
+along: **badge right, KB wrong.** Here the badge says MIT and **nothing in the repository grants
+anything**. The two cases together say the obvious thing precisely: *the badge and the file layer are
+independent measurements and neither dominates.* And the captor is new — **grepping a README for
+`LICENSE` finds an environment variable name.** A sweep keyed on the word, rather than on a grant
+file at a known path, would have scored this repository as licensed from its own README.
+<!-- as-of-scope: END pass 178 -->

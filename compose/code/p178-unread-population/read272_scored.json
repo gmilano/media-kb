@@ -1,0 +1,2355 @@
+[
+ {
+  "slug": "0xfe/vexflow",
+  "path": "LICENSE",
+  "bytes": 1131,
+  "names": [],
+  "first": "Vex Flow - A JavaScript library for rendering music notation.",
+  "index": false
+ },
+ {
+  "slug": "607011/sudokuplusplus",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright 2023 Oliver Lau",
+  "index": false
+ },
+ {
+  "slug": "AMWA-TV/nmos",
+  "path": "LICENSE",
+  "bytes": 821,
+  "names": [
+   "APACHE",
+   "CC-BY"
+  ],
+  "first": "(c) AMWA 2017",
+  "index": false
+ },
+ {
+  "slug": "Ableton/link",
+  "path": "LICENSE.md",
+  "bytes": 801,
+  "names": [],
+  "first": "# License",
+  "index": true
+ },
+ {
+  "slug": "AcademySoftwareFoundation/Imath",
+  "path": "LICENSE.md",
+  "bytes": 1497,
+  "names": [],
+  "first": "Copyright Contributors to the OpenEXR Project. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "AcademySoftwareFoundation/OpenColorIO",
+  "path": "LICENSE",
+  "bytes": 1485,
+  "names": [],
+  "first": "Copyright Contributors to the OpenColorIO Project.",
+  "index": false
+ },
+ {
+  "slug": "AcademySoftwareFoundation/OpenColorIO-Config-ACES",
+  "path": "LICENSE",
+  "bytes": 1485,
+  "names": [],
+  "first": "Copyright Contributors to the OpenColorIO Project.",
+  "index": false
+ },
+ {
+  "slug": "Chicago/food-inspections-evaluation",
+  "path": "LICENSE.md",
+  "bytes": 1198,
+  "names": [],
+  "first": "Copyright, 2014 City of Chicago",
+  "index": false
+ },
+ {
+  "slug": "ClairMeta/ClairMeta",
+  "path": "LICENSE",
+  "bytes": 1470,
+  "names": [],
+  "first": "Copyright \u00a9 2017 YMAGIS S.A.",
+  "index": false
+ },
+ {
+  "slug": "Cristo-Conklin/AcroGraph",
+  "path": "LICENSE.md",
+  "bytes": 974,
+  "names": [],
+  "first": "# AcroGraph \u2014 Luna Non-Commons License v1.2",
+  "index": false
+ },
+ {
+  "slug": "Cyan4973/xxHash",
+  "path": "LICENSE",
+  "bytes": 1389,
+  "names": [
+   "BSD"
+  ],
+  "first": "xxHash Library",
+  "index": false
+ },
+ {
+  "slug": "ETCLabs/OSCRouter",
+  "path": "LICENSE",
+  "bytes": 1104,
+  "names": [],
+  "first": "Copyright (c) 2018 Electronic Theatre Controls, Inc., http://www.etcconnect.com",
+  "index": false
+ },
+ {
+  "slug": "Exiv2/exiv2",
+  "path": "LICENSE.txt",
+  "bytes": 1117,
+  "names": [
+   "GPL"
+  ],
+  "first": "This program is part of the Exiv2 distribution.",
+  "index": false
+ },
+ {
+  "slug": "Eyevinn/test-adserver",
+  "path": "LICENSE",
+  "bytes": 572,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2021 Eyevinn Technology",
+  "index": false
+ },
+ {
+  "slug": "GetStream/Winds",
+  "path": "LICENSE",
+  "bytes": 1471,
+  "names": [],
+  "first": "Copyright 2018 Stream.io Inc",
+  "index": false
+ },
+ {
+  "slug": "GantMan/nsfw_model",
+  "path": "LICENSE.md",
+  "bytes": 1243,
+  "names": [
+   "MIT"
+  ],
+  "first": "This project contains third-party copyrighted material under different licenses.",
+  "index": false
+ },
+ {
+  "slug": "GodingWal/VoxTree",
+  "path": "LICENSE",
+  "bytes": 1188,
+  "names": [],
+  "first": "Copyright (c) 2026 Goding Dak Wal / VoxTree. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "GoogleChrome/workbox",
+  "path": "LICENSE",
+  "bytes": 1050,
+  "names": [],
+  "first": "Copyright 2018 Google LLC",
+  "index": false
+ },
+ {
+  "slug": "IABTechLab/AAMP",
+  "path": "LICENSE",
+  "bytes": 197,
+  "names": [],
+  "first": "This repository is a direfctory of Protocols and SDKs listed under AAMP initiati",
+  "index": false
+ },
+ {
+  "slug": "IDEA-Research/Motion-X",
+  "path": "LICENSE",
+  "bytes": 765,
+  "names": [],
+  "first": "License for Non-commercial Scientific Research Purposes",
+  "index": false
+ },
+ {
+  "slug": "JimThatcher/sport-streamer",
+  "path": "LICENSE.txt",
+  "bytes": 1066,
+  "names": [],
+  "first": "Copyright (c) 2022 Jim Thatcher",
+  "index": false
+ },
+ {
+  "slug": "JohannesBuchner/imagehash",
+  "path": "LICENSE",
+  "bytes": 1302,
+  "names": [],
+  "first": "Copyright (c) 2013-2022, Johannes Buchner",
+  "index": false
+ },
+ {
+  "slug": "KantaraInitiative/consent-receipt-v-next",
+  "path": "LICENSE.md",
+  "bytes": 1186,
+  "names": [],
+  "first": "# Kantara Initiative - Intellectual Property Notice",
+  "index": false
+ },
+ {
+  "slug": "LibraryOfCongress/concordia",
+  "path": "LICENSE.md",
+  "bytes": 1327,
+  "names": [
+   "CC0"
+  ],
+  "first": "As a work of the United States Government, this project is in the",
+  "index": false
+ },
+ {
+  "slug": "Meshcapade/SMPL_blender_addon",
+  "path": "LICENSE.md",
+  "bytes": 1057,
+  "names": [
+   "CC-BY",
+   "GPL"
+  ],
+  "first": "# License",
+  "index": true
+ },
+ {
+  "slug": "MontrealCorpusTools/Montreal-Forced-Aligner",
+  "path": "LICENSE",
+  "bytes": 1066,
+  "names": [],
+  "first": "Copyright (c) 2016 Montreal Corpus Tools",
+  "index": false
+ },
+ {
+  "slug": "MovieLabs/mddf",
+  "path": "LICENSE",
+  "bytes": 1144,
+  "names": [],
+  "first": "Copyright Motion Picture Laboratories, Inc. 2015 - 2020",
+  "index": false
+ },
+ {
+  "slug": "NVIDIA-AI-IOT/deepstream-occupancy-analytics",
+  "path": "LICENSE.md",
+  "bytes": 1085,
+  "names": [],
+  "first": "Copyright (c) 2019, NVIDIA CORPORATION. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "NVIDIA-NeMo/Guardrails",
+  "path": "LICENSE.md",
+  "bytes": 654,
+  "names": [
+   "APACHE"
+  ],
+  "first": "SPDX-FileCopyrightText: Copyright (c) 2023 NVIDIA CORPORATION & AFFILIATES. All ",
+  "index": false
+ },
+ {
+  "slug": "NVIDIA/MDL-SDK",
+  "path": "LICENSE.md",
+  "bytes": 1490,
+  "names": [],
+  "first": "Copyright (c) 2018-2026, NVIDIA CORPORATION. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "NatLibFi/Annif",
+  "path": "LICENSE.txt",
+  "bytes": 606,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2017-2025 University Of Helsinki (The National Library Of Finland)",
+  "index": false
+ },
+ {
+  "slug": "NatLibFi/Annif-client",
+  "path": "LICENSE.txt",
+  "bytes": 601,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2017 University Of Helsinki (The National Library Of Finland)",
+  "index": false
+ },
+ {
+  "slug": "NiklasJordan/meteoalarm",
+  "path": "LICENSE",
+  "bytes": 1179,
+  "names": [
+   "MIT"
+  ],
+  "first": "Unless otherwise specified, the contents of this repository are distributed",
+  "index": false
+ },
+ {
+  "slug": "NicolasHug/Surprise",
+  "path": "LICENSE.md",
+  "bytes": 1495,
+  "names": [],
+  "first": "Copyright (c) 2016, Nicolas Hug",
+  "index": false
+ },
+ {
+  "slug": "OCR-D/ocrd_all",
+  "path": "LICENSE",
+  "bytes": 1156,
+  "names": [],
+  "first": "Copyright \u00a9 2019 Stefan Weil",
+  "index": false
+ },
+ {
+  "slug": "Oberhauser-Dev/wrestling_scoreboard",
+  "path": "LICENSE.md",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright 2021 August Oberhauser",
+  "index": false
+ },
+ {
+  "slug": "OpenLightingProject/ola",
+  "path": "LICENCE",
+  "bytes": 539,
+  "names": [
+   "GPL",
+   "LGPL"
+  ],
+  "first": "Licencing Information for OLA",
+  "index": false
+ },
+ {
+  "slug": "Opendigitalradio/ODR-DabMux",
+  "path": "LICENCE",
+  "bytes": 1327,
+  "names": [
+   "APACHE",
+   "BSD"
+  ],
+  "first": "LICENSING",
+  "index": true
+ },
+ {
+  "slug": "Opendigitalradio/ODR-DabMod",
+  "path": "LICENCE",
+  "bytes": 968,
+  "names": [],
+  "first": "LICENSING",
+  "index": true
+ },
+ {
+  "slug": "Opendigitalradio/ODR-EncoderManager",
+  "path": "LICENCE",
+  "bytes": 674,
+  "names": [],
+  "first": "This file is part of ODR-EncoderManager.",
+  "index": false
+ },
+ {
+  "slug": "Opendigitalradio/ODR-PadEnc",
+  "path": "LICENCE",
+  "bytes": 976,
+  "names": [],
+  "first": "LICENSING",
+  "index": true
+ },
+ {
+  "slug": "Ramo212121/diyarbakir-sinema-ofisi",
+  "path": "LICENSE",
+  "bytes": 726,
+  "names": [],
+  "first": "Copyright (c) 2026 Ramazan Karahan and Diyarbak\u0131r Sinema Ofisi. All rights reser",
+  "index": false
+ },
+ {
+  "slug": "Reyanda/uknpm",
+  "path": "LICENSE",
+  "bytes": 64,
+  "names": [],
+  "first": "YEAR: 2026",
+  "index": false
+ },
+ {
+  "slug": "Rikorose/DeepFilterNet",
+  "path": "LICENSE",
+  "bytes": 495,
+  "names": [
+   "APACHE",
+   "MIT"
+  ],
+  "first": "## License",
+  "index": true
+ },
+ {
+  "slug": "RhetTbull/photosmeta",
+  "path": "LICENSE.md",
+  "bytes": 1040,
+  "names": [],
+  "first": "### License ###",
+  "index": false
+ },
+ {
+  "slug": "RyanDsilva/segue",
+  "path": "LICENSE",
+  "bytes": 1108,
+  "names": [],
+  "first": "Copyright \u00a9 2026 Ryan Rony Dsilva. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "SMPTE/st2021-4",
+  "path": "LICENSE.md",
+  "bytes": 269,
+  "names": [],
+  "first": "# LICENSE",
+  "index": true
+ },
+ {
+  "slug": "SMPTE/st2110-10",
+  "path": "LICENSE.md",
+  "bytes": 269,
+  "names": [],
+  "first": "# LICENSE",
+  "index": true
+ },
+ {
+  "slug": "SMPTE/st2110-30",
+  "path": "LICENSE.md",
+  "bytes": 269,
+  "names": [],
+  "first": "# LICENSE",
+  "index": true
+ },
+ {
+  "slug": "SageSELab/AidUI",
+  "path": "LICENSE",
+  "bytes": 1062,
+  "names": [],
+  "first": "Copyright <2023> <SageSELab>",
+  "index": false
+ },
+ {
+  "slug": "Samsung/rlottie",
+  "path": "COPYING",
+  "bytes": 690,
+  "names": [
+   "MIT"
+  ],
+  "first": "Licensing",
+  "index": true
+ },
+ {
+  "slug": "SigmaHQ/sigma",
+  "path": "LICENSE",
+  "bytes": 384,
+  "names": [],
+  "first": "# Licenses",
+  "index": true
+ },
+ {
+  "slug": "SvFuentes19864/jack-rostro-animatronico",
+  "path": "LICENSE",
+  "bytes": 1493,
+  "names": [],
+  "first": "Licencia de uso del c\u00f3digo del proyecto \"Rostro animatr\u00f3nico Jack\"",
+  "index": false
+ },
+ {
+  "slug": "TravisWheelerLab/DIPLOMAT",
+  "path": "LICENSE",
+  "bytes": 1452,
+  "names": [],
+  "first": "Copyright 2020 AUTHORS",
+  "index": false
+ },
+ {
+  "slug": "Tracktion/tracktion_engine",
+  "path": "LICENSE.md",
+  "bytes": 748,
+  "names": [
+   "GPL"
+  ],
+  "first": "# tracktion_engine license",
+  "index": false
+ },
+ {
+  "slug": "TryGhost/Ghost",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "names": [],
+  "first": "Copyright (c) 2013-2026 Ghost Foundation",
+  "index": false
+ },
+ {
+  "slug": "TuomoKu/SPX-GC",
+  "path": "LICENSE.txt",
+  "bytes": 1077,
+  "names": [],
+  "first": "Copyright (c) 2020- Tuomo Kulomaa <tuomo@softpix.io>",
+  "index": false
+ },
+ {
+  "slug": "UB-Mannheim/spacyopentapioca",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "names": [],
+  "first": "Copyright 2021 Universit\u00e4tsbibliothek Mannheim",
+  "index": false
+ },
+ {
+  "slug": "VROOM-Project/vroom",
+  "path": "LICENSE",
+  "bytes": 1296,
+  "names": [],
+  "first": "Copyright (c) 2015-2025, Julien Coupey",
+  "index": false
+ },
+ {
+  "slug": "VinAIResearch/CPM",
+  "path": "LICENSE",
+  "bytes": 1492,
+  "names": [],
+  "first": "Copyright (c) 2021, VinAI. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "WWBN/AVideo",
+  "path": "LICENSE",
+  "bytes": 1155,
+  "names": [],
+  "first": "Copyright (c) 2002 JSON.org",
+  "index": false
+ },
+ {
+  "slug": "YanjieZe/GMR",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "names": [],
+  "first": "Copyright 2025 Yanjieze",
+  "index": false
+ },
+ {
+  "slug": "ZeitOnline/wahltrend",
+  "path": "LICENSE.md",
+  "bytes": 1499,
+  "names": [],
+  "first": "Copyright (c) 2021, ZEIT ONLINE GmbH",
+  "index": false
+ },
+ {
+  "slug": "acoustid/acoustid-server",
+  "path": "LICENSE",
+  "bytes": 1059,
+  "names": [],
+  "first": "Copyright (c) 2011 Lukas Lalinsky",
+  "index": false
+ },
+ {
+  "slug": "adobe/trustmark",
+  "path": "LICENSE",
+  "bytes": 1218,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright 2023 Adobe",
+  "index": false
+ },
+ {
+  "slug": "aegitox/aegitox",
+  "path": "LICENSE",
+  "bytes": 998,
+  "names": [],
+  "first": "Copyright (c) 2025-2026 Aegitox. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "aimabel-ai/esrs-xbrl-parser",
+  "path": "LICENSE",
+  "bytes": 746,
+  "names": [],
+  "first": "Copyright 2024 The Climate Action Agency AB",
+  "index": false
+ },
+ {
+  "slug": "alvr-org/ALVR",
+  "path": "LICENSE",
+  "bytes": 1093,
+  "names": [],
+  "first": "Copyright (c) 2018-2019 polygraphene",
+  "index": false
+ },
+ {
+  "slug": "archivesspace/archivesspace",
+  "path": "COPYING",
+  "bytes": 748,
+  "names": [],
+  "first": "Copyright 2012 New York University, the Regents of the University",
+  "index": false
+ },
+ {
+  "slug": "ascmitc/mhl",
+  "path": "LICENSE.md",
+  "bytes": 1046,
+  "names": [],
+  "first": "Copyright (c) 2020 ASC",
+  "index": false
+ },
+ {
+  "slug": "atharvabankarsound/Gesture-foley",
+  "path": "LICENSE",
+  "bytes": 1089,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2026 Atharva Bankar. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "aws-samples/amazon-transcribe-comprehend-podcast",
+  "path": "LICENSE",
+  "bytes": 931,
+  "names": [],
+  "first": "Copyright 2018 Amazon.com, Inc. or its affiliates. All Rights Reserved.",
+  "index": false
+ },
+ {
+  "slug": "baxtree/subaligner",
+  "path": "LICENSE",
+  "bytes": 1074,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2019-present Xi Bai",
+  "index": false
+ },
+ {
+  "slug": "basecamp/fizzy",
+  "path": "LICENSE.md",
+  "bytes": 1439,
+  "names": [],
+  "first": "# O'Saasy License Agreement",
+  "index": false
+ },
+ {
+  "slug": "bbc/audio-orchestrator",
+  "path": "LICENSE",
+  "bytes": 661,
+  "names": [],
+  "first": "Audio Orchestrator",
+  "index": false
+ },
+ {
+  "slug": "bbc/storyplayer",
+  "path": "LICENSE",
+  "bytes": 613,
+  "names": [],
+  "first": "StoryPlayer is free software: you can redistribute it and/or modify",
+  "index": false
+ },
+ {
+  "slug": "biglocalnews/civic-scraper",
+  "path": "LICENSE",
+  "bytes": 553,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2020 Big Local News",
+  "index": false
+ },
+ {
+  "slug": "blackbeardred/props-inventory",
+  "path": "LICENSE",
+  "bytes": 692,
+  "names": [],
+  "first": "Copyright \u00a9 2026 Arjun Allen Bhatkhande, doing business as Propolis.",
+  "index": false
+ },
+ {
+  "slug": "blendogames/filmfester",
+  "path": "LICENSE.md",
+  "bytes": 853,
+  "names": [],
+  "first": "\ufeffCopyright (c) 2020 Blendo Games",
+  "index": false
+ },
+ {
+  "slug": "bminixhofer/nlprule",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any",
+  "index": false
+ },
+ {
+  "slug": "bsm/openrtb",
+  "path": "LICENSE",
+  "bytes": 1199,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2015 Black Square Media Ltd. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "catachresis-colloquium/Reflexive-Choreographic-Studio",
+  "path": "LICENSE",
+  "bytes": 605,
+  "names": [
+   "CC-BY",
+   "MPL"
+  ],
+  "first": "Reflexive AI Studio licensing policy",
+  "index": false
+ },
+ {
+  "slug": "cbs228/sameold",
+  "path": "LICENSE-MIT",
+  "bytes": 1052,
+  "names": [],
+  "first": "Copyright (c) 2019 Colin S.",
+  "index": false
+ },
+ {
+  "slug": "changjun7539-maker/MangaTransStudio",
+  "path": "LICENSE.txt",
+  "bytes": 1290,
+  "names": [
+   "LGPL"
+  ],
+  "first": "Manga Trans Studio",
+  "index": false
+ },
+ {
+  "slug": "clappr/clappr",
+  "path": "LICENSE",
+  "bytes": 1492,
+  "names": [],
+  "first": "Copyright (c) 2014, Globo.com Player authors. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "comScore/ComScore-iOS-watchOS-tvOS",
+  "path": "LICENSE",
+  "bytes": 154,
+  "names": [],
+  "first": "Please refer to the license agreement document on the following URL",
+  "index": false
+ },
+ {
+  "slug": "comScore/ComScore-Android",
+  "path": "LICENSE",
+  "bytes": 145,
+  "names": [],
+  "first": "Please refer to the license agreement document on the following URL",
+  "index": false
+ },
+ {
+  "slug": "comScore/Comscore-Swift-Package-Manager",
+  "path": "LICENSE",
+  "bytes": 154,
+  "names": [],
+  "first": "Please refer to the license agreement document on the following URL",
+  "index": false
+ },
+ {
+  "slug": "conre3/pesqEle",
+  "path": "LICENSE",
+  "bytes": 37,
+  "names": [],
+  "first": "YEAR: 2017",
+  "index": false
+ },
+ {
+  "slug": "coralproject/talk",
+  "path": "LICENSE",
+  "bytes": 552,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2025 Vox Media, Inc",
+  "index": false
+ },
+ {
+  "slug": "cpdt/gdtf-rs",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "names": [],
+  "first": "Copyright 2026 Tom Barham",
+  "index": false
+ },
+ {
+  "slug": "crewAIInc/crewAI",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "names": [],
+  "first": "Copyright (c) 2025 crewAI, Inc.",
+  "index": false
+ },
+ {
+  "slug": "cta-wave/device-observation-framework",
+  "path": "LICENSE",
+  "bytes": 1013,
+  "names": [
+   "APACHE"
+  ],
+  "first": "The Software is provided to you by the Licensor under the License, as defined be",
+  "index": false
+ },
+ {
+  "slug": "cube-js/cube",
+  "path": "LICENSE",
+  "bytes": 254,
+  "names": [
+   "APACHE",
+   "MIT"
+  ],
+  "first": "Source code in this repository is covered by one of two licenses: (i) the",
+  "index": false
+ },
+ {
+  "slug": "d3/d3",
+  "path": "LICENSE",
+  "bytes": 731,
+  "names": [],
+  "first": "Copyright 2010-2026 Mike Bostock",
+  "index": false
+ },
+ {
+  "slug": "dailymotion/vast-client-js",
+  "path": "LICENSE",
+  "bytes": 1084,
+  "names": [],
+  "first": "Copyright (c) 2013 Olivier Poitrey <rs@dailymotion.com>",
+  "index": false
+ },
+ {
+  "slug": "dfrg/swash",
+  "path": "LICENSE-MIT",
+  "bytes": 1054,
+  "names": [],
+  "first": "Copyright (c) 2020 Chad Brokaw",
+  "index": false
+ },
+ {
+  "slug": "digimarc-corp/c2pa-content-credentials-extension",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "names": [],
+  "first": "Copyright (c) 2023 Digimarc\u202fCorporation",
+  "index": false
+ },
+ {
+  "slug": "dobiadi/bot-detect",
+  "path": "LICENSE",
+  "bytes": 1054,
+  "names": [],
+  "first": "Copyright (c) 2023 Adam Dobos",
+  "index": false
+ },
+ {
+  "slug": "duckdb/duckdb",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "names": [],
+  "first": "Copyright 2018-2026 Stichting DuckDB Foundation",
+  "index": false
+ },
+ {
+  "slug": "duckduckgo/tracker-blocklists",
+  "path": "LICENSE",
+  "bytes": 250,
+  "names": [
+   "CC-BY"
+  ],
+  "first": "Copyright 2022 Duck Duck Go, Inc.",
+  "index": false
+ },
+ {
+  "slug": "duckduckgo/tracker-radar",
+  "path": "LICENSE",
+  "bytes": 251,
+  "names": [
+   "CC-BY"
+  ],
+  "first": "Copyright 2020 Duck Duck Go, Inc.",
+  "index": false
+ },
+ {
+  "slug": "ebu/smpte2110-analyzer",
+  "path": "LICENSE.md",
+  "bytes": 567,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2017 EBU Technology & Innovation",
+  "index": false
+ },
+ {
+  "slug": "eeveetza/Py1812",
+  "path": "LICENSE",
+  "bytes": 835,
+  "names": [],
+  "first": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,",
+  "index": false
+ },
+ {
+  "slug": "eeveetza/p1546",
+  "path": "LICENSE",
+  "bytes": 838,
+  "names": [],
+  "first": "\ufeffTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,",
+  "index": false
+ },
+ {
+  "slug": "eeveetza/p452",
+  "path": "LICENSE",
+  "bytes": 835,
+  "names": [],
+  "first": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,",
+  "index": false
+ },
+ {
+  "slug": "ecmwf/eccodes",
+  "path": "COPYING",
+  "bytes": 7,
+  "names": [],
+  "first": "LICENSE",
+  "index": true
+ },
+ {
+  "slug": "eliem08/likeness-license",
+  "path": "LICENSE",
+  "bytes": 697,
+  "names": [],
+  "first": "Copyright (c) 2026 eliem08. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "eu-digital-identity-wallet/av-doc-technical-specification",
+  "path": "LICENSE",
+  "bytes": 227,
+  "names": [],
+  "first": "The European Age Verification Solution technical specification \u00a9 2025",
+  "index": false
+ },
+ {
+  "slug": "eurofurence/fursuit-reg-tool",
+  "path": "LICENSE.md",
+  "bytes": 1093,
+  "names": [],
+  "first": "Copyright (c) 2026 Eurofurence e.V.",
+  "index": false
+ },
+ {
+  "slug": "faustomorales/pdqhash-python",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright (c) 2019 Fausto Morales",
+  "index": false
+ },
+ {
+  "slug": "fhamborg/NewsMTSC",
+  "path": "LICENSE",
+  "bytes": 1394,
+  "names": [],
+  "first": "This project uses code from various projects, who may have their own license or ",
+  "index": false
+ },
+ {
+  "slug": "frab/frab",
+  "path": "LICENSE",
+  "bytes": 1198,
+  "names": [],
+  "first": "Note that Kalua depends on and bundles software that might be",
+  "index": false
+ },
+ {
+  "slug": "freelawproject/juriscraper",
+  "path": "LICENSE",
+  "bytes": 1299,
+  "names": [],
+  "first": "Copyright (c) 2009, Free Law Project",
+  "index": false
+ },
+ {
+  "slug": "futzu/threefive",
+  "path": "LICENSE",
+  "bytes": 1074,
+  "names": [],
+  "first": "Copyright (c) 2018 The Python Packaging Authority",
+  "index": false
+ },
+ {
+  "slug": "getredash/redash",
+  "path": "LICENSE",
+  "bytes": 1320,
+  "names": [],
+  "first": "Copyright (c) 2013-2020, Arik Fraimovich.",
+  "index": false
+ },
+ {
+  "slug": "git-artes/gr-isdbt",
+  "path": "LICENSE",
+  "bytes": 973,
+  "names": [],
+  "first": "Copyright 2015-2025",
+  "index": false
+ },
+ {
+  "slug": "ghedo/loudgain",
+  "path": "COPYING",
+  "bytes": 1327,
+  "names": [],
+  "first": "Copyright (c) 2014, Alessandro Ghedini <alessandro@ghedini.me>",
+  "index": false
+ },
+ {
+  "slug": "godotengine/godot",
+  "path": "LICENSE.txt",
+  "bytes": 1149,
+  "names": [],
+  "first": "Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).",
+  "index": false
+ },
+ {
+  "slug": "google/woff2",
+  "path": "LICENSE",
+  "bytes": 1071,
+  "names": [],
+  "first": "Copyright (c) 2013-2017 by the WOFF2 Authors.",
+  "index": false
+ },
+ {
+  "slug": "googlefonts/fontations",
+  "path": "LICENSE-MIT",
+  "bytes": 1065,
+  "names": [],
+  "first": "Copyright (c) 2019 Fontations Developers",
+  "index": false
+ },
+ {
+  "slug": "gorules/zen",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright 2023 GoRules.io",
+  "index": false
+ },
+ {
+  "slug": "grizzlypeak3d/DJV",
+  "path": "LICENSE.txt",
+  "bytes": 1482,
+  "names": [],
+  "first": "Copyright Contributors to the DJV project.",
+  "index": false
+ },
+ {
+  "slug": "guardian/frontend",
+  "path": "LICENSE",
+  "bytes": 723,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2015-2020 Guardian News & Media Ltd",
+  "index": false
+ },
+ {
+  "slug": "haoheliu/versatile_audio_super_resolution",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "names": [],
+  "first": "Copyright (c) 2012-2023 Scott Chacon and others",
+  "index": false
+ },
+ {
+  "slug": "h3r2tic/dolly",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any",
+  "index": false
+ },
+ {
+  "slug": "harfbuzz/harfbuzzjs",
+  "path": "LICENSE",
+  "bytes": 1079,
+  "names": [],
+  "first": "Copyright (c) 2019-2026 The harfbuzzjs project authors",
+  "index": false
+ },
+ {
+  "slug": "hoene/libmysofa",
+  "path": "LICENSE",
+  "bytes": 1453,
+  "names": [],
+  "first": "Copyright (c) 2016-2017, Symonics GmbH, Christian Hoene",
+  "index": false
+ },
+ {
+  "slug": "huertatipografica/teclado-Guarani",
+  "path": "LICENSE.md",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a",
+  "index": false
+ },
+ {
+  "slug": "idaholab/Malcolm",
+  "path": "LICENSE.txt",
+  "bytes": 865,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2026 Battelle Energy Alliance, LLC",
+  "index": false
+ },
+ {
+  "slug": "iluvcapra/pycmx",
+  "path": "LICENSE",
+  "bytes": 1056,
+  "names": [],
+  "first": "Copyright (c) 2026 Jamie Hardt.",
+  "index": false
+ },
+ {
+  "slug": "ina-foss/amalia.js",
+  "path": "LICENSE",
+  "bytes": 1096,
+  "names": [],
+  "first": "Copyright (c) 2015-2023 Institut National de l'Audiovisuel, INA",
+  "index": false
+ },
+ {
+  "slug": "iory/labanotation",
+  "path": "LICENSE",
+  "bytes": 1058,
+  "names": [],
+  "first": "Copyright (c) 2020 Iori Yanokura.",
+  "index": false
+ },
+ {
+  "slug": "iptc/python-newsmlg2",
+  "path": "LICENSE",
+  "bytes": 1114,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2021 International Press Telecommunications Council (IPTC)",
+  "index": false
+ },
+ {
+  "slug": "iptc/sports-newscodes",
+  "path": "LICENSE",
+  "bytes": 444,
+  "names": [
+   "CC-BY"
+  ],
+  "first": "Copyright (c) 2016 IPTC",
+  "index": false
+ },
+ {
+  "slug": "iptc/sportsml-python",
+  "path": "LICENSE",
+  "bytes": 1114,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2018 International Press Telecommunications Council (IPTC)",
+  "index": false
+ },
+ {
+  "slug": "jarikomppa/soloud",
+  "path": "LICENSE",
+  "bytes": 1170,
+  "names": [
+   "ZLIB"
+  ],
+  "first": "SoLoud contains various third party libraries which vary in licenses,",
+  "index": false
+ },
+ {
+  "slug": "jiixyj/libebur128",
+  "path": "COPYING",
+  "bytes": 1059,
+  "names": [],
+  "first": "Copyright (c) 2011 Jan Kokem\u00fcller",
+  "index": false
+ },
+ {
+  "slug": "jorgedoiany/film-tax-credit-agent",
+  "path": "LICENSE",
+  "bytes": 817,
+  "names": [],
+  "first": "Copyright (c) 2026 Jorge Doiany Peguero Almonte. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "juliuste/wahlrecht",
+  "path": "LICENSE",
+  "bytes": 730,
+  "names": [],
+  "first": "Copyright (c) 2018, Julius Tens",
+  "index": false
+ },
+ {
+  "slug": "jwagner/smartcrop.js",
+  "path": "LICENSE",
+  "bytes": 1056,
+  "names": [],
+  "first": "Copyright (c) 2016 Jonas Wagner",
+  "index": false
+ },
+ {
+  "slug": "kjhealy/nycsets",
+  "path": "LICENSE",
+  "bytes": 42,
+  "names": [],
+  "first": "YEAR: 2026",
+  "index": false
+ },
+ {
+  "slug": "kraboo-labs/dsa-data",
+  "path": "LICENSE",
+  "bytes": 466,
+  "names": [
+   "CC-BY",
+   "MIT"
+  ],
+  "first": "The data in this repository is licensed under",
+  "index": false
+ },
+ {
+  "slug": "leev/ngx_http_geoip2_module",
+  "path": "LICENSE",
+  "bytes": 1311,
+  "names": [],
+  "first": "Copyright (c) 2014, Lee Valentine <lee@leev.net>",
+  "index": false
+ },
+ {
+  "slug": "ledger/ledger",
+  "path": "LICENSE.md",
+  "bytes": 1492,
+  "names": [],
+  "first": "Copyright (c) 2003-2025, John Wiegley.  All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "leomccormack/Spatial_Audio_Framework",
+  "path": "LICENSE.md",
+  "bytes": 1202,
+  "names": [
+   "BSD",
+   "GPL",
+   "ISC",
+   "MIT"
+  ],
+  "first": "# Spatial_Audio_Framework License",
+  "index": false
+ },
+ {
+  "slug": "lianemeth/bandrehearsal",
+  "path": "LICENSE",
+  "bytes": 0,
+  "names": [],
+  "first": "",
+  "index": false
+ },
+ {
+  "slug": "lightning-js/blits",
+  "path": "COPYING",
+  "bytes": 9,
+  "names": [],
+  "first": "./LICENSE",
+  "index": false
+ },
+ {
+  "slug": "linebender/resvg",
+  "path": "LICENSE-MIT",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright 2017 the Resvg Authors",
+  "index": false
+ },
+ {
+  "slug": "lmparppei/Beat",
+  "path": "LICENSE.md",
+  "bytes": 507,
+  "names": [],
+  "first": "This program is free software: you can redistribute it and/or modify",
+  "index": false
+ },
+ {
+  "slug": "macchant/Riffdeck",
+  "path": "LICENSE",
+  "bytes": 350,
+  "names": [
+   "MIT"
+  ],
+  "first": "### Repository Checklist",
+  "index": false
+ },
+ {
+  "slug": "mapillary/OpenSfM",
+  "path": "LICENSE",
+  "bytes": 1292,
+  "names": [],
+  "first": "Copyright (c) 2014, mapillary",
+  "index": false
+ },
+ {
+  "slug": "markmcconnell/mai",
+  "path": "LICENSE",
+  "bytes": 1494,
+  "names": [],
+  "first": "Copyright 2018 Mark Anthony McConnell <msg-mai@markmcconnell.us>",
+  "index": false
+ },
+ {
+  "slug": "martineastwood/penaltyblog",
+  "path": "LICENCE",
+  "bytes": 1055,
+  "names": [],
+  "first": "Copyright 2021 Martin Eastwood",
+  "index": false
+ },
+ {
+  "slug": "mbloch/mapshaper",
+  "path": "LICENSE",
+  "bytes": 227,
+  "names": [
+   "MPL"
+  ],
+  "first": "Copyright (c) 2026, Matthew Bloch",
+  "index": false
+ },
+ {
+  "slug": "maxmind/MaxMind-DB",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "index": false
+ },
+ {
+  "slug": "medusajs/medusa",
+  "path": "LICENSE",
+  "bytes": 1402,
+  "names": [
+   "MIT"
+  ],
+  "first": "Except for the Enterprise Edition materials identified in",
+  "index": false
+ },
+ {
+  "slug": "maxmind/mmdbinspect",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "index": false
+ },
+ {
+  "slug": "maxmind/mm-geofeed-verifier",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "index": false
+ },
+ {
+  "slug": "maxmind/mmdbwriter",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any person obtaining a copy of",
+  "index": false
+ },
+ {
+  "slug": "meilisearch/meilisearch",
+  "path": "LICENSE",
+  "bytes": 468,
+  "names": [
+   "MIT"
+  ],
+  "first": "# License",
+  "index": true
+ },
+ {
+  "slug": "microsoft/PyRIT",
+  "path": "LICENSE",
+  "bytes": 1074,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) Microsoft Corporation.",
+  "index": false
+ },
+ {
+  "slug": "microsoft/XLIFF2-Object-Model",
+  "path": "LICENSE.txt",
+  "bytes": 1122,
+  "names": [
+   "MIT"
+  ],
+  "first": "XLIFF-2.0-Object-Model",
+  "index": false
+ },
+ {
+  "slug": "mike-ady/Stenokey",
+  "path": "LICENSE.txt",
+  "bytes": 219,
+  "names": [
+   "GPL"
+  ],
+  "first": "Except for the firmware and electrical schematic, the project is licensed",
+  "index": false
+ },
+ {
+  "slug": "minvws/gfmodules-pseudoniemendienst-stub",
+  "path": "LICENSE.md",
+  "bytes": 439,
+  "names": [
+   "CC0"
+  ],
+  "first": "# License",
+  "index": true
+ },
+ {
+  "slug": "muxinc/media-chrome",
+  "path": "LICENSE",
+  "bytes": 1053,
+  "names": [],
+  "first": "Copyright (c) 2020 Mux, Inc.",
+  "index": false
+ },
+ {
+  "slug": "myshell-ai/OpenVoice",
+  "path": "LICENSE",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright 2024 MyShell.ai",
+  "index": false
+ },
+ {
+  "slug": "mypaint/libmypaint",
+  "path": "COPYING",
+  "bytes": 792,
+  "names": [],
+  "first": "libmypaint - The MyPaint Brush Library",
+  "index": false
+ },
+ {
+  "slug": "nco/nco",
+  "path": "LICENSE",
+  "bytes": 769,
+  "names": [
+   "BSD"
+  ],
+  "first": "All source code created by the NCO project and distributed with NCO is",
+  "index": false
+ },
+ {
+  "slug": "netarchivesuite/netarchivesuite",
+  "path": "LICENSE.txt",
+  "bytes": 816,
+  "names": [
+   "LGPL"
+  ],
+  "first": "Netarchivesuite",
+  "index": false
+ },
+ {
+  "slug": "newsdev/archieml-js",
+  "path": "LICENSE",
+  "bytes": 577,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2015 The New York Times Company",
+  "index": false
+ },
+ {
+  "slug": "newsdev/elex",
+  "path": "LICENSE",
+  "bytes": 585,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2018 The New York Times Company and NPR.",
+  "index": false
+ },
+ {
+  "slug": "newsdev/ai2html",
+  "path": "LICENSE.md",
+  "bytes": 582,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2011-2021 The New York Times Company",
+  "index": false
+ },
+ {
+  "slug": "newsdev/archieml.org",
+  "path": "LICENSE",
+  "bytes": 577,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2015 The New York Times Company",
+  "index": false
+ },
+ {
+  "slug": "nflverse/nflfastR",
+  "path": "LICENSE",
+  "bytes": 57,
+  "names": [],
+  "first": "YEAR: 2020",
+  "index": false
+ },
+ {
+  "slug": "nflverse/nflreadr",
+  "path": "LICENSE",
+  "bytes": 46,
+  "names": [],
+  "first": "YEAR: 2021",
+  "index": false
+ },
+ {
+  "slug": "nprapps/pym.js",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "names": [],
+  "first": "Copyright (c) 2014 NPR",
+  "index": false
+ },
+ {
+  "slug": "nyousefi/Fountain",
+  "path": "LICENSE",
+  "bytes": 1082,
+  "names": [],
+  "first": "Copyright (c) 2012 Nima Yousefi & John August",
+  "index": false
+ },
+ {
+  "slug": "observablehq/framework",
+  "path": "LICENSE",
+  "bytes": 735,
+  "names": [],
+  "first": "Copyright 2023-2024 Observable, Inc.",
+  "index": false
+ },
+ {
+  "slug": "observablehq/plot",
+  "path": "LICENSE",
+  "bytes": 735,
+  "names": [],
+  "first": "Copyright 2020-2025 Observable, Inc.",
+  "index": false
+ },
+ {
+  "slug": "o3de/o3de",
+  "path": "LICENSE.txt",
+  "bytes": 1475,
+  "names": [
+   "APACHE",
+   "MIT"
+  ],
+  "first": "OPEN 3D ENGINE LICENSING",
+  "index": false
+ },
+ {
+  "slug": "okfn-brasil/serenata-de-amor",
+  "path": "LICENSE",
+  "bytes": 1064,
+  "names": [],
+  "first": "Copyright (c) 2017 Data Science Brigade",
+  "index": false
+ },
+ {
+  "slug": "ondyari/FaceForensics",
+  "path": "LICENSE",
+  "bytes": 1142,
+  "names": [],
+  "first": "Copyright 2018",
+  "index": false
+ },
+ {
+  "slug": "open-oni/open-oni",
+  "path": "LICENSE",
+  "bytes": 573,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2015 Open Online Newspaper Initiative",
+  "index": false
+ },
+ {
+  "slug": "openaustralia/morph-cli",
+  "path": "LICENSE.txt",
+  "bytes": 1081,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2014 OpenAustralia Foundation",
+  "index": false
+ },
+ {
+  "slug": "opencivicdata/scrapers-ca",
+  "path": "LICENSE",
+  "bytes": 1058,
+  "names": [],
+  "first": "Copyright (c) 2013 Open North Inc.",
+  "index": false
+ },
+ {
+  "slug": "openownership/lib-cove-bods",
+  "path": "LICENSE",
+  "bytes": 990,
+  "names": [],
+  "first": "Cove - COnvert Validate & Explore",
+  "index": false
+ },
+ {
+  "slug": "openpreserve/jhove",
+  "path": "LICENSE",
+  "bytes": 880,
+  "names": [],
+  "first": "JHOVE - JSTOR/Harvard Object Validation Environment",
+  "index": false
+ },
+ {
+  "slug": "openpreserve/fido",
+  "path": "LICENSE.txt",
+  "bytes": 616,
+  "names": [
+   "APACHE"
+  ],
+  "first": "FIDO: Format Identifier for Digital Objects",
+  "index": false
+ },
+ {
+  "slug": "opensanctions/zavod",
+  "path": "LICENSE",
+  "bytes": 1065,
+  "names": [],
+  "first": "Copyright (c) 2022, Friedrich Lindenberg",
+  "index": false
+ },
+ {
+  "slug": "overte-org/overte",
+  "path": "LICENSE",
+  "bytes": 920,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2013-2019, High Fidelity, Inc.",
+  "index": false
+ },
+ {
+  "slug": "overvale/Textplay",
+  "path": "LICENSE",
+  "bytes": 1495,
+  "names": [],
+  "first": "TEXTPLAY LICENSE",
+  "index": false
+ },
+ {
+  "slug": "p55d2k/thegist",
+  "path": "LICENSE",
+  "bytes": 1050,
+  "names": [],
+  "first": "Copyright (c) 2025 p55d2k",
+  "index": false
+ },
+ {
+  "slug": "paulrosen/abcjs",
+  "path": "LICENSE.md",
+  "bytes": 1135,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2009-2026 Paul Rosen and Gregory Dyke",
+  "index": false
+ },
+ {
+  "slug": "petercpark/The_Uni",
+  "path": "LICENSE.txt",
+  "bytes": 211,
+  "names": [
+   "CC-BY"
+  ],
+  "first": "Copyright \u00a9 2021 StenoKeyboards",
+  "index": false
+ },
+ {
+  "slug": "pixiv/three-vrm",
+  "path": "LICENSE",
+  "bytes": 1072,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2019-2026 pixiv Inc.",
+  "index": false
+ },
+ {
+  "slug": "playcanvas/engine",
+  "path": "LICENSE",
+  "bytes": 1064,
+  "names": [],
+  "first": "Copyright (c) 2011-2026 PlayCanvas Ltd.",
+  "index": false
+ },
+ {
+  "slug": "playcanvas/supersplat",
+  "path": "LICENSE",
+  "bytes": 1064,
+  "names": [],
+  "first": "Copyright (c) 2011-2026 PlayCanvas Ltd.",
+  "index": false
+ },
+ {
+  "slug": "polarch/JSAmbisonics",
+  "path": "LICENSE",
+  "bytes": 1487,
+  "names": [],
+  "first": "Copyright (c) 2016, Archontis Politis",
+  "index": false
+ },
+ {
+  "slug": "policykit/policykit",
+  "path": "LICENSE.md",
+  "bytes": 1050,
+  "names": [],
+  "first": "Copyright 2020 Amy Zhang",
+  "index": false
+ },
+ {
+  "slug": "projectblacklight/blacklight",
+  "path": "LICENSE",
+  "bytes": 788,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2008-2016 Rector and Visitors of the University of Virginia, The Board",
+  "index": false
+ },
+ {
+  "slug": "prof-spock/LilypondToBandVideoConverter",
+  "path": "LICENSE.txt",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright 2018, Dr. Thomas Tensi",
+  "index": false
+ },
+ {
+  "slug": "pysentimiento/pysentimiento",
+  "path": "LICENSE.md",
+  "bytes": 338,
+  "names": [],
+  "first": "# License",
+  "index": true
+ },
+ {
+  "slug": "pwinckles/rocfl",
+  "path": "LICENSE-MIT",
+  "bytes": 1057,
+  "names": [],
+  "first": "Copyright (c) 2020 Peter Winckles",
+  "index": false
+ },
+ {
+  "slug": "rafaelcaricio/scte35",
+  "path": "LICENSE",
+  "bytes": 1058,
+  "names": [],
+  "first": "Copyright \u00a9 2022 Rafael Caricio",
+  "index": false
+ },
+ {
+  "slug": "rclone/rclone",
+  "path": "COPYING",
+  "bytes": 1095,
+  "names": [],
+  "first": "Copyright (C) 2012 by Nick Craig-Wood http://www.craig-wood.com/nick/",
+  "index": false
+ },
+ {
+  "slug": "rdkcentral/Lightning",
+  "path": "COPYING",
+  "bytes": 7,
+  "names": [],
+  "first": "LICENSE",
+  "index": true
+ },
+ {
+  "slug": "rdkcentral/rdkservices",
+  "path": "COPYING",
+  "bytes": 7,
+  "names": [],
+  "first": "LICENSE",
+  "index": true
+ },
+ {
+  "slug": "rdkcentral/Thunder",
+  "path": "COPYING",
+  "bytes": 7,
+  "names": [],
+  "first": "LICENSE",
+  "index": true
+ },
+ {
+  "slug": "rdkcentral/Lightning-SDK",
+  "path": "COPYING",
+  "bytes": 7,
+  "names": [],
+  "first": "LICENSE",
+  "index": true
+ },
+ {
+  "slug": "rdkcentral/ThunderJS",
+  "path": "COPYING",
+  "bytes": 7,
+  "names": [],
+  "first": "LICENSE",
+  "index": true
+ },
+ {
+  "slug": "resend/react-email",
+  "path": "LICENSE.md",
+  "bytes": 1059,
+  "names": [],
+  "first": "Copyright 2024 Plus Five Five, Inc",
+  "index": false
+ },
+ {
+  "slug": "rokudev/automated-channel-testing",
+  "path": "LICENSE",
+  "bytes": 585,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Roku Automated Channel Testing",
+  "index": false
+ },
+ {
+  "slug": "ryanginn/rds-master",
+  "path": "LICENSE.md",
+  "bytes": 746,
+  "names": [],
+  "first": "RDS Master Open Source RDS Encoder",
+  "index": false
+ },
+ {
+  "slug": "sahana/eden",
+  "path": "LICENSE",
+  "bytes": 1075,
+  "names": [],
+  "first": "Copyright (c) 2009-2026 Sahana Software Foundation",
+  "index": false
+ },
+ {
+  "slug": "sammdot/plover-maajik",
+  "path": "LICENSE",
+  "bytes": 1095,
+  "names": [],
+  "first": "Copyright (c) 2022 Sammi de Guzman, Samuel Lo, and MaaJik contributors",
+  "index": false
+ },
+ {
+  "slug": "salesforce/Merlion",
+  "path": "LICENSE",
+  "bytes": 1482,
+  "names": [],
+  "first": "Copyright (c) 2021, Salesforce.com, Inc.",
+  "index": false
+ },
+ {
+  "slug": "salesforce/BLIP",
+  "path": "LICENSE.txt",
+  "bytes": 1482,
+  "names": [],
+  "first": "Copyright (c) 2022, Salesforce.com, Inc.",
+  "index": false
+ },
+ {
+  "slug": "sandflow/imscJS",
+  "path": "LICENSE",
+  "bytes": 1322,
+  "names": [],
+  "first": "Copyright (c) 2016, Pierre-Anthony Lemieux (pal@sandflow.com)",
+  "index": false
+ },
+ {
+  "slug": "sandflow/imscHRM",
+  "path": "LICENSE.txt",
+  "bytes": 1242,
+  "names": [],
+  "first": "Redistribution and use in source and binary forms, with or without",
+  "index": false
+ },
+ {
+  "slug": "sandflow/regxmllib",
+  "path": "LICENSE.txt",
+  "bytes": 1317,
+  "names": [],
+  "first": "Copyright (c) Pierre-Anthony Lemieux (pal@palemieux.com)",
+  "index": false
+ },
+ {
+  "slug": "sandflow/ttconv",
+  "path": "LICENSE.txt",
+  "bytes": 1287,
+  "names": [],
+  "first": "Copyright (c) 2020, Sandflow Consulting LLC",
+  "index": false
+ },
+ {
+  "slug": "sbosio/rla-es",
+  "path": "LICENSE.md",
+  "bytes": 991,
+  "names": [
+   "GPL",
+   "LGPL",
+   "MPL"
+  ],
+  "first": "# Licencia",
+  "index": false
+ },
+ {
+  "slug": "serge-community/serge",
+  "path": "LICENSE",
+  "bytes": 185,
+  "names": [],
+  "first": "LICENSE INFORMATION",
+  "index": true
+ },
+ {
+  "slug": "servo/font-kit",
+  "path": "LICENSE-MIT",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any",
+  "index": false
+ },
+ {
+  "slug": "silnrsi/pysilfont",
+  "path": "LICENSE",
+  "bytes": 1127,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright (c) 2014-2026, SIL Global (https://www.sil.org)",
+  "index": false
+ },
+ {
+  "slug": "socialgravity/state-of-ai-identity-licensing-2026",
+  "path": "LICENSE.md",
+  "bytes": 607,
+  "names": [
+   "CC-BY"
+  ],
+  "first": "# CC BY 4.0",
+  "index": false
+ },
+ {
+  "slug": "sportsdataverse/cfbfastR",
+  "path": "LICENSE",
+  "bytes": 46,
+  "names": [],
+  "first": "YEAR: 2026",
+  "index": false
+ },
+ {
+  "slug": "sportsdataverse/hoopR",
+  "path": "LICENSE",
+  "bytes": 48,
+  "names": [],
+  "first": "YEAR: 2020-2026",
+  "index": false
+ },
+ {
+  "slug": "sportsdataverse/hoopR",
+  "path": "LICENSE.md",
+  "bytes": 1418,
+  "names": [
+   "MIT"
+  ],
+  "first": "<!-- START doctoc generated TOC please keep comment here to allow auto update --",
+  "index": false
+ },
+ {
+  "slug": "stanfordnlp/stanza",
+  "path": "LICENSE",
+  "bytes": 603,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2019 The Board of Trustees of The Leland Stanford Junior University",
+  "index": false
+ },
+ {
+  "slug": "streamlink/streamlink",
+  "path": "LICENSE",
+  "bytes": 1350,
+  "names": [],
+  "first": "Copyright (c) 2011-2016, Christopher Rosell",
+  "index": false
+ },
+ {
+  "slug": "stalwartlabs/stalwart",
+  "path": "LICENSES/MIT.txt",
+  "bytes": 1023,
+  "names": [],
+  "first": "Permission is hereby granted, free of charge, to any",
+  "index": false
+ },
+ {
+  "slug": "sveltejs/svelte",
+  "path": "LICENSE.md",
+  "bytes": 1126,
+  "names": [],
+  "first": "Copyright (c) 2016-2026 [Svelte Contributors](https://github.com/sveltejs/svelte",
+  "index": false
+ },
+ {
+  "slug": "techhat/openrecipeformat",
+  "path": "LICENSE",
+  "bytes": 612,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Open Recipe Format",
+  "index": false
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-JTF-style",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "names": [],
+  "first": "Copyright (c) 2015 azu",
+  "index": false
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-ai-writing",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "names": [],
+  "first": "Copyright (c) 2025 azu",
+  "index": false
+ },
+ {
+  "slug": "textlint-ja/textlint-rule-preset-ja-technical-writing",
+  "path": "LICENSE",
+  "bytes": 1047,
+  "names": [],
+  "first": "Copyright (c) 2016 azu",
+  "index": false
+ },
+ {
+  "slug": "textlint/textlint",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "names": [],
+  "first": "Copyright (c) 2014-present azu",
+  "index": false
+ },
+ {
+  "slug": "thegetty/scores",
+  "path": "LICENSE",
+  "bytes": 40,
+  "names": [],
+  "first": "Copyright (c) 2022, J Paul Getty Trust.",
+  "index": false
+ },
+ {
+  "slug": "theori-io/nrsc5",
+  "path": "LICENSE",
+  "bytes": 612,
+  "names": [],
+  "first": "This program is free software: you can redistribute it and/or modify",
+  "index": false
+ },
+ {
+  "slug": "tkarabela/pysubs2",
+  "path": "LICENSE.txt",
+  "bytes": 1063,
+  "names": [],
+  "first": "Copyright (c) 2014-2026 Tomas Karabela",
+  "index": false
+ },
+ {
+  "slug": "tmedwards/sugarcube-2",
+  "path": "LICENSE",
+  "bytes": 1341,
+  "names": [],
+  "first": "Copyright (c) 2013-2025, Thomas Michael Edwards <thomasmedwards@gmail.com>.",
+  "index": false
+ },
+ {
+  "slug": "tmedwards/tweego",
+  "path": "LICENSE",
+  "bytes": 1341,
+  "names": [],
+  "first": "Copyright (c) 2014-2020, Thomas Michael Edwards <thomasmedwards@gmail.com>.",
+  "index": false
+ },
+ {
+  "slug": "topojson/topojson",
+  "path": "LICENSE.md",
+  "bytes": 1429,
+  "names": [],
+  "first": "Copyright (c) 2012-2016, Michael Bostock",
+  "index": false
+ },
+ {
+  "slug": "varnishcache/varnish-cache",
+  "path": "LICENSE",
+  "bytes": 1457,
+  "names": [
+   "BSD"
+  ],
+  "first": "The compilation of software known as \"Varnish Cache\" is distributed",
+  "index": false
+ },
+ {
+  "slug": "valhalla/valhalla",
+  "path": "LICENSE.md",
+  "bytes": 44,
+  "names": [],
+  "first": "For license information see [here](COPYING)",
+  "index": false
+ },
+ {
+  "slug": "vega/altair",
+  "path": "LICENSE",
+  "bytes": 1497,
+  "names": [],
+  "first": "Copyright (c) 2015-2025, Vega-Altair Developers",
+  "index": false
+ },
+ {
+  "slug": "videojs/video.js",
+  "path": "LICENSE",
+  "bytes": 870,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2025-present Video.js contributors",
+  "index": false
+ },
+ {
+  "slug": "video-dev/hls.js",
+  "path": "LICENSE",
+  "bytes": 1338,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2017 Dailymotion (http://www.dailymotion.com)",
+  "index": false
+ },
+ {
+  "slug": "videojs/videojs-contrib-ads",
+  "path": "LICENSE",
+  "bytes": 552,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright Brightcove, Inc.",
+  "index": false
+ },
+ {
+  "slug": "vircadia/vircadia-native-core",
+  "path": "LICENSE",
+  "bytes": 925,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright (c) 2013-2019, High Fidelity, Inc.",
+  "index": false
+ },
+ {
+  "slug": "visgl/deck.gl",
+  "path": "LICENSE",
+  "bytes": 1055,
+  "names": [],
+  "first": "Copyright Vis.gl contributors.",
+  "index": false
+ },
+ {
+  "slug": "vilcans/screenplain",
+  "path": "LICENSE.txt",
+  "bytes": 1075,
+  "names": [],
+  "first": "Copyright (c) 2019 Martin Vilcans and contributors",
+  "index": false
+ },
+ {
+  "slug": "w3c-cg/tdm-reservation-protocol",
+  "path": "LICENSE.md",
+  "bytes": 434,
+  "names": [
+   "BSD"
+  ],
+  "first": "All Reports in this Repository are licensed by Contributors",
+  "index": false
+ },
+ {
+  "slug": "w3c/dnt",
+  "path": "LICENSE.md",
+  "bytes": 152,
+  "names": [
+   "W3C"
+  ],
+  "first": "All documents in this Repository are licensed by contributors under the [W3C Doc",
+  "index": false
+ },
+ {
+  "slug": "w3c/imsc",
+  "path": "LICENSE.md",
+  "bytes": 152,
+  "names": [
+   "W3C"
+  ],
+  "first": "All documents in this Repository are licensed by contributors under the [W3C Doc",
+  "index": false
+ },
+ {
+  "slug": "vslavik/poedit",
+  "path": "COPYING",
+  "bytes": 1062,
+  "names": [],
+  "first": "Copyright (c) 1999-2026 Vaclav Slavik",
+  "index": false
+ },
+ {
+  "slug": "w3c/odrl",
+  "path": "LICENSE.md",
+  "bytes": 436,
+  "names": [
+   "BSD"
+  ],
+  "first": "All Reports in this Repository are licensed by Contributors",
+  "index": false
+ },
+ {
+  "slug": "w3c/publ-epub-revision",
+  "path": "LICENSE.md",
+  "bytes": 167,
+  "names": [],
+  "first": "All documents in this Repository are licensed by contributors",
+  "index": false
+ },
+ {
+  "slug": "wdas/SeExpr",
+  "path": "LICENSE",
+  "bytes": 583,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright Disney Enterprises, Inc.  All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "web-push-libs/web-push",
+  "path": "LICENSE",
+  "bytes": 228,
+  "names": [
+   "MPL"
+  ],
+  "first": "Copyright 2015 Marco Castelluccio",
+  "index": false
+ },
+ {
+  "slug": "webmproject/libwebp",
+  "path": "COPYING",
+  "bytes": 1496,
+  "names": [],
+  "first": "Copyright (c) 2010, Google Inc. All rights reserved.",
+  "index": false
+ },
+ {
+  "slug": "windytan/redsea",
+  "path": "LICENSE",
+  "bytes": 1071,
+  "names": [],
+  "first": "Copyright (c) 2007-2016 Oona R\u00e4is\u00e4nen OH2EIQ",
+  "index": false
+ },
+ {
+  "slug": "windisch-paul/OFF-GBS",
+  "path": "LICENSE.txt",
+  "bytes": 965,
+  "names": [],
+  "first": "The OFF-GBS database consists of a code referencing a product in the Open Food F",
+  "index": false
+ },
+ {
+  "slug": "wradlib/wradlib",
+  "path": "LICENSE.txt",
+  "bytes": 700,
+  "names": [
+   "CC-BY",
+   "MIT"
+  ],
+  "first": "# Licensing Overview",
+  "index": false
+ },
+ {
+  "slug": "xercode/metadata-onix-lib",
+  "path": "LICENSE",
+  "bytes": 1083,
+  "names": [],
+  "first": "Copyright (c) 2021 Xercode Media Software <info@xercode.es>",
+  "index": false
+ },
+ {
+  "slug": "yahyarahhawi/Spotless-Film",
+  "path": "LICENSE",
+  "bytes": 265,
+  "names": [],
+  "first": "Copyright (c) 2026 Yahya Rahhawi",
+  "index": false
+ },
+ {
+  "slug": "yahoo/open_nsfw",
+  "path": "LICENSE.md",
+  "bytes": 1266,
+  "names": [],
+  "first": "Copyright 2016, Yahoo Inc.",
+  "index": false
+ },
+ {
+  "slug": "yasslab/konjak",
+  "path": "LICENSE.md",
+  "bytes": 1098,
+  "names": [
+   "MIT"
+  ],
+  "first": "Copyright &copy; 2014-2017 [YassLab](https://yasslab.jp)",
+  "index": false
+ },
+ {
+  "slug": "zappbrandigan/cwr-parser",
+  "path": "LICENSE",
+  "bytes": 555,
+  "names": [
+   "APACHE"
+  ],
+  "first": "Copyright 2025 Brandon Johnson",
+  "index": false
+ },
+ {
+  "slug": "zrythm/zrythm",
+  "path": "COPYING",
+  "bytes": 273,
+  "names": [],
+  "first": "Zrythm is provided under:",
+  "index": false
+ }
+]

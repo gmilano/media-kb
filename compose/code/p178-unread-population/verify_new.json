@@ -1,0 +1,134 @@
+[
+ {
+  "slug": "stukenov/tv-playout-backend",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1070,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "Saken Tukenov"
+ },
+ {
+  "slug": "stukenov/broadcast-playout-engine",
+  "trunk": "main",
+  "spelling": null,
+  "error": "no grant file at any of 85 cells"
+ },
+ {
+  "slug": "stukenov/casparcg-playlist-automation",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1065,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "stukenov"
+ },
+ {
+  "slug": "GlobalBroadcastAutomation/GlobalBroadcastAutomation",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1096,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "GlobalBroadcastAutomation Contributors"
+ },
+ {
+  "slug": "inikolax/remiqora",
+  "trunk": "master",
+  "spelling": "LICENSE",
+  "bytes": 1086,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "Nikolay Cherkashin (inikolax)"
+ },
+ {
+  "slug": "ssmall256/demucs-mlx",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1117,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "Meta Platforms, Inc. and affiliates"
+ },
+ {
+  "slug": "Valkyra-Labs/charon-audio",
+  "trunk": "main",
+  "spelling": "LICENSE-MIT",
+  "bytes": 1076,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "\u20132026 Valkyra Labs"
+ },
+ {
+  "slug": "AlexanderLiteplo/stemdeck",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1074,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "Alexander Liteplo"
+ },
+ {
+  "slug": "tphakala/go-audio-dsp",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 11357,
+  "family": "Apache-2.0",
+  "grant_verb": "hereby grants",
+  "title": "Apache License",
+  "holder": null
+ },
+ {
+  "slug": "Tapetown-Audio/stream-norm",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1072,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "Tapetown Studio"
+ },
+ {
+  "slug": "hojicha39/audio-loudness-master-mcp",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1071,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "Andrian Alpery"
+ },
+ {
+  "slug": "PeakProductivity/audio-loudness-lufs-core",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1073,
+  "family": "MIT",
+  "grant_verb": "to deal in the Software without restriction",
+  "title": "MIT License",
+  "holder": "PeakProductivity"
+ },
+ {
+  "slug": "go-streamkit/streamkit",
+  "trunk": "main",
+  "spelling": "LICENSE",
+  "bytes": 1511,
+  "family": "BSD-3",
+  "grant_verb": "Redistribution and use",
+  "title": "BSD 3-Clause License",
+  "holder": "the go-streamkit authors"
+ },
+ {
+  "slug": "dcrearer/scte-signal",
+  "trunk": "main",
+  "spelling": null,
+  "error": "no grant file at any of 85 cells"
+ }
+]

@@ -19,3 +19,11 @@ compose/code/p176-uncovered-row/bodies_reprobe/
 # from those, never from these directories.
 compose/code/p177-unreproducible-denominator/bodies_cross/
 compose/code/p177-unreproducible-denominator/bodies_new/
+
+# pass 178: fetched licence bodies are re-fetchable by crossprobe2.py / verify_new.py / read272.py.
+# 177-D1 honoured: every number this pass publishes from them is ALSO committed as JSON beside the
+# script, and crossprobe2_found.json is reconstructed from the directory listing, which is the
+# authoritative record of a 200 (178-D4).
+compose/code/p178-unread-population/bodies_cross2/
+compose/code/p178-unread-population/bodies_new/
+compose/code/p178-unread-population/bodies_272/

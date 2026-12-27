@@ -1,0 +1,98 @@
+{
+ "total": 181,
+ "bare": 172,
+ "mark_only": 29,
+ "disc_only": 9,
+ "both": 8,
+ "neither": 126,
+ "disc_only_rows": [
+  {
+   "file": "agents/top.md",
+   "line": 7335,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "agents/top.md",
+   "line": 7599,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "intel/market.md",
+   "line": 4931,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "intel/market.md",
+   "line": 8057,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "intel/market.md",
+   "line": 30158,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "intel/trends.md",
+   "line": 2354,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "compose/patterns.md",
+   "line": 4608,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "compose/patterns.md",
+   "line": 5805,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  },
+  {
+   "file": "compose/patterns.md",
+   "line": 5808,
+   "scoped": false,
+   "mark": false,
+   "disc": true
+  }
+ ],
+ "sample_disc": [
+  "| [recoupable/skills](https://github.com/recoupable/skills) | \u26d4 **AGPL-3.0 restricted to NON-COMMERCIAL use** \u2014 field-of-use preamble above canonical AGPL text ",
+  "2026-12-02, 27 open issues, 22,393 KB) \u2014 *\"A record label in a box: music industry skills for AI agents.\"*",
+  "remain the labelling spine (the **2026-12-02** deadline already recorded in this file), and the",
+  "#### Pass 99 (2026-12-12) \u2014 the AI-content disclosure & labelling plane in EMEA: **the duty is IN FORCE and its final grace period expired on 2026-12-02 \u2014 TEN D",
+  "work. The **\"nudifier\" prohibition** takes effect **2026-12-02**. \ud83d\udd34 **Art. 50 requires audience",
+  "| **EMEA** | AI Act Article 50 horizontal transparency \u2014 **date contested** (2026-08-02 vs 2026-12-02); UK training question **unresolved** after *Getty v Stabi",
+  "6. **Does a disclosure duty apply?** EU Article 50 (in force; **2026-12-02** for existing systems),",
+  "## Pattern 60 \u2014 The Article 50 labelling gate for licensed character art (EMEA, deadline 2026-12-02)",
+  "operating have until **2026-12-02**. Deepfakes must be visibly labelled; AI-generated output must be"
+ ],
+ "sample_neither": [
+  "agents/top.md:5866 market falls due **2026-12-02\u2020 \u2014 four days after this measurement.** So the field layer that regulators and",
+  "agents/top.md:6393 ## Pass 70 (2026-12-02) \u2014 the recommender & feed-governance plane",
+  "agents/top.md:6395 Verified **2026-12-02**: existence via `git ls-remote` (24/24 resolved, 0 dead), stars/forks/push via",
+  "agents/top.md:6404 | **generative-recommenders** | [meta-recsys/generative-recommenders](https://github.com/meta-recsys/generative-recommen",
+  "agents/top.md:6432 ## Pass 71 (2026-12-02) \u2014 the automated-QC & technical-delivery-conformance plane",
+  "agents/top.md:6568 | **Rights statements app** | [rightsstatements/rights-app](https://github.com/rightsstatements/rights-app) | **EUPL-1.1",
+  "agents/top.md:7055 | [`jaystocks1982-stack/mexico-press-freedom-monitor`](https://github.com/jaystocks1982-stack/mexico-press-freedom-monit",
+  "agents/top.md:7112 | [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | **BSD-2-Clause** (`LICENSE`, 1,299 B, sh",
+  "agents/top.md:7235 | [mmrtonmoybd/newspaper-office-management](https://github.com/mmrtonmoybd/newspaper-office-management) | **No licence f",
+  "agents/top.md:9361 | tracker-audit | [Trysac/u289-tracker-audit](https://github.com/Trysac/u289-tracker-audit) | **MIT** (1,069 B) | 0 | 0 ",
+  "agents/top.md:10365 | opensetlist-app | [OpenSetList/opensetlist-app](https://github.com/OpenSetList/opensetlist-app) | **MIT** (1,068 B \u2192 1",
+  "agents/top.md:11314 | MegaDetector V6 | [microsoft/MegaDetector](https://github.com/microsoft/MegaDetector) | **MIT** (168 w) | 65 | 2026-12"
+ ]
+}

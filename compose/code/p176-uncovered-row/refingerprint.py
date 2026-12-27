@@ -26,10 +26,13 @@ SPELL_A = ["LICENSE","LICENSE.md","LICENSE.txt","COPYING","LICENCE","license","L
 # STAGE B -- 174-R5 / 170-R9: a short list MANUFACTURES absences, so every slug that stage A calls
 # ungranted is re-probed with 23 more spellings AND the guessed trunks. The cost is spent exactly
 # where a false absence would be published.
+# 176-D2 FIXED pass 178: COPYRIGHT moved to LAST. It is an attribution file, not a grant file
+# (165-R12), and at index 9 it outranked COPYING.md at index 12 -- the single standing accusation.
 SPELL_B = ["COPYING.txt","LICENSE-MIT","LICENSE-APACHE","LICENSE.MIT","LICENCE.md","licence",
-           "license.txt","license.md","COPYRIGHT","LICENSE.APACHE2","LICENSE-CODE","COPYING.md",
+           "license.txt","license.md","LICENSE.APACHE2","LICENSE-CODE","COPYING.md",
            "LICENSE.html","Licence","License","License.md","LICENSE.adoc","MIT-LICENSE",
-           "MIT-LICENSE.txt","LICENSE.MD","COPYING.LESSER","LICENSE.other","LICENSE.markdown"]
+           "MIT-LICENSE.txt","LICENSE.MD","COPYING.LESSER","LICENSE.other","LICENSE.markdown",
+           "COPYRIGHT"]
 GUESS = ["master","main"]
 
 def sh(cmd, t=60):

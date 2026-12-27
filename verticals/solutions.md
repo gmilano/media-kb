@@ -9086,3 +9086,79 @@ is re-fixed, which in this KB is **once**.
 > remains unusable as a probe (`171-R6`, **thirteenth pass**) — the query above spells it out.
 > **The gap is real, it is eleven passes old, and the playout corner of it is copyleft rather than
 > empty**, which is a different procurement problem from an absence.
+
+## Pass 178 (2026-12-27) — the INHERITED-DENOMINATOR plane: **the platform layer's newest licence risk is an asset class, not a licence — and the mandated verticals probe returned four platforms this KB already holds**
+
+<!-- as-of-scope: BEGIN pass 178 -->
+**As-of: 2026-12-27.** Licence by file read; bytes by `stat`.
+
+### The mandated probe, scored
+
+`open source platform {industry} ERP CRM MIT Apache` named five platforms. **Four are already
+held** — `Open Mercato` (5 occurrences), `Dolibarr` (31), `Cream CRM` (1), `Flectra`. The fifth,
+*MyCompany ERP*, is a SourceForge project with no GitHub slug to verify and **is not published here**:
+a row with no repository URL is not a finding (the quality bar this KB keeps). 🔴 **The probe
+returned, as it has for three passes, general-purpose ERP/CRM with no M&E vertical.** The honest
+statement is unchanged and is restated rather than re-discovered: **there is still no open-source
+platform built for a media company's core business**, and the gap recorded at pass 2 stands.
+
+### 🥇 The licence shape this layer should now be screened for
+
+Pass 176 found the platform layer's worst shape was *a grant that points somewhere else*. Pass 177
+found a bespoke source-available licence under a `NOASSERTION` badge. **This pass's is cheaper to miss
+than either, because it is invisible to every classifier and every badge: a single permissive grant
+with a named asset class carved out of it.**
+
+| Platform / codebase | Badge & family | 🔴 What the file also says |
+|---|---|---|
+| [guardian/frontend](https://github.com/guardian/frontend) | Apache-2.0 | **The typefaces are not granted.** `Schwartzco, Inc., t/a Commercial Type` — *"may not be reproduced without permission"* |
+| [opendataservices/cove](https://github.com/opendataservices/cove) | permissive | *"This license doesn't apply to the 360Giving theme and related assets (such as the logo)"* |
+| [openownership/cove-bods](https://github.com/openownership/cove-bods) | permissive | *"… doesn't apply to the OCDS or BODS theme and related assets (such as the logo)"* |
+
+🔑 **For a studio this is a build-configuration question, not a legal one.** The code is forkable; the
+brand layer is not. Every one of these three is a **newsroom or civic-data front end** — exactly the
+class a media client asks to be reskinned — and **the reskin is the part the licence already
+requires.** `Pattern 522` turns it into a pre-fork checklist.
+
+⚠️ **And it is a platform-layer problem specifically**, because a library has no theme. The carve-out
+appears where there is a *brand*: fonts, logos, themes. **A licence screen that reads only the grant
+verb will clear every one of them.**
+
+### Playout — the layer that finally has permissive options, all four verified this pass
+
+This KB's `## Broadcast automation & playout` section has carried **CasparCG** as effectively the only
+open playout server. Four MIT-licensed controllers around it, all pushed in December 2026:
+
+| Platform | Repo | Licence (file read) | ★ | Last push | Role |
+|---|---|---|---|---|---|
+| **TV playout backend** | [stukenov/tv-playout-backend](https://github.com/stukenov/tv-playout-backend) | **MIT** (`LICENSE`, 1,070 B) | 3 | 2026-12-02 | Schedule + playlist + as-run API |
+| **CasparCG playlist automation** | [stukenov/casparcg-playlist-automation](https://github.com/stukenov/casparcg-playlist-automation) | **MIT** (`LICENSE`, 1,065 B) | 1 | 2026-12-02 | Drives CasparCG directly |
+| **GlobalBroadcastAutomation** | [GlobalBroadcastAutomation/GlobalBroadcastAutomation](https://github.com/GlobalBroadcastAutomation/GlobalBroadcastAutomation) | **MIT** (`LICENSE`, 1,118 B by `stat`) | 0 | 2026-12-25 | Windows playout for small cable channels |
+| ⛔ **broadcast-playout-engine** | [stukenov/broadcast-playout-engine](https://github.com/stukenov/broadcast-playout-engine) | 🔴 **badge says MIT; NO grant file at 85 cells or 7 subdirectories; `package.json` has no `license` field** | 2 | 2026-12-02 | **Do not fork pending a grant** |
+
+⚠️ **All three granted rows are single-maintainer, sub-5★, and three months old at most.** They are
+*starting points to read*, not production systems — and this KB says so rather than ranking them by
+the star count that would hide it (`168-R4`).
+
+### Gap, restated with its query and NARROWED — a NINTH pass, and this pass corrects its own first draft
+
+⚠️ **This section's first draft said "there is still no open broadcast MAM" and cited a probe it had
+not run.** Run, the probe refutes it, and the correction is published rather than the draft:
+
+```
+q = '"media asset management" broadcast pushed:>2026-01-01'   -> total_count = 2
+q = '"media asset management" pushed:>2026-01-01'             -> total_count = 71   (control, must-hit)
+```
+
+| result | licence | ★ | last push | status here |
+|---|---|---|---|---|
+| [nebulabroadcast/nebula](https://github.com/nebulabroadcast/nebula) | **GPL-3.0** | **333** | **2026-12-18** | **already held** — `repos/foundations.md:2964`, *"the anchor of this plane"*, 35 occurrences. ⚠️ **Freshness update: this KB carries 332★ / 2026-11-23; measured today it is 333★ / 2026-12-18.** |
+| [Hoanganhvu123/mediaforge-mam](https://github.com/Hoanganhvu123/mediaforge-mam) | `NOASSERTION` | 0 | 2026-12-26 | new, unverified, **not published as a row** |
+
+🔑 **So the gap is not "no MAM" — it is "no PERMISSIVE MAM", and that is the form a studio needs.**
+Nebula is a real, maintained broadcast MAM and it is **GPL-3.0**: forkable for an internal deployment,
+unusable as the base of a proprietary client product. **The gap this KB has recorded for nine passes
+is a LICENCE gap, not an existence gap, and saying it the loose way for nine passes overstated it.**
+`"MAM"` alone remains unusable as a probe (`171-R6`, **fourteenth**). The zero is never published
+without its query, and this time the query had no zero to publish (`168-R5`, `171-R3`).
+<!-- as-of-scope: END pass 178 -->

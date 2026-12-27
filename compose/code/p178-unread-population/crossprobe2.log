@@ -1,0 +1,16 @@
+  generated cross product            : 85  (Pattern 516 PROSE says 81)
+  pass176 list n product             : 29 of 31  (LICENSE.MIT, LICENSE.other are not cells)
+  cells REMAINING unprobed           : 48  (nomination 2 priced 42)
+  target slugs                       : 584  (nomination 2 priced 588)
+  probes                             : 28032
+
+  CONTROLS (168-R1):
+   positive  Zulko/moviepy@master:LICENCE.txt -> 200 1071 B  (expect 200, known grant)
+   negative  invented slug:LICENSE            -> 404  (expect 404)
+   ... 4000/28032 probes, 42s, hits so far 0
+   ... 8000/28032 probes, 84s, hits so far 0
+   ... 12000/28032 probes, 125s, hits so far 0
+   ... 16000/28032 probes, 168s, hits so far 0
+   ... 20000/28032 probes, 211s, hits so far 3
+   ... 24000/28032 probes, 253s, hits so far 3
+   ... 28000/28032 probes, 294s, hits so far 4

@@ -1,6 +1,6 @@
-# media-kb — pass 177. `make hooks` is the installer 167-R11 needed a third term for.
+# media-kb — pass 178. `make hooks` is the installer 167-R11 needed a third term for.
 .PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat sat176 accuse \
-	cross silence datescope novelhist
+	cross silence datescope novelhist cross2 read272 datescope2
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -83,3 +83,23 @@ datescope:
 # drift. 18 of 30 flagged; the hand-read says deliberate carry-forward dominates.
 novelhist:
 	@python3 -I compose/code/p177-unreproducible-denominator/novel_history.py
+
+# pass 178 -- nomination 2 at the FULL generated 85-cell space (Pattern 516), not a hand-typed slice.
+# 48 cells remained, not the 42 the nomination priced (81-vs-85 prose/code mismatch, plus 2 of
+# pass 176's 31 are not cells of the product). 28,032 probes -> 4 grants, 3 of them LICENCE.rst.
+# 178-D4: this script writes its JSON only at the end and a hang at 28,028 lost it; the committed
+# crossprobe2_found.json is reconstructed from the bodies listing. WRITE INCREMENTALLY.
+cross2:
+	@python3 -I compose/code/p178-unread-population/crossprobe2.py
+# pass 178 -- nomination 1: reads all 272 rows of the re-derived population (pass 177 said 287 and
+# committed no derivation). 10 prohibitions, 9 of the two-grant class. 178-D2: the first run
+# defaulted an unknown trunk to "main" (172-R2) and read 143 of 272; HEAD is now resolved per slug.
+# 178-D3: MPL matched IMPLIED and ISC matched DISCLAIM -- word-bound every family term.
+read272:
+	@python3 -I compose/code/p178-unread-population/read272.py
+# pass 178 -- nomination 4, with the sub-article map written BEFORE the regex (177-D2). Reports 181
+# occurrences / 105 bare where pass 177 published 176 / 101, because pass 177 counted its own corpus
+# and then appended +649 lines to it (Pattern 521). Also classifies by REFERENT: 15.5 % of the
+# citations are a repository's last-push date, not the Article 50(2) deadline. Zero network.
+datescope2:
+	@python3 -I compose/code/p178-unread-population/datescope2.py

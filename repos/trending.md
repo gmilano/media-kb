@@ -4,6 +4,83 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 178) — 🥇🥇🥇 **every denominator pass 177's four nominations priced work against is unreproducible — including the two that `177-R1` itself created to replace the unreproducible ones**
+
+`177-R1` is this KB's rule that *a nomination's stated denominator is not a measurement*. Pass 177
+found 2 of pass 176's 3 populations unrebuildable, published `Pattern 518` (*rebuild a nomination's
+population before spending a pass against its bar*), and then wrote four nominations of its own.
+
+**All four were measured before this pass's seal. Not one reproduces.**
+
+| nomination | denominator it priced work against | re-derived from committed artefacts | |
+|---|---|---|---|
+| 1 — "read the 287" | **287** sub-1,500 B rows naming no licence family | **272** rows / **271** slugs from `p167-ownership/multi_hits.tsv`, the artefact the nomination names | 🔴 |
+| 2 — "re-sweep the 588" | **588** no-grant slugs | **584** | 🔴 |
+| 2 — "at the remaining 42" | **42** unprobed spelling cells | **48** | 🔴 |
+| 2 — "50 cells were missing" | **50** | **56** | 🔴 |
+| 4 — "the 101 bare citations" | **101** of **176** occurrences | **105** of **181**, by pass 177's **own committed instrument**, re-run unmodified | 🔴 |
+
+🔴 **`287` has no derivation anywhere in the repository.** `grep -rn 287` over
+`compose/code/p177-unreproducible-denominator/` returns **one hit, in `README.md` prose**. No script,
+no JSON, no TSV produces it. **The pass that made unreproducible denominators its headline published
+its own corrected denominator as prose.**
+
+### 🥇 `Pattern 516`'s prose contradicts its own code block, and that is where "50" and "42" come from
+
+`Pattern 516` exists to stop hand-enumeration of the licence-spelling space. Its text says the space
+is an **81-cell** cross product. The `STEMS × EXTS + IRREGULAR` listing printed **directly beneath
+that sentence** yields `10 × 8 + 5 =` **85**.
+
+```
+81 (prose)  − 31 (pass 176's hand-typed list) = 50  "cells were missing"
+50          −  8 (pass 177's own probe)       = 42  "remain unprobed"
+```
+
+**Both terms are wrong.** The generator yields **85**, and **2 of the 31** — `LICENSE.MIT` and
+`LICENSE.other` — **are not cells of the product at all**, so the intersection is **29**. Measured:
+**56** missing at pass 176, **48** remaining. 🥇 **The pattern written to replace hand-counting with a
+generator was itself scored by hand, against a number the generator in the same code block refutes.**
+`166-R2` — *a rule in prose and not in the call path* — now reproduced **inside the prose of the rule
+that is in the call path.**
+
+### 🥇 The mechanism behind the fifth one, and it is the cheapest finding in the pass
+
+Pass 177's `date_audit.py`, re-run **unmodified** on this pass's fresh clone, reports **181
+occurrences** and **105 bare** where pass 177 published **176** and **101**.
+
+**The instrument is deterministic. The corpus grew underneath it.** Pass 177's own ingest commit
+added **+162** lines to `intel/market.md`, **+203** to `intel/trends.md`, **+128** to
+`compose/patterns.md` and **+78** each to the two trending files — *after* the audit ran. **A pass
+that counts its own corpus and then writes to it publishes a number its own commit invalidates.**
+
+🥇 **`172-P2` reproduced on a COUNT rather than on a claim's SPAN.** Pass 172 found that *every append
+silently widens every unterminated claim above it*; the same arithmetic applies to any figure quoted
+over the whole corpus. **The remedy is the same shape as `Pattern 502`'s and nobody applied it to
+counts: measure after the appends, or state the commit the count is as-of.** `Pattern 521`.
+
+### Nomination 2, paid in full: 28,032 probes, 4 grants, and 3 of 4 are `LICENCE.rst`
+
+| | |
+|---|---|
+| target slugs | **584** (nomination said 588) |
+| cells | **48** (nomination said 42) |
+| probes | **28,032** |
+| status histogram | `404` × 28,028 · `200` × 4 · **`429` × 0** (`175-D4` armed, nothing fired) |
+| controls, **printed** | `Zulko/moviepy@master:LICENCE.txt` → **200, 1,071 B** · invented slug → **404** |
+| **grants recovered** | **4** — `openownership/bodsdata` (`LICENCE.rst`, 431 B), `openownership/cove-bods` (`LICENCE.rst`, 1,002 B), `opendataservices/cove` (`LICENCE.rst`, 2,237 B), `tmeiczin/opendcp` (`COPYRIGHT.txt`, **31,703 B — the full GPL-3**) |
+
+🥇 **`178-P2` clause 3 lands exactly as sealed.** `openownership/bodsdata` is published in this KB
+**twice**: at `repos/foundations.md:7241` as *"No LICENSE at `main` or `master` (API: `NOASSERTION`)"*
+and at `:9971` as *"MIT — recovered from `setup.py`"*. **The prose was right from a non-file source,
+and the file was there all along at a spelling no sweep had reached.** `172-R3`, thirteenth
+reproduction, second consecutive positive one.
+
+🥇 **The British spelling plus reStructuredText is the hole.** `LICENCE.rst` carries **3 of 4**
+recoveries. Combined with pass 177's `LICENCE.txt` (which rescued `Zulko/moviepy`, 15,181★), the
+pattern is not "exotic extensions" — it is **`LICENCE` with a C**, across extensions, in a corpus of
+European and Commonwealth projects. A spelling list that treats `LICENCE` as a single cell rather
+than a stem **manufactures absences in exactly the EMEA repositories this KB is asked about.**
+
 ## 2026-12-27 (pass 177) — 🥇🥇🥇 **the 31-spelling sweep that was built because "a short list MANUFACTURES absences" is a hand-typed 38 % of a cross product, and the cell it was missing is published in this KB's own catalogue, 33 passes old**
 
 Pass 176 published **597 of 780** oracle-absent repositories as carrying **no licence file at any of

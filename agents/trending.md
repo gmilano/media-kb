@@ -4,6 +4,68 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 178) — 🥇🥇🥇 **the licence-family screen that found "221 multi-grant files in 272" was matching `MPL` inside `IMPLIED` and `ISC` inside `DISCLAIM`; the real number is 9**
+
+Nomination 1 sent this pass to read a population of sub-1,500 B licence files and count two things:
+explicit prohibitions, and the two-grant specification class (`Pattern 512`). The first classifier
+returned **221 of 272 files carrying two or more licence families** — a number that would have been
+published as a finding, and that priced the nomination's own `>= 15` bar as met 14× over.
+
+**It was two substring captors inside the standard warranty disclaimer.**
+
+| regex term | what it actually matched | files |
+|---|---|---|
+| `MPL` | **`IMPLIED`** — *"EXPRESS OR IMPLIED"*, in every MIT and BSD disclaimer | 139 flagged `('MIT','MPL')` |
+| `ISC` | **`DISCLAIM`/`DISCLAIMER`/`DISCLAIMS`** | 37 flagged `('ISC','MIT','MPL')` |
+
+Word-bounded, `>= 2` distinct families is **12**. Under `Pattern 512`'s actual criteria — two or more
+grants **bound to different artefact classes** — it is **9**. 🥇 **The bar the nomination set (`>= 15`)
+is above the class's true size in the population it named, so the prediction could only have been
+"confirmed" by a defective classifier.** `178-D3`.
+
+🔴 **This is `ANDA` again** — pass 177's own unusable token, 2,369 raw substring hits against 3
+word-bounded — and it is the fleet's long-carried *"a licence family decided by a MENTION"*
+(`165-R1`). **Three consecutive passes have now had a substring captor survive into a published
+number's first draft.** The remedy is one `\b` on each side and it was not applied.
+
+### What reading all 272 actually found
+
+**272 of 272 read**, after `178-D2` was fixed (below). Prohibitions: **10**. Two-grant class: **9**.
+Byte disagreements against the committed `multi_hits.tsv`: **0** — the TSV is exact.
+
+🥇 **And the best row in the pass is one neither count can see.** `guardian/frontend`'s 723 B
+`LICENSE` is Apache-2.0 for the software and then, below a `----` rule, puts **the typefaces outside
+the grant**: *"All fonts are the property of Schwartzco, Inc., t/a Commercial Type … and may not be
+reproduced without permission."* **One licence family. One grant verb. An entire asset class carved
+out, named by a company rather than a licence.** Two more instances in the same population carve out
+*"theme and related assets (such as the logo)"*. See `repos/foundations.md` for the table and
+`Pattern 520` for the re-specification: **count artefact classes, not licence names.**
+
+### 🔴 `178-D2` — my own instrument reproduced `172-R2` on its first run
+
+`read272.py` defaulted an unresolved trunk to **`"main"`** and reported **143 of 272 read**, which
+would have been published as *"129 rows are unreadable"*. **None of the 271 slugs is in the 780-slug
+fingerprint**, so the default fired on every one of them that uses `master`. Resolving `HEAD` per
+slug via `git ls-remote --symref` took the figure to **272 of 272**. *A hardcoded default-branch
+list* is a rule this KB has carried since pass 172 and the script written to honour the carried rules
+broke it. **Seventeenth consecutive pass in which the instrument breaks; and this pass does not claim
+the KB was right everywhere, because `177-P6` broke that streak and the break stands recorded.**
+
+### 🔴 `178-D1` — a byte count that is not a byte count
+
+`verify_new.py` reported `GlobalBroadcastAutomation`'s `LICENSE` at **1,096 B**. `stat` says
+**1,118 B**. The file has **CRLF** terminators and Python's text-mode read performs universal-newline
+translation, so `len(open(path).read().encode())` **under-reports a CRLF file by exactly its CR
+count** — 22 here, 0 on the control file in the same batch (printed, not asserted). This is `164-R6`
+(*"`$(curl -s …)` as a byte measurement"*) in a form the rule's wording does not cover: **the bytes
+came from a local file and were still wrong.**
+
+🥇 **And the consequence is sharper than the defect.** Under the text-mode count the row sat **+1 B**
+off `Pattern 517`'s prediction and read as a near-hit. Against the true file it is **+23 B**. The
+decomposition is exact: `1,095` predicted `+ 1` trailing blank line (the file ends `.\r\n\r\n`;
+canonical MIT ends `.\n`) `+ 22` CRLF `= 1,118`. **"+1" was two differences cancelling, and treating
+it as "close" would have been wrong in both directions.**
+
 ## 2026-12-27 (pass 177) — 🥇🥇🥇 **the MIT byte formula was never weakened — the SCORER was, 34 passes ago, and it has been carried as "2 of 4" ever since; under the form this KB published at pass 130 it is 10 of 10 exact**
 
 Thirteen agents verified by reading the licence file this pass (rows in `agents/top.md`). Ten of

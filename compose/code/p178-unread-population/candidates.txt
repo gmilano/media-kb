@@ -1,0 +1,14 @@
+stukenov/tv-playout-backend
+stukenov/broadcast-playout-engine
+stukenov/casparcg-playlist-automation
+GlobalBroadcastAutomation/GlobalBroadcastAutomation
+inikolax/remiqora
+ssmall256/demucs-mlx
+Valkyra-Labs/charon-audio
+AlexanderLiteplo/stemdeck
+tphakala/go-audio-dsp
+Tapetown-Audio/stream-norm
+hojicha39/audio-loudness-master-mcp
+PeakProductivity/audio-loudness-lufs-core
+go-streamkit/streamkit
+dcrearer/scte-signal

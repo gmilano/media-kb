@@ -33,7 +33,11 @@ def main():
         s = r["slug"].lower()
         if r.get("gone"): gone.add(s); continue
         if r["hits"]:
-            h = r["hits"][0]
+            # 176-D2 / Pattern 516, FIXED pass 178: COPYRIGHT is an ATTRIBUTION file, not a grant
+            # file (165-R12). It must rank AFTER every COPYING*/LICEN[CS]E* spelling, or it wins on
+            # projects whose grant is named something else -- which is exactly jgm/pandoc, read as
+            # MIT from an attribution notice while its GPL-2.0 grant sits in COPYING.md.
+            h = sorted(r["hits"], key=lambda x: x["path"].upper().startswith("COPYRIGHT"))[0]
             file_fam[s] = (set(h["fams"]), h["path"], h["bytes"], h["title"])
         elif s in extra:
             p, b, t = extra[s]; file_fam[s] = (fams_of(t) or set(), p, b, t)

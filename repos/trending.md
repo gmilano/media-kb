@@ -4,6 +4,47 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 187) — 🥇🥇🥇 **the sealed remedy for the byte screen's residual was VACUOUS BY CONSTRUCTION, and reading the 51 bodies it could not move cut them to 3**
+
+🥇🥇🥇 **`187-P4` REFUTED on both clauses, and the refutation is worth more than the hit.** Pass 186
+nominated — and this pass sealed verbatim — that scoring the residual against all six branches
+**independently** instead of as an `if/elif` chain would show **≥ 30 bodies matching ≥ 2 classes** and
+drop the **"unexplained" 51 below 30**. Measured on 556 distinct bodies / 495 scoreable / 367
+byte-exact (**74.1 %**): **19 multi-class against a bar of 30, and the unexplained class stayed at
+exactly 51.**
+
+🔴 **Clause 2 could not have been true, and one line of free code says so.** Un-chaining branches
+**redistributes** bodies that already matched at least one branch. **A body that matches none is
+invariant under every ordering.** The clause was unfalsifiable in one direction —
+`sum(1 for r in rows if not r["classes"])` is zero-network, zero-cost, and would have shown it before
+the seal. **Same family as `186-D2`, which pass 186 put on its own unusable-token list one hour before
+writing this nomination.**
+
+🥇🥇 **What independent scoring IS for — sizing, and the chain under-sizes whatever it puts last:**
+`trailing space on a line` **2 → 10 (×5.00)**, `non-canonical TITLE line` **47 → 57 (×1.21)**,
+`CRLF line endings` **1 → 2 (×2.00)**, `second copyright line` **21 → 21 (×1.00)**,
+`double space before the grant` **6 → 7 (×1.17)**, `literal backslash escape` **0 → 0**.
+
+🥇🥇🥇 **`Trend 923` — what DOES move an unexplained class is naming branches, and four of them are one
+line each.** An inserted `All rights reserved.` line (**7 bodies, delta exactly +22 on seven of
+seven**), an extra trailing newline at EOF (**9, exactly +1**), no blank line after the title
+(**6: −1 ×5, +16 ×1**), and the third title spelling `The MIT License` (**5, exactly +4**). 🔴 **All
+seven of the +22 class are `nhkrd` — NHK's R&D organisation — and the cause is one literal string:
+`All rights reserved.` plus two newlines is 20 + 2 = 22 bytes.** A fixed-offset class whose seven
+members agree to the byte is **one house style, not seven anomalies**.
+
+🥇 **`Trend 924` — the MIT title axis has THREE spellings and this KB prices TWO.** `Pattern 547`
+carries +10 for `The MIT License (MIT)` and −13 for a titleless body, and **nothing** for
+`The MIT License` (15 B against canonical 11 B). The residual classifier cannot flag it either,
+because `The MIT License` sits in that predicate's own CANON set. **Five bodies, +4 on all five,
+invisible to the formula and to the classifier built to explain the formula's misses.**
+
+**Where the 51 went:** 27 named by the four new branches, **21 at |delta| ≥ 100 B** — an MIT grant plus
+appended content, which a screen cannot and should not predict (`148-R3`) — and **3 genuinely
+unknown**. **From 39.8 % of the residual to 2.3 %.** ⚠️ **The 74.1 % here is NOT comparable to pass
+186's 71.7 %:** pass 186 excluded its own 81 bodies (`176-R2`) and those are prior-pass output now, so
+the populations differ by construction. Stated before the seal, not discovered after it (`Trend 883`).
+
 ## 2026-12-27 (pass 186) — 🥇🥇🥇 **cleaning the MIT population moves this KB's own byte screen by +2.5 points, and the residual whitespace class resolves to exactly three literal causes**
 
 🥇🥇 **`186-P2`, re-scored with zero network on the population `Pattern 552` defines.** Pass 185

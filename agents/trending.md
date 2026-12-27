@@ -4,6 +4,50 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 187) — 🥇🥇🥇 **the 100 highest-starred unpublished licence bodies in this KB's own corpus contain SIX model-layer repositories, and the other 94 are a newsroom's general engineering**
+
+🥇🥇🥇 **`187-F2`, and it is the most commercially useful thing this pass measured.** `186-F6` found
+**406 of 1,274** distinct body-bearing slugs absent from every table in this KB. Pass 187 published the
+top **100 by star order** — **zero network calls**, every licence read from a body a prior pass had
+already committed. **6 of the 100 are model- or inference-layer.** The other 94 are an Objective-C
+style guide at 5,804★, a responsive screenshot differ, Go gzip middleware, two design systems, a
+GitHub-org user auditor. 🔴 **A studio that treats "the newsroom's GitHub organisation" as an AI
+substrate is reading the wrong 94 %** (`Trend 925`).
+
+🥇🥇🥇 **The six, and where APAC concentrates.** Four of the six are NAVER's: `naver/sqlova`
+(Apache-2.0, NL→SQL, 644★, **unmaintained since 2020**), `naver/kor2vec` (Apache-2.0, Korean
+embeddings without OOV), `naver/cgd` (Apache-2.0, multi-descriptor **reverse image search** — the
+archive feature clients ask for first) and `naver/tamgu` (**GPL-3.0**, an NLP-primitive language, usable
+as a tool and never as a linked library). The other two are EMEA:
+`guardian/prosemirror-typerighter` (Apache-2.0, pushed 2026-11-16) and `bbc/slayer` (Apache-2.0,
+time-series spike detection). 🔴 **Three of NAVER's four have not been pushed to since 2020** —
+reference implementations, not dependencies.
+
+🥇🥇 **`187-F3` — the editorial-text stack is one organisation's, four repositories deep, and the
+DEPRECATED half has 60× the stars of the half that replaced it.** `guardian/scribe` (**3,479★**,
+Apache-2.0, *"DEPRECATED"* in its own description) and `guardian/html-janitor` (52★, *"Scribe module —
+DO NOT DELETE"*) are the before; `guardian/prosemirror-noting` (57★, MIT) and
+`guardian/prosemirror-typerighter` (123★, Apache-2.0) are the after. **Star order dates a decision; it
+does not rank a dependency** (`Trend 905`). A studio copying the top result copies the abandoned half.
+`Pattern 560` wires the surviving half and says why the rule service ships **before** the model.
+
+🥇🥇🥇 **`187-F1` — a section header is a claim about the rows UNDER it, and pass 186's was false for 10
+of its own.** That header read *"Region in every row below is the grant file's own copyright line
+(`Pattern 551`)"*. **Nine of the rows below it have no grant file at all** — they are the measured-absence
+table of `dw-innovation`'s unlicensed editorial-AI repositories — and a tenth, `swisstxt/cloudstack-cloud-controller-manager`,
+has no committed body either. **The channel named in the header cannot have produced those ten cells.**
+Remedy, applied this pass: **scope the channel claim to the TABLE, never to the section**, and mark the
+axis per row.
+
+🔴 **`187-D3` — two GitHub API paths this session REFUSES, and the instrument built on one returned a
+FALSE ZERO.** `gh api repos/{slug}` and `gh api users/{login}` both answer **HTTP 403** here
+(*"sessions are bound to their configured repositories"*); `search/users`, `search/repositories` and
+`raw.githubusercontent.com` answer normally. The first LATAM index probe enriched organisations through
+`users/{login}` and computed `new_to_catalogue` **inside the success branch** — so it printed
+**416 organisations returned, 0 new, 0 LATAM**, an impossible triple against 3,437 catalogued
+organisations. **Same class as `186-D1`. Compute what needs no network BEFORE the call, never inside its
+result** (`Trend 928`).
+
 ## 2026-12-27 (pass 186) — 🥇🥇🥇 **the region channel this KB celebrated one pass ago works on one licence family and returns the Free Software Foundation on another, and it was measured on 81 files**
 
 🥇🥇🥇 **`186-F1`, and it retires a channel's reputation rather than a row.** Pass 185 closed on

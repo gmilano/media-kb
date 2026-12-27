@@ -1,0 +1,621 @@
+{
+ "clause1": {
+  "counts": {
+   "INDIVIDUAL": 10,
+   "NOT-A-HOLDER": 1,
+   "ORGANISATION": 29
+  },
+  "defensible_non_organisational": 31,
+  "orgs_missed": 29,
+  "orgs_missed_no_legal_form": 25,
+  "rows": [
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/asahi-research__Quaternion-Self-Attention-with-Shared-Scores::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "Apache-2.0",
+    "holder": "Shogo Yamauchi, Tohru Nitta, Hideaki Tamori",
+    "region": "apac",
+    "slug": "asahi-research/Quaternion-Self-Attention-with-Shared-Scores",
+    "verdict": "INDIVIDUAL",
+    "why": "three natural persons; Asahi Shimbun researchers, but the HOLDER is them"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__agent-skills::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/agent-skills",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/nrkno__okf-mcp::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "NRK",
+    "region": "emea",
+    "slug": "nrkno/okf-mcp",
+    "verdict": "ORGANISATION",
+    "why": "same broadcaster, acronym only"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/nrkno__valg-valgomat-algoritme::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Norsk rikskringkasting (NRK)",
+    "region": "emea",
+    "slug": "nrkno/valg-valgomat-algoritme",
+    "verdict": "ORGANISATION",
+    "why": "the Norwegian public broadcaster, statutory name in full"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/LocalAtBrown__ata-pipeline1::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Raaid Arshad",
+    "region": "north america",
+    "slug": "LocalAtBrown/ata-pipeline1",
+    "verdict": "INDIVIDUAL",
+    "why": "a natural person"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/LocalAtBrown__ata-api::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Raaid Arshad",
+    "region": "north america",
+    "slug": "LocalAtBrown/ata-api",
+    "verdict": "INDIVIDUAL",
+    "why": "a natural person"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/LocalAtBrown__ata-db-models::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Raaid Arshad",
+    "region": "north america",
+    "slug": "LocalAtBrown/ata-db-models",
+    "verdict": "INDIVIDUAL",
+    "why": "a natural person"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/nebraska-journalism-ai__nebraska-elections-data-archive::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Matt Waite",
+    "region": "north america",
+    "slug": "nebraska-journalism-ai/nebraska-elections-data-archive",
+    "verdict": "INDIVIDUAL",
+    "why": "a natural person (Nebraska journalism workshop)"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__pillarbox-web-suite::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/pillarbox-web-suite",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__pillarbox-web-theme-editor::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/pillarbox-web-theme-editor",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__pillarbox-event-dispatcher::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/pillarbox-event-dispatcher",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__pillarbox-monitoring-transfer::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/pillarbox-monitoring-transfer",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__pillarbox-monitoring-infra::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/pillarbox-monitoring-infra",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__pillarbox-demo-backend::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/pillarbox-demo-backend",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__pbctl::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/pbctl",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__srgdataprovider-android::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/srgdataprovider-android",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__castor::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/castor",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__MediaMaestro::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "SRG SSR",
+    "region": "emea",
+    "slug": "SRGSSR/MediaMaestro",
+    "verdict": "ORGANISATION",
+    "why": "Swiss Broadcasting Corporation; the bare statutory acronym, no legal-form token"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/nrkno__netbox-devicetype-library::LICENCE.txt",
+    "carries_legal_form_token": false,
+    "family": "CC0-1.0",
+    "holder": "and Related Rights (defined below) upon the creator and",
+    "region": "emea",
+    "slug": "nrkno/netbox-devicetype-library",
+    "verdict": "NOT-A-HOLDER",
+    "why": "187-D2: a fragment of the CC0 1.0 deed's own recitals. The reader anchored on a `Copyright` inside the instrument text. This is not a holder at any confidence."
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/nrkno__netbox-plugin-mirror-session::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "NRK",
+    "region": "emea",
+    "slug": "nrkno/netbox-plugin-mirror-session",
+    "verdict": "ORGANISATION",
+    "why": "same broadcaster, acronym only"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/nrkno__bigquery-scala::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "NRK",
+    "region": "emea",
+    "slug": "nrkno/bigquery-scala",
+    "verdict": "ORGANISATION",
+    "why": "same broadcaster, acronym only"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/drdk__media_controller::LICENSE.txt",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Aimee Rivers",
+    "region": "emea",
+    "slug": "drdk/media_controller",
+    "verdict": "INDIVIDUAL",
+    "why": "a natural person"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/swisstxt__scattershot::LICENSE",
+    "carries_legal_form_token": true,
+    "family": "BSD",
+    "holder": "SWISS TXT AG",
+    "region": "emea",
+    "slug": "swisstxt/scattershot",
+    "verdict": "ORGANISATION",
+    "why": "an SRG SSR subsidiary; `AG` IS a legal-form token and the regex simply omits it"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/swisstxt__kube-health::LICENSE",
+    "carries_legal_form_token": true,
+    "family": "MIT",
+    "holder": "Gregor Riepl and Swiss TXT AG",
+    "region": "emea",
+    "slug": "swisstxt/kube-health",
+    "verdict": "ORGANISATION",
+    "why": "a natural person AND an organisation on one line; `AG` present"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/nhkrd__delivery-miffe::LICENSE.txt",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "- NHK",
+    "region": "apac",
+    "slug": "nhkrd/delivery-miffe",
+    "verdict": "ORGANISATION",
+    "why": "Japan Broadcasting Corporation; a leading dash, no legal form"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/OwnZones__mpegts::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "akanchi",
+    "region": "emea",
+    "slug": "OwnZones/mpegts",
+    "verdict": "INDIVIDUAL",
+    "why": "a GitHub login used as a holder"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/FolhaSP__docker-w3c-markup-validator::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Carlos Kazuo",
+    "region": "latam",
+    "slug": "FolhaSP/docker-w3c-markup-validator",
+    "verdict": "INDIVIDUAL",
+    "why": "a natural person"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/ptstaiwan__island20::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Taiwan Public Television Service",
+    "region": "apac",
+    "slug": "ptstaiwan/island20",
+    "verdict": "ORGANISATION",
+    "why": "Taiwan's public broadcaster; descriptive name, no legal form"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/ptstaiwan__pts-data::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Taiwan Public Television Service",
+    "region": "apac",
+    "slug": "ptstaiwan/pts-data",
+    "verdict": "ORGANISATION",
+    "why": "Taiwan's public broadcaster; descriptive name, no legal form"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/ptstaiwan__ptstaiwan.github.io::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Taiwan Public Television Service",
+    "region": "apac",
+    "slug": "ptstaiwan/ptstaiwan.github.io",
+    "verdict": "ORGANISATION",
+    "why": "Taiwan's public broadcaster; descriptive name, no legal form"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/nrkno__Quibble::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Norsk rikskringkasting (NRK)",
+    "region": "emea",
+    "slug": "nrkno/Quibble",
+    "verdict": "ORGANISATION",
+    "why": "the Norwegian public broadcaster, statutory name in full"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/nrkno__Quibble.Xunit::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Norsk rikskringkasting (NRK)",
+    "region": "emea",
+    "slug": "nrkno/Quibble.Xunit",
+    "verdict": "ORGANISATION",
+    "why": "the Norwegian public broadcaster, statutory name in full"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/nrkno__core-components::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Norsk rikskringkasting (NRK)",
+    "region": "emea",
+    "slug": "nrkno/core-components",
+    "verdict": "ORGANISATION",
+    "why": "the Norwegian public broadcaster, statutory name in full"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/nrkno__yr-cachyr::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "NRK",
+    "region": "emea",
+    "slug": "nrkno/yr-cachyr",
+    "verdict": "ORGANISATION",
+    "why": "same broadcaster, acronym only"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/sveriges-utbildningsradio__npf-blog-theme::LICENSE.md",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Ben Word and Scott Walkinshaw",
+    "region": "emea",
+    "slug": "sveriges-utbildningsradio/npf-blog-theme",
+    "verdict": "INDIVIDUAL",
+    "why": "two natural persons (Roots/Sage upstream)"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/swisstxt__aws-session::LICENSE",
+    "carries_legal_form_token": true,
+    "family": "BSD",
+    "holder": "SWISS TXT AG",
+    "region": "emea",
+    "slug": "swisstxt/aws-session",
+    "verdict": "ORGANISATION",
+    "why": "an SRG SSR subsidiary; `AG` IS a legal-form token and the regex simply omits it"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/swisstxt__cloudstack-nagios::LICENSE.txt",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Nik Wolfgramm",
+    "region": "emea",
+    "slug": "swisstxt/cloudstack-nagios",
+    "verdict": "INDIVIDUAL",
+    "why": "a natural person"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/swisstxt__gitbook-visitor-authenticator::LICENSE",
+    "carries_legal_form_token": true,
+    "family": "ISC",
+    "holder": "SWISS TXT AG",
+    "region": "emea",
+    "slug": "swisstxt/gitbook-visitor-authenticator",
+    "verdict": "ORGANISATION",
+    "why": "an SRG SSR subsidiary; `AG` IS a legal-form token and the regex simply omits it"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/nrkno__sofie-monitor::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Norsk rikskringkasting (NRK)",
+    "region": "emea",
+    "slug": "nrkno/sofie-monitor",
+    "verdict": "ORGANISATION",
+    "why": "the Norwegian public broadcaster, statutory name in full"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/nrkno__sofie-e2e-test-runner::LICENSE",
+    "carries_legal_form_token": false,
+    "family": "MIT",
+    "holder": "Norsk rikskringkasting (NRK)",
+    "region": "emea",
+    "slug": "nrkno/sofie-e2e-test-runner",
+    "verdict": "ORGANISATION",
+    "why": "the Norwegian public broadcaster, statutory name in full"
+   }
+  ]
+ },
+ "clause2": {
+  "counts": {
+   "CORRECT-ON-ORG-AXIS": 20
+  },
+  "rows": [
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/asahi-research__C2::LICENSE",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "APAC",
+    "region": "apac",
+    "slug": "asahi-research/C2",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "The Asahi Shimbun Company, Tokyo; its sibling bodies name `Media R&D Center, The Asahi Shimbun Company`"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/asahi-research__Asahi_TTTC_osaka_expo::LICENSE.txt",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "APAC",
+    "region": "apac",
+    "slug": "asahi-research/Asahi_TTTC_osaka_expo",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "The Asahi Shimbun Company, Tokyo; its sibling bodies name `Media R&D Center, The Asahi Shimbun Company`"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/asahi-research__TTTC_consumption_tax_20250525::LICENSE.txt",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "APAC",
+    "region": "apac",
+    "slug": "asahi-research/TTTC_consumption_tax_20250525",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "The Asahi Shimbun Company, Tokyo; its sibling bodies name `Media R&D Center, The Asahi Shimbun Company`"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/dw-innovation__SPOT::LICENSE",
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "dw-innovation/SPOT",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Deutsche Welle, Germany; named in 2 of its own 13 grant files"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/dw-innovation__SPOT-frontend::LICENSE",
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "dw-innovation/SPOT-frontend",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Deutsche Welle, Germany; named in 2 of its own 13 grant files"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/dw-innovation__SPOT-central-nlp-api::LICENSE",
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "dw-innovation/SPOT-central-nlp-api",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Deutsche Welle, Germany; named in 2 of its own 13 grant files"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/dw-innovation__SPOT-osm-tag-search-api::LICENSE",
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "dw-innovation/SPOT-osm-tag-search-api",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Deutsche Welle, Germany; named in 2 of its own 13 grant files"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/dw-innovation__kid2-you-stitch-it-api::LICENSE.md",
+    "class": "EMPTY-HOLDER",
+    "family": "MIT",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "dw-innovation/kid2-you-stitch-it-api",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Deutsche Welle, Germany; named in 2 of its own 13 grant files"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/SRGSSR__playsrg-playfff::LICENSE",
+    "class": "NO-COPYRIGHT-LINE",
+    "family": "MIT",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "SRGSSR/playsrg-playfff",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "SRG SSR, Switzerland; named in this org's own MIT bodies"
+   },
+   {
+    "body": "compose/code/p185-corpus-screen/bodies/svt__ffmpeg-filter-proxy-filters::LICENSE",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "svt/ffmpeg-filter-proxy-filters",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Sveriges Television AB, Sweden; named in this org's own MIT bodies"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/OwnZones__rist-cpp::COPYING",
+    "class": "VENDORED-UPSTREAM",
+    "family": "BSD",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "OwnZones/rist-cpp",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "OwnZones Media Network; its other grant files name `Edgeware AB` (Sweden) -- 168-R7"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/audienceproject__spark-dynamodb::LICENSE",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "audienceproject/spark-dynamodb",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "AudienceProject A/S, Denmark; named in this org's own MIT bodies"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/SRGSSR__playsrg-apple::LICENSE",
+    "class": "NO-COPYRIGHT-LINE",
+    "family": "MIT",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "SRGSSR/playsrg-apple",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "SRG SSR, Switzerland; named in this org's own MIT bodies"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/bayerischer-rundfunk__android-env-picker::LICENSE.txt",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "bayerischer-rundfunk/android-env-picker",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Bayerischer Rundfunk, Germany; a statutory public broadcaster"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/drdk__mongo-connector-drip::LICENSE",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "drdk/mongo-connector-drip",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "DR -- Danish Broadcasting Corporation; named in this org's own MIT bodies"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/nrkno__terraform-provider-lastpass::LICENSE",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "nrkno/terraform-provider-lastpass",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Norsk rikskringkasting, Norway; named in this org's own MIT bodies"
+   },
+   {
+    "body": "compose/code/p184-roster-axis/bodies_index/swisstxt__http-cache-controller::LICENSE.md",
+    "class": "NO-COPYRIGHT-LINE",
+    "family": "Unlicense",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "swisstxt/http-cache-controller",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "SWISS TXT AG, Switzerland; named in this org's own MIT bodies"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/OwnZones__orchestration-gui::LICENSE.md",
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "OwnZones/orchestration-gui",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "OwnZones Media Network; its other grant files name `Edgeware AB` (Sweden) -- 168-R7"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/FolhaSP__mosaico::LICENSE.md",
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "org_axis_region": "LATAM",
+    "region": "latam",
+    "slug": "FolhaSP/mosaico",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Grupo Folha, Sao Paulo, Brazil; named in this org's own MIT body"
+   },
+   {
+    "body": "compose/code/p186-publication-debt/bodies/dw-innovation__SPOT-mobile::LICENSE",
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "org_axis_region": "EMEA",
+    "region": "emea",
+    "slug": "dw-innovation/SPOT-mobile",
+    "verdict": "CORRECT-ON-ORG-AXIS",
+    "why": "Deutsche Welle, Germany; named in 2 of its own 13 grant files"
+   }
+  ]
+ }
+}

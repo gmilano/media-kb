@@ -15553,3 +15553,48 @@ STRUCTURAL.** 19 of its 21 repositories carry an MIT grant, every push falls in 
 and the reason is visible in the tree: **`app-template` and `data-template` ship the MIT file, and
 every data app is forked from them.** 🔴 **A default in a template is worth more than a policy in a
 handbook** — and it is why this is the only newsroom organisation this pass found at a >90 % grant rate.
+
+## Pass 187 (2026-12-27) — the PLACED-CELL plane: 🥇🥇🥇 **the region cells pass 186 said its own channel could not have produced are all CORRECT, 20 of 20 — the channel-domain defect cost this KB withheld data, not wrong data**
+
+> Region in every row of the FIRST table below is the **grant file's own copyright line**
+> (`Pattern 551`). Region in the SECOND and THIRD tables is the **organisation axis**
+> (`Pattern 548`) and is labelled as such per row, because `186-F1` bounds `Pattern 551` to
+> permissive families and 48 of this pass's 100 published bodies are ones it cannot place.
+> ⚠️ **`187-F1`: a section header is a claim about the rows UNDER IT, and pass 186's header —
+> *"Region in every row below is the grant file's own copyright line"* — was false for 10 of its own
+> rows, 9 of which have no grant file at all.** Scoped per table here, which is the remedy.
+> Channel for everything below: **committed bodies already in this repository. ZERO network calls.**
+> `157-R3` was not used — **thirty-sixth** pass on the unusable list. `repos/{slug}` and
+> `users/{login}` are **REFUSED by this session with HTTP 403** and were not used either (`187-D3`).
+
+🥇🥇🥇 **`187-F2` — THE PUBLICATION DEBT IS NOT AN AI DEBT, AND THAT IS THE MOST COMMERCIALLY USEFUL
+THING THIS PASS MEASURED.** Of the **100** highest-starred unpublished body-bearing slugs in this
+KB's own committed corpus, **6 are model- or inference-layer**. The other 94 are a media
+organisation's **general engineering output** — style guides, CI dashboards, Go middleware, design
+systems, accessibility checkers. 🔴 **A studio that treats "the newsroom's GitHub org" as an AI
+substrate is reading the wrong 94 %.** The six that are the model layer:
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [naver/sqlova](https://github.com/naver/sqlova) | ✅ **Apache-2.0** — 11,354 B, read (committed body) | 644★ | 2020-07-29 | APAC | NL2SQL: natural-language question → executable SQL over a table. The archetype for "ask the archive a question" in a media catalogue; **unmaintained since 2020 and published here as a reference implementation, not a dependency** |
+| [naver/kor2vec](https://github.com/naver/kor2vec) | ✅ **Apache-2.0** — 11,352 B, read (committed body) | 222★ | 2018-10-10 | APAC | Fast Korean embeddings without OOV — the Korean-language layer a KR-market media search or recommender needs under it |
+| [naver/cgd](https://github.com/naver/cgd) | ✅ **Apache-2.0** — 11,357 B, read (committed body) | 150★ | 2020-04-23 | APAC | Combination of Multiple Global Descriptors for image retrieval — **reverse image search over a photo archive**, which is the single most-asked archive feature |
+| [naver/tamgu](https://github.com/naver/tamgu) | 🔴 **GPL-3.0** — 27,753 B, read (committed body); **copyleft, and the body names the Free Software Foundation, not NAVER** | 224★ | 2026-05-06 | APAC — placed on the **organisation axis**, because `Pattern 551` cannot place a copyleft body (`186-F1`) | A functional/imperative/logical language with NLP primitives built in. GPL-3.0 makes it a **tool**, never a library a client product links |
+| [guardian/prosemirror-typerighter](https://github.com/guardian/prosemirror-typerighter) | ✅ **Apache-2.0** — 11,357 B, read (committed body) | 123★ | 2026-11-16 | EMEA | The client half of Typerighter, the Guardian's **house-style checker**: match ranges in a ProseMirror document against a rule service. 🥇 **This is the editorial-AI bridge a newsroom actually ships** — deterministic rules in the same seat an LLM would occupy |
+| [bbc/slayer](https://github.com/bbc/slayer) | ✅ **Apache-2.0** — 10,174 B, read (committed body) | 79★ | 2024-11-27 | EMEA | JavaScript time-series spike detection for Node and the browser — audience-anomaly detection without a model server |
+
+🥇🥇 **`187-F3` — AND THE EDITORIAL-TEXT STACK UNDER IT IS ONE ORGANISATION'S, FOUR REPOSITORIES
+DEEP, ALL PERMISSIVE.** `guardian/scribe` (3,479★, Apache-2.0, **DEPRECATED by its own description**),
+`guardian/html-janitor` (52★, Apache-2.0, *"Scribe module — DO NOT DELETE"*),
+`guardian/prosemirror-noting` (57★, MIT) and `guardian/prosemirror-typerighter` (123★, Apache-2.0)
+are the **before and after of one migration**: a bespoke contenteditable framework, abandoned, and a
+ProseMirror plugin set that replaced it. 🔴 **The deprecated one has 60× the stars of the one that
+replaced it** — star count dates a decision, it does not rank a dependency (`Trend 905`). A studio
+copying the top result copies the abandoned half.
+
+🔴 **What `187-F2` means for a client conversation, stated plainly:** the three tables published in
+`repos/foundations.md` and `verticals/solutions.md` this pass are **newsroom engineering**, not
+newsroom AI. They are worth having catalogued — they are the substrate an agentic layer would be
+bolted onto, and several (HDR LUTs, Multicast QUIC, HbbTV transport streams, spatial navigation for
+TV) are **broadcast machinery that does not exist anywhere else in open source**. But none of them is
+an agent, and this KB will not list them as one.

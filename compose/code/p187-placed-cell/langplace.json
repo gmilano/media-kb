@@ -1,0 +1,699 @@
+[
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "assets from pandas tips videos",
+  "hits": [],
+  "org": "programacaodinamica",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2025-07-15",
+  "slug": "programacaodinamica/dicas-pandas",
+  "stars": 97,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "C\u00f3digo dos v\u00eddeos sobre Processamento de Imagens",
+  "hits": [],
+  "org": "programacaodinamica",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2021-07-11",
+  "slug": "programacaodinamica/processamento-imagens",
+  "stars": 31,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": "AGPL-3.0",
+  "branch": "main",
+  "desc": "Dados Abertos da Python Brasil",
+  "hits": [
+   {
+    "bytes": 34523,
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "holder": "Free Software Foundation, Inc. <https://fsf.org/>",
+    "spelling": "LICENSE"
+   }
+  ],
+  "org": "pybropendata",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-10-19",
+  "slug": "pybropendata/pythonbrasil-opendata",
+  "stars": 15,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": "CC0-1.0",
+  "branch": "main",
+  "desc": "Banco de dados de pesquisas utilizado pelo Nexo Jornal na central de pesquisas das elei\u00e7\u00f5es municipais de 2020",
+  "hits": [
+   {
+    "bytes": 7048,
+    "class": "NAMES-AN-ENTITY",
+    "family": "CC0-1.0",
+    "holder": "and Related Rights (defined below) upon the creator",
+    "spelling": "LICENSE"
+   }
+  ],
+  "org": "Nexo-Dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2020-12-02",
+  "slug": "Nexo-Dados/central-pesquisas-2020",
+  "stars": 12,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "M\u00fasicas pra RPGs de Mesa com direitos livres para usar em lives e v\u00eddeos. N\u00e3o se esque\u00e7a de atribuir os autores.",
+  "hits": [],
+  "org": "Dados-Criticos",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2021-06-23",
+  "slug": "Dados-Criticos/Musicas-RPG-Free-Copyright",
+  "stars": 4,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Projetos inscritos no Pr\u00eamio Claudio Weber Abramo de Jornalismo de Dados.",
+  "hits": [],
+  "org": "escola-de-dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-12-14",
+  "slug": "escola-de-dados/premio_cwa",
+  "stars": 3,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "App: https://caiomoises-busreservationm-busreservation-appbustreamlit-1wrnrr.streamlit.app/",
+  "hits": [],
+  "org": "classroom-ufersa",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2023-05-11",
+  "slug": "classroom-ufersa/BusReservationManagement",
+  "stars": 2,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "App de Classifica\u00e7\u00e3o Mercadol\u00f3gica, utilizando t\u00e9cnicas de NLP e o framework streamlit",
+  "hits": [],
+  "org": "dadosaocubo",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2023-01-20",
+  "slug": "dadosaocubo/streamlit",
+  "stars": 2,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": "Apache-2.0",
+  "branch": "master",
+  "desc": "Reposit\u00f3rio para armazenar as transcri\u00e7\u00f5es do podcast",
+  "hits": [
+   {
+    "bytes": 11357,
+    "class": "BOILERPLATE-APACHE-APPENDIX",
+    "family": "Apache-2.0",
+    "holder": "{yyyy} {name of copyright owner}",
+    "spelling": "LICENSE"
+   }
+  ],
+  "org": "Lambda3",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2016-12-16",
+  "slug": "Lambda3/transcricao-podcast",
+  "stars": 1,
+  "terms": [
+   "produtos digitais"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Notebooks referentes a recomenda\u00e7\u00e3o de filmes",
+  "hits": [],
+  "org": "dadosaocubo",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2021-12-29",
+  "slug": "dadosaocubo/recomenda_filmes",
+  "stars": 1,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": "NOASSERTION",
+  "branch": "main",
+  "desc": "Welcome to our Data Apps template repository! Here, you will find a collection of templates to help you quickly build and deploy your own data-driven applications.",
+  "hits": [
+   {
+    "bytes": 701,
+    "class": "NAMES-AN-ENTITY",
+    "family": "UNKNOWN",
+    "holder": "Dadosfera",
+    "spelling": "LICENSE"
+   }
+  ],
+  "org": "dadosfera",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2023-06-12",
+  "slug": "dadosfera/template-boilerplate-dataapp",
+  "stars": 1,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Reposit\u00f3rio do curso 'Jornalismo de Dados' local",
+  "hits": [],
+  "org": "escola-de-dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2021-04-15",
+  "slug": "escola-de-dados/ddj_local",
+  "stars": 1,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Reposit\u00f3rio com scripts das aulas do curso 'Investiga\u00e7\u00f5es digitais: OSINT para jornalistas e ativistas'.",
+  "hits": [],
+  "org": "escola-de-dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2023-06-28",
+  "slug": "escola-de-dados/curso-osint",
+  "stars": 1,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": null,
+  "hits": [],
+  "org": "itinovacao",
+  "places": [
+   "Brazil"
+  ],
+  "push": "",
+  "slug": "itinovacao/tvmonitor-app",
+  "stars": 1,
+  "terms": [
+   "inova\u00e7\u00e3o"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Wrapper to control video links metadata for social networks sharing",
+  "hits": [],
+  "org": "programacaodinamica",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2019-07-08",
+  "slug": "programacaodinamica/videoshare",
+  "stars": 1,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Conceitos fundamentais em dados",
+  "hits": [],
+  "org": "Estudos-engenharia-de-dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-07-19",
+  "slug": "Estudos-engenharia-de-dados/fundamentos-de-dados",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Backup do projeto da WikiLAI que usava o MediaWiki",
+  "hits": [],
+  "org": "FiquemSabendo",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-05-29",
+  "slug": "FiquemSabendo/wikilai_antigo",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Este programa permite o cadastramento dos beb\u00eas assim como as capturas de v\u00eddeos.",
+  "hits": [],
+  "org": "LSIIM",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2025-02-27",
+  "slug": "LSIIM/Programa-de-Captura-Web",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Api web para a Ferramenta de anota\u00e7\u00e3o de v\u00eddeo ",
+  "hits": [],
+  "org": "LSIIM",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2025-11-11",
+  "slug": "LSIIM/LSIIM-web-api",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": null,
+  "hits": [],
+  "org": "LSIIM",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2024-11-27",
+  "slug": "LSIIM/video_annotation-tool-lsiim",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Portal do NITE para divulgar not\u00edcias, projetos e outros.",
+  "hits": [],
+  "org": "NITE-Projetos",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-08-23",
+  "slug": "NITE-Projetos/portal_nite",
+  "stars": 0,
+  "terms": [
+   "inova\u00e7\u00e3o",
+   "n\u00facleo de tecnologia"
+  ]
+ },
+ {
+  "badge": "GPL-3.0",
+  "branch": "master",
+  "desc": "An\u00e1lise explorat\u00f3ria de dados de filmes e seriados do IMDB",
+  "hits": [
+   {
+    "bytes": 35147,
+    "class": "BOILERPLATE-FSF",
+    "family": "AGPL-3.0",
+    "holder": "Free Software Foundation, Inc. <http://fsf.org/>",
+    "spelling": "LICENSE"
+   }
+  ],
+  "org": "analisededados-ufpb",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2018-07-30",
+  "slug": "analisededados-ufpb/lab-eda-imdb-r",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Projeto Simples onde \u00e9 apresentado a fun\u00e7\u00e3o Modal Video do Jquery",
+  "hits": [],
+  "org": "ccofg-labs",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2022-05-25",
+  "slug": "ccofg-labs/Video-popup-Jquery",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Frontend do jornalismodedados.org",
+  "hits": [],
+  "org": "escola-de-dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-02-04",
+  "slug": "escola-de-dados/jornalismodedados.org.br",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Tabelas CSV com informa\u00e7\u00f5es sobre a banda Deep Purple, compiladas pelo jornalista Marcelo Soares e disponibilizada como parte do curso Dados 360.",
+  "hits": [],
+  "org": "escola-de-dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2020-10-13",
+  "slug": "escola-de-dados/bd_deep_purple",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": null,
+  "hits": [],
+  "org": "escola-de-dados",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2024-08-29",
+  "slug": "escola-de-dados/tutorial-streamlit-pdcoletas",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Publish a Go module version into a folder that works as a file:// GOPROXY, before it is on GitHub or proxy.golang.org.",
+  "hits": [
+   {
+    "bytes": 1074,
+    "class": "NAMES-AN-ENTITY",
+    "family": "MIT",
+    "holder": "HYZIS",
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "org": "hyz-is",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-12-16",
+  "slug": "hyz-is/arandu-goproxy",
+  "stars": 0,
+  "terms": [
+   "produtos digitais"
+  ]
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Live video from the node that reads the camera, behind a proxy: the restream of the Arandu ecosystem",
+  "hits": [
+   {
+    "bytes": 1074,
+    "class": "NAMES-AN-ENTITY",
+    "family": "MIT",
+    "holder": "HYZIS",
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "org": "hyz-is",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-12-13",
+  "slug": "hyz-is/arandu-rtc",
+  "stars": 0,
+  "terms": [
+   "produtos digitais"
+  ]
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "RTMP receiver for Arandu applications: cameras publish, a local process reads each stream back",
+  "hits": [
+   {
+    "bytes": 1074,
+    "class": "NAMES-AN-ENTITY",
+    "family": "MIT",
+    "holder": "HYZIS",
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "org": "hyz-is",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-11-13",
+  "slug": "hyz-is/arandu-rtmp",
+  "stars": 0,
+  "terms": [
+   "produtos digitais"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": null,
+  "hits": [],
+  "org": "ic2d",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2024-11-11",
+  "slug": "ic2d/MusicGenreRecognition",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": null,
+  "hits": [],
+  "org": "ic2d",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-12-02",
+  "slug": "ic2d/TranscriptionGradingLLM",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Publish RabbitMQ broker events as they happen",
+  "hits": [],
+  "org": "labvisio",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2024-03-11",
+  "slug": "labvisio/is-broker-events",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Projeto videocursos data science: generalista e especialista",
+  "hits": [],
+  "org": "lamfo-unb",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2018-04-18",
+  "slug": "lamfo-unb/Videocursos_DataScience",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "Data for the research project \"Critical analysis of media and lay conceptions of dopamine function\"",
+  "hits": [],
+  "org": "lanec-unifesspa",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2025-08-21",
+  "slug": "lanec-unifesspa/laydopamine",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "master",
+  "desc": "Configuration for publishing UR5 data to the Orion Broker.",
+  "hits": [],
+  "org": "lar-deeufba",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2020-01-28",
+  "slug": "lar-deeufba/ur5_firos",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "C\u00f3digos relacionados ao m\u00f3dulo de r\u00e1dio HC12-433Mhz. ",
+  "hits": [],
+  "org": "lsa-pucrs",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2025-08-07",
+  "slug": "lsa-pucrs/Radio-HC12",
+  "stars": 0,
+  "terms": [
+   "laborat\u00f3rio"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "imagens",
+  "hits": [],
+  "org": "manseiracredit",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2025-08-28",
+  "slug": "manseiracredit/media",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ },
+ {
+  "badge": "MIT",
+  "branch": "main",
+  "desc": "Broker de mensagens leve em Go: HTTP/JSON e WebSocket, log append-only por parti\u00e7\u00e3o, consumer groups e console administrativo embutido.",
+  "hits": [
+   {
+    "bytes": 1085,
+    "class": "NAMES-AN-ENTITY",
+    "family": "MIT",
+    "holder": "Thulio Xavier Milhomens",
+    "spelling": "LICENSE"
+   }
+  ],
+  "org": "olhy-services",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2026-12-27",
+  "slug": "olhy-services/olhy-tiny-tunnel",
+  "stars": 0,
+  "terms": [
+   "produtos digitais"
+  ]
+ },
+ {
+  "badge": null,
+  "branch": "main",
+  "desc": "An\u00e1lise dos padr\u00f5es em tweets sobre proposi\u00e7\u00f5es que o parlametria acompanha",
+  "hits": [],
+  "org": "parlametria",
+  "places": [
+   "Brazil"
+  ],
+  "push": "2021-05-17",
+  "slug": "parlametria/analise-pressao-tweets",
+  "stars": 0,
+  "terms": [
+   "dados"
+  ]
+ }
+]

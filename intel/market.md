@@ -37582,3 +37582,182 @@ is its only permitted substitute — and on this pass's three new rows the subst
    spellings. **The next probe that could move it is `type:org` on the region's SELF-DESCRIPTION
    vocabulary in Portuguese and Spanish** — `laboratório`, `inovação`, `dados`, `produtos digitais`,
    `núcleo de tecnologia` — **the `Trend 910` method applied in the region's own language.**
+
+## Opportunities by region — pass 187 (2026-12-27): the PLACED-CELL plane, **where the region channel's defect turns out to have cost withheld data rather than wrong data, and the regulatory clock finally diverges by region**
+
+> † Every regulatory claim below is from **secondary press, a law-firm digest, a standards body's own
+> announcement or a consultancy tracker**, not from primary articulated text, and is marked
+> accordingly (`Trend 757`). `WebFetch` is unavailable for every non-GitHub host (**47th pass**), so no
+> statute, decree, directive or specification was read in the original this pass. ⚠️ **Do not quote a
+> section number from this KB.** ⚠️ **Region, where it is attached to a repository below, is
+> established by `Pattern 558`: the grant file first (`Pattern 551`), the organisation axis second
+> (`Pattern 548`), and `unplaced` where neither answers** — and the axis that answered is written in
+> the row.
+> ⚠️ **`Trend 929`: the mandated regional research has SATURATED. 23 of 26 factual tokens from this
+> pass's eight web searches were already in these eight files (88.5 %).** What is published below is
+> the 3 that were not, plus what the audit of this KB's own corpus found. **An 88.5 % hit rate is a
+> statement about the probe, not about the industry** (`Pattern 511`).
+
+### North America
+
+- 🥇🥇🥇 **THE PUBLICATION DEBT THIS KB HAS BEEN PAYING IS A NORTH-AMERICAN DEBT, AND NOBODY HAD
+  MEASURED THAT.** Pass 186 published 34 frozen bodies placed **EMEA 26 / APAC 8 / North America 0 /
+  LATAM 0** and read that as the shape of the debt. Pass 187 published the next **100 by star order**
+  from the same corpus: **North America 27, EMEA 35, APAC 19, LATAM 16, unplaced 3.** 🔴 **North
+  America gains 27.8 points of share against a sealed bar of 20 — the 34 were a sample of pass 185's
+  probe, not of the debt.** `nytimes` alone accounts for **17** of the 100.
+- 🥇🥇 **AB 853's read-side duty is the one a studio can actually be hired for, and the dates are
+  staged.** † The California AI Transparency Act was signed **2025-10-13**; sources place the large
+  online-platform **detection and display** duty at **2027-01-01** and the capture-device embedding
+  duty at **2028-01-01**, with the Act's own effective date pushed to **2026-08-02**. ⚠️ **Two
+  amending bills, `SB 1000` and `AB 2713`, were awaiting the Governor as of 2026-09-29 and this pass
+  could not confirm their current status** — a gap, stated rather than guessed.
+- 🥇 **The measured adoption number is embarrassing and it is the opportunity.** † A September 2026
+  study found platforms labelled **61 %** of uploaded files carrying standard AI-provenance signals
+  **while commonly stripping those signals after upload**; a 2025 test of eight platforms with a
+  credentialed video found **none preserved the manifest**. 🔴 **A read-side legal duty arriving in
+  2027 against a 2026 preservation rate near zero is a delivery gap, not a policy debate.**
+- 🔴 **GAP `3187-G2`, North America: no primary text was read.** The AB 853 dates above come from
+  vendor and tracker pages that disagree with each other. **`curl -sI` is unusable as a verifier
+  (403 for every host, 15th pass) and `WebFetch` is unavailable.**
+
+### EMEA
+
+- 🥇🥇🥇 **THE REGION STILL OWNS THE SUBSTRATE, AND THIS PASS FOUND FOUR PIECES OF BROADCAST MACHINERY
+  WITH NO OPEN-SOURCE SUBSTITUTE — ALL FOUR FROM STATUTORY BROADCASTERS.** `bbc/bbc_hdr_television_production_luts`
+  (Apache-2.0, the ITU-R BT.2100 HLG/PQ transform tables, pushed **2026-12-16**), `bbc/nghq` (MIT,
+  Multicast QUIC), `ebu/hbbtv-dvbstream` (BSD, a DVB transport-stream test bench) and
+  `bbc/lrud`/`lrud-spatial` (Apache-2.0, TV-remote spatial navigation). 🔴 **A commercial vendor does
+  not publish these because they are the part of the pipeline a customer never sees. A statutory
+  broadcaster publishes them because publishing is its remit** — `186-F3` read from the other side.
+- 🥇🥇 **Article 50 was NOT delayed, and that is now settled across four independent sources.** † The
+  Digital Omnibus — **Regulation (EU) 2026/1744**, in force **2026-07-27** — moved the **Annex III
+  high-risk** deadline to **2027-12-02**. The Article 50 transparency duties (telling a person they
+  are dealing with an AI system; disclosing deep fakes and AI-generated public-interest text) apply
+  from **2026-08-02**. The one narrow transition — **machine-readable marking under Article 50(2)**
+  for generative systems placed on the market before 2026-08-02 — ran to **2026-12-02** and **has now
+  passed**. ⚠️ **`Trend 843` and `177-D2` stand: "machine-readable marking" IS 50(2), and a citation of
+  2026-12-02 that does not say so is MIS-SCOPED.**
+- 🥇 **The accessibility layer is an EMEA deliverable hiding in a licence file.** `bbc/bbc-a11y`,
+  `bbc/color-contrast-checker`, `bbc/accessibility-news-and-you` and `bbc/unicode-bidirectional` —
+  four Apache-2.0/MIT repositories implementing what a UK or EU public-sector accessibility obligation
+  requires, as code. For an engagement with a compliance clause these are nearer a deliverable than
+  any model in this KB.
+- 🔴 **EMEA's share of the debt FELL by 40.4 points** (76.5 % of the 34 → 36.1 % of the 100). It is
+  still the largest single share, and the reason is the same `bbc`/`guardian`/`ebu` substrate — but
+  **the region's apparent dominance of this KB's body corpus was partly an artefact of which probe ran
+  last.**
+
+### APAC
+
+- 🥇🥇🥇 **APAC IS WHERE THE MODEL LAYER OF THIS PASS ACTUALLY LIVES — 4 OF THE 6 MODEL-LAYER ROWS.**
+  `naver/sqlova` (Apache-2.0, NL→SQL, **644★, unmaintained since 2020**), `naver/kor2vec`
+  (Apache-2.0, Korean embeddings without OOV), `naver/cgd` (Apache-2.0, multi-descriptor **reverse
+  image search** — the most-asked archive feature) and `naver/tamgu` (**GPL-3.0**, an NLP-primitive
+  language). 🔴 **One organisation, NAVER, supplies all four, and three of the four have not been
+  pushed to since 2020.** Usable as reference implementations; not as dependencies.
+- 🥇🥇 **The region's labelling duties are IN FORCE, not pending, and they are the strictest measured.**
+  † India's amended IT Rules took effect **2026-02-20**: an uploader declaration, prominent labelling
+  of synthetic audio and video, traceable provenance metadata where feasible, and automated detection.
+  ASCI published *Guidelines for Responsible Labelling of Synthetically Generated Content in
+  Advertising* on **2026-09-17**. South Korea's **AI Basic Act** took effect **2026-01-22** with
+  generative-output labelling, **fines deferred for a year**, and the KFTC's revised endorsement
+  guidelines now treat an **AI-generated virtual person as an endorser**.
+- 🥇 **Japan remains the outlier, and the exception is elections.** † Japan continues a non-binding
+  "soft law" posture **except** for its first binding AI-content labelling rule, carried as amendments
+  to the **Public Offices Election Act** and a platform-accountability law, which sources date to a
+  **June or July 2026** passage applying from **2027-03-01**. ⚠️ **The two dates conflict in the
+  sources and this pass did not resolve it.**
+- 🔴 **GAP `3187-G3`, APAC: `asahi-research`'s three Apache-2.0 bodies name NOBODY** — all three are the
+  unfilled `[yyyy] [name of copyright owner]` appendix. They are placed APAC on the **organisation
+  axis** and the audit confirmed it, but **`Pattern 551` is blind to the whole organisation.**
+
+### LATAM
+
+- 🥇🥇🥇 **THE REGION'S ABSENCE FROM THE PERMISSIVE POPULATION WAS IN THE PROBE, AND 16 ROWS WERE
+  SITTING IN THIS KB'S OWN COMMITTED CORPUS.** `Trend 917` measured LATAM's absence three times. Pass
+  187 published **16 LATAM rows** out of 100 — against **0** in pass 186's 34 — every one read from a
+  body a prior pass had already committed, with **zero network calls**. 🔴 **This KB did not need a
+  better probe. It needed to publish what it had already read.**
+- ⚠️ **And the honest bound: all 16 are `globocom`, an organisation already in this catalogue.** The
+  *organisation* was never missing; **16 of its repositories were.** So `Trend 917`'s reading —
+  LATAM's media substrate is thin — survives at the **organisation** level and is **refuted at the
+  repository** level.
+- 🥇🥇 **The freshest LATAM platform row in this KB, and the only one whose owner is still pushing:**
+  `globocom/globonetworkapi` (Apache-2.0, 90★, pushed **2026-12-10**) — IP-network automation and
+  resource allocation, the network plane under a broadcaster's own delivery. Next to it
+  `globocom/secdevlabs` (BSD, **982★**, 2024-09-25), a working secure-development training lab.
+  🔴 **`globocom/functions` is marked DEPRECATED by its own description** and is published that way.
+- 🥇 **The regulatory clock: one country has an enforceable duty, three have bills.** † **Peru** is the
+  only one of the four with an approved and implemented law — **Law 31814 (2023)**, whose regulation
+  took effect **January 2026** on a risk-based classification, with the **first group of private
+  sectors facing enforceable duties from September 2026**. **Chile**'s risk-based bill
+  (**Boletín 16.821-19**) passed the Chamber on **2025-10-13** and sits in the Senate.
+  **Colombia** has no binding law — `CONPES 4144` is policy, and a bill is in process; ⚠️ **the
+  sources name it as both `PL 043/2025 Senado` and `PL 025 de 2026` and this pass did not resolve
+  which is current.** **Mexico** has no general law; a General Law to regulate and promote AI was
+  published in the **Senate Gazette on 2026-12-10** per one tracker, while others describe it as still
+  in discussion — **and this KB already carries Mexico's `2026-05-14` Federal Copyright and Federal
+  Labour Law amendments, its first sector-specific AI regulation, which covers a performer's voice,
+  image and performances.**
+- 🥇🥇🥇 **ASKED IN PORTUGUESE AND SPANISH, THE ORGANISATION INDEX RETURNS 376 LATAM ORGANISATIONS NEW
+  TO THIS CATALOGUE — AND 76.9 % OF THEIR MEDIA REPOSITORIES CARRY NO GRANT FILE AT ALL.**
+  `Trend 930`: six `type:org` terms in the region's own language (`laboratório`, `inovação`, `dados`,
+  `produtos digitais`, `núcleo de tecnologia`, `laboratorio de innovación`) over six `location:`
+  qualifiers returned **416 organisations, 376 new**; **1,889 repositories**; **39 media-matching
+  across 26 organisations**; **480 grant-file probes at 15 spellings**. **30 of the 39 have no grant
+  file on any spelling.** 🔴 **`Trend 917` read LATAM's substrate as *copyleft or nothing*. Measured at
+  scale and in Portuguese, it is overwhelmingly `nothing`** — and 76.9 % is the highest unlicensed rate
+  this KB has ever recorded.
+- 🥇🥇 **The one real streaming stack the sweep found cannot be placed by its own grant file.**
+  `hyz-is/arandu-rtmp`, `arandu-rtc` and `arandu-goproxy` — **MIT, 1,074 B each, pushed 2026-11-13 …
+  2026-12-16** — are RTMP ingest, WebRTC and a Go proxy. Their grant files name **`HYZIS`**, an
+  acronym that names an entity and places nothing (`Trend 931`). **Every prior success of
+  `Pattern 551` worked because a European statutory broadcaster's legal name IS a jurisdiction; a
+  Brazilian start-up's is three letters.** Placed LATAM on the organisation axis, and labelled as such.
+- 🔴 **`187-F7`: the sweep found a UNIVERSITY sector, not a media sector.** The three organisations in
+  it doing genuine data journalism — `escola-de-dados` (Open Knowledge Brasil), `FiquemSabendo` (a
+  freedom-of-information data agency) and `parlametria` — **carry no grant file on any of 15
+  spellings.** The nine rows published are a streaming start-up, a newspaper's data desk, a
+  consultancy, two teaching labs, a community conference, a boilerplate vendor and a tunnelling
+  service.
+- 🔴 **GAP `3187-G4`, LATAM — AND IT IS THE SAME GAP A FOURTH TIME.** The region's instruments are
+  still read **only** through aggregator and consultancy blogs. No Brazilian, Peruvian, Chilean,
+  Colombian or Mexican primary text was fetched this pass. **Nothing newer than Brazil's PL 2338/2023
+  was found that this KB does not already carry** — which, measured a second consecutive pass, is now
+  publishable as a property of the SOURCES available to an unattended run, not of the region.
+
+## Pass 187 (2026-12-27) — cross-region reading: **the defect pass 186 published cost this KB withheld data, not wrong data — and the regions now differ by WHICH axis places them**
+
+1. 🥇🥇🥇 **The audit's result is the opposite of its falsifier, and the falsifier was the more
+   consequential outcome.** `187-P1` clause 2 asked whether the **20** region cells whose grant file
+   cannot name a holder are correct. **20 of 20 are correct on the organisation axis. ZERO are wrong.**
+   The channel-domain defect `186-F1` published did **not** put bad data in this KB. 🔴 **What it did
+   was make this KB WITHHOLD placements it could justify** — `uol/geo-br` and
+   `deltafolha/voz_delas_folha` sit in pass 186's own tables as **`unplaced`**, with Brazilian owners
+   this KB places elsewhere in the same file. **The cost of a channel's known limit is measured in the
+   cells it stops you writing, not only in the cells it gets wrong.**
+2. 🥇🥇🥇 **The regional balance of this KB's own unpublished corpus differs from the regional balance
+   of the last probe that ran, by up to 40 points.** EMEA 76.5 % → 36.1 %; North America 0 → 27.8 %;
+   LATAM 0 → 16.5 %. **Both figures are from this KB's own body corpus, one tree, one pass apart.**
+   🔴 **A regional claim built on the most recent harvest is a claim about the harvest.** This is
+   `Trend 883` (both halves of a figure from the same tree) applied to the *region* axis for the first
+   time.
+3. 🥇🥇 **The axis that places a region is now itself a regional variable, and it is readable as a
+   number.** Of the 100 rows published this pass: **49** were placed by `Pattern 551` + `Pattern 548`
+   together (the grant file names an organisation and this KB places it) and **48** by the
+   organisation axis **alone**, because the body is Apache-appendix boilerplate, a copyleft text, or
+   names an individual. 🔴 **A region whose publishing culture is Apache-2.0 is as invisible to the
+   grant-file channel as one whose culture is copyleft** — `186-F1` found the copyleft half; the
+   appendix half is the same size and nobody had named it.
+4. 🥇🥇 **The one axis on which the four regions do NOT differ is the thing a client pays for.** Every
+   region's named 2026 instrument is a **labelling, provenance or likeness** duty: AB 853's read-side
+   detection (North America, 2027-01-01 †), Article 50 (EMEA, in force 2026-08-02 †), India's IT Rules
+   and Korea's AI Basic Act (APAC, in force †), Peru's Law 31814 regulation (LATAM, first sectors
+   September 2026 †). **The deliverable is the same object in four jurisdictions. The DATES are what
+   differ, and they span 2026-01-22 to 2028-01-01.**
+5. 🔴 **The nomination for pass 188, stated here because it is a cross-region debt:** the exposure the
+   audit did **not** cover is the class this KB has never met — **a copyleft or appendix-boilerplate
+   repository whose organisation's country is NOT a matter of public record.** All 20 cells audited
+   belong to a statutory broadcaster or a named national newspaper. 🔴 **`Pattern 558`'s second axis
+   works because this KB's corpus is institutional. It has not been tested on a company.**

@@ -1,0 +1,7 @@
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [guardian/swarmize](https://github.com/guardian/swarmize) | ✅ **Apache-2.0** — 11,351 B, read (committed body `LICENSE.txt`) | 158★ | 2020-07-17 | EMEA | A data-journalism platform: define a form, collect at scale, publish the result. The nearest open-source analogue to a newsroom crowdsourcing product |
+| [naver/yobi](https://github.com/naver/yobi) | ✅ **Apache-2.0** — 46,785 B, read (committed body `NOTICE`) | 376★ | 2016-02-04 | APAC — org axis | Project-hosting software (issues, code review, wiki) — DEPRECATED by its owner; the licence is clean and the product is not maintained |
+| [globocom/functions](https://github.com/globocom/functions) | ✅ **MIT** — 1,066 B, read (committed body `LICENSE`) | 49★ | 2026-05-04 | LATAM — org axis | DEPRECATED open-source serverless platform, published by Globo.com |
+| [globocom/secdevlabs](https://github.com/globocom/secdevlabs) | ✅ **BSD** — 1,469 B, read (committed body `LICENSE.md`) | 982★ | 2024-09-25 | LATAM — org axis | A laboratory of deliberately vulnerable web and mobile apps for secure-development training |
+| [globocom/globonetworkapi](https://github.com/globocom/globonetworkapi) | ✅ **Apache-2.0** — 40,221 B, read (committed body `LICENSE`) | 90★ | 2026-12-10 | LATAM | API automating IP network management and resource allocation — the network plane under a broadcaster's own CDN |

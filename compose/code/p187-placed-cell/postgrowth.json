@@ -1,0 +1,33 @@
+{
+ "bodies": 1371,
+ "body_slugs_distinct": 1283,
+ "catalogued_slugs": 4730,
+ "noise_max": 781,
+ "pattern_max": 560,
+ "prior_pass186": {
+  "bodies": 1362,
+  "body_slugs_distinct": 1274,
+  "catalogued_slugs": 4621,
+  "noise_max": 766,
+  "pattern_max": 557,
+  "prior_pass185": {
+   "bodies": 1281,
+   "catalogued_slugs": 4532,
+   "noise_max": 760,
+   "pattern_max": 554,
+   "slugs_with_lic": 3838,
+   "table_rows": 23042,
+   "trend_max": 913
+  },
+  "rows_with_both": 8387,
+  "slugs_with_lic": 3910,
+  "table_rows": 23203,
+  "trend_max": 919,
+  "unpublished_body_slugs": 406
+ },
+ "rows_with_both": 8496,
+ "slugs_with_lic": 4019,
+ "table_rows": 23341,
+ "trend_max": 934,
+ "unpublished_body_slugs": 306
+}

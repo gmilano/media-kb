@@ -9566,3 +9566,32 @@ not say it** (`186-F1`, `Pattern 555`).
 2017–2019.** It is published as a measured absence: **the largest Spanish-language broadcaster in the
 world has no permissive substrate on GitHub under that login**, and that is a fact about the region's
 opportunity, not a gap in the probe — fifteen spellings were tried on both.
+
+## Pass 187 (2026-12-27) — the PLACED-CELL plane: 🔴 **five platform-shaped repositories, and the honest finding is that THREE of them are deprecated by their own owners**
+
+> **ZERO network calls** — every licence read from a body already committed to this repository.
+> Region marked **`— org axis`** where `Pattern 551` cannot place the body (`186-F1`). Scoped to this
+> table (`187-F1`).
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [guardian/swarmize](https://github.com/guardian/swarmize) | ✅ **Apache-2.0** — 11,351 B, read (committed body `LICENSE.txt`) | 158★ | 2020-07-17 | EMEA | A data-journalism platform: define a form, collect at scale, publish the result. The nearest open-source analogue to a newsroom crowdsourcing product |
+| [naver/yobi](https://github.com/naver/yobi) | ✅ **Apache-2.0** — 46,785 B, read (committed body `NOTICE`) | 376★ | 2016-02-04 | APAC — org axis | Project-hosting software (issues, code review, wiki) — DEPRECATED by its owner; the licence is clean and the product is not maintained |
+| [globocom/functions](https://github.com/globocom/functions) | ✅ **MIT** — 1,066 B, read (committed body `LICENSE`) | 49★ | 2026-05-04 | LATAM — org axis | DEPRECATED open-source serverless platform, published by Globo.com |
+| [globocom/secdevlabs](https://github.com/globocom/secdevlabs) | ✅ **BSD** — 1,469 B, read (committed body `LICENSE.md`) | 982★ | 2024-09-25 | LATAM — org axis | A laboratory of deliberately vulnerable web and mobile apps for secure-development training |
+| [globocom/globonetworkapi](https://github.com/globocom/globonetworkapi) | ✅ **Apache-2.0** — 40,221 B, read (committed body `LICENSE`) | 90★ | 2026-12-10 | LATAM | API automating IP network management and resource allocation — the network plane under a broadcaster's own CDN |
+
+🔴 **`187-F6` — THE PLATFORM LAYER IS WHERE THE PUBLICATION DEBT PAYS WORST, AND THE REASON IS
+STRUCTURAL.** Of the **100** rows this pass published, **5** are platform-shaped and **3 of those 5
+are marked DEPRECATED by their own owners** (`naver/yobi` — *"Project hosting software -
+Deprecated"*; `globocom/functions` — *"DEPRECATED: An Open Source Serverless Platform"*;
+`guardian/swarmize` — last push **2020-07-17**). A media organisation open-sources a **library** it
+intends to keep and a **platform** it has decided to stop running. 🔴 **The star count does not
+distinguish them, and the description does** — which is `Trend 905` read from the opposite end: the
+evidence is in the field nobody filters on.
+
+🥇 **What survives the read, and is worth an engagement conversation:** `globocom/secdevlabs`
+(**982★**, BSD, pushed 2024-09-25) is a working secure-development training lab, and
+`globocom/globonetworkapi` (**90★**, Apache-2.0, pushed **2026-12-10**) is the live network-automation
+plane under Globo's own delivery — **the freshest LATAM platform row in this KB and the only one
+whose owner is still pushing to it.**

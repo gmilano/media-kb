@@ -1,0 +1,3802 @@
+{
+ "errors": [],
+ "places": [
+  "Brazil",
+  "Mexico",
+  "Argentina",
+  "Chile",
+  "Colombia",
+  "Peru"
+ ],
+ "rows": [
+  {
+   "login": "3tentos",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "55tec",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "99juniors",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "ADS-Unifacthus-Uberaba-MG",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "AgenciaPublik",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Albinex",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Apoena-Stack",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "AprenderDados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Arandu-Inovacao-e-Tecnologia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "B2Byte-Group",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "BDS-DataSolution",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "C-F-Tech",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "CANAC-MIRA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "CEFET-MG",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "COSMITdev",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "CedisUnB",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "CiDAMO",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Codeframe-Tecnologia-e-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Conveccao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "CronosTechnology",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Cyber-UFAL",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "DMIE-inteligencia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "DPIIT",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Dados-Criticos",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Dados-DestinosRPG",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Dados-GF",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Dados-Livres",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Dados-Pecista",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "DataTeam-AS",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "DevTeamRJ",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Digifabricks",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "DuowardTecnologiaEInovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "EA991-Lab",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "ECM404",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "EDIT-QGs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "ESTIC-IFMS",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Ecossistema-Inovacao-Organico",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Eden-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Eplugg",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Estrutura-de-Dados-Univali",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "EstruturaDados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Estudos-engenharia-de-dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "FIS01214",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Faculdade-Senac-DF",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "FiquemSabendo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "FitalSolution",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "G11-Inovations",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "GAD-DIMNT-CPTEC",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "GHM-Code",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "GID-Locacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "GT-CEAD",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "GUL-Estatistica-e-Ciencia-de-Dados-UFPR",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Genesis-Tecnologia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Genial-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Gestion-Innovacion-HGM",
+   "new_to_catalogue": true,
+   "places": [
+    "Colombia"
+   ],
+   "terms": [
+    "laboratorio de innovaci\u00f3n"
+   ]
+  },
+  {
+   "login": "GoodPartyBR-org",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Grupo-Lake",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Grupo-de-Dados-DIPTC",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "HUB-de-Inovacao-e-Dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados",
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "HalcyonTech-LTDA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "HarmonIA-UFPR",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "ICEI-PUC-Minas-PPL-CDIA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Ideiasok",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "ImagineInovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "ImplementoDigital",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Inovacao-Contar-Brasil",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Inovacao-e-Tecnologia-AG",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Inovacao-pelas-Bordas",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Instituto-Equidade-info",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Instituto-SENAI-de-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "IntroDSc",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "JHSF-Digital",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "JunglePay",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Kaleidoscope-Projects",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Kepler-Weber-RPA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Kiddo-is",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "LABIMAR",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LABIOQUIM",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LACAM-dev",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LASOS-INT",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LEA-UFPA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LEAP-UFPB",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LESC-lab",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LIA-Virtual-Lab",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LIFA-UFJF",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o",
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LIGA-LARI",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "LLB-Inovacao-e-Desenvolvimento",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "LMA-FEM-UNICAMP",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LMC2E",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LPO-LIIS",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "LSIIM",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LTIS-PUC",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o",
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Lab-COMPASSO",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Lab-Fabrica-de-Software",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LabDoFuturo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LabP2",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LabSisData",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados",
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-CE",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-Espaco",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-LILP",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Laboratorio-de-Analise-de-Dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Laboratorio-de-Dados-e-IA-Aplicada",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-de-Ecologia-Teorica",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-de-Imunoinflamacao-UNICAMP",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-de-Informatica-Industrial",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-de-Pedometria",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Laboratorio-de-Praticas-Computacao-UFN",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LaboratorioControle",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "LaboratorioDevs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Lambda3",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Liber-UFPE",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Little-Boat",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Logictec",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Lupus-Pay",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "M2-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "MFCore-Tecnologia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "MNCTech-Software",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Mangabai",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Mastellini",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Masto-MZUSP",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "MaxiDados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Mcp-Brasil",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Metabotix",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Mirante-Tecnologia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "MonteDeDados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "NEJCPM",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "NITE-Projetos",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o",
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "Nexo-Dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "NucleodeInovacaoeTecnologiaAssistiva",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o",
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "NucleodeTecnologiasAssistivas",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "Nuvera-Tecnologia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "OBSERVATORIO-DE-DADOS-SEMADES",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Oika-Tecnologia-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "OrbitaTech",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "PUCMINAS-PROPPG-NIT",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "Pay2Ply",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Pleno-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Prisma-Dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "ProSystemDigital",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Projeto-Dados-Livres",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Pronto-Recife",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Python-plancton",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "RIT-DF",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Republica-org",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Rioterra-Centro-de-Inovacao-da-Amazonia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "SECTI-BA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Scarlet-Games-Studio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "SeLabMPGO",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "SertaoCode",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Skoolab",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "SkylineIP",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Sousa-Araujo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Starlight-git-project",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "Steam-Ducks",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "TAURAsystems",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "THEP-Inovacao-Sustentavel",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "TID-tecnologia-inovacao-desenvolvimento",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "TSA-Grupo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "Tootega",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "TronInnovation",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "UA-Desenvolvimento-e-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "UERJ-LIVIA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "UFJF-LRM",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "UNAL-LAB101",
+   "new_to_catalogue": true,
+   "places": [
+    "Colombia"
+   ],
+   "terms": [
+    "laboratorio de innovaci\u00f3n"
+   ]
+  },
+  {
+   "login": "UNIVALI-LEMA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Umino-Inovacao-Digital",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Unasiic",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Unicarioca-LTA",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "Vele-ltda",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "Zeta-Tecnologia-e-Inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "aflua",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "afulink",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "agencia-maveen",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "analisededados-ufpb",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "anpdgovbr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "aplicap-ic",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "arasys-software",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "athena-saude-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "awcode-labs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "ayty-org",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "basedosdados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "bcd29008",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "bestsaude",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "bexpo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "binarycrafter",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "bloomchip",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "brasiliapp",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "brazilian-utils",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "c2d-usp",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "cacdia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "ccofg-labs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "classroom-ufersa",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "cointeDev",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "consultadados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "corelabbr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "corisco-centro-de-dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "criatecnologiainovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "ct-mineral",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "daditosapp",
+   "new_to_catalogue": true,
+   "places": [
+    "Argentina"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dados-abertos-mg",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dados-dev",
+   "new_to_catalogue": true,
+   "places": [
+    "Chile"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dados-mobilidade-bh",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dados-sp",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dadosaocubo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dadosfera",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dadosgovbr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dadosportodos",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "dandara-nucleo-de-tecnologia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "datalab-mack",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "datawaybr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "deltafolha",
+   "new_to_catalogue": false,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "demo-adapcon",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "devherbarium",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "digesto",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "digihub-br",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "digitalnativa",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "dikamba-studio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "docegestor",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "drone-ifsc",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "ds9-solutions",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "duoset",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "easyflow-cash",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "educadados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "engenharia-de-dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "escola-de-dados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "espm-ed",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "evok-labs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "fabrica-de-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "familypires",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "fitdesk-tech",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "geor-course",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "gestor-tec",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "giscaruso",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "gmmattey",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "golesuite",
+   "new_to_catalogue": true,
+   "places": [
+    "Chile"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "gpgim",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "guascabyte",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "guima-labs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "herbamedti",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "heviane-labs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "heviane-learning",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "houertecnologia",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "hrzon-org",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "hyrenStores",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "hyz-is",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "ic2d",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "ifsc-lased",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "ifspcbt-devspace",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "ifti-instituto-futuro",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "inova-dtip-pcrs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "inteligencia-de-dados-ita",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "ipeadata-lab",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "ipelabs-app",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "isisim",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "itinovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "lab-ippri-unesp",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lab-pes",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lab-sementes",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lab256-tech",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "labecoufsc",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "labgames-uemg",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "labgeo-poli",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lablaps",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lablapse",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "labnano",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "labo-laboratorio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laboratorio-de-praticas-2025-2",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laboratorio-de-praticas-2026-2",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laboratorio-dev-community",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laboratorio-ead",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laboratorio-master",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laboratoriobionorte",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "labviaunb",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "labvisio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lacica-univale",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "lades-cnat",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lafocaufpa",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lama-esalq",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lamfo-unb",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lanec-unifesspa",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lapes-engenharia-de-software",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laplan-ufabc",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "laps-ufpe",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lar-deeufba",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lasdi",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lase-unb",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lasid-ufba",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lbc-npo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lccvufal",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lcec-unb",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lead-ifal",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados",
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "leal-ufes",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "leansales",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "lehsa-ifs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lfmia-ufes",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "liad-ufcg",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "liara-ifpi",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lid-ufpa",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados",
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "liglaboratorio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lisa-ufersa",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o",
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lmtsufape",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "logic-tecnologia-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "lplnufpi",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lsa-pucrs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lsa-pucrs-old",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "lsinovation",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "ltdufpb",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "ltiaunesp",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "magrathealabs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "manpe-software",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "manseiracredit",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "mermas-digitais",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "meusdados-org",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "mkssistemas",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "n8flow-Studio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "nadic-ifrn",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "nexabr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "niteroi-prefeitura",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "nordecode",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "ntec3",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "ntismsrio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o",
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "nuted",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "o3-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "odoisbr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "olaboratorio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "olhy-services",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "open-geodata",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "orizontech-hq",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "orladigital",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "otimizeit",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "parlametria",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "pindograma",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "pliic-app",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "poloifce",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "produtosmoldura",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "programacaodinamica",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "protejameusdados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "purpuralab",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "pybropendata",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "qbem-repos",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "rastro-motion",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "rededeinovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "riversoftbrasil",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "rubeus-tecnologia-e-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "rurustech",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "scheffer-business-intelligence",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "seia-pr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "sesgo-ti",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "simples-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "smartlab-br",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "sme-curraisnovos",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o",
+    "n\u00facleo de tecnologia"
+   ]
+  },
+  {
+   "login": "statix-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "studioformoo",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "suajornadadedados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "tai-uisa",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "tanzo-studio",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "tchiluanda",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "techcave-software",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "testlyjs",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "the-hub-dev",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "tradefygg",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "trl7-ltda",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "tropical-solucoes-digitais",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "uerjtelessaude",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "laborat\u00f3rio"
+   ]
+  },
+  {
+   "login": "ufcimg",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "ufpbcdn",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "uniplasti",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "vertexbr",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "vexia-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "visudados",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "vitai-inovacao",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "inova\u00e7\u00e3o"
+   ]
+  },
+  {
+   "login": "web5solucoesdigitais",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "webfis",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  },
+  {
+   "login": "websolutionseti",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "xevpay",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "zeine-inc",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "produtos digitais"
+   ]
+  },
+  {
+   "login": "ziradata",
+   "new_to_catalogue": true,
+   "places": [
+    "Brazil"
+   ],
+   "terms": [
+    "dados"
+   ]
+  }
+ ],
+ "terms": [
+  "laborat\u00f3rio",
+  "inova\u00e7\u00e3o",
+  "dados",
+  "produtos digitais",
+  "n\u00facleo de tecnologia",
+  "laboratorio de innovaci\u00f3n"
+ ]
+}

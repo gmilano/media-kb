@@ -1,0 +1,59 @@
+{
+ "named": 27,
+ "new_branches": {
+  "an RST `===` title underline": [
+   "compose/code/p181-oracle-rebuild/bodies/ML-KULeuven__socceraction::LICENSE.rst"
+  ],
+  "an inserted `All rights reserved.` line": [
+   "compose/code/p184-roster-axis/bodies_index/nhkrd__relay-miffe::LICENSE.txt",
+   "compose/code/p184-roster-axis/bodies_index/nhkrd__hyconet-android-sample::LICENSE.txt",
+   "compose/code/p184-roster-axis/bodies_index/nhkrd__delivery-miffe::LICENSE.txt",
+   "compose/code/p185-corpus-screen/bodies/nhkrd__hyconet4j::LICENSE.txt",
+   "compose/code/p185-corpus-screen/bodies/nhkrd__node-red-contrib-hyconet::LICENSE.txt",
+   "compose/code/p185-corpus-screen/bodies/nhkrd__antwapp4hc::LICENSE.txt",
+   "compose/code/p185-corpus-screen/bodies/nhkrd__hyconet.js::LICENSE.txt"
+  ],
+  "extra trailing newline at EOF": [
+   "compose/code/p180-frozen-oracle/exhibits/Open-Mercato__open-mercato::LICENSE",
+   "compose/code/p184-roster-axis/bodies_index/sveriges-utbildningsradio__ur-mobster::LICENSE",
+   "compose/code/p184-roster-axis/bodies_index/nrkno__yr-cachyr::LICENSE",
+   "compose/code/p184-roster-axis/bodies/globocom__pluct::LICENSE.txt",
+   "compose/code/p184-roster-axis/bodies/globocom__gothumbor::LICENSE",
+   "compose/code/p184-roster-axis/bodies/globocom__opensource::LICENSE",
+   "compose/code/p184-roster-axis/bodies/globocom__measures::LICENSE.txt",
+   "compose/code/p184-roster-axis/bodies/francetv__node-auth-sdk::LICENSE",
+   "compose/code/p181-oracle-rebuild/bodies/Wauter__smart-subtitle-converter-mcp::LICENSE"
+  ],
+  "no blank line after the TITLE": [
+   "compose/code/p180-frozen-oracle/exhibits/Axinom__cpix-validator::License.txt",
+   "compose/code/p180-frozen-oracle/exhibits/Axinom__cpix::License.txt",
+   "compose/code/p182-band-audit/bodies/globocom_megadraft",
+   "compose/code/p184-roster-axis/bodies/globocom__gitlab-ci-monitor::LICENSE",
+   "compose/code/p184-roster-axis/bodies/globocom__alchemetrics::LICENSE",
+   "compose/code/p181-oracle-rebuild/bodies/ML-KULeuven__socceraction::LICENSE.rst"
+  ],
+  "the THIRD title spelling `The MIT License`": [
+   "compose/code/p182-band-audit/bodies/frappe_frappe",
+   "compose/code/p184-roster-axis/bodies/bbc__ShouldIT::LICENSE",
+   "compose/code/p184-roster-axis/bodies/bbc__nghq::COPYING",
+   "compose/code/p184-roster-axis/bodies/nytimes__backbone.stickit::LICENSE",
+   "compose/code/p181-oracle-rebuild/bodies/video-db_Director::LICENSE"
+  ]
+ },
+ "not_canonical_mit": 21,
+ "still_unknown": [
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/AgentDock_AgentDock::LICENSE",
+   "delta": 1
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/liuff19__Video-T1::LICENSE",
+   "delta": 1
+  },
+  {
+   "body": "compose/code/p183-org-axis/bodies/JefferyHcool__BiliNote::LICENSE",
+   "delta": 2
+  }
+ ],
+ "zero": 51
+}

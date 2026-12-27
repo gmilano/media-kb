@@ -26351,3 +26351,125 @@ caught the ninth — **and the ninth was the one the pass was named after.**
 3. **Print the regional mix of what you paid.** The 34 were **EMEA 26 / APAC 8 / North America 0 /
    LATAM 0**. 🔴 **If the debt is region-shaped, then so is every regional total the catalogue
    reports** — and that is a finding about the catalogue, not about the regions.
+
+## Pattern 558 — auditing a region cell: the TWO axes, in order, and the six verdicts
+
+**When to use it.** Any time this KB has written a region into a row, and any time it has *declined*
+to. `186-F1` bounded `Pattern 551` (place a repository by its grant file's copyright line) to
+**permissive** licence families; pass 187 audited every cell placed since that channel was adopted and
+found the cost was **withheld data, not wrong data** — so the remedy is not to retract cells, it is to
+apply the axes in order and record which one answered.
+
+**The axes, in order.**
+
+1. **`Pattern 551` — the grant file's own copyright line.** Read the body as bytes. For Apache-2.0 the
+   holder is in the **appendix**, the LAST `Copyright` match (`186-D5`); for everything else it is the
+   first, and the year run may not contain a newline (`186-D4`). Six reads are **not** a placement:
+   `BOILERPLATE-FSF`, `BOILERPLATE-APACHE-APPENDIX`, `UNFILLED-MIT-TEMPLATE`, `EMPTY-HOLDER`,
+   `ANONYMOUS-COLLECTIVE`, `VENDORED-UPSTREAM` — and a seventh this pass adds, **`NOT-A-HOLDER`**: a
+   `Copyright` inside the *instrument's own recitals*, which is what a CC0 deed returns (`187-D2`).
+2. **`Pattern 548` — the organisation axis.** Only if axis 1 returned one of the seven. Place the row
+   by the organisation's own identity **where this KB can establish it independently** — a statutory
+   broadcaster, a named national newspaper, a legal entity named in a *sibling* grant file of the same
+   organisation. Record the evidence in the row.
+3. **Neither.** Write **`unplaced`**. Not the login, not the writing system (`Trend 888`), not a
+   legal-form suffix (`Trend 879`), not the documentation language (`168-R7`), not the query that found
+   the repository.
+
+**The verdict table a row carries.** `CORRECT-ON-ORG-AXIS` / `WRONG` / `UNAUDITABLE` — and the axis
+that answered, written in the row itself, so a later pass can retract the right cells.
+
+**Measured, pass 187:** 116 cells placed since pass 185, 106 with a committed body, **20** whose body
+cannot name a holder, and **20 of 20 correct on the organisation axis, 0 wrong.** Falsifier (≥ 3
+wrong) not triggered. ⚠️ **And the generalisation is bounded:** all 20 belong to a public broadcaster
+or a named national newspaper, whose country is a matter of public record. **The exposure is the class
+this KB has not met — a copyleft repository from an organisation whose country is not public record.**
+
+**Anti-pattern this replaces.** Writing `Pattern 551` into a **section header** and then publishing
+tables underneath it the channel cannot have produced. Pass 186's header read *"Region in every row
+below is the grant file's own copyright line"* and was false for **10 of its own rows, 9 of which have
+no grant file at all** (`187-F1`). **A header is a claim about the rows under it: scope it to the
+table, never to the section.**
+
+## Pattern 559 — scoring a residual against INDEPENDENT predicates, not a chain
+
+**The failure.** A residual decomposed by an `if/elif` chain attributes every member to the **first**
+branch that matches and to no other. Two defensible orderings of the same six branches moved the
+largest class by 10 points (`Trend 909`, twice). The obvious remedy — allow multi-class membership —
+is **the wrong remedy, and pass 187 proved it by sealing it and losing.**
+
+**Why it is the wrong remedy.** Re-ordering or un-chaining branches can only **redistribute** bodies
+that already matched at least one branch. It **cannot move a body that matches none**. The
+"unexplained" class is therefore **invariant under every ordering, by construction** — so a prediction
+that un-chaining will shrink it is unfalsifiable in one direction. Measured: **19** bodies matched
+≥ 2 branches against a sealed bar of ≥ 30, and the unexplained class stayed at **exactly 51**.
+
+**What the independent scoring IS good for: sizing.** Run every predicate on every member and compare
+to the chained count. Pass 187's six branches, chained vs independent: `trailing space on a line`
+**2 → 10 (×5.00)**, `non-canonical TITLE line` **47 → 57 (×1.21)**, `CRLF line endings`
+**1 → 2 (×2.00)**, `second copyright line` **21 → 21 (×1.00)**. **The chain under-sizes the branches
+it puts last, and by up to five times.**
+
+**What actually moves an unexplained class: naming new branches.** Read the members (`172-R3`). Pass
+187 read 51 and named four, each a one-line predicate the chain did not contain:
+
+| new branch | bodies | delta it explains |
+| --- | --- | --- |
+| an inserted `All rights reserved.` line | 7 | **exactly +22**, 7 of 7 |
+| extra trailing newline at EOF | 9 | **exactly +1**, 9 of 9 |
+| no blank line after the TITLE | 6 | **−1** (5), +16 (1, an RST underline) |
+| the THIRD title spelling, `The MIT License` | 5 | **exactly +4**, 5 of 5 |
+
+**Result: 51 unexplained → 27 named + 21 not-a-canonical-MIT-body (|delta| ≥ 100 B, appended content
+the screen cannot and should not predict) + 3 genuinely unknown.** From 39.8 % of the residual to
+**2.3 %**. ⚠️ **`148-R3` still stands: it is a SCREEN, not an oracle.**
+
+## Pattern 560 — a newsroom ENGINEERING stack, priced on what a broadcaster publishes and a vendor does not
+
+**The premise `187-F2` establishes.** Of the 100 highest-starred unpublished bodies in this KB,
+**6 are model-layer and 94 are engineering**. So the honest composition for a media engagement is not
+"an agent on top of a CMS" — it is **a broadcast substrate a statutory broadcaster has already
+published, with a narrow deterministic layer where a model would otherwise go.**
+
+**The wiring, by layer, every repo verified by reading its grant file this pass.**
+
+1. **Colour and mastering** — [`bbc/bbc_hdr_television_production_luts`](https://github.com/bbc/bbc_hdr_television_production_luts)
+   (Apache-2.0, 11,357 B, pushed 2026-12-16): the ITU-R BT.2100 HLG/PQ transform tables. Feed them to
+   the FFmpeg stage already catalogued in this KB. **No vendor ships these, because the customer never
+   sees them.**
+2. **Delivery** — [`bbc/nghq`](https://github.com/bbc/nghq) (MIT, 1,092 B at `COPYING` — a spelling
+   `LICENSE*` would have missed, `170-R9`) for Multicast QUIC, with
+   [`ebu/hbbtv-dvbstream`](https://github.com/ebu/hbbtv-dvbstream) (BSD) as the DVB transport-stream
+   test bench the pipeline is validated against before it reaches a set-top box.
+3. **The screen** — [`bbc/lrud-spatial`](https://github.com/bbc/lrud-spatial) (Apache-2.0) for remote
+   navigation, [`bbc/gel-grid`](https://github.com/bbc/gel-grid) and
+   [`bbc/gel-typography`](https://github.com/bbc/gel-typography) (both MIT, both pushed **2026-12-22**)
+   for layout, and [`bbc/unicode-bidirectional`](https://github.com/bbc/unicode-bidirectional) (MIT)
+   the moment the service ships a right-to-left locale.
+4. **The editorial seat — the layer a model is sold into, filled deterministically.**
+   [`guardian/prosemirror-typerighter`](https://github.com/guardian/prosemirror-typerighter)
+   (Apache-2.0, pushed 2026-11-16) matches ranges in a ProseMirror document against a **house-style
+   rule service**, with [`guardian/prosemirror-noting`](https://github.com/guardian/prosemirror-noting)
+   (MIT) for ranges that survive edits and
+   [`nytimes/react-prosemirror`](https://github.com/nytimes/react-prosemirror) (MIT) for the React
+   integration. 🔴 **Ship the rule service FIRST and put the model behind it as a suggester**, because
+   a rule is auditable against a style guide and a completion is not — which is the whole argument an
+   EU AI Act Article 50 deployer has to make anyway.
+5. **Archive retrieval** — [`naver/cgd`](https://github.com/naver/cgd) (Apache-2.0) for reverse image
+   search over the photo library, and [`naver/sqlova`](https://github.com/naver/sqlova) (Apache-2.0,
+   **unmaintained since 2020**) as a *reference implementation* of NL→SQL over a catalogue table, not
+   as a dependency.
+6. **Accessibility, which is a compliance clause and not a nice-to-have** —
+   [`bbc/bbc-a11y`](https://github.com/bbc/bbc-a11y) and
+   [`bbc/color-contrast-checker`](https://github.com/bbc/color-contrast-checker) (both Apache-2.0) in
+   CI.
+
+**What this composition deliberately omits.** `guardian/scribe` (3,479★) and
+`guardian/swarmize` (158★) — **both abandoned by their owners**, and the first has **60× the stars of
+the ProseMirror stack that replaced it** (`187-F3`). **Star order dates a decision; it does not rank a
+dependency** (`Trend 905`).
+
+**Licence posture.** Every component above is MIT, Apache-2.0 or BSD and was read as bytes this pass,
+with its byte count and grant-file spelling published in `repos/foundations.md` and `agents/top.md`.
+**One excluded on the grant:** `naver/tamgu` is **GPL-3.0** — usable as a tool invoked out of process,
+never as a library a client product links.

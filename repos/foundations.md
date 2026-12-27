@@ -16903,3 +16903,180 @@ committed corpus, **401 of 1,193** distinct slugs with a licence body on disk ar
 (**33.6 %**). **Publishing 34 does not clear it; it dates it.** ⚠️ **The debt is region-biased in a way
 that matters commercially: the 34 are EMEA 26 / APAC 8 and North America 0 / LATAM 0** — the two
 regions this KB most often reports as thin are not the ones it is failing to publish.
+
+## Pass 187 (2026-12-27) — the PLACED-CELL plane: 🥇🥇🥇 **36 broadcast- and editorial-layer repositories that were sitting in this KB's own committed body corpus, unpublished, and several exist nowhere else in open source**
+
+> **ZERO network calls.** Every licence below is read from a **body already committed to this
+> repository** by a prior pass; every star and push date comes from a JSON a prior pass committed.
+> Nothing was fetched. Bytes and the grant-file spelling are printed per row so no later pass must
+> take this one's word for a licence text (`172-R3`).
+> Region is marked **`— org axis`** where `Pattern 551` could not place it and `Pattern 548` did
+> (`186-F1`: a copyleft or appendix-boilerplate body names no owner). ⚠️ **Scoped to THIS table**, per
+> `187-F1`.
+> 🔴 **These are newsroom ENGINEERING, not newsroom AI** (`187-F2`) — 6 of this pass's 100 rows are
+> model-layer and they are in `agents/top.md`. This table is the substrate, not the agent.
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [bbc/bbc_hdr_television_production_luts](https://github.com/bbc/bbc_hdr_television_production_luts) | ✅ **Apache-2.0** — 11,357 B, read (committed body `LICENSE`) | 129★ | 2026-12-16 | EMEA — org axis | HLG/PQ production LUTs for ITU-R BT.2100 — the colour-transform tables an HDR grade needs; published by the people who wrote the standard |
+| [bbc/nghq](https://github.com/bbc/nghq) | ✅ **MIT** — 1,092 B, read (committed body `COPYING`) | 70★ | 2024-11-27 | EMEA | An implementation of Multicast QUIC (IETF draft) — multicast delivery over QUIC, which is the transport question for live at scale |
+| [ebu/hbbtv-dvbstream](https://github.com/ebu/hbbtv-dvbstream) | ✅ **BSD** — 1,504 B, read (committed body `LICENSE`) | 50★ | 2014-09-30 | EMEA | Generates a two-channel DVB transport stream with FFmpeg and OpenCaster for HbbTV testing — a broadcast test bench in one repo |
+| [bbc/lrud](https://github.com/bbc/lrud) | ✅ **Apache-2.0** — 11,356 B, read (committed body `LICENSE`) | 104★ | 2023-07-19 | EMEA — org axis | Left-Right-Up-Down: spatial navigation for TV remotes and constrained devices |
+| [bbc/lrud-spatial](https://github.com/bbc/lrud-spatial) | ✅ **Apache-2.0** — 11,357 B, read (committed body `LICENSE`) | 71★ | 2026-07-09 | EMEA — org axis | The successor spatial-navigation library, DOM-geometry based rather than a registered focus tree |
+| [nytimes/encoding-wrapper](https://github.com/nytimes/encoding-wrapper) | ✅ **Apache-2.0** — 11,361 B, read (committed body `LICENSE`) | 85★ | 2019-07-29 | North America | Go wrappers for cloud video-encoding providers (Elemental, Encoding.com, Zencoder) — the adapter layer over a transcode farm |
+| [bbc/bug](https://github.com/bbc/bug) | ✅ **Apache-2.0** — 10,278 B, read (committed body `LICENSE.md`) | 44★ | 2026-12-24 | EMEA — org axis | Started at BBC News: control and monitoring of broadcast hardware over its vendor APIs |
+| [guardian/content-api-scala-client](https://github.com/guardian/content-api-scala-client) | ✅ **Apache-2.0** — 11,355 B, read (committed body `LICENSE`) | 45★ | 2026-12-24 | EMEA | Scala client for the Guardian Content API — a working reference for a published editorial content API |
+| [nytimes/public_api_specs](https://github.com/nytimes/public_api_specs) | ✅ **Apache-2.0** — 11,357 B, read (committed body `LICENSE`) | 149★ | 2019-03-06 | North America — org axis | OpenAPI/Swagger specifications for the NYT public APIs |
+| [guardian/prosemirror-noting](https://github.com/guardian/prosemirror-noting) | ✅ **MIT** — 1,060 B, read (committed body `LICENSE.md`) | 57★ | 2026-12-23 | EMEA — org axis | ProseMirror plugin adding ranges that survive document edits — the primitive under tracked editorial comments |
+| [guardian/scribe](https://github.com/guardian/scribe) | ✅ **Apache-2.0** — 11,360 B, read (committed body `LICENSE`) | 3479★ | 2020-03-08 | EMEA | DEPRECATED rich-text editor framework; the Guardian's pre-ProseMirror editorial editor |
+| [guardian/html-janitor](https://github.com/guardian/html-janitor) | ✅ **Apache-2.0** — 11,324 B, read (committed body `LICENSE`) | 52★ | 2019-02-12 | EMEA — org axis | HTML sanitiser written for Scribe; still the sanitiser in that stack |
+| [nytimes/react-prosemirror](https://github.com/nytimes/react-prosemirror) | ✅ **MIT** — 1,083 B, read (committed body `LICENSE.txt`) | 571★ | 2026-10-02 | North America | Safely integrating ProseMirror with React — the integration both newsroom editors need |
+| [bbc/bbc-a11y](https://github.com/bbc/bbc-a11y) | ✅ **Apache-2.0** — 10,260 B, read (committed body `LICENSE`) | 153★ | 2025-04-11 | EMEA | The BBC Accessibility Guidelines checker, as code |
+| [bbc/color-contrast-checker](https://github.com/bbc/color-contrast-checker) | ✅ **Apache-2.0** — 11,333 B, read (committed body `LICENSE`) | 107★ | 2026-12-01 | EMEA — org axis | Colour-contrast validator for the BBC palette |
+| [bbc/accessibility-news-and-you](https://github.com/bbc/accessibility-news-and-you) | ✅ **MIT** — 1,065 B, read (committed body `LICENSE`) | 47★ | 2025-05-28 | EMEA — org axis | The BBC News accessibility programme, published as a repository |
+| [bbc/unicode-bidirectional](https://github.com/bbc/unicode-bidirectional) | ✅ **MIT** — 1,095 B, read (committed body `LICENSE`) | 50★ | 2019-04-03 | EMEA | JavaScript implementation of the Unicode 9.0.0 bidirectional algorithm — right-to-left text, which a localisation pipeline cannot fake |
+| [bbc/gel-grid](https://github.com/bbc/gel-grid) | ✅ **MIT** — 1,095 B, read (committed body `LICENSE.md`) | 132★ | 2026-12-22 | EMEA | Code implementation of the BBC GEL grid guidelines |
+| [bbc/gel-typography](https://github.com/bbc/gel-typography) | ✅ **MIT** — 1,095 B, read (committed body `LICENSE.md`) | 119★ | 2026-12-22 | EMEA | Code implementation of the BBC GEL typography guidelines |
+| [bbc/grandstand](https://github.com/bbc/grandstand) | ✅ **MIT** — 1,095 B, read (committed body `LICENSE.md`) | 191★ | 2024-11-27 | EMEA | BBC Grandstand: the common CSS abstractions and utilities under GEL |
+| [guardian/source](https://github.com/guardian/source) | ✅ **Apache-2.0** — 11,357 B, read (committed body `LICENSE`) | 98★ | 2022-12-06 | EMEA — org axis | Source, the Guardian design system's component library |
+| [guardian/csnx](https://github.com/guardian/csnx) | ✅ **Apache-2.0** — 11,357 B, read (committed body `LICENSE`) | 47★ | 2026-12-23 | EMEA — org axis | The Guardian's UI monorepo |
+| [bbc/imager.js](https://github.com/bbc/imager.js) | ✅ **Apache-2.0** — 10,173 B, read (committed body `LICENSE`) | 3813★ | 2026-01-16 | EMEA — org axis | Responsive images before srcset shipped — still the fallback pattern for a legacy device matrix |
+| [bbc/wraith](https://github.com/bbc/wraith) | ✅ **Apache-2.0** — 10,174 B, read (committed body `LICENSE`) | 4816★ | 2026-01-16 | EMEA — org axis | Responsive screenshot comparison — visual regression for a site with a long device tail |
+| [voxmedia/meme](https://github.com/voxmedia/meme) | ✅ **BSD** — 1,507 B, read (committed body `LICENSE`) | 2003★ | 2022-03-15 | North America | The Vox Media meme generator — social-card rendering at newsroom speed |
+| [voxmedia/mapper](https://github.com/voxmedia/mapper) | ✅ **BSD** — 1,490 B, read (committed body `LICENSE`) | 51★ | 2015-04-17 | North America | Generates world and US-state choropleth maps |
+| [voxmedia/gliss](https://github.com/voxmedia/gliss) | ✅ **BSD** — 1,440 B, read (committed body `license.md`) | 63★ | 2015-04-12 | North America — org axis | Constraint-based article layout |
+| [voxmedia/middleman-google_drive](https://github.com/voxmedia/middleman-google_drive) | ✅ **BSD** — 1,515 B, read (committed body `LICENSE.txt`) | 136★ | 2015-08-06 | North America | Middleman extension that loads article content from Google Drive — the Google-Docs-as-CMS pattern newsrooms actually use |
+| [voxmedia/lightbike](https://github.com/voxmedia/lightbike) | ✅ **BSD** — 1,498 B, read (committed body `LICENSE`) | 66★ | 2017-10-10 | North America | Asset-budget auditing for web pages |
+| [nytimes/svg-crowbar](https://github.com/nytimes/svg-crowbar) | ✅ **MIT** — 1,062 B, read (committed body `LICENSE`) | 842★ | 2017-02-28 | North America — org axis | Extracts an SVG node and its styles from an HTML document — the graphics-desk export tool |
+| [nytimes/data-training](https://github.com/nytimes/data-training) | ✅ **Apache-2.0** — 11,357 B, read (committed body `LICENSE`) | 126★ | 2019-07-22 | North America — org axis | The NYT internal data-training programme's files, published |
+| [naver/egjs-flicking](https://github.com/naver/egjs-flicking) | ✅ **MIT** — 1,398 B, read (committed body `NOTICE`) | 2922★ | 2026-10-29 | APAC | A carousel used by 30 million people a day — the component a media front page is built on |
+| [naver/egjs-infinitegrid](https://github.com/naver/egjs-infinitegrid) | ✅ **MIT** — 1,403 B, read (committed body `NOTICE`) | 2364★ | 2026-10-30 | APAC | Infinite card-grid layout |
+| [naver/egjs-axes](https://github.com/naver/egjs-axes) | ✅ **MIT** — 1,395 B, read (committed body `NOTICE`) | 190★ | 2026-09-16 | APAC | Normalises user-action input (touch, wheel, keys) into animatable axes |
+| [naver/egjs-conveyer](https://github.com/naver/egjs-conveyer) | ✅ **Apache-2.0** — 3,934 B, read (committed body `NOTICE`) | 126★ | 2026-09-29 | APAC | Adds drag gestures to native scroll |
+| [naver/egjs-agent](https://github.com/naver/egjs-agent) | ✅ **MIT** — 1,396 B, read (committed body `NOTICE`) | 124★ | 2024-08-23 | APAC | Browser and OS detection from the user-agent |
+
+🥇🥇🥇 **`187-F4` — FOUR OF THESE ROWS ARE BROADCAST MACHINERY WITH NO OPEN-SOURCE SUBSTITUTE, AND
+ALL FOUR BELONG TO PUBLIC BROADCASTERS.** `bbc/bbc_hdr_television_production_luts` (the ITU-R BT.2100
+HLG/PQ transform tables, pushed **2026-12-16**), `bbc/nghq` (Multicast QUIC), `ebu/hbbtv-dvbstream`
+(a DVB transport-stream test bench) and `bbc/lrud` + `bbc/lrud-spatial` (spatial navigation for TV
+remotes) are each the **only** permissively licensed implementation this KB has catalogued of the
+thing they do. 🔴 **A commercial vendor does not publish these because they are the part of the
+pipeline a customer never sees.** A statutory broadcaster publishes them because publishing is part
+of its remit — which is the same structural reason `186-F3` found Deutsche Welle licensing its
+products and not its research, read from the other side.
+
+🥇🥇 **`187-F5` — AND THE ACCESSIBILITY LAYER IS A FIFTH CLASS NOBODY ASKED FOR.** `bbc/bbc-a11y`,
+`bbc/color-contrast-checker`, `bbc/accessibility-news-and-you` and `bbc/unicode-bidirectional` are
+four repositories implementing what an EU or UK public-sector accessibility obligation actually
+requires, **as code, under Apache-2.0 and MIT**. For a media engagement with a compliance clause,
+these are closer to a deliverable than any model in this KB.
+
+### The other 53 — general engineering output, published to pay the debt and NOT presented as media machinery
+
+> ⚠️ **Read this table as a LEDGER, not as a shortlist.** `186-F6` measured **406 of 1,274** distinct
+> body-bearing slugs absent from every table in this KB (**31.9 %**); this pass publishes **100** of
+> them, which pays **24.6 %** of the debt. These 53 are the remainder of that 100 after the media
+> machinery and the platforms were lifted out. They are catalogued so the absence has a date against
+> it and so the next pass does not re-read them. **Several are explicitly deprecated by their own
+> description and are published that way.**
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [nytimes/objective-c-style-guide](https://github.com/nytimes/objective-c-style-guide) | ✅ **MIT** — 1,093 B, read (`LICENSE`) | 5804★ | 2023-05-09 | North America | The Objective-C Style Guide used by The New York Times |
+| [nytimes/gizmo](https://github.com/nytimes/gizmo) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 3767★ | 2026-03-18 | North America | A Microservice Toolkit from The New York Times |
+| [nytimes/store](https://github.com/nytimes/store) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 3491★ | 2019-12-06 | North America | Android Library for Async Data Loading and Caching |
+| [nytimes/backbone.stickit](https://github.com/nytimes/backbone.stickit) | ✅ **MIT** — 1,132 B, read (`LICENSE`) | 1621★ | 2018-05-07 | North America | Backbone data binding, model binding plugin. The real logic-less templates. |
+| [guardian/toolargetool](https://github.com/guardian/toolargetool) | ✅ **MIT** — 1,062 B, read (`LICENSE.md`) | 1216★ | 2026-08-02 | EMEA | A tool to help you debug TransactionTooLargeExceptions on Android 7+ |
+| [nytimes/openapi2proto](https://github.com/nytimes/openapi2proto) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 1001★ | 2023-05-21 | North America | A tool for generating Protobuf v3 schemas and gRPC service definitions from OpenAPI specifications |
+| [nytimes/gziphandler](https://github.com/nytimes/gziphandler) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 895★ | 2024-08-15 | North America | Go middleware to gzip HTTP responses |
+| [naver/fixture-monkey](https://github.com/naver/fixture-monkey) | ✅ **Apache-2.0** — 11,349 B, read (`LICENSE`) | 699★ | 2026-12-23 | APAC | Let Fixture Monkey generates fully-customizable, randomly populated instance. Focus on the properties of the class tha |
+| [naver/scavenger](https://github.com/naver/scavenger) | ✅ **Apache-2.0** — 11,352 B, read (`LICENSE`) | 468★ | 2026-12-22 | APAC | A runtime dead code analysis tool |
+| [naver/spring-jdbc-plus](https://github.com/naver/spring-jdbc-plus) | ✅ **Apache-2.0** — 11,345 B, read (`LICENSE`) | 293★ | 2025-12-22 | APAC | Spring JDBC Plus |
+| [naver/android-imagecropview](https://github.com/naver/android-imagecropview) | ✅ **Apache-2.0** — 11,356 B, read (`LICENSE.txt`) | 255★ | 2022-02-28 | APAC — org axis | android image crop library |
+| [guardian/gu-who](https://github.com/guardian/gu-who) | ✅ **Apache-2.0** — 11,324 B, read (`LICENSE`) | 223★ | 2025-02-26 | EMEA — org axis | answering: who are all these users in my GitHub org? |
+| [naver/eslint-config-naver](https://github.com/naver/eslint-config-naver) | ✅ **MIT** — 1,055 B, read (`LICENSE`) | 223★ | 2023-11-16 | APAC | Naver JavaScript Coding Conventions rules for eslint |
+| [naver/pr-stats](https://github.com/naver/pr-stats) | ✅ **Apache-2.0** — 11,352 B, read (`LICENSE`) | 203★ | 2024-12-10 | APAC | PR에 대한 유용한 통계를 산출하는 GitHub Actions |
+| [naver/nbase-arc](https://github.com/naver/nbase-arc) | ✅ **Apache-2.0** — 12,822 B, read (`NOTICE`) | 181★ | 2023-04-12 | APAC | nbase-arc is an open source distributed memory store based on Redis |
+| [nytimes/marvin](https://github.com/nytimes/marvin) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 175★ | 2019-03-18 | North America | A go-kit HTTP server for the App Engine Standard Environment |
+| [globocom/gitlab-ci-monitor](https://github.com/globocom/gitlab-ci-monitor) | ✅ **MIT** — 1,095 B, read (`LICENSE`) | 174★ | 2023-03-02 | LATAM — org axis | A simple dashboard for monitoring GitLab CI builds. Alpha version. |
+| [voxmedia/metronome](https://github.com/voxmedia/metronome) | ✅ **BSD** — 1,505 B, read (`LICENSE`) | 171★ | 2014-11-02 | North America | — |
+| [nytimes/drone-gke](https://github.com/nytimes/drone-gke) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 166★ | 2026-11-23 | North America | Drone plugin for deploying containers to Google Kubernetes Engine (GKE) |
+| [nytimes/chronicler](https://github.com/nytimes/chronicler) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 161★ | 2026-04-11 | North America | A better way to write your release notes. |
+| [guardian/prout](https://github.com/guardian/prout) | ✅ **Apache-2.0** — 11,324 B, read (`LICENSE`) | 148★ | 2026-12-23 | EMEA — org axis | Looks after your pull requests, tells you when they're live |
+| [guardian/elk-stack](https://github.com/guardian/elk-stack) | ✅ **Apache-2.0** — 11,358 B, read (`LICENSE`) | 145★ | 2020-11-21 | EMEA — org axis | ELK Stack ... based on Elastic Stack 5.x |
+| [globocom/opensource](https://github.com/globocom/opensource) | ✅ **MIT** — 1,076 B, read (`LICENSE`) | 139★ | 2023-04-20 | LATAM — org axis | Conheça os projetos Open Source na Globo.com |
+| [globocom/slo-generator](https://github.com/globocom/slo-generator) | ✅ **MIT** — 1,066 B, read (`LICENSE`) | 135★ | 2026-07-03 | LATAM — org axis | Easy setup a service level objective using prometheus |
+| [travelaudience/kubernetes-nexus](https://github.com/travelaudience/kubernetes-nexus) | ✅ **Apache-2.0** — 11,357 B, read (`LICENSE`) | 133★ | 2020-07-28 | 🔴 **unplaced** | Run Sonatype Nexus Repository Manager OSS on top of Kubernetes (GKE). Includes instructions for automated backups (GCS |
+| [naver/spring-batch-plus](https://github.com/naver/spring-batch-plus) | ✅ **Apache-2.0** — 11,352 B, read (`LICENSE`) | 131★ | 2026-12-24 | APAC | Add useful features to spring batch |
+| [naver/naveridlogin-sdk-android](https://github.com/naver/naveridlogin-sdk-android) | ✅ **Apache-2.0** — 11,356 B, read (`LICENSE`) | 123★ | 2026-12-16 | APAC — org axis | 네이버 아이디로 로그인 SDK (안드로이드) |
+| [globocom/destaque](https://github.com/globocom/destaque) | ✅ **BSD** — 1,514 B, read (`COPYING`) | 122★ | 2020-10-09 | LATAM — org axis | Destaque is a simple slideshow plugin with built-in parallax effect. |
+| [globocom/dojo](https://github.com/globocom/dojo) | ✅ **MIT** — 1,066 B, read (`LICENSE`) | 121★ | 2024-06-26 | LATAM — org axis | Dojos realizados na Globo.com ao longo dos últimos anos. |
+| [nytimes/gcp-vault](https://github.com/nytimes/gcp-vault) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 118★ | 2024-05-13 | North America | A client for securely retrieving secrets from Vault in Google Cloud infrastructure |
+| [nytimes/drone-gae](https://github.com/nytimes/drone-gae) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 96★ | 2026-11-30 | North America | Drone plugin for managing deployments and services on Google App Engine (GAE) |
+| [globocom/tornado-es](https://github.com/globocom/tornado-es) | ✅ **MIT** — 1,085 B, read (`LICENSE.txt`) | 95★ | 2018-10-09 | LATAM — org axis | A tornado-powered python library that provides asynchronous access to elasticsearch |
+| [nytimes/mock-ec2-metadata](https://github.com/nytimes/mock-ec2-metadata) | ✅ **Apache-2.0** — 11,357 B, read (`LICENSE`) | 94★ | 2023-08-04 | North America — org axis | — |
+| [guardian/athena-cli](https://github.com/guardian/athena-cli) | ✅ **Apache-2.0** — 11,358 B, read (`LICENSE`) | 84★ | 2022-10-11 | EMEA — org axis | Presto-like CLI tool for AWS Athena |
+| [globocom/prettylog](https://github.com/globocom/prettylog) | ✅ **MIT** — 1,072 B, read (`LICENSE`) | 71★ | 2023-10-11 | LATAM — org axis | Logs for human beings |
+| [globocom/redis-healthy](https://github.com/globocom/redis-healthy) | ✅ **BSD** — 1,479 B, read (`LICENSE`) | 60★ | 2018-06-21 | LATAM — org axis | It retrieves metrics, periodically, from Redis (or sentinel) and send them to Logstash |
+| [globocom/nautilus.js](https://github.com/globocom/nautilus.js) | ✅ **Apache-2.0** — 10,173 B, read (`LICENSE`) | 59★ | 2019-10-07 | LATAM — org axis | [separated fork] Async JavaScript loader & dependency manager in ~600B [gziped] |
+| [guardian/engineering-performance-framework](https://github.com/guardian/engineering-performance-framework) | ✅ **MIT** — 1,069 B, read (`LICENSE`) | 58★ | 2026-11-17 | EMEA — org axis | The Guardian Engineering performance framework |
+| [nytimes/lifeline](https://github.com/nytimes/lifeline) | ✅ **Apache-2.0** — 10,845 B, read (`LICENSE`) | 56★ | 2010-04-15 | North America — org axis | A cron-based alternative to running daemons |
+| [bbc/shouldit](https://github.com/bbc/shouldit) | ✅ **MIT** — 1,119 B, read (`LICENSE`) | 55★ | 2016-02-04 | EMEA | A language agnostic BDD framework. |
+| [globocom/loopback-jsonschema](https://github.com/globocom/loopback-jsonschema) | ✅ **MIT** — 1,076 B, read (`LICENSE`) | 55★ | 2020-08-28 | LATAM — org axis | Adds JSON Schema support to LoopBack |
+| [nytimes/gcs-helper](https://github.com/nytimes/gcs-helper) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 55★ | 2021-04-29 | North America | Tool for proxying and mapping HTTP requests to Google Cloud Storage (GCS). |
+| [globocom/echo-prometheus](https://github.com/globocom/echo-prometheus) | ✅ **MIT** — 1,066 B, read (`LICENSE`) | 53★ | 2023-02-25 | LATAM — org axis | Middleware for echo v4 to instrument all handlers as metrics |
+| [nytimes/httptest](https://github.com/nytimes/httptest) | ✅ **Apache-2.0** — 11,356 B, read (`LICENSE`) | 53★ | 2026-09-22 | North America | A simple concurrent HTTP testing tool |
+| [nytimes/logrotate](https://github.com/nytimes/logrotate) | ✅ **Apache-2.0** — 11,361 B, read (`LICENSE`) | 53★ | 2019-06-17 | North America | — |
+| [bbc/news-gem-cloudwatch-sender](https://github.com/bbc/news-gem-cloudwatch-sender) | ✅ **MIT** — 1,065 B, read (`LICENSE.txt`) | 52★ | 2016-06-14 | EMEA — org axis | Send metrics to InfluxDB from Cloudwatch |
+| [bbc/codext](https://github.com/bbc/codext) | ✅ **Apache-2.0** — 11,362 B, read (`LICENSE`) | 50★ | 2023-04-17 | EMEA | VS Code's editor shipped as a browser extension. |
+| [globocom/kong-plugin-proxy-cache](https://github.com/globocom/kong-plugin-proxy-cache) | ✅ **MIT** — 1,066 B, read (`LICENSE`) | 48★ | 2018-11-13 | LATAM — org axis | A Proxy Caching plugin for Kong makes it fast and easy to configure caching of responses and serving of those cached r |
+| [guardian/ganglia-api](https://github.com/guardian/ganglia-api) | ✅ **Apache-2.0** — 11,362 B, read (`LICENSE`) | 48★ | 2018-10-23 | EMEA | API layer that exposes ganglia data in a RESTful JSON manner |
+| [globocom/content-gateway-ruby](https://github.com/globocom/content-gateway-ruby) | ✅ **MIT** — 1,078 B, read (`LICENSE.txt`) | 44★ | 2022-02-11 | LATAM — org axis | An easy way to get external content with two cache levels. The first is a performance cache and second is the stale |
+| [travelaudience/docker-nexus](https://github.com/travelaudience/docker-nexus) | ✅ **Apache-2.0** — 11,357 B, read (`LICENSE`) | 44★ | 2026-01-29 | 🔴 **unplaced** | A container image for Sonatype Nexus Repository Manager OSS, based on Alpine Linux. |
+| [rakuten/fairygui-haxe](https://github.com/rakuten/fairygui-haxe) | ✅ **MIT** — 1,064 B, read (`LICENSE`) | 43★ | 2018-02-24 | 🔴 **unplaced** | A flexible UI framework for Haxe |
+| [guardian/kinesis-logback-appender](https://github.com/guardian/kinesis-logback-appender) | ✅ **Apache-2.0** — 10,587 B, read (`LICENSE.txt`) | 40★ | 2023-12-04 | EMEA — org axis | LOGBack Appender for writing data into a Kinesis Stream |
+
+### Pass 187, second table — the LATAM media substrate, asked in Portuguese and Spanish (`187-P2`)
+
+> Channel: **GitHub's own organisation index** (`Pattern 548`) with `type:org` + `location:`, in the
+> region's own language (`Trend 903`), then `search/repositories org:<login>`, then the **grant file
+> read from `raw.githubusercontent.com` at 15 spellings** (`170-R9`), last status line only
+> (`181-R1`). **376 organisations new to this catalogue, 1,889 repositories, 39 media-matching across
+> 26 organisations, 480 grant-file probes.**
+> 🔴 **30 of the 39 (76.9 %) have NO grant file on any of 15 spellings** — the highest unlicensed rate
+> this KB has measured (`Trend 930`). Only the nine that DO carry a grant are table rows; the thirty
+> are a **measured absence** and are named in `compose/code/p187-placed-cell/langplace.json` so the
+> next pass does not re-probe them.
+
+| Repo | Licence — **read from the file** | Stars | Last push | Region | What it is |
+|---|---|---|---|---|---|
+| [hyz-is/arandu-rtmp](https://github.com/hyz-is/arandu-rtmp) | ✅ **MIT** — 1,074 B, read (`LICENSE`) | 0★ | 2026-11-13 | LATAM — Brazil, **org axis**; the grant file names `HYZIS`, which is an acronym and places nothing (`Trend 931`) | RTMP ingest for the Arandu streaming stack |
+| [hyz-is/arandu-rtc](https://github.com/hyz-is/arandu-rtc) | ✅ **MIT** — 1,074 B, read (`LICENSE`) | 0★ | 2026-12-13 | LATAM — Brazil, **org axis** (same) | The WebRTC half of the same stack |
+| [hyz-is/arandu-goproxy](https://github.com/hyz-is/arandu-goproxy) | ✅ **MIT** — 1,074 B, read (`LICENSE`) | 0★ | 2026-12-16 | LATAM — Brazil, **org axis** (same) | A Go proxy fronting the stack |
+| [Nexo-Dados/central-pesquisas-2020](https://github.com/Nexo-Dados/central-pesquisas-2020) | ⚠️ **CC0-1.0** — 7,048 B, read (`LICENSE`); **a public-domain dedication, not a software grant** | 12★ | 2020-12-02 | LATAM — Brazil, **org axis** (Nexo Jornal's data desk) | The 2020 polling-aggregation dataset behind Nexo's election coverage |
+| [Lambda3/transcricao-podcast](https://github.com/Lambda3/transcricao-podcast) | ⚠️ **Apache-2.0** — 11,357 B, read (`LICENSE`); the appendix is **unfilled** (`{yyyy} {name of copyright owner}`) so the body names nobody | 1★ | 2016-12-16 | LATAM — Brazil, **org axis** | Podcast transcription tooling — the only transcription repository in the whole 376-organisation sweep |
+| [analisededados-ufpb/lab-eda-imdb-r](https://github.com/analisededados-ufpb/lab-eda-imdb-r) | 🔴 **AGPL-3.0** — 35,147 B, read (`LICENSE`); ⚠️ **the badge says `GPL-3.0` and the FILE says AFFERO** (`Trend 934`) | 0★ | 2018-07-30 | LATAM — Brazil, **org axis**; the body names the **Free Software Foundation** (`186-F1`) | Exploratory analysis of the IMDb dataset in R, as a teaching lab |
+| [pybropendata/pythonbrasil-opendata](https://github.com/pybropendata/pythonbrasil-opendata) | 🔴 **AGPL-3.0** — 34,523 B, read (`LICENSE`); names the **Free Software Foundation** | 15★ | 2026-10-19 | LATAM — Brazil, **org axis** | Open data from the Python Brasil community, including conference media |
+| [dadosfera/template-boilerplate-dataapp](https://github.com/dadosfera/template-boilerplate-dataapp) | 🔴 **UNKNOWN** — 701 B custom text, read (`LICENSE`); badge says `NOASSERTION`, which is **not** a claim the licence is unknown (`175-R3`) | 1★ | 2023-06-12 | LATAM — Brazil, **org axis** | A data-app boilerplate; **not usable without a legal read of the 701 B** |
+| [olhy-services/olhy-tiny-tunnel](https://github.com/olhy-services/olhy-tiny-tunnel) | ✅ **MIT** — 1,085 B, read (`LICENSE`); holder is a **natural person** (`Thulio Xavier Milhomens`), not the organisation | 0★ | **2026-12-27** | LATAM — Brazil, **org axis** | A tunnelling service; pushed the day this pass ran |
+
+🔴 **`187-F7` — WHAT THE 376-ORGANISATION SWEEP ACTUALLY FOUND IS A UNIVERSITY SECTOR, NOT A MEDIA
+SECTOR.** `escola-de-dados` (Escola de Dados / Open Knowledge Brasil), `FiquemSabendo` (a Brazilian
+freedom-of-information data agency) and `parlametria` are the three organisations in the sweep whose
+work is genuinely data journalism — **and none of the three carries a grant file on any of 15
+spellings.** The nine rows above are a streaming start-up, a newspaper's data desk, a consultancy, two
+teaching labs, a community conference, a boilerplate vendor and a tunnelling service. **The region's
+media-adjacent code is real, recent and almost entirely unlicensed**, and that is a sharper statement
+than "LATAM publishes little".
+
+🔴 **`187-D5`, printed (`168-R1`) — AND IT IS THE DEFECT THIS KB'S OWN METHOD EXISTS TO PREVENT.** The
+nine rows above were first typed **from memory of a terminal printout** rather than generated from
+`langplace.json`, and **4 of the 9 star-and-push pairs were wrong**: `Lambda3/transcricao-podcast` was
+written as 5★ / 2021-02-24 and is **1★ / 2016-12-16**; `pybropendata/pythonbrasil-opendata` as
+4★ / 2021-10-25 and is **15★ / 2026-10-19**; `analisededados-ufpb/lab-eda-imdb-r` as 2019-11-25 and is
+**2018-07-30**; `dadosfera/template-boilerplate-dataapp` as 2024-06-05 and is **2023-06-12**. The other
+100 rows this pass published were **generated** by `compose/code/p187-placed-cell/rows.py` from the
+measured JSON, and a generator cannot make this mistake. **44.4 % error on the hand-typed table and
+0 % on the generated one, in the same pass, by the same author.** Corrected above against the JSON
+before commit; **the correction is published rather than the draft.** `Pattern 557`'s rule stands and
+is now priced: **if a row can be generated, typing it is a 44 % error rate.**

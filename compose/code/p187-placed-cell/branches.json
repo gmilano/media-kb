@@ -1,0 +1,1101 @@
+{
+ "chained": {
+  "CRLF line endings": 1,
+  "double space before the grant": 6,
+  "non-canonical TITLE line": 47,
+  "second copyright line": 21,
+  "trailing space on a line": 2,
+  "unexplained": 51
+ },
+ "exact": 367,
+ "independent": {
+  "CRLF line endings": 2,
+  "double space before the grant": 7,
+  "non-canonical TITLE line": 57,
+  "second copyright line": 21,
+  "trailing space on a line": 10
+ },
+ "membership": {
+  "0": 51,
+  "1": 58,
+  "2": 18,
+  "3": 1
+ },
+ "multi_class": 19,
+ "no_branch": 51,
+ "population": 556,
+ "residual": 128,
+ "rows": [
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/mlfoundations_open_clip",
+   "classes": [
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 145,
+   "first_line": "Copyright (c) 2012-2021 Gabriel Ilharco, Mitchell Wortsman, ",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/silnrsi_pysilfont",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 45,
+   "first_line": "Copyright (c) 2014-2026, SIL Global (https://www.sil.org)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/iptc_sportsml-python",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 17,
+   "first_line": "Copyright (c) 2018 International Press Telecommunications Council (IPT",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/fleetdm_fleet",
+   "classes": [
+    "second copyright line",
+    "non-canonical TITLE line"
+   ],
+   "delta": 887,
+   "first_line": "Copyright (c) 2020-present Fleet Device Management Inc",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/ina-foss_amalia.js",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 8,
+   "first_line": "Copyright (c) 2015-2023 Institut National de l'Audiovisuel, INA",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/WWBN_AVideo",
+   "classes": [
+    "non-canonical TITLE line",
+    "CRLF line endings"
+   ],
+   "delta": 103,
+   "first_line": "Copyright (c) 2002 JSON.org",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/dailymotion_vast-client-js",
+   "classes": [
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 4,
+   "first_line": "Copyright (c) 2013 Olivier Poitrey <rs@dailymotion.com>",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/openpreserve_jpylyzer",
+   "classes": [
+    "double space before the grant",
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 1207,
+   "first_line": "Copyright:",
+   "n_classes": 3
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/bsm_openrtb",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 111,
+   "first_line": "Copyright (c) 2015 Black Square Media Ltd. All rights reserved.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/alvr-org_ALVR",
+   "classes": [
+    "second copyright line",
+    "non-canonical TITLE line"
+   ],
+   "delta": 33,
+   "first_line": "Copyright (c) 2018-2019 polygraphene",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/PostHog_posthog",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 502,
+   "first_line": "Copyright (c) 2020-2026 PostHog Inc.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/iptc_python-newsmlg2",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 17,
+   "first_line": "Copyright (c) 2021 International Press Telecommunications Council (IPT",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/google_woff2",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2013-2017 by the WOFF2 Authors.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/pixiv_three-vrm",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) 2019-2026 pixiv Inc.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/baxtree_subaligner",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 17,
+   "first_line": "Copyright (c) 2019-present Xi Bai",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/kohler_hotcrp",
+   "classes": [
+    "second copyright line",
+    "non-canonical TITLE line"
+   ],
+   "delta": 479,
+   "first_line": "Copyright (c) 2006-2022 Eddie Kohler",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/paulrosen_abcjs",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 59,
+   "first_line": "Copyright (c) 2009-2026 Paul Rosen and Gregory Dyke",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/JimThatcher_sport-streamer",
+   "classes": [
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 11,
+   "first_line": "Copyright (c) 2022 Jim Thatcher",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/maplibre_maplibre-gl-js",
+   "classes": [
+    "double space before the grant",
+    "non-canonical TITLE line"
+   ],
+   "delta": 4918,
+   "first_line": "Copyright (c) 2023, MapLibre contributors",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/TuomoKu_SPX-GC",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2020- Tuomo Kulomaa <tuomo@softpix.io>",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/acoustid_acoustid-server",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2011 Lukas Lalinsky",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/godotengine_godot",
+   "classes": [
+    "second copyright line",
+    "non-canonical TITLE line"
+   ],
+   "delta": 54,
+   "first_line": "Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/microsoft_PyRIT",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) Microsoft Corporation.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/growthbook_growthbook",
+   "classes": [
+    "double space before the grant",
+    "non-canonical TITLE line"
+   ],
+   "delta": 656,
+   "first_line": "Copyright (c) 2025 GrowthBook, Inc.",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/MontrealCorpusTools_Montreal-Forced-Aligner",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2016 Montreal Corpus Tools",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/strapi_strapi",
+   "classes": [
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 1351,
+   "first_line": "Copyright (c) 2015-present Strapi Solutions SAS",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/nyousefi_Fountain",
+   "classes": [
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 12,
+   "first_line": "Copyright (c) 2012 Nima Yousefi & John August",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/openaustralia_morph-cli",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) 2014 OpenAustralia Foundation",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p175-path-bound-grant/nt_bodies/eurofurence_fursuit-reg-tool",
+   "classes": [
+    "second copyright line",
+    "non-canonical TITLE line"
+   ],
+   "delta": 33,
+   "first_line": "Copyright (c) 2026 Eurofurence e.V.",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p180-frozen-oracle/exhibits/Axinom__cpix-validator::License.txt",
+   "classes": [],
+   "delta": -1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p180-frozen-oracle/exhibits/Axinom__cpix::License.txt",
+   "classes": [],
+   "delta": -1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p180-frozen-oracle/exhibits/Open-Mercato__open-mercato::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p182-band-audit/bodies/CamDavidsonPilon_lifetimes",
+   "classes": [
+    "trailing space on a line"
+   ],
+   "delta": 4,
+   "first_line": "The MIT License (MIT) ",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p182-band-audit/bodies/alfadur7_llm-wiki-newsroom",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 28,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p182-band-audit/bodies/frappe_frappe",
+   "classes": [],
+   "delta": 4,
+   "first_line": "The MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p182-band-audit/bodies/globocom_m3u8",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 45,
+   "first_line": "m3u8 is licensed under the MIT License:",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p182-band-audit/bodies/globocom_hlsclient",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 51,
+   "first_line": "hls-client is licensed under the MIT License:",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p182-band-audit/bodies/globocom_megadraft",
+   "classes": [],
+   "delta": -1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p182-band-audit/bodies/bytedance_deer-flow",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 41,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies_index/sveriges-utbildningsradio__ur-mobster::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies_index/nrkno__yr-cachyr::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies_index/nhkrd__relay-miffe::LICENSE.txt",
+   "classes": [],
+   "delta": 22,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies_index/nhkrd__hyconet-android-sample::LICENSE.txt",
+   "classes": [],
+   "delta": 22,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies_index/nhkrd__delivery-miffe::LICENSE.txt",
+   "classes": [],
+   "delta": 22,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__claf::LICENSE",
+   "classes": [
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 12,
+   "first_line": "Copyright (c) 2019-present NAVER Corp.",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__egjs-axes::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2015 NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/francetv__mongoid_delorean::LICENSE.txt",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) 2012 Mark Bates",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/bbc__news-gem-cloudwatch-sender::LICENSE.txt",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) 2015 BBC News",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/francetv__thumbor_mongodb_storage_webp::LICENSE",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 66,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/francetv__thumbor_mongodb_storage::LICENSE",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 66,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/bbc__ShouldIT::LICENSE",
+   "classes": [],
+   "delta": 4,
+   "first_line": "The MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__egjs-conveyer::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2022-present NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__egjs-infinitegrid::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2015 NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/globocom__pluct::LICENSE.txt",
+   "classes": [],
+   "delta": 1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/voxmedia__canonical_domain::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) 2012 Blake Thomson",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/voxmedia__omniauth_service::LICENSE.txt",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) 2014 Vox Media, Inc",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__egjs-view3d::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2020-present NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/globocom__gothumbor::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/globocom__opensource::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/voxmedia__rich-text-ruby::LICENSE.txt",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 33,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/globocom__measures::LICENSE.txt",
+   "classes": [],
+   "delta": 1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/bbc__nghq::COPYING",
+   "classes": [],
+   "delta": 4,
+   "first_line": "The MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__egjs-view360::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2023-present NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/globocom__content-gateway-ruby::LICENSE.txt",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) 2014, Globo.com - Webmedia",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__egjs-flicking::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2015-present NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/globocom__gitlab-ci-monitor::LICENSE",
+   "classes": [],
+   "delta": -1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__eslint-config-naver::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2019 NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/nytimes__backbone.stickit::LICENSE",
+   "classes": [],
+   "delta": 4,
+   "first_line": "The MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/francetv__node-auth-sdk::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/naver__egjs-agent::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2015 NAVER Corp.",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p184-roster-axis/bodies/globocom__alchemetrics::LICENSE",
+   "classes": [],
+   "delta": -1,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/duplicati_duplicati",
+   "classes": [
+    "double space before the grant"
+   ],
+   "delta": 672,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/leandropericles_hr-nr1-mental-health-agent",
+   "classes": [],
+   "delta": 169,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/deepnest-next_deepnest",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 283,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/ahujasid_blender-mcp",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 339,
+   "first_line": "MCP for Blender was released under the MIT License below up to and inc",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/Dicklesworthstone_franken_textiles",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 2867,
+   "first_line": "MIT License (with OpenAI/Anthropic Rider)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/devochkaskustikom_ddex-ern-382-mcp",
+   "classes": [],
+   "delta": 237,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/Mailu_Mailu",
+   "classes": [],
+   "delta": 182,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/radiatoryang_merino",
+   "classes": [],
+   "delta": 240,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/dlsandy_Transub",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 247,
+   "first_line": "MIT License (Core)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/fabricjs_fabric.js",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 142,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/buriedsignals_spotlight",
+   "classes": [],
+   "delta": 869,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/kebabkenraali_super8-fixer",
+   "classes": [],
+   "delta": 449,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/opensanctions_opensanctions",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 106,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/UniversalViewer_universalviewer",
+   "classes": [],
+   "delta": 145,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/ahujasid_mcp-for-blender",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 339,
+   "first_line": "MCP for Blender was released under the MIT License below up to and inc",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/bitfocus_companion",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 5931,
+   "first_line": "### PART 1: The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/pmaher86_blacksquare",
+   "classes": [],
+   "delta": 237,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/StephenAbbott_opencheck",
+   "classes": [],
+   "delta": 186,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/qiutongxue_oba-live-tool",
+   "classes": [],
+   "delta": 220,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/recommenders-team_recommenders",
+   "classes": [
+    "second copyright line",
+    "double space before the grant"
+   ],
+   "delta": 125,
+   "first_line": "    MIT License",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/ASRIDK_eurodata",
+   "classes": [],
+   "delta": 301,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/withastro_astro",
+   "classes": [],
+   "delta": 2557,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/JeffersonQin_YuzuMarker",
+   "classes": [
+    "trailing space on a line"
+   ],
+   "delta": 363,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/NousResearch_hermes-agent",
+   "classes": [],
+   "delta": 470,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/ZLMediaKit_ZLMediaKit",
+   "classes": [],
+   "delta": 480,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/x007xyz_flycut-caption",
+   "classes": [],
+   "delta": 691,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/a-und-b_ComfyUI_EU_AI_Label",
+   "classes": [],
+   "delta": 253,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/ableplayer_ableplayer",
+   "classes": [],
+   "delta": 259,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/tetsujin28_bandua",
+   "classes": [],
+   "delta": 1765,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/Sofie-Automation_sisyfos-audio-controller",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 235,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/Springwald_AnimatronicWorkbench-AWB",
+   "classes": [],
+   "delta": 1031,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/NatLibFi_Skosmos",
+   "classes": [
+    "second copyright line",
+    "non-canonical TITLE line"
+   ],
+   "delta": 271,
+   "first_line": "Skosmos is licensed under the MIT License. License text below.",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/CommonsDB_commonsdb-registry-viewer",
+   "classes": [],
+   "delta": 425,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p174-absent-exemplar/bodies/imranbru99_laravel-fleet-management",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 356,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p186-publication-debt/bodies/HBOCodeLabs__istanbul-reporter-html-monorepo::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 13,
+   "first_line": "Copyright (c) WarnerMedia Direct, LLC",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/AgentDock_AgentDock::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/GlobalBroadcastAutomation__GlobalBroadcastAutomation::LICENSE",
+   "classes": [
+    "CRLF line endings"
+   ],
+   "delta": 23,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/LycheeOrg__Lychee::LICENSE",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 34,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/Wauter__smart-subtitle-converter-mcp::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/swax__dub-anything::LICENSE",
+   "classes": [],
+   "delta": 199,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/liuff19__Video-T1::LICENSE",
+   "classes": [],
+   "delta": 1,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/ssmall256__demucs-mlx::LICENSE",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 29,
+   "first_line": "MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/ML-KULeuven__socceraction::LICENSE.rst",
+   "classes": [],
+   "delta": 16,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p181-oracle-rebuild/bodies/video-db_Director::LICENSE",
+   "classes": [],
+   "delta": 4,
+   "first_line": "The MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/nhkrd__hyconet4j::LICENSE.txt",
+   "classes": [],
+   "delta": 22,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/nhkrd__node-red-contrib-hyconet::LICENSE.txt",
+   "classes": [],
+   "delta": 22,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/Yleisradio__yle_tf-landscape::LICENSE.txt",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 41,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/abcnews__core-hash-converter::LICENSE.md",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 8,
+   "first_line": "Copyright (c) 2026 Australian Broadcasting Corporation",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/nhkrd__antwapp4hc::LICENSE.txt",
+   "classes": [],
+   "delta": 22,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/nhkrd__hyconet.js::LICENSE.txt",
+   "classes": [],
+   "delta": 22,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/RedeGlobo__ssp_scraper::LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 1,
+   "first_line": "Copyright (c) 2017 Rede Globo",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p185-corpus-screen/bodies/nrkno__sofie-monitor::LICENSE",
+   "classes": [
+    "double space before the grant"
+   ],
+   "delta": 68,
+   "first_line": "    MIT License",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p183-org-axis/bodies_strict/AntennaPod__AntennaPod::master::LICENSE",
+   "classes": [
+    "double space before the grant",
+    "non-canonical TITLE line"
+   ],
+   "delta": 35362,
+   "first_line": "                    GNU GENERAL PUBLIC LICENSE",
+   "n_classes": 2
+  },
+  {
+   "body": "compose/code/p183-org-axis/bodies/JefferyHcool__BiliNote::LICENSE",
+   "classes": [],
+   "delta": 2,
+   "first_line": "MIT License",
+   "n_classes": 0
+  },
+  {
+   "body": "compose/code/p183-org-axis/bodies/naver__billboard.js::LICENSE",
+   "classes": [
+    "second copyright line"
+   ],
+   "delta": 35,
+   "first_line": "The MIT License (MIT)",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p179-carve-out/exhibits/medusajs__medusa.LICENSE",
+   "classes": [
+    "non-canonical TITLE line"
+   ],
+   "delta": 337,
+   "first_line": "Except for the Enterprise Edition materials identified in",
+   "n_classes": 1
+  },
+  {
+   "body": "compose/code/p176-uncovered-row/exhibits/niklasjordan__meteoalarm.LICENSE",
+   "classes": [
+    "non-canonical TITLE line",
+    "trailing space on a line"
+   ],
+   "delta": 108,
+   "first_line": "Unless otherwise specified, the contents of this repository are distri",
+   "n_classes": 2
+  }
+ ],
+ "scoreable": 495
+}

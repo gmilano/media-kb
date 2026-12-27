@@ -16744,3 +16744,66 @@ here**, and region had to be established from the code. `174-R3`'s fourteenth ex
 ⚠️ **Rows above with a last push before 2024 are published as evidence, not as dependencies:**
 `SRGSSR/videojs-hlsjs` (2017-11-07, carried for the `LICENSE-MIT` spelling), `bbc/html5-video-compositor`
 (2016-10-24) and `rodeofx/rdo_replace_resolver` (2019-05-03, **the only VFX-pipeline row in 279**).
+
+## Pass 185 (2026-12-27) — the UNPUBLISHED-READ plane: 🥇🥇🥇 **twenty-one foundational rows, and the licence-hygiene result pass 184 earned on 279 organisation repositories reproduces on an independent 92 — 92 of 92 have a grant file and none disagrees with its badge**
+
+**What was probed.** The **196** permissive rows pass 184's index axis left unread, frozen in this
+pass's seal commit; **60** of them read, plus **20** from an R&D-targeted org set and **12** from a
+Spanish/Portuguese one. **92 targets, 92 grant files found, 0 missing, badge agrees 92 of 92.**
+
+🥇🥇🥇 **`Trend 897` REPRODUCES ON AN INDEPENDENT POPULATION.** Pass 184 measured **279 of 279**
+organisation-owned repositories carrying a grant file with **zero** badge/file disagreements, and
+framed it as a property of *selection*: rows that come from an organisation are hygienic, rows that
+come from capability-ranked search are not. **This pass read 92 more, from a different axis, and got
+92 of 92 with zero disagreements.** Two populations, 371 repositories, **not one accusation**.
+⚠️ **The claim this supports is narrow**: organisation-owned code has a grant file. **It says nothing
+about the 597 repositories pass 176 published as having none** — those were never organisation-owned.
+
+⚠️ **`170-R9` paid for the THIRTEENTH time, and in both directions.** Of the 92 files, the spelling was
+`LICENSE` for 72, `LICENSE.txt` for 16, `LICENSE.md` for 2 — and **`LICENCE.txt` and `LICENCE`** for one
+each: `nrkno/netbox-devicetype-library` (CC0-1.0, 6,555 B) and `nrkno/terraform-provider-salt`
+(Apache-2.0, 11,357 B). **A globbed `LICENSE*` on a case-sensitive host finds neither.**
+
+### New foundational rows — licence READ to the byte
+
+| Repo | Licence (bytes, READ) | ★ | Last push | Region | What it does |
+| --- | --- | --- | --- | --- | --- |
+| [SRGSSR/pillarbox-web-suite](https://github.com/SRGSSR/pillarbox-web-suite) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 8★ | 2026-12-25 | EMEA | Plugins, themes and components for `pillarbox-web` — **the extension layer of SRG SSR's player**, which this KB already catalogues. The suite is where a QC or provenance step would actually attach. |
+| [SRGSSR/pillarbox-web-theme-editor](https://github.com/SRGSSR/pillarbox-web-theme-editor) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 2★ | 2026-12-25 | EMEA | An online theme editor for `pillarbox-web`. **A broadcaster shipping the skinning tool, not just the player** — the part usually kept internal. |
+| [SRGSSR/pillarbox-event-dispatcher](https://github.com/SRGSSR/pillarbox-event-dispatcher) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 4★ | 2026-12-10 | EMEA | 🥇🥇 **Micro-service receiving events FROM players and broadcasting them on.** The telemetry spine: the place a playback-quality agent reads from without touching the player. |
+| [SRGSSR/pillarbox-monitoring-transfer](https://github.com/SRGSSR/pillarbox-monitoring-transfer) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 2★ | 2026-12-26 | EMEA | Data transfer service for Pillarbox Monitoring — the ingest half of the same telemetry path. |
+| [SRGSSR/pillarbox-monitoring-infra](https://github.com/SRGSSR/pillarbox-monitoring-infra) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 2★ | 2026-12-26 | EMEA | Infrastructure-as-code for the monitoring stack. **A deployable definition, which is rarer in this catalogue than the code it deploys** (`G66-7`). |
+| [SRGSSR/pillarbox-demo-backend](https://github.com/SRGSSR/pillarbox-demo-backend) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 3★ | 2026-12-26 | EMEA | *"Lightweight backend for media management."* A minimal, readable MAM surface to prototype against. |
+| [SRGSSR/pbctl](https://github.com/SRGSSR/pbctl) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 0★ | 2026-12-24 | EMEA | A TUI client for the Pillarbox backend — **the operator surface**, 0★ and pushed 2026-12-24. |
+| [SRGSSR/srgdataprovider-android](https://github.com/SRGSSR/srgdataprovider-android) | ✅ **MIT** — 1,059 B, read (`main/LICENSE`) | 0★ | 2026-12-18 | EMEA | Library retrieving SRG SSR unified metadata on Android — **the metadata contract, as a client**. |
+| [SRGSSR/castor](https://github.com/SRGSSR/castor) | ✅ **MIT** — 1,059 B, read (`main/LICENSE`) | 16★ | 2026-12-17 | EMEA | SDK for Google Cast integration on iOS. Second-screen handoff, published by a broadcaster. |
+| [SRGSSR/MediaMaestro](https://github.com/SRGSSR/MediaMaestro) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 10★ | 2026-12-21 | EMEA | AndroidX MediaRouter integrated with Jetpack Compose — **route-to-device UI as a dependency**. |
+| [SRGSSR/playsrg-playfff](https://github.com/SRGSSR/playsrg-playfff) | ✅ **MIT** — 1,045 B, read (`main/LICENSE`) | 0★ | 2026-12-17 | EMEA | *Play Features and Functionalities with Flair* — the feature-flag service behind Play SRG's apps. **Remote configuration of an editorial product, in the open.** |
+| [nrkno/netbox-devicetype-library](https://github.com/nrkno/netbox-devicetype-library) | ✅ **CC0-1.0** — 6,555 B, read (`master/LICENCE.txt`) | 7★ | 2026-12-23 | EMEA | 🥇🥇🥇 **CC0-1.0 — a NetBox device-type library of BROADCAST devices.** The only public-domain row of this harvest, and the only one describing **physical broadcast plant** rather than software. **CC0 means no attribution obligation at all.** |
+| [nrkno/netbox-plugin-mirror-session](https://github.com/nrkno/netbox-plugin-mirror-session) | ✅ **MIT** — 1,060 B, read (`main/LICENSE`) | 0★ | 2026-12-11 | EMEA | NetBox plugin modelling port mirror sessions (SPAN, GRE). **Studio network observability as modelled data** — the layer under SMPTE 2110 monitoring. |
+| [nrkno/bigquery-scala](https://github.com/nrkno/bigquery-scala) | ✅ **MIT** — 1,078 B, read (`main/LICENSE`) | 13★ | 2026-12-20 | EMEA | BigQuery library for Scala, 13★, pushed 2026-12-20 — **the warehouse client a broadcaster's audience pipeline actually uses**. |
+| [svt/homebrew-avtools](https://github.com/svt/homebrew-avtools) | ✅ **BSD** — 1,305 B, read (`main/LICENSE`) | 10★ | 2026-11-26 | EMEA | 🥇🥇 **A Brew tap for the audio and video tools SVT uses — ffmpeg and friends.** BSD, 1,305 B. **The reproducible-toolchain row this catalogue has been missing**: it pins what a Swedish public broadcaster actually installs. |
+| [svt/ffmpeg-filter-proxy-filters](https://github.com/svt/ffmpeg-filter-proxy-filters) | ✅ **Apache-2.0** — 11,357 B, read (`master/LICENSE`) | 5★ | 2026-05-27 | EMEA | Filters for SVT's FFmpeg filter proxy — **frame-level processing as a pluggable service**, Apache-2.0. |
+| [drdk/DR.FfmpegUtil](https://github.com/drdk/DR.FfmpegUtil) | ✅ **MIT** — 1,093 B, read (`master/LICENSE`) | 0★ | 2021-05-21 | EMEA | DR's FFmpeg utility wrapper (.NET). Last push **2021-05-21** — published as evidence of a broadcaster's transcode surface, **not as a live dependency**. |
+| [drdk/media_controller](https://github.com/drdk/media_controller) | ✅ **MIT** — 1,069 B, read (`main/LICENSE.txt`) | 0★ | 2021-02-05 | EMEA | Controls HTML5 video and audio players from Ruby — **a test/automation harness for playback**, last push 2021-02-05. |
+| [swisstxt/scattershot](https://github.com/swisstxt/scattershot) | ✅ **BSD** — 1,265 B, read (`master/LICENSE`) | 0★ | 2021-12-02 | EMEA | **Range-request load testing tool** — BSD, 1,265 B. Range requests are exactly how a segmented-delivery CDN is exercised; this is the load generator for it. |
+| [swisstxt/kube-health](https://github.com/swisstxt/kube-health) | ✅ **MIT** — 1,079 B, read (`master/LICENSE`) | 0★ | 2021-03-31 | EMEA | Health checker with a built-in web server, MIT. Infrastructure, not media — **catalogued because the harvest read it, and counted as infrastructure in the relevance figure, not as a media row**. |
+| [nhkrd/delivery-miffe](https://github.com/nhkrd/delivery-miffe) | ✅ **MIT** — 1,083 B, read (`master/LICENSE.txt`) | 11★ | 2022-03-31 | APAC | ⚠️ **Already catalogued at pass 184 and RE-READ here as a control:** this pass's independent read returns **1,083 B** for all seven `nhkrd` bodies, **byte-identical to pass 184's published cells**. CMAF-ULL streaming server. |
+
+🥇🥇🥇 **The single most reusable row of this harvest is the one with no obligations attached.**
+`nrkno/netbox-devicetype-library` is **CC0-1.0** — public domain dedication, **no attribution duty** —
+and it models **broadcast hardware**, which no other row in 185 passes does. ⚠️ **`170-R6` still
+applies to Creative Commons generally** (the gate abstains on CC variants because the NC/ND clause is
+the commercially decisive part) — **but CC0 has no such clause, which is exactly why it is safe to
+publish as a dependency rather than as evidence.**
+
+🔴 **Three rows carry a last push before 2024 and are published as evidence, not dependencies:**
+`drdk/DR.FfmpegUtil` (2021-05-21), `drdk/media_controller` (2021-02-05) and `swisstxt/scattershot`
+(2021-12-02). **A broadcaster's dormant repository still tells you what it built; it does not tell you
+what it runs.**
+
+⚠️ **`swisstxt/kube-health` is in the table and NOT in the media count.** It is a Kubernetes health
+checker. **Publishing it while excluding it from the relevance figure is the honest form** — the
+alternative is a 33.3 % media share that quietly counts cluster probes as broadcast infrastructure
+(`Trend 904`, `Pattern 548` step 6).
+

@@ -4,6 +4,68 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 185) — 🥇🥇🥇 **the test this KB uses to DEFINE its MIT population admits 19 Apache-2.0 files, and cleaning the population buys 3x what the term this pass was sent to add buys**
+
+🥇🥇🥇 **`185-F2`.** Every MIT measurement this KB has published for forty-odd passes starts by selecting
+bodies that contain the flattened grant verb `to deal in the Software without restriction` (`167-R5`).
+Measured over all **446** distinct committed bodies that pass that test:
+
+| | n | byte range | where the MIT verb sits in the file |
+| --- | --- | --- | --- |
+| carry the **Apache-2.0 title line** as well | **19 (4.3 %)** | 10,587 – 155,036 B | **25 % – 95 %** of the way through |
+| MIT only | 427 | 927 – 36,447 B | 4 % – 98 % |
+
+**They are vendored third-party appendices inside large Apache files** — `apache/tika`,
+`apache/trafficserver`, `google/or-tools`, `google/draco`, `shaka-project/shaka-player`,
+`casbin/casbin`, `hpcaitech/Open-Sora`, four `rdkcentral` repositories and more. **The verb says a MIT
+grant is PRESENT somewhere in the file. It does not say the file IS an MIT licence.**
+
+⚠️ **The separator is BYTES, and that was measured rather than assumed** (`168-R1`): at a `< 3,000 B`
+bar, **0 of 19** Apache-titled bodies slip under and **5 of 427** MIT-only bodies are wrongly dropped
+(98.8 % retained). **The verb's POSITION is the worse test** — at `< 50 %` it still admits 5 of 19.
+
+🥇🥇🥇 **And the cheapest improvement to the screen was not a term — it was deleting non-members.**
+`185-P2` was sealed to add a title-normalising term aimed at the residual's largest class (52 of 135,
+38.5 %) and to lift the rate by **≥ 10 points**. Measured:
+
+| change | population | exact rate | lift |
+| --- | --- | --- | --- |
+| `Pattern 547`, as published | 446 distinct | 260/395 = **65.8 %** | — |
+| **add the title term** (`Pattern 551`) | 446 distinct | 265/395 = **67.1 %** | **+1.3 pt** |
+| **drop the 19 Apache bodies instead** | 427 | 260/379 = **68.6 %** | **+2.8 pt** |
+| **sub-3,000 B population** | 422 | 260/374 = **69.5 %** | **+3.7 pt** |
+
+🔴 **`185-P2` clause 1 is REFUTED: +1.3, not ≥ +10.** ⚠️ **And the 38.5 % class it was aimed at was an
+artefact of the classifier's own branch order.** The pre-seal charged a body to *non-canonical title*
+whenever its first line was not in a five-member canon — which fires on every **titleless** body,
+i.e. on bodies `Pattern 547` already handles correctly. **With the title actually measured, the
+residual is 130 bodies and whitespace is 92 of them (70.8 %)** — so **clause 2 HOLDS** while clause 1
+fails, and the honest reading is that **the title was never the problem.**
+
+🥇🥇 **Of the 55 'non-canonical titles' the pre-seal counted, the largest single group — 12 — is the
+literal string `Apache License`.** The classifier was reporting the contamination and calling it a
+title defect. **One instrument, two bugs, and they hid each other.**
+
+🥇🥇🥇 **New foundational rows — and the one with no obligations is the best one:**
+
+| Repo | Licence | bytes, read | ★ | Why it matters |
+| --- | --- | --- | --- | --- |
+| [netbox-devicetype-library](https://github.com/nrkno/netbox-devicetype-library) | CC0-1.0 | 6,555 B `LICENCE.txt` | 7 | **CC0-1.0 — public domain, no attribution duty.** A NetBox device-type library of **broadcast devices**: the only row in this catalogue modelling physical broadcast plant. |
+| [homebrew-avtools](https://github.com/svt/homebrew-avtools) | BSD | 1,305 B `LICENSE` | 10 | **A Brew tap for the audio/video tools SVT actually installs** — ffmpeg and friends. The reproducible-toolchain row this catalogue lacked. |
+| [pillarbox-event-dispatcher](https://github.com/SRGSSR/pillarbox-event-dispatcher) | MIT | 1,064 B `LICENSE` | 4 | Micro-service receiving events **from** players and broadcasting them on — the telemetry spine a QC agent can read without touching the player. |
+| [pillarbox-web-suite](https://github.com/SRGSSR/pillarbox-web-suite) | MIT | 1,064 B `LICENSE` | 8 | Plugins, themes and components for `pillarbox-web` — where a provenance or QC step actually attaches. |
+| [netbox-plugin-mirror-session](https://github.com/nrkno/netbox-plugin-mirror-session) | MIT | 1,060 B `LICENSE` | 0 | Port mirror sessions (SPAN, GRE) as modelled data — the layer under SMPTE 2110 monitoring. |
+| [ffmpeg-filter-proxy-filters](https://github.com/svt/ffmpeg-filter-proxy-filters) | Apache-2.0 | 11,357 B `LICENSE` | 5 | Frame-level processing as a pluggable service, from Swedish public television. |
+| [scattershot](https://github.com/swisstxt/scattershot) | BSD | 1,265 B `LICENSE` | 0 | **Range-request load testing** — how a segmented-delivery CDN is actually exercised. ⚠️ last push 2021-12-02. |
+| [pbctl](https://github.com/SRGSSR/pbctl) | MIT | 1,064 B `LICENSE` | 0 | A TUI client for the Pillarbox backend — the operator surface, 0★, pushed 2026-12-24. |
+
+⚠️ **`170-R9` paid for the THIRTEENTH time and in both spellings:** `LICENCE.txt` on
+`nrkno/netbox-devicetype-library` and `LICENCE` on `nrkno/terraform-provider-salt`. **A globbed
+`LICENSE*` on a case-sensitive host finds neither.** Spelling census over the 92: `LICENSE` 72,
+`LICENSE.txt` 16, `LICENSE.md` 2, `LICENCE.txt` 1, `LICENCE` 1.
+
+---
+
 ## 2026-12-27 (pass 184) — 🥇🥇🥇 **the MIT byte screen pass 183 "repaired" gains 0.0 points from the repair it was credited with, and +32.5 from a term this KB published as its own headline one pass earlier and never wired in**
 
 🥇🥇🥇 **Three rules, one integer.** Pass 182 retired `Pattern 517` at **26.7 %** exact over a 120-body

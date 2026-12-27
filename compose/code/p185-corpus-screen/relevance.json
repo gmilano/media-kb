@@ -1,0 +1,146 @@
+{
+ "holders_by_org": {
+  "Infoglobo": [
+   "Editora Globo"
+  ],
+  "RedeGlobo": [
+   "Rede Globo"
+  ],
+  "SRGSSR": [
+   "SRG SSR",
+   "notice and this permission notice shall be included in"
+  ],
+  "Yleisradio": [
+   "Yleisradio Oy",
+   "owner or entity authorized by"
+  ],
+  "abcnews": [
+   "ABC",
+   "ABC News",
+   "Australian Broadcasting Corporation"
+  ],
+  "asahi-research": [
+   "Media Lab, The Asahi Shimbun Company",
+   "Media R&D Center, The Asahi Shimbun Company",
+   "owner or entity authorized by"
+  ],
+  "drdk": [
+   "Aimee Rivers",
+   "DR - Danish Broadcasting Corporation"
+  ],
+  "globoi": [
+   "Globo.com GLOBO COMUNICA\u00c7\u00c3O E PARTICIPA\u00c7\u00d5ES S.A",
+   "owner or entity authorized by"
+  ],
+  "media-tech-lab": [
+   "Open Recommendation Butler"
+  ],
+  "mediatechlab": [
+   "MediaTech Lab",
+   "MediaTech Lab -  Globo",
+   "Rafael Raposo"
+  ],
+  "nhkrd": [
+   "NHK"
+  ],
+  "nrkno": [
+   "NRK",
+   "Norsk rikskringkasting (NRK)",
+   "and Related Rights (defined below) upon the creator and",
+   "owner or entity authorized by",
+   "\u00a9 2020 NRK"
+  ],
+  "svt": [
+   "Stefan Berggren (SVT, Sveriges Television AB)",
+   "Sveriges Television AB",
+   "owner or entity authorized by"
+  ],
+  "swisstxt": [
+   "Gregor Riepl and Swiss TXT AG",
+   "SWISS TXT AG"
+  ],
+  "swrlab": [
+   "SWR Audio Lab",
+   "SWR Audio lab"
+  ]
+ },
+ "media_tokens_loose": [
+  "hybridcast",
+  "cmaf",
+  "dash",
+  "hls",
+  "emsg",
+  "broadcast",
+  "broadcasting",
+  "radio",
+  "video",
+  "audio",
+  "player",
+  "playback",
+  "streaming",
+  "subtitle",
+  "caption",
+  "codec",
+  "transcod",
+  "headline",
+  "newsroom",
+  "news reader",
+  "recommendation",
+  "editorial",
+  "article",
+  "story",
+  "\u5a92\u4f53",
+  "\u653e\u9001",
+  "timed event",
+  "tts",
+  "text-to-speech",
+  "advertising",
+  "ad delivery",
+  "pixel",
+  "interactive",
+  "maplibre",
+  "chart",
+  "odyssey"
+ ],
+ "media_tokens_strict": [
+  "hybridcast",
+  "cmaf",
+  "emsg",
+  "broadcast",
+  "broadcasting",
+  "radio",
+  "player",
+  "playback",
+  "streaming",
+  "subtitle",
+  "caption",
+  "codec",
+  "transcod",
+  "headline",
+  "newsroom",
+  "news reader",
+  "editorial",
+  "timed event",
+  "\u653e\u9001"
+ ],
+ "orgs_with_no_named_holder": [],
+ "per_axis": {
+  "es-pt-axis": {
+   "loose": 3,
+   "n": 12,
+   "strict": 0
+  },
+  "rd-axis": {
+   "loose": 11,
+   "n": 20,
+   "strict": 10
+  },
+  "remainder-196": {
+   "loose": 20,
+   "n": 60,
+   "strict": 7
+  }
+ },
+ "rd_strict_pct": 50.0,
+ "rd_without_nhkrd_pct": 23.1
+}

@@ -4,6 +4,63 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 185) — 🥇🥇🥇 **the region every row of this pass is placed in came out of the licence file this KB already reads, and the broadcaster pass 184 had to place by inspecting a geocoding dependency says `Australian Broadcasting Corporation` on line three**
+
+🥇🥇🥇 **`185-F3`, and it is a channel, not a row.** Pass 184 recorded `orgs/{org}` as blocked for this
+session, fell back to repository **content**, and corrected `abcnews` from North America to APAC by
+reasoning from three things: `geocoder` is built on the **Geocoded National Address File**,
+`interactive-income-inequality` compares *"incomes across Australia"*, and **`aunty` is the ABC's own
+nickname for itself**. That reasoning was correct and it was expensive. **The repository's `LICENSE`
+reads `Copyright (c) 2026 Australian Broadcasting Corporation`.**
+
+Of the **15** organisations whose grant files this pass read, **14 name a legal entity**:
+
+| org | legal entity, from the grant file | region |
+| --- | --- | --- |
+| `abcnews` | Australian Broadcasting Corporation | APAC |
+| `nhkrd` | NHK | APAC |
+| `asahi-research` | Media R&D Center, The Asahi Shimbun Company | APAC |
+| `nrkno` | Norsk rikskringkasting (NRK) | EMEA |
+| `svt` | Sveriges Television AB | EMEA |
+| `drdk` | DR - Danish Broadcasting Corporation | EMEA |
+| `Yleisradio` | Yleisradio Oy | EMEA |
+| `SRGSSR` | SRG SSR | EMEA |
+| `swisstxt` | SWISS TXT AG | EMEA |
+| `swrlab` | SWR Audio Lab | EMEA |
+| `globoi` | GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S.A | LATAM |
+| `Infoglobo` | Editora Globo | LATAM |
+| `RedeGlobo` | Rede Globo | LATAM |
+| `mediatechlab` | MediaTech Lab -  Globo | LATAM |
+| `media-tech-lab` | **names a PROJECT — *Open Recommendation Butler*** | ⚠️ **unplaced** |
+
+⚠️ **The one failure is the informative one.** `media-tech-lab`'s grant file names the project, not an
+entity, so the channel returns nothing and **the two rows are published UNPLACED** rather than guessed.
+🔴 **And `Infoglobo`'s login disagrees with its holder** — the organisation is `Infoglobo`, the entity is
+**Editora Globo**. `Trend 901` said a roster prints the brand while GitHub stores the legal entity;
+**here GitHub stores a third thing, and only the licence file has the entity.**
+
+🥇🥇 **New agent-layer rows this pass, all licence-file-read:**
+
+| Repo | Licence | bytes, read | ★ | Why it matters |
+| --- | --- | --- | --- | --- |
+| [agent-skills](https://github.com/SRGSSR/agent-skills) | MIT | 1,064 B `LICENSE` | 3 | **A public broadcaster shipping Agent Skills and Claude Code plugins.** First row in 185 passes where a broadcaster publishes agent *harness* config, not media code. |
+| [okf-mcp](https://github.com/nrkno/okf-mcp) | MIT | 1,060 B `LICENSE` | 1 | **An MCP server from NRK** — a broadcaster exposing its own document standard to agents. |
+| [tts-wrapper](https://github.com/mediatechlab/tts-wrapper) | MIT | 1,079 B `LICENSE` | 20 | One interface over several TTS engines; holder *MediaTech Lab -  Globo*. |
+| [aida-lib](https://github.com/mediatechlab/aida-lib) | MIT | 1,070 B `LICENSE` | 10 | Language-agnostic text generation, from Globo's media tech lab. |
+| [orb-backend](https://github.com/media-tech-lab/orb-backend) | MIT | 1,088 B `LICENSE` | 0 | Open Recommendation Butler — news recommendation. ⚠️ Region unplaced. |
+| [script-for-transformer-based-seq2bf](https://github.com/asahi-research/script-for-transformer-based-seq2bf) | BSD | 1,551 B `LICENSE` | 5 | Lexically constrained **headline generation** (EMNLP'21), from a newspaper's R&D centre. |
+| [Asahi_TTTC_osaka_expo](https://github.com/asahi-research/Asahi_TTTC_osaka_expo) | Apache-2.0 | 11,357 B `LICENSE.txt` | 2 | **Talk to the City** at the Osaka Expo — LLM-assisted public deliberation. |
+| [valg-valgomat-algoritme](https://github.com/nrkno/valg-valgomat-algoritme) | MIT | 1,085 B `LICENSE` | 8 | NRK's election-compass algorithm — editorial logic as a library. |
+
+🔴 **`bbcrd` HOLDS NOTHING.** Pass 184 nominated *"`bbcrd`-class names"* as the R&D axis after `nhkrd`
+paid. Measured: **`org:bbcrd` returns `total_count` 0.** The organisations that do pay are `nhkrd` (8
+repos, 7 permissive), `asahi-research` (13/7), `swrlab` (7/4) and `media-tech-lab` (4/2). **The suffix
+is not the signal; `rd` as a bare `type:org` term returns `rdkit`, `RDFLib` and `ZUGFeRD`.** What found
+them was **`media lab type:org`**, which returned `swrlab`, `asahi-research`, `mediatechlab` and
+`media-tech-lab` in one query (`Trend 910`).
+
+---
+
 ## 2026-12-27 (pass 184) — 🥇🥇🥇 **the ROSTER this pass was sent to fetch is unreachable on three channels, and it would not have helped: the broadcaster recorded last pass as non-existent is on GitHub under its legal name, holding 20 permissive repositories**
 
 🥇🥇🥇 **`184-P1`'s input does not exist as a reachable thing, and the clause is scored NOT RUN rather

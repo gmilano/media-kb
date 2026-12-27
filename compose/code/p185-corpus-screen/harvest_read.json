@@ -1,0 +1,2586 @@
+[
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Calculate a rolling average baseline for a given day, using ECMWF data from 1961 to 1990.",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-12-23",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/scripts-ecmwf",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Show weather data in small multiples",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-12-21",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/interactive-time-series-weather",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Add a little sticky nav to an Odyssey article.",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-12-08",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/on-this-page",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Some style tweaks for Odyssey to center headings and add some extra overrides. Cloned from the US election, bu",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-12-08",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/odyssey-style-tweaks-2026",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-12-02",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/us-election-2026",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A MapLibre globe scrollyteller and builder",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-11-16",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/globey-maplibre",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Intercept script initialisation and load an alternative script from a local dev server",
+  "hits": [
+   {
+    "bytes": 1091,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-11-11",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/dev-proxy",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Add hero images to stories in CoreMedia",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-10-30",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/interactive-hero-images",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A journey between species ",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-10-28",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/interactive-bird-flu",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Highlight text in a page, configurable with CoreMedia hash markers",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-10-27",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/interactive-pill-text",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Utilities for identifying aspects of your code's execution environment and respectfully interacting with the D",
+  "hits": [
+   {
+    "bytes": 1065,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-10-08",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/env-utils",
+  "stars": 2
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.md": "200"
+  },
+  "desc": "Convert CoreMedia hash strings to JavaScript objects",
+  "hits": [
+   {
+    "bytes": 1087,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "Copyright (c) 2026 Australian Broadcasting Corporation",
+    "is_notice": false,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-10-07",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/core-hash-converter",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-09-24",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/ups-and-downs",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A press-for-more revealing story collection",
+  "hits": [
+   {
+    "bytes": 1080,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-09-23",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/interactive-tell-me-another",
+  "stars": 2
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-08-27",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/nepal-floods-layout-tweaks",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Grab a document from the Preview / Live Terminus content API, based on the current execution domain ",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-08-20",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/terminus-fetch",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-08-18",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/arrow-builder",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Audio visual plugin and reduced motion plugin written in Svelte",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-06-25",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/interactive-plugins",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1091,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-06-22",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/story-lab-component-library",
+  "stars": 3
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Deprecated. See https://github.com/abcnews/interactive-pill-text/",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "abcnews",
+  "push": "2026-06-19",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "abcnews/text-annotator",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "CC0-1.0",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENCE.txt": "200"
+  },
+  "desc": "A netbox device type library of broadcast devices",
+  "hits": [
+   {
+    "bytes": 6555,
+    "families": [
+     "CC0-1.0"
+    ],
+    "first_line": "CC0 1.0 Universal",
+    "is_notice": false,
+    "spelling": "LICENCE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-12-23",
+  "read_family": "CC0-1.0",
+  "region": "EMEA",
+  "slug": "nrkno/netbox-devicetype-library",
+  "stars": 7
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200",
+   "NOTICE": "200"
+  },
+  "desc": "Bigquery library for scala",
+  "hits": [
+   {
+    "bytes": 1078,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   },
+   {
+    "bytes": 61,
+    "families": [],
+    "first_line": "bigquery",
+    "is_notice": true,
+    "spelling": "NOTICE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-12-20",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/bigquery-scala",
+  "stars": 13
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Sofie Monitor: A Part of the Sofie TV Studio Automation System",
+  "hits": [
+   {
+    "bytes": 1153,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "    MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-12-18",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/sofie-monitor",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "MCP server for parsing documents constructed in the OKF standard format.",
+  "hits": [
+   {
+    "bytes": 1060,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-12-16",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/okf-mcp",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "NetBox plugin for modelling port mirror sessions (SPAN, GRE mirror, CPU) with mandatory expiry",
+  "hits": [
+   {
+    "bytes": 1060,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-12-11",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/netbox-plugin-mirror-session",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Set environment.",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-11-18",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/github-workflow-setenv",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Workflow to automaticly commit created docs from github-action-action-workflow-autodoc",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-11-18",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/github-workflow-action-workflow-autodoc",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Semantic release",
+  "hits": [
+   {
+    "bytes": 1060,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-11-18",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/github-action-semantic-release",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-10-19",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/halite",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENCE": "200"
+  },
+  "desc": "Manage Salt Minion Private Keys in Salt Master using Terraform ",
+  "hits": [
+   {
+    "bytes": 11357,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENCE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-06-29",
+  "read_family": "Apache-2.0",
+  "region": "EMEA",
+  "slug": "nrkno/terraform-provider-salt",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "nettside for \u00e5 generere hugin-offers emotes",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-03-16",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/hugin-offers-generator",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Manage DNS records in a Windows DNS Servers using Terraform",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-03-01",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/terraform-provider-windns",
+  "stars": 10
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A GitHub action that uses Yamale for YAML schema validation",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2026-02-12",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/yaml-schema-validator-github-action",
+  "stars": 23
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Sofie End-to-end Test Runner and Report Browser: A Part of the Sofie TV Studio Automation System",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2025-12-15",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/sofie-e2e-test-runner",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "The algorithm used to calculate distance between sets of positions for NRKs Valgomat",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nrkno",
+  "push": "2025-11-24",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "nrkno/valg-valgomat-algoritme",
+  "stars": 8
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Data transfer service for Pillarbox Monitoring",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-26",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pillarbox-monitoring-transfer",
+  "stars": 2
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Infrastructure as Code definitions for automating Pillarbox Monitoring setup",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-26",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pillarbox-monitoring-infra",
+  "stars": 2
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Lightweight backend for media management.",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-26",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pillarbox-demo-backend",
+  "stars": 3
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "An online theme editor for pillarbox-web",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-25",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pillarbox-web-theme-editor",
+  "stars": 2
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A suite of plugins, themes, and components for pillarbox-web",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-25",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pillarbox-web-suite",
+  "stars": 8
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Demo application for the pillarbox-web",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-25",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pillarbox-web-demo",
+  "stars": 2
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A TUI client for the pillarbox backend",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-24",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pbctl",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Seamless integration of AndroidX MediaRouter with Compose",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-21",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/MediaMaestro",
+  "stars": 10
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A library to retrieve SRG SSR unified metadata",
+  "hits": [
+   {
+    "bytes": 1059,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-18",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/srgdataprovider-android",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Play Features and Functionalities with Flair, a Play SRG service for Play SRG mobile applications",
+  "hits": [
+   {
+    "bytes": 1045,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-17",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/playsrg-playfff",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "An SDK for delightful Google Cast integration on iOS",
+  "hits": [
+   {
+    "bytes": 1059,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-17",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/castor",
+  "stars": 16
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A micro-service receiving events from Pillarbox players to broadcast them to multiple consumers",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-10",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/pillarbox-event-dispatcher",
+  "stars": 4
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Agent Skills and Claude Code plugins. project-phase makes coding agents work the way your project's phase need",
+  "hits": [
+   {
+    "bytes": 1064,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "SRGSSR",
+  "push": "2026-12-04",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "SRGSSR/agent-skills",
+  "stars": 3
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "yle_tf plugin to verify `git status` after `tf apply`",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Yleisradio",
+  "push": "2021-09-17",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/yle_tf-git_status",
+  "stars": 1
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "YleTf plugin for Terraform Landscape",
+  "hits": [
+   {
+    "bytes": 1126,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Yleisradio",
+  "push": "2020-01-28",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/yle_tf-landscape",
+  "stars": 2
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "YleTf Plugin for Assuming AWS IAM Roles",
+  "hits": [
+   {
+    "bytes": 1085,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "The MIT License (MIT)",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Yleisradio",
+  "push": "2020-01-28",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "Yleisradio/yle_tf-aws_assume_role",
+  "stars": 4
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Fork of https://github.com/google/gcm",
+  "hits": [
+   {
+    "bytes": 11358,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Yleisradio",
+  "push": "2018-10-30",
+  "read_family": "Apache-2.0",
+  "region": "EMEA",
+  "slug": "Yleisradio/google-gcm",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "BSD-2-Clause",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "A Brew Tap for a few audio and video tools in use by SVT - ffmpeg-encore, ffmpeg proxy filters and more",
+  "hits": [
+   {
+    "bytes": 1305,
+    "families": [
+     "BSD"
+    ],
+    "first_line": "Copyright (c) 2021, Sveriges Television AB",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "svt",
+  "push": "2026-11-26",
+  "read_family": "BSD",
+  "region": "EMEA",
+  "slug": "svt/homebrew-avtools",
+  "stars": 10
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "FFmpeg Filter Proxy Filters",
+  "hits": [
+   {
+    "bytes": 11357,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "svt",
+  "push": "2026-05-27",
+  "read_family": "Apache-2.0",
+  "region": "EMEA",
+  "slug": "svt/ffmpeg-filter-proxy-filters",
+  "stars": 5
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Mingla is a Slack bot written to stimulate random conversations between colleagues during remote work",
+  "hits": [
+   {
+    "bytes": 1102,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "svt",
+  "push": "2024-06-10",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "svt/mingla",
+  "stars": 4
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1093,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "drdk",
+  "push": "2021-05-21",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "drdk/DR.FfmpegUtil",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Allows controlling HTML5 video and audio players from Ruby",
+  "hits": [
+   {
+    "bytes": 1069,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "drdk",
+  "push": "2021-02-05",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "drdk/media_controller",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1093,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "drdk",
+  "push": "2020-07-08",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "drdk/DR-Stream2OdTokenDemo",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "BSD-2-Clause",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Range request load testing tool",
+  "hits": [
+   {
+    "bytes": 1265,
+    "families": [
+     "BSD"
+    ],
+    "first_line": "Copyright 2021 SWISS TXT AG",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "swisstxt",
+  "push": "2021-12-02",
+  "read_family": "BSD",
+  "region": "EMEA",
+  "slug": "swisstxt/scattershot",
+  "stars": 0
+ },
+ {
+  "axis": "remainder-196",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Health checker with builtin web server",
+  "hits": [
+   {
+    "bytes": 1079,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "Copyright (c) 2017-2018, Gregor Riepl and Swiss TXT AG",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "swisstxt",
+  "push": "2021-03-31",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "swisstxt/kube-health",
+  "stars": 0
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Media timed events format data Inserter For Fmp4 as Emsg box",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nhkrd",
+  "push": "2025-03-30",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "nhkrd/relay-miffe",
+  "stars": 10
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "video content streaming server (support CMAF-ULL distribution)",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nhkrd",
+  "push": "2022-03-31",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "nhkrd/delivery-miffe",
+  "stars": 11
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Android Tv Websocket APPlication for Hybridcast-Connect : (Hybridcast-Connect Server Emulator)",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nhkrd",
+  "push": "2021-11-17",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "nhkrd/antwapp4hc",
+  "stars": 21
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Hybridcast-Connect reference SDK For Java",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nhkrd",
+  "push": "2021-11-17",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "nhkrd/hyconet4j",
+  "stars": 15
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Android Sample application with Hybridcast-Connect",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nhkrd",
+  "push": "2021-11-17",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "nhkrd/hyconet-android-sample",
+  "stars": 11
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Hybridcast-Connect node plugin for Node-RED",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nhkrd",
+  "push": "2020-09-30",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "nhkrd/node-red-contrib-hyconet",
+  "stars": 7
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Hybridcast-Connect Reference SDK for javascript(node.js)",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "nhkrd",
+  "push": "2020-09-29",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "nhkrd/hyconet.js",
+  "stars": 7
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "ARD system to distribute real-time (live) metadata for primarily radio broadcasts.",
+  "hits": [
+   {
+    "bytes": 1075,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "swrlab",
+  "push": "2026-12-21",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "swrlab/ard-eventhub",
+  "stars": 10
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "ISC",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.md": "200"
+  },
+  "desc": "SWR Audio Lab Style Guide",
+  "hits": [
+   {
+    "bytes": 744,
+    "families": [
+     "ISC"
+    ],
+    "first_line": "ISC License",
+    "is_notice": false,
+    "spelling": "LICENSE.md"
+   }
+  ],
+  "n_grants": 1,
+  "org": "swrlab",
+  "push": "2026-12-13",
+  "read_family": "ISC",
+  "region": "EMEA",
+  "slug": "swrlab/style-guide",
+  "stars": 0
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "\ud83d\uddc2 This module contains several frequently used packages and scripts for easier access and maintenance",
+  "hits": [
+   {
+    "bytes": 1053,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "Copyright 2020 SWR Audio Lab",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "swrlab",
+  "push": "2026-11-30",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "swrlab/node-utils",
+  "stars": 2
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "Our own Prettier config",
+  "hits": [
+   {
+    "bytes": 1053,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "Copyright 2020 SWR Audio Lab",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "swrlab",
+  "push": "2024-08-01",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "swrlab/swr-prettier-config",
+  "stars": 0
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "The implementation for the paper \"Quaternion Self-Attention with Shared Scores\"",
+  "hits": [
+   {
+    "bytes": 11315,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "asahi-research",
+  "push": "2026-05-27",
+  "read_family": "Apache-2.0",
+  "region": "APAC",
+  "slug": "asahi-research/Quaternion-Self-Attention-with-Shared-Scores",
+  "stars": 0
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "The implementation for the paper \"C2: Rubric-Augmented Reward Modeling from Binary Preferences\"",
+  "hits": [
+   {
+    "bytes": 11357,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "asahi-research",
+  "push": "2026-03-31",
+  "read_family": "Apache-2.0",
+  "region": "APAC",
+  "slug": "asahi-research/C2",
+  "stars": 4
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 11357,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "asahi-research",
+  "push": "2025-10-12",
+  "read_family": "Apache-2.0",
+  "region": "APAC",
+  "slug": "asahi-research/Asahi_TTTC_osaka_expo",
+  "stars": 2
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE.txt": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 11357,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENSE.txt"
+   }
+  ],
+  "n_grants": 1,
+  "org": "asahi-research",
+  "push": "2025-05-24",
+  "read_family": "Apache-2.0",
+  "region": "APAC",
+  "slug": "asahi-research/TTTC_consumption_tax_20250525",
+  "stars": 3
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "\u5404\u4f4f\u6240\u89e3\u6790\u30c4\u30fc\u30eb\u3067\u96e3\u3057\u3044\u4f4f\u6240\u306e\u89e3\u6790\u7d50\u679c\u3092\u691c\u8a3c\u3057\u3066\u307f\u305f",
+  "hits": [
+   {
+    "bytes": 1100,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "asahi-research",
+  "push": "2023-06-22",
+  "read_family": "MIT",
+  "region": "APAC",
+  "slug": "asahi-research/challenge_hard-to-parse_address",
+  "stars": 1
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "BSD-3-Clause",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Repository for Transformer-based Lexically Constrained Headline Generation (EMNLP'21)",
+  "hits": [
+   {
+    "bytes": 1551,
+    "families": [
+     "BSD"
+    ],
+    "first_line": "BSD 3-Clause License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "asahi-research",
+  "push": "2021-09-10",
+  "read_family": "BSD",
+  "region": "APAC",
+  "slug": "asahi-research/script-for-transformer-based-seq2bf",
+  "stars": 5
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "BSD-3-Clause",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Filter script for JNC/JAMUL",
+  "hits": [
+   {
+    "bytes": 1536,
+    "families": [
+     "BSD"
+    ],
+    "first_line": "BSD 3-Clause License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "asahi-research",
+  "push": "2019-03-12",
+  "read_family": "BSD",
+  "region": "APAC",
+  "slug": "asahi-research/Gingo",
+  "stars": 5
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Open Recommendation Butler helps news readers to find information faster by developing an open source toolbox knowledge-based thematic recommendations",
+  "hits": [
+   {
+    "bytes": 1088,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "media-tech-lab",
+  "push": "2023-04-11",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "media-tech-lab/orb-backend",
+  "stars": 0
+ },
+ {
+  "axis": "rd-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1083,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "media-tech-lab",
+  "push": "2023-04-11",
+  "read_family": "MIT",
+  "region": "EMEA",
+  "slug": "media-tech-lab/orb-frontend",
+  "stars": 0
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "TTS-Wrapper makes it easier to use text-to-speech APIs by providing a unified and easy-to-use interface.",
+  "hits": [
+   {
+    "bytes": 1079,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "mediatechlab",
+  "push": "2024-07-26",
+  "read_family": "MIT",
+  "region": null,
+  "slug": "mediatechlab/tts-wrapper",
+  "stars": 20
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Project template to easily create a Telegram bot as an AWS Lambda function. The template uses serverless-offline and ngrok to make the development eas",
+  "hits": [
+   {
+    "bytes": 1070,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "mediatechlab",
+  "push": "2023-01-24",
+  "read_family": "MIT",
+  "region": null,
+  "slug": "mediatechlab/telegrambotaaf",
+  "stars": 0
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Design system used for prototypes or real projects",
+  "hits": [
+   {
+    "bytes": 1079,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "mediatechlab",
+  "push": "2021-06-16",
+  "read_family": "MIT",
+  "region": null,
+  "slug": "mediatechlab/design-system-vue",
+  "stars": 0
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Aida is a language agnostic library for text generation.",
+  "hits": [
+   {
+    "bytes": 1070,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "mediatechlab",
+  "push": "2020-09-08",
+  "read_family": "MIT",
+  "region": null,
+  "slug": "mediatechlab/aida-lib",
+  "stars": 10
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "Apache-2.0",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 11370,
+    "families": [
+     "Apache-2.0"
+    ],
+    "first_line": "                                 Apache License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "globoi",
+  "push": "2026-12-01",
+  "read_family": "Apache-2.0",
+  "region": "LATAM",
+  "slug": "globoi/horizon-gtm-pixel-template",
+  "stars": 0
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Library for advertising delivery on iOS",
+  "hits": [
+   {
+    "bytes": 1095,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "Copyright (c) 2024 Globo.com GLOBO COMUNICA\u00c7\u00c3O E PARTICIPA\u00c7\u00d5ES S.A.",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "globoi",
+  "push": "2025-06-17",
+  "read_family": "MIT",
+  "region": "LATAM",
+  "slug": "globoi/lib-pub-app-ios",
+  "stars": 0
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "main",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "",
+  "hits": [
+   {
+    "bytes": 1070,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Infoglobo",
+  "push": "2023-09-05",
+  "read_family": "MIT",
+  "region": "LATAM",
+  "slug": "Infoglobo/test-dags",
+  "stars": 1
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Projeto refer\u00eancia para artigo no Medium sobre Cucumber, Selenium e Spring",
+  "hits": [
+   {
+    "bytes": 1070,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Infoglobo",
+  "push": "2018-10-10",
+  "read_family": "MIT",
+  "region": "LATAM",
+  "slug": "Infoglobo/cucumber-selenium-spring-test",
+  "stars": 5
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Projeto refer\u00eancia para artigo no Medium sobre configura\u00e7\u00e3o de Redis com Spring Boot",
+  "hits": [
+   {
+    "bytes": 1070,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Infoglobo",
+  "push": "2018-08-27",
+  "read_family": "MIT",
+  "region": "LATAM",
+  "slug": "Infoglobo/redis-configuration-test",
+  "stars": 0
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Projeto refer\u00eancia para artigo no Medium sobre Proxy com Spring AOP",
+  "hits": [
+   {
+    "bytes": 1070,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "MIT License",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "Infoglobo",
+  "push": "2018-08-11",
+  "read_family": "MIT",
+  "region": "LATAM",
+  "slug": "Infoglobo/spring-aop-test",
+  "stars": 2
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Projeto para captura de dados dispon\u00edveis no portal de transparencia: www.portaltransparencia.gov.br",
+  "hits": [
+   {
+    "bytes": 1054,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "Copyright (c) 2017 Rede Globo",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "RedeGlobo",
+  "push": "2018-02-16",
+  "read_family": "MIT",
+  "region": "LATAM",
+  "slug": "RedeGlobo/transparencia_scraper",
+  "stars": 30
+ },
+ {
+  "axis": "es-pt-axis",
+  "badge": "MIT",
+  "badge_agrees": true,
+  "branch": "master",
+  "codes_nonzero": {
+   "LICENSE": "200"
+  },
+  "desc": "Obt\u00e9m os arquivos dispon\u00edveis no site de Seguran\u00e7a P\u00fablica de SP (http://www.ssp.sp.gov.br/transparenciassp/).",
+  "hits": [
+   {
+    "bytes": 1055,
+    "families": [
+     "MIT"
+    ],
+    "first_line": "Copyright (c) 2017 Rede Globo",
+    "is_notice": false,
+    "spelling": "LICENSE"
+   }
+  ],
+  "n_grants": 1,
+  "org": "RedeGlobo",
+  "push": "2017-12-13",
+  "read_family": "MIT",
+  "region": "LATAM",
+  "slug": "RedeGlobo/ssp_scraper",
+  "stars": 12
+ }
+]

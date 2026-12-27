@@ -1,0 +1,34 @@
+{
+ "Infoglobo": {
+  "examined": 23,
+  "total_count": 23
+ },
+ "RedeGlobo": {
+  "examined": 3,
+  "total_count": 3
+ },
+ "asahi-research": {
+  "examined": 13,
+  "total_count": 13
+ },
+ "globoi": {
+  "examined": 17,
+  "total_count": 17
+ },
+ "media-tech-lab": {
+  "examined": 4,
+  "total_count": 4
+ },
+ "mediatechlab": {
+  "examined": 7,
+  "total_count": 7
+ },
+ "nhkrd": {
+  "examined": 8,
+  "total_count": 8
+ },
+ "swrlab": {
+  "examined": 7,
+  "total_count": 7
+ }
+}

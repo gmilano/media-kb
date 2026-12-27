@@ -1,0 +1,32 @@
+{
+ "apache_byte_max": 155036,
+ "apache_byte_min": 10587,
+ "apache_titled": 19,
+ "apache_titled_files": [
+  "CesiumGS_cesium",
+  "GPUOpen-LibrariesAndSDKs_RadeonProRenderUSD",
+  "apache_incubator-kie-optaplanner",
+  "apache_tika",
+  "apache_trafficserver",
+  "casbin_casbin",
+  "globocom__GloboNetworkAPI-WebUI::LICENSE",
+  "globocom__GloboNetworkAPI::LICENSE",
+  "google_draco",
+  "google_or-tools",
+  "guardian__kinesis-logback-appender::LICENSE.txt",
+  "hpcaitech_Open-Sora",
+  "openremote_fleet-management",
+  "rdkcentral_Lightning",
+  "rdkcentral_Lightning-SDK",
+  "rdkcentral_Thunder",
+  "rdkcentral__aamp.LICENSE",
+  "rdkcentral__aamp::LICENSE",
+  "shaka-project_shaka-player"
+ ],
+ "apache_titled_pct": 4.3,
+ "mit_byte_max": 36447,
+ "mit_byte_min": 927,
+ "mit_only": 427,
+ "verb_bodies": 468,
+ "verb_bodies_distinct": 446
+}

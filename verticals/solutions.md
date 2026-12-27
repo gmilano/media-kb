@@ -9501,3 +9501,39 @@ starting point, and this KB has published one as a row before** (`180-R8`-adjace
 ⚠️ **The LATAM entries are both `globocom`**, as at pass 182 and 183. The index axis added **zero** LATAM
 organisations across ~420 org names examined — **because the probe terms were English nouns**
 (`Trend 903`), which is this pass's own gap and is nominated for 185 rather than left as silence.
+
+## Pass 185 (2026-12-27) — the UNPUBLISHED-READ plane: 🥇🥇🥇 **the platform layer answers pass 184's weakest column, and it does it by completing a platform this file already held rather than by finding a new one**
+
+**The posture pass 184 set:** *"the platform layer is where the organisation axis is WEAKEST"* — **13.3 %**
+media-specific over 279 organisation-owned repositories, **no new permissive MAM, no new playout system,
+no new newsroom CMS.** ⚠️ **That finding stands and this pass does not overturn it.** The mandated
+ERP/CRM-equivalent probe returned the same four standing answers (`bbc/tams`, `guardian/grid`,
+`guardian/giant`, `voxmedia/autotune`) and **no fifth**.
+
+🥇🥇🥇 **What changed is a different thing, and a more useful one: the platform this file calls its most
+consequential entry got its OPERATIONS TIER.** Sofie — *live studio & news automation, rundowns, show
+styles, MOS/NRCS* — has been catalogued as `Sofie-Automation/sofie-core` since 2026-11-22. **Its
+monitor and its end-to-end test runner live in `nrkno`, the broadcaster's own organisation, and had
+never been catalogued.** ⚠️ **This is `185-F1` in miniature**: the platform was found 164 passes ago and
+the parts that make it *operable* were two logins away the whole time. **A platform without its
+monitoring and its acceptance tests is a demo.**
+
+| Platform | Repo | Licence (bytes, READ) | ★ | Last push | Region | What it actually is |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Sofie Monitor** | [nrkno/sofie-monitor](https://github.com/nrkno/sofie-monitor) | ✅ **MIT** — 1,153 B, read (`main/LICENSE`) | 0 | 2026-12-18 | EMEA | 🥇🥇🥇 **The monitoring tier of the one MIT platform this file calls its most consequential entry.** `Sofie-Automation/sofie-core` has been catalogued since 2026-11-22 as *live studio & news automation*; **its operations surface was not.** Pushed **2026-12-18** — the newest platform-layer row of the pass. |
+| **Sofie E2E Test Runner** | [nrkno/sofie-e2e-test-runner](https://github.com/nrkno/sofie-e2e-test-runner) | ✅ **MIT** — 1,085 B, read (`main/LICENSE`) | 1 | 2025-12-15 | EMEA | 🥇🥇 **An end-to-end test runner and report browser for the same platform.** A rundown automation system that ships its own acceptance harness is one you can change without guessing — **this is the row that makes Sofie safe to customise**, which is the whole premise of this file. |
+| **Pillarbox (backend + control plane)** | [SRGSSR/pillarbox-demo-backend](https://github.com/SRGSSR/pillarbox-demo-backend) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 3 | 2026-12-26 | EMEA | *"Lightweight backend for media management."* Paired with [`SRGSSR/pbctl`](https://github.com/SRGSSR/pbctl) (TUI client) and [`SRGSSR/pillarbox-monitoring-infra`](https://github.com/SRGSSR/pillarbox-monitoring-infra) (IaC) it is **a small, complete, MIT MAM-shaped surface** — the closest thing to a startable platform this harvest found. |
+
+🔴 **Three rows, and the count is the finding.** Of **92** repositories read this pass, **3** are
+platform-shaped — **3.3 %**, against **13.3 %** media-specific and **100 %** licence-hygienic. ⚠️ **The
+organisation axis is excellent at finding CODE and poor at finding SYSTEMS, two passes running, and
+that is now a measured property of the axis rather than a suspicion** (`Trend 904`).
+
+⚠️ **The LATAM entries are unchanged at `globocom`, and this pass CHANGES WHY.** Passes 182, 183 and 184
+recorded LATAM's permissive media substrate as *one organisation*. This pass's Spanish/Portuguese index
+probe found **four more** — `globoi`, `Infoglobo`, `RedeGlobo`, `mediatechlab` — whose grant files name
+*GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S.A*, *Editora Globo*, *Rede Globo* and *MediaTech Lab -  Globo*.
+🔴 **All four are the same conglomerate.** The substrate is not one login, it is five — **and it is still
+one company.** None of the four is platform-shaped, so this file gains nothing from them; `intel/market.md`
+does (`Trend 911`).
+

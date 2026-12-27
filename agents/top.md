@@ -15426,3 +15426,66 @@ goes, with the editorial control already built — which is the expensive half.
 code is:"* and names **Amazon.com, Inc. (2010–2013)**, **Google Inc. (2015)**, **Guy Bedford** and
 **Jed Watson** — *Vox Media, Inc.* appears only in the **README**. An instrument reading `NOTICE` for
 attribution names four parties, **none of whom own the project** (`165-R12`, sharpened by `Trend 900`).
+
+## Pass 185 (2026-12-27) — the UNPUBLISHED-READ plane: 🥇🥇🥇 **thirteen agent-layer rows verified by reading the file, and the region every one of them is placed in came out of the grant file this KB already reads**
+
+**What was probed.** The debt pass 184 left: its INDEX axis identified **249** permissive rows across
+**19** organisations and read **53**. This pass froze the remaining **196** in the seal commit and read
+**60** of them, plus **20** from an **R&D-targeted** org set and **12** from a **Spanish/Portuguese** one.
+**92 licence files read, 92 of 92 found, badge agrees 92 of 92** — every body read as **bytes**
+(`178-D1`), whitespace flattened before matching (`167-R5`).
+
+🥇🥇🥇 **`185-F3` — THE REGION CHANNEL WAS IN THE GRANT FILE ALL ALONG.** Pass 184 recorded
+`orgs/{org}` as blocked for this session and fell back to establishing region from repository
+**content** — it corrected `abcnews` from North America to APAC by noticing that `geocoder` is built
+on the Geocoded National Address File and that *aunty* is the ABC's nickname for itself.
+**`abcnews`'s licence file says `Australian Broadcasting Corporation` on one line.** Of the **15**
+organisations this pass read, **14** name a legal entity in the grant file: *Norsk rikskringkasting
+(NRK)*, *Sveriges Television AB*, *DR - Danish Broadcasting Corporation*, *SWISS TXT AG*,
+*Yleisradio Oy*, *SRG SSR*, *SWR Audio Lab*, *NHK*, *The Asahi Shimbun Company*,
+*GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S.A*, *Editora Globo*, *Rede Globo*, *MediaTech Lab -  Globo*,
+*Australian Broadcasting Corporation*. ⚠️ **This costs zero extra calls — the file is already being
+read for the licence.** `Pattern 551`.
+
+🔴 **`185-F1` — PASS 184 READ 53 LICENCE FILES AND PUBLISHED 19 ROWS.** Found in this pass's
+pre-seal, not in its plan: **34 of the 53** index-axis repositories pass 184 fetched and verified
+appear in **no table in this KB**, and **33 of the 34 have their licence body committed to disk**.
+**Reading is not publishing, and this KB has spent five passes nominating cheaper ways to fetch
+without once measuring what it fetched and then dropped** (`Trend 908`).
+
+⚠️ **`185-F2` — THE TEST THIS KB USES TO *DEFINE* ITS MIT POPULATION ADMITS APACHE FILES.** The
+flattened grant verb `to deal in the Software without restriction` (`167-R5`) matches **19 of 446**
+committed bodies that also carry the **Apache-2.0 title line** — all between **10,587 and 155,036 B**,
+with the MIT verb sitting **25–95 %** of the way through the file, i.e. in a **vendored third-party
+appendix**. **The verb says a MIT grant is PRESENT in the file; it does not say the file IS an MIT
+licence** (`Pattern 552`).
+
+### New agent-layer rows — licence READ to the byte
+
+| Repo | Licence (bytes, READ) | ★ | Last push | Region | What it does |
+| --- | --- | --- | --- | --- | --- |
+| [mediatechlab/tts-wrapper](https://github.com/mediatechlab/tts-wrapper) | ✅ **MIT** — 1,079 B, read (`master/LICENSE`) | 20★ | 2024-07-26 | LATAM | **Unified wrapper over text-to-speech APIs** — one interface across engines, so a voice step can be swapped without rewriting the pipeline. Holder reads *MediaTech Lab -  Globo* (`185-F3`). |
+| [mediatechlab/aida-lib](https://github.com/mediatechlab/aida-lib) | ✅ **MIT** — 1,070 B, read (`master/LICENSE`) | 10★ | 2020-09-08 | LATAM | **Aida — language-agnostic text generation library.** A composable building block for generated copy; holder reads *MediaTech Lab -  Globo*, which is how the region is established. |
+| [media-tech-lab/orb-backend](https://github.com/media-tech-lab/orb-backend) | ✅ **MIT** — 1,088 B, read (`main/LICENSE`) | 0★ | 2023-04-11 | ⚠️ unplaced | **Open Recommendation Butler** — news recommendation back end, built so readers *"find information faster"*. ⚠️ **Region NOT assigned:** the grant file names *Open Recommendation Butler*, a project, not a legal entity (`Trend 899`). |
+| [media-tech-lab/orb-frontend](https://github.com/media-tech-lab/orb-frontend) | ✅ **MIT** — 1,083 B, read (`main/LICENSE`) | 0★ | 2023-04-11 | ⚠️ unplaced | ORB's reader-facing surface. Same holder problem as its back end — **the only organisation of the 15 this pass read whose grant file names no legal entity.** |
+| [asahi-research/script-for-transformer-based-seq2bf](https://github.com/asahi-research/script-for-transformer-based-seq2bf) | ✅ **BSD** — 1,551 B, read (`main/LICENSE`) | 5★ | 2021-09-10 | APAC | **Transformer-based lexically constrained HEADLINE generation** (EMNLP'21). Holder: *Media R&D Center, The Asahi Shimbun Company* — a newspaper's research arm, named in the licence file. |
+| [asahi-research/C2](https://github.com/asahi-research/C2) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE`) | 4★ | 2026-03-31 | APAC | Rubric-augmented reward modelling from binary preferences — **the alignment layer, published by a newsroom R&D centre.** Apache-2.0 boilerplate names nobody; region comes from the org's other grant files (`185-F3`). |
+| [asahi-research/Quaternion-Self-Attention-with-Shared-Scores](https://github.com/asahi-research/Quaternion-Self-Attention-with-Shared-Scores) | ✅ **Apache-2.0** — 11,315 B, read (`main/LICENSE`) | 0★ | 2026-05-27 | APAC | Quaternion self-attention with shared scores — a parameter-efficient attention variant. Research code, **0★**: published as evidence of where a media R&D centre spends effort, not as a dependency. |
+| [asahi-research/challenge_hard-to-parse_address](https://github.com/asahi-research/challenge_hard-to-parse_address) | ✅ **MIT** — 1,100 B, read (`main/LICENSE`) | 1★ | 2023-06-22 | APAC | Japanese address-parsing evaluation (*各住所解析ツールで難しい住所の解析結果を検証してみた*). ⚠️ **The writing system is NOT the region signal** (`Trend 888`) — the grant file's *The Asahi Shimbun Company* is. |
+| [asahi-research/Asahi_TTTC_osaka_expo](https://github.com/asahi-research/Asahi_TTTC_osaka_expo) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE.txt`) | 2★ | 2025-10-12 | APAC | **Talk to the City** deployment for the Osaka Expo — LLM-assisted deliberation over public input. The clearest *civic* agent use by a broadcaster-adjacent publisher in this catalogue. |
+| [asahi-research/TTTC_consumption_tax_20250525](https://github.com/asahi-research/TTTC_consumption_tax_20250525) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE.txt`) | 3★ | 2025-05-24 | APAC | A second **Talk to the City** run, on consumption tax. **Two TTTC deployments by one newsroom is a pattern, not an experiment.** |
+| [SRGSSR/agent-skills](https://github.com/SRGSSR/agent-skills) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`) | 3★ | 2026-12-04 | EMEA | 🥇🥇🥇 **A public broadcaster shipping Agent Skills and Claude Code plugins under MIT.** *"project-phase makes coding agents follow a workflow."* **The first row in this catalogue where a broadcaster publishes agent *harness* configuration rather than media code.** |
+| [nrkno/okf-mcp](https://github.com/nrkno/okf-mcp) | ✅ **MIT** — 1,060 B, read (`main/LICENSE`) | 1★ | 2026-12-16 | EMEA | 🥇🥇 **An MCP server from NRK** for parsing documents in the OKF standard. **A broadcaster exposing its own document format to agents over MCP** — the integration surface, published. |
+| [nrkno/valg-valgomat-algoritme](https://github.com/nrkno/valg-valgomat-algoritme) | ✅ **MIT** — 1,085 B, read (`main/LICENSE`) | 8★ | 2025-11-24 | EMEA | The algorithm behind NRK's *valgomat* (election compass) — distance between position sets. **Editorial logic as a reusable library**, and the kind of thing that is normally buried in a CMS. |
+
+🔴 **Two of the thirteen rows are published UNPLACED, and that is the honest cell.** `media-tech-lab`
+is the one organisation of fifteen whose grant file names a **project** (*Open Recommendation
+Butler*) rather than a legal entity, so `Pattern 551` returns nothing and no other channel in this
+session can place it. **An unplaced row is information; a guessed region is damage** (`168-R7`).
+
+⚠️ **`asahi-research` ships four Apache-2.0 bodies whose copyright block names NOBODY** — the
+unfilled `[yyyy] [name of copyright owner]` appendix, at **31.9 %** corpus-wide (`Trend 891`). Its
+region is established from the **three MIT/BSD bodies in the same organisation** that do name
+*The Asahi Shimbun Company*. **A placement carried by a sibling file is weaker than one carried by
+the row's own file, and is marked as such here rather than averaged into the total.**
+

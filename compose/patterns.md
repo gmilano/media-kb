@@ -26095,3 +26095,148 @@ systems was **2026-12-02** and these are delivery components, not provenance one
 🔴 **And `rodeofx/rdo_replace_resolver` (Apache-2.0, 11,357 B, 68★) is the only VFX-pipeline row in
 this harvest** — a USD asset resolver, last pushed **2019-05-03**. **Do not cite it as a live
 dependency.**
+
+## Pattern 551 — establishing REGION from the grant file's copyright line (demotes `Pattern 548` step 7 to a fallback)
+
+**The problem it replaces.** `orgs/{org}` is blocked for this session, so this KB built four
+inference rules to place an organisation: the writing system (`Trend 888`, **dead**), the legal-form
+suffix (`Trend 879`, **dead**), the documentation language (`168-R7`, **dead**) and repository
+**content** (`174-R3`, **alive but expensive**). Pass 184 placed `abcnews` in APAC by reasoning that
+`geocoder` is built on the Geocoded National Address File, that `interactive-income-inequality`
+compares *"incomes across Australia"*, and that *aunty* is the ABC's own nickname. **Its `LICENSE`
+says `Copyright (c) 2026 Australian Broadcasting Corporation`.**
+
+**The recipe.**
+1. **You are already fetching the file.** Every row in this KB has its licence read to the byte
+   (`170-R9` spellings, `178-D1` bytes). **Region costs zero additional calls.**
+2. **Match the copyright line, not the title line:** `Copyright(?:\s*\(c\))?\s*[\d,–-]*\s*[-,]?\s*(.+)`.
+   ⚠️ **Reject two classes of match before using one** — Apache-2.0 boilerplate (`"Licensor" shall mean
+   the copyright owner or entity authorized by`) and MIT body text (`notice and this permission notice
+   shall be included in`). **Both matched in this pass's first run and both are in the regex's
+   reject list now.**
+3. **Place the ENTITY, not the login.** *Yleisradio Oy* → Finland → EMEA. *SWISS TXT AG* → Switzerland
+   → EMEA. *GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S.A* → Brazil → LATAM.
+4. 🔴 **If the grant file names a PROJECT rather than a legal entity, the row is UNPLACED.**
+   `media-tech-lab`'s says *Open Recommendation Butler*. **Publish the row with `⚠️ unplaced` in the
+   region cell.** An unplaced row is information; a guessed region is damage.
+5. ⚠️ **Apache-2.0 bodies name nobody 31.9 % of the time** (`Trend 891`). Where an organisation's own
+   MIT/BSD bodies name the entity, a placement may be carried from a **sibling file in the same
+   organisation** — **and must be marked as such**, because it is weaker than a placement carried by
+   the row's own file. `asahi-research` is this pass's exemplar: 4 Apache bodies name nobody, 3
+   MIT/BSD bodies name *The Asahi Shimbun Company*.
+
+**Measured:** **14 of 15** organisations placed from their own grant files, **0** calls beyond the
+licence read. Reference call site: `compose/code/p185-corpus-screen/relevance.py`.
+
+---
+
+## Pattern 552 — defining the MIT population: the grant verb is PRESENCE, not IDENTITY
+
+**The defect it fixes, in this KB's own instruments.** Every MIT figure this KB has published for
+forty-odd passes selects bodies by the flattened grant verb `to deal in the Software without
+restriction` (`167-R5`). Over **446** distinct committed bodies, **19 (4.3 %)** that pass that test
+also carry the **Apache-2.0 title line**: `apache/tika` (33,976 B), `apache/trafficserver`,
+`google/or-tools`, `google/draco`, `shaka-project/shaka-player`, `casbin/casbin`,
+`hpcaitech/Open-Sora`, `rdkcentral/Thunder`, `rdkcentral/Lightning`, `rdkcentral/aamp` and more.
+**The MIT verb sits 25–95 % of the way through those files — it is a vendored third-party appendix.**
+
+```python
+# WRONG -- what this KB has been doing
+is_mit = b"to deal in the software without restriction" in flatten(blob)
+
+# RIGHT -- presence of a grant is not identity of the licence
+flat = flatten(blob)
+has_mit    = b"to deal in the software without restriction" in flat
+has_apache = b"apache license version 2.0, january 2004" in flat
+is_mit = has_mit and not (has_apache and len(blob) >= 3000)
+```
+
+**Why 3,000 B, and it was MEASURED not chosen** (`168-R1`):
+
+| bar | Apache-titled bodies that slip under | MIT-only bodies wrongly dropped |
+| --- | --- | --- |
+| `< 3,000 B` | **0 of 19** | **5 of 427** (98.8 % retained) |
+| `< 2,500 B` | 0 of 19 | 6 of 427 |
+| `< 1,500 B` | 0 of 19 | 20 of 427 |
+
+⚠️ **The verb's POSITION is the worse discriminant** — a `verb_frac < 0.5` test still admits **5 of 19**
+Apache bodies and drops 5 MIT ones. **Bytes win; this was the opposite of the expectation.**
+🔴 **Consequence for every published figure:** the screen's exact rate rises **65.8 % → 69.5 %** purely
+by removing non-members. **Cleaning the population bought 2.8× what adding a term bought** (`Trend 907`).
+
+---
+
+## Pattern 553 — a harvest LEDGER: read, published, and the difference
+
+**The defect it catches.** Pass 184 read **53** index-axis licence files and published **19** rows.
+**34 of the 53 are in no table in this KB, and 33 of them have their body committed to disk**
+(`Trend 908`). Across every `compose/code/*/bodies*` directory, **351 of 1,104** slugs with a
+committed licence body (**31.8 %**) appear in no table.
+
+**But the aggregate is two things added together, and they must be reported apart:**
+
+| population | what it is | slugs | unpublished | rate |
+| --- | --- | --- | --- | --- |
+| `p184/bodies` | an **AUDIT** set — 279 org repos read to measure a hygiene RATE | 279 | 261 | **93.5 %** |
+| `p184/bodies_index` | a **CANDIDATE** set — new permissive rows selected to catalogue | 52 | 33 | **63.5 %** |
+| `p174`, `p175`, `p181`, `p182`, `p183` harvests | candidate sets | 717 | **0** | **0.0 %** |
+
+🔴 **An audit population is not a publication queue, and 93.5 % of it being unpublished is correct.**
+**The 63.5 % is the real defect.** ⚠️ **And five harvest directories published 100 % of what they read
+over 717 slugs** — so the gap is **not** a property of the method, and a KB that reported only the
+31.8 % would have condemned five clean passes.
+
+**The recipe.** At the end of every harvesting pass, before the commit:
+1. Walk `compose/code/*/bodies*`; parse the slug from each filename. ⚠️ **Two conventions exist** —
+   `owner__repo::SPELLING` (passes 183+) and `owner_repo` (passes 174–182). **An instrument that knows
+   only one silently drops 544 of 1,188 bodies**, which is `185-D2`. For the single-underscore form,
+   try **every** candidate split and count the slug as published if **any** is in the catalogue.
+2. **Label the directory AUDIT or CANDIDATE in the pass's own seal**, not afterwards.
+3. Report `read`, `published` and the difference **for candidate sets only**.
+4. ⚠️ **A body on disk proves the file was READ, never that the row is CORRECT.** This ledger measures
+   publication, not accuracy.
+
+Reference call site: `compose/code/p185-corpus-screen/pubgap.py`.
+
+---
+
+## Pattern 554 — a broadcaster-grade telemetry and operations stack, from code read this pass
+
+**What it is for.** The EU AI Act Article 50 duty that actually binds a broadcaster is **Article
+50(4)**, and † a media service provider under the European Media Freedom Act that has signed the Code
+of Practice can discharge it by **applying its existing editorial procedures**. ⚠️ **Which means the
+deliverable is not a label — it is EVIDENCE that a procedure ran, portable across member states,
+because † no single regulator oversees Article 50.** This stack is the substrate for that evidence.
+Every repository below has its licence read to the byte in `repos/foundations.md` or `agents/top.md`
+this pass.
+
+| layer | repo | licence | what it contributes |
+| --- | --- | --- | --- |
+| rundown / studio automation | [`Sofie-Automation/sofie-core`](https://github.com/Sofie-Automation/sofie-core) | MIT | the editorial decision, as structured state |
+| **operations** | [`nrkno/sofie-monitor`](https://github.com/nrkno/sofie-monitor) | MIT, 1,153 B | **proof the automation was up when the decision was made** |
+| **acceptance** | [`nrkno/sofie-e2e-test-runner`](https://github.com/nrkno/sofie-e2e-test-runner) | MIT, 1,085 B | **a report browser — the artefact an auditor can be handed** |
+| playback | [`SRGSSR/pillarbox-web-suite`](https://github.com/SRGSSR/pillarbox-web-suite) | MIT, 1,064 B | where a marking or QC plugin attaches |
+| **telemetry** | [`SRGSSR/pillarbox-event-dispatcher`](https://github.com/SRGSSR/pillarbox-event-dispatcher) | MIT, 1,064 B | **timed events OUT of the player, into a bus** |
+| timed events | [`nhkrd/relay-miffe`](https://github.com/nhkrd/relay-miffe) | MIT, 1,083 B | writes a verdict back into the stream as an **emsg** box |
+| transport | [`nhkrd/delivery-miffe`](https://github.com/nhkrd/delivery-miffe) | MIT, 1,083 B | CMAF-ULL origin |
+| plant inventory | [`nrkno/netbox-devicetype-library`](https://github.com/nrkno/netbox-devicetype-library) | **CC0-1.0**, 6,555 B | **which physical device produced the frame** |
+| toolchain pin | [`svt/homebrew-avtools`](https://github.com/svt/homebrew-avtools) | BSD, 1,305 B | **which ffmpeg build did the encode** — reproducibility |
+| load proof | [`swisstxt/scattershot`](https://github.com/swisstxt/scattershot) | BSD, 1,265 B | range-request load generation ⚠️ last push 2021-12-02 |
+
+**How to wire it.** `sofie-core` holds the editorial decision; `sofie-monitor` and the E2E runner
+produce the **liveness and acceptance record** around it. `pillarbox-event-dispatcher` lifts playback
+events off the player onto a bus — **this is the join**: an agent subscribes there rather than
+instrumenting the player, and `relay-miffe` lets it write its verdict back into the stream as a timed
+event instead of into a dashboard. `netbox-devicetype-library` (**CC0 — no attribution duty at all**)
+and `homebrew-avtools` supply the two provenance facts a frame-level claim needs: **which device** and
+**which encoder build**.
+
+⚠️ **What this stack does NOT give you, stated as plainly as the parts it does.** No rights or
+clearance layer and **nothing that implements an OPT-OUT REGISTRY** — which is the media-relevant
+clause of † Brazil's PL 2338/2023, given urgency in the Chamber on † 16 December 2026. No likeness
+check. No C2PA signing: **the provenance rows here are inventory and toolchain facts, not a signed
+manifest.** 🔴 **And `G66-7` stands — a thirty-fourth pass with nothing in this stack deployed or
+tested against a real system.** Every row is catalogued by bytes and metadata.
+
+---
+

@@ -37232,3 +37232,163 @@ is its only permitted substitute — and on this pass's three new rows the subst
    strongest APAC row of the pass; **`bbcrd`-class names were never probed.** And five English nouns
    bought **zero** LATAM organisations in a region whose largest broadcaster is already this
    catalogue's biggest single contributor.
+
+## Opportunities by region — pass 185 (2026-12-27): the UNPUBLISHED-READ plane, **where LATAM's permissive media substrate stops being one login and becomes five — and all five are the same company**
+
+> † Every regulatory claim below is from **secondary press, a law-firm digest or an association
+> position paper**, not from primary articulated text, and is marked accordingly (`Trend 757`).
+> `WebFetch` is unavailable for every non-GitHub host (**45th pass**), so no statute, decree,
+> directive or guideline was read in the original this pass. ⚠️ **Do not quote a section number from
+> this KB.** ⚠️ **Region, where it is attached to a repository below, is established from the grant
+> file's own copyright line** (`185-F3` / `Pattern 551`) — never from the login, the writing system
+> (`Trend 888`), the legal-form suffix (`Trend 879`) or the documentation language (`168-R7`).
+
+### North America
+
+- 🔴 **A MEASURED NEAR-ZERO ON THIS PASS'S AXES, AND IT IS WRITTEN DOWN RATHER THAN LEFT BLANK.** Of the
+  **92** repositories whose licence files this pass read, **0** belong to a North American
+  organisation. The 19-organisation index population pass 184 built contained `abcnews` (APAC, see
+  below), `hearsttv` (1 repository examined, 0 permissive) and `WarnerBros` (1 permissive, read at
+  pass 184). **The organisation axis keeps returning European public broadcasters because European
+  public broadcasters are the ones who publish**; the region with the largest media industry by
+  revenue contributes the least open code of any region this KB measures. **Three passes, same result.**
+- † **Adoption has moved past the pilot and the depth is uneven.** Akamai's *State of AI in Media 2026*
+  frames the question as no longer whether media firms adopt AI but how they convert experimentation
+  into business value; Forrester's North America spotlight still describes most M&E firms as **eager
+  but early**. † McKinsey reports **production-stage** adoption lagging pre- and post-production, with
+  tool limitations and **talent protections** named as the barriers.
+- † **The binding constraints here are contractual, not statutory.** The **WGA**, **SAG-AFTRA** and
+  **DGA** agreements carry AI provisions, and the DGA's treats AI as subject to **human creative
+  oversight**. † Federal statute remains narrow — the concrete protections cited are against
+  **unauthorised AI voice cloning**. **For an engagement this inverts the EMEA shape: the compliance
+  artefact a North American client needs is an audit trail against a UNION AGREEMENT, not a regulator.**
+- ⚠️ **The commercial reading.** No new permissive North American substrate was found, so a North
+  American engagement composes from **EMEA and APAC broadcaster code** (`SRGSSR`, `nrkno`, `nhkrd`,
+  `svt`) plus the standing `nytimes`/`voxmedia`/`pbs` rows. **That is a sourcing fact worth saying out
+  loud to a client, not a gap to paper over.**
+
+### EMEA
+
+- 🥇🥇🥇 **EMEA SUPPLIES THE CODE, AGAIN, AND THIS PASS CAN FINALLY NAME THE ENTITIES.** **70 of the 92**
+  repositories read this pass belong to EMEA organisations, and the grant files name them outright:
+  *Norsk rikskringkasting (NRK)*, *Sveriges Television AB*, *DR - Danish Broadcasting Corporation*,
+  *Yleisradio Oy*, *SRG SSR*, *SWISS TXT AG*, *SWR Audio Lab*. **Seven national public broadcasters,
+  five countries, one licence-file channel.**
+- 🥇🥇 **The newest EMEA asset is an OPERATIONS tier, not a new system.** `nrkno/sofie-monitor` (MIT,
+  pushed **2026-12-18**) and `nrkno/sofie-e2e-test-runner` are the monitoring and acceptance-test
+  surfaces of **Sofie**, the MIT live studio and news automation platform this KB has called its most
+  consequential entry since 2026-11-22. **The platform was catalogued; the parts that make it operable
+  were not.**
+- † **Article 50 is in force and the fight is over the DEFINITION, not the deadline.** † The
+  transparency obligations applied from **2 August 2026**; the **Omnibus** amendment touches only
+  **Article 50(2)** (the provider marking duty) and only for systems already on the market, leaving
+  **50(1), 50(3) and 50(4)** on their original timeline. † On **17 June 2026** the **EBU**, with private
+  broadcaster and sales-house groups, wrote to Executive Vice-President **Henna Virkkunen** arguing the
+  draft guidelines define *deepfake* so broadly that broadcasters would label **large volumes of
+  non-deceptive content**. † A media service provider under the **European Media Freedom Act** that has
+  signed the Code of Practice can rely on the **Article 50(4) second-subparagraph exception** by
+  applying its existing **editorial procedures**.
+- ⚠️ **The operational consequence, and it is the sharpest commercial point on this board:** **no single
+  regulator oversees Article 50** — national authorities interpret it, and † their readings may not
+  align. **So the deliverable is not a labelling switch; it is an EVIDENCE TRAIL that an editorial
+  procedure was applied, portable across member states.** `SRGSSR/pillarbox-event-dispatcher` and
+  `pillarbox-monitoring-*` are the only permissive rows in this catalogue that emit timed events from a
+  player, which is the substrate such a trail is built on.
+
+### APAC
+
+- 🥇🥇🥇 **APAC CONTRIBUTES THE HIGHEST MEDIA-SPECIFIC DENSITY OF ANY REGION THIS PASS.** `nhkrd`'s seven
+  repositories are **7 of 7** broadcast-specific — Hybridcast-Connect (the hybrid broadcast-broadband
+  standard) in Java, JavaScript, Android and Node-RED, a **CMAF-ULL** streaming server, and an
+  **emsg**-box timed-event inserter. **No other organisation in 185 passes has published a 7-of-7
+  media-specific permissive set.** ⚠️ **All seven were catalogued at pass 184; this pass RE-READ them as
+  a control and reproduces 1,083 B on all seven, byte-identical.**
+- 🥇🥇 **A newspaper's R&D centre is a distinct and under-counted actor.** `asahi-research` — grant files
+  naming *Media R&D Center, The Asahi Shimbun Company* and *Media Lab, The Asahi Shimbun Company* —
+  publishes **lexically constrained headline generation** (EMNLP'21) and **two Talk to the City
+  deployments** (Osaka Expo; consumption tax). **Two civic-deliberation runs by one newsroom is a
+  programme, not an experiment.**
+- 🥇 **`abcnews` is APAC and its licence file says so.** Pass 184 corrected the placement from North
+  America by inspecting repository content. The grant file reads **`Australian Broadcasting
+  Corporation`**. Its **18** rows read here are a coherent **CoreMedia + Odyssey** editorial front-end
+  stack — `core-hash-converter`, `interactive-hero-images`, `interactive-pill-text`, `terminus-fetch`,
+  `on-this-page`, `globey-maplibre`.
+- † **Regulation diverges more inside APAC than APAC differs from EMEA.** † **South Korea's AI Basic
+  Act took effect in January 2026** and is described as among the first comprehensive national AI laws,
+  with **disclosure of AI-generated content** the broadcast-relevant duty. † **Japan** stays on
+  **voluntary compliance and human-centric principles** rather than mandatory frameworks — and **Fuji
+  TV** reports an AI sandbox for live-action drama cutting some production steps by **70–80 %**. †
+  **India's** labelling proposals, consulted on in late 2025, **remain under consultation**. ⚠️ † One
+  analysis suggests operators adopt a **"highest bar"** posture across the region.
+- 🔴 **`RadioTaiwanInternational`, `nos-nl` and `ebu-it` were returned by GitHub's org index and 422 on
+  `search/repositories`.** **Report `0 indexable repositories`, never `does not exist`** (`168-R5`,
+  `Pattern 548` step 4) — the two endpoints disagree and the index is the one that is right.
+
+### LATAM
+
+- 🥇🥇🥇 **`Trend 903` IS ANSWERED, AND THE ANSWER IS FIVE LOGINS AND ONE COMPANY.** Pass 184 recorded a
+  measured LATAM zero on the index axis over ~420 organisation names and said honestly that **the probe
+  was in English**. Run in Spanish and Portuguese, `Globo` as a `type:org` query returns **227**
+  organisations, and four of them are LATAM media entities **new to this catalogue**, each placed by its
+  own grant file:
+
+  | login | legal entity, from the grant file | permissive repos | read this pass |
+  | --- | --- | --- | --- |
+  | `globoi` | GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S.A | 2 of 17 | 2 |
+  | `Infoglobo` | Editora Globo | 4 of 23 | 4 |
+  | `RedeGlobo` | Rede Globo | 2 of 3 | 2 |
+  | `mediatechlab` | MediaTech Lab -  Globo | 4 of 7 | 4 |
+
+- 🔴 **AND THE HONEST HALF: ALL FOUR ARE GLOBO.** With `globocom`, already catalogued, LATAM's permissive
+  media substrate on GitHub is **five logins belonging to one conglomerate**. **The count went from 1 to
+  5 and the number of companies went from 1 to 1.** ⚠️ **No non-Globo LATAM media organisation has been
+  found on any axis this KB has run** — ~420 English org names, six Spanish/Portuguese `type:org`
+  probes, and two suffix tests. **That is now a four-pass-old open question with a measured shape,**
+  and it is nominated again rather than closed.
+- ⚠️ **`radiodifusión` returns 0 organisations and `radiodifusora` returns 0.** `televisão` returns **1**
+  — `TIL-A-Televisao-da-Lousa-S-A`, which is **Lousã, Portugal**, therefore **EMEA**. `emisora` returns
+  **2**, neither holding an indexable repository. **The Portuguese and Spanish common nouns for
+  broadcasting are nearly empty as GitHub org names; the BRAND is what pays.**
+- 🥇 **The LATAM rows are the group's engineering output, not its media output.** `RedeGlobo/ssp_scraper`
+  reads the **São Paulo state public-security portal** and `RedeGlobo/transparencia_scraper` the
+  **federal transparency portal** — **data journalism infrastructure**, 30★ and 12★, last pushed 2017–18.
+  `mediatechlab/tts-wrapper` (20★) and `aida-lib` (10★) are the live ones. ⚠️ **Four of the twelve LATAM
+  rows were pushed in 2018 or earlier: published as evidence, not as dependencies.**
+- † **Brazil's framework is moving again and its media-relevant clause is OPT-OUT.** † **PL 2338/2023**
+  was described in August 2026 as parked in the Chamber's special committee; † Machado Meyer reports
+  the Chamber **approved urgency on 16 December 2026**, allowing a direct floor vote. † The bill
+  formally introduces an **opt-out right**, and † music, audiovisual, publishing, journalism and theatre
+  bodies wrote jointly to the special committee in May. † **Article 62** concerns transparency of
+  training-data use. ⚠️ **An opt-out right is a per-work, per-rightsholder REGISTRY problem** — closer
+  to `guardian/giant`-shaped rights tooling than to any labelling switch, and **nothing in this
+  catalogue implements it.**
+
+## Pass 185 (2026-12-27) — cross-region reading: **the region of a repository was readable from the file this KB already opens, and four passes of regional inference were paid for by not looking at line three**
+
+1. 🥇🥇🥇 **One channel replaced four heuristics.** `Trend 888` (writing system), `Trend 879` (legal-form
+   suffix), `168-R7` (documentation language) and `174-R3` (repository content) are all **inference**
+   rules this KB built because `orgs/{org}` is blocked. **The grant file names the legal entity for 14
+   of the 15 organisations read this pass**, at **zero additional calls**, because the file is already
+   being fetched for the licence. **The four heuristics are not wrong — they are now the FALLBACK**
+   (`Pattern 551`).
+2. 🔴 **The regional distribution of this pass's 92 rows: EMEA 70, APAC 20, LATAM 12, North America 0.**
+   ⚠️ **That sums to 102, not 92, because `mediatechlab`'s four rows are counted in LATAM and
+   `media-tech-lab`'s two are counted nowhere** — and two organisations one hyphen apart are not the
+   same organisation. **The arithmetic is printed broken rather than quietly reconciled** (`Trend 883`:
+   both halves of a figure must come from the same tree; here they do not, and that is the point).
+3. 🥇🥇 **The axis that found the regions was not the axis that was nominated.** `bbcrd` holds nothing;
+   **`media lab type:org`** returned `swrlab`, `asahi-research`, `mediatechlab` and `media-tech-lab` in
+   a single query — **one EMEA, one APAC, one LATAM and one unplaceable.** `Pattern 548` step 1 said
+   *ask GitHub's own index, not a roster*; **this pass adds: ask it in the vocabulary the organisation
+   would use about ITSELF, not in the vocabulary of the industry.**
+4. ⚠️ **Licence hygiene is now measured at 371 of 371 across two independent populations and it still
+   explains nothing about the 597.** Pass 184: 279/279. This pass: 92/92. **Zero disagreements in
+   either.** The 597 repositories pass 176 published as having no grant file were **capability-ranked
+   search results**, not organisation members — **so the two figures do not bound each other, and
+   quoting the 100 % against the 597 would be the exact error `Trend 897` was raised to prevent.**
+5. 🔴 **Nomination for `186`: find ONE non-Globo LATAM media organisation, or publish the absence as a
+   measured property of GitHub rather than of this KB's probes.** Four passes have now re-opened this
+   question; this pass narrowed it from *"LATAM has one permissive media org"* to *"LATAM has one
+   permissive media COMPANY under five logins"*, which is progress of a kind that must not be mistaken
+   for an answer.
+

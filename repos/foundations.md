@@ -16670,3 +16670,77 @@ Apache-2.0** — which is exactly the axis `183-P1` was testing.
 NYT), `−11` (`pycaption`), `−23` (`VideoContext`), `−34` (`iframe-playlist-generator`), **`−506`**
 (`audio_waveform-ruby`). ⚠️ **Better than pass 182's 1-of-5, worse than a constant.** The constant is
 the **mode**, not the value. `Trend 895`.
+
+---
+
+## Pass 184 (2026-12-27) — the ROSTER-AXIS plane: 🥇🥇🥇 **eighteen foundational repos, and the licence-hygiene defect this KB has chased for 180 passes turns out to be a property of how the rows were SELECTED — 279 of 279 organisation-owned repositories have a grant file and none disagrees with its badge**
+
+**Channel.** Two axes, both read to the byte. **(1)** The **harvest** `183` left unpaid: the **279**
+permissive-and-new repositories its ORG axis identified and did not read, frozen in
+`compose/code/p184-roster-axis/harvest_frozen.json` **inside the seal commit**. **(2)** The **INDEX
+axis** (`Pattern 548`), which replaces the unreachable member roster: GitHub's own organisation index,
+**19 candidates → 19 organisations → 16 holding indexable repositories → 249 new permissive rows**, of
+which **53** were read here. Every licence below was **read**; every `200` taken from the **SECOND**
+status line, past the agent proxy's `CONNECT` (`181-R1`). **332 repositories read, 360 licence bodies
+committed this pass.**
+
+🥇🥇🥇 **The headline is a negative result about this KB's own history.** Pass 177 re-probed **597**
+catalogued slugs with *no grant file at any spelling*. Over the 279 organisation-owned rows here:
+**279 / 279 carry a grant file (100.0 %)** across 24 explicit spellings, and **0 / 279** disagree with
+their badge. **Organisations have legal departments; capability-ranked search results are dominated by
+individual repositories.** The 597 was never a fact about GitHub (`Trend 897`).
+
+⚠️ **The spelling axis still pays** (`170-R9`, twelfth exemplar): plain `LICENSE` supplies **227 of 279
+(81.4 %)**; the rest need `LICENSE.txt` (26), `LICENSE.md` (15), `COPYING` (6), **`LICENCE`** (4) and
+`license.md` (1). **A probe that tries only `LICENSE` loses one row in five even in this population.**
+
+🔴 **And the yield is not the relevance.** Of the 279 verified, **37 (13.3 %)** are media-specific;
+the broadcaster-targeted index axis returns **25.0 %**. **Both leave the majority generic
+engineering** — pass 183's "296 new" is about **39 media rows** wearing a 296-row headline
+(`Trend 904`). The table below is the media-specific subset, not the harvest.
+
+### New foundational rows — licence READ to the byte
+
+| Repo | Licence (bytes, READ) | ★ | Last push | Region | Layer it sits in |
+| --- | --- | --- | --- | --- | --- |
+| [SRGSSR/pillarbox-apple](https://github.com/SRGSSR/pillarbox-apple) | ✅ **MIT** — 1,059 B, read (`main/LICENSE`), notice *SRG SSR* | 109 | 2026-12-26 | EMEA | **Next-generation reactive playback ecosystem** for Apple platforms — the iOS/tvOS leg of the only three-platform permissive player family in this catalogue from one owner |
+| [SRGSSR/pillarbox-android](https://github.com/SRGSSR/pillarbox-android) | ✅ **MIT** — 1,059 B, read (`main/LICENSE`), notice *SRG SSR* | 27 | 2026-12-21 | EMEA | The Android leg of the same Pillarbox ecosystem — **same owner, same licence, same week** |
+| [SRGSSR/pillarbox-web](https://github.com/SRGSSR/pillarbox-web) | ✅ **MIT** — 1,059 B, read (`main/LICENSE`), notice *SRG SSR* | 20 | 2026-12-27 | EMEA | The web leg of Pillarbox — **pushed the day of this pass** |
+| [SRGSSR/srgmediaplayer-apple](https://github.com/SRGSSR/srgmediaplayer-apple) | ✅ **MIT** — 1,045 B, read (`develop/LICENSE`) | 162 | 2026-03-27 | EMEA | Pillarbox's predecessor, still up: an advanced media player library for Apple platforms |
+| [SRGSSR/videojs-hlsjs](https://github.com/SRGSSR/videojs-hlsjs) | ✅ **MIT** — 1,062 B, read (`master/LICENSE-MIT`), notice *2017 SRGSSR* | 27 | 2017-11-07 | EMEA | HLS playback plugin for video.js ⚠️ last pushed 2017 — cited for the spelling finding, not as a dependency |
+| [nhkrd/delivery-miffe](https://github.com/nhkrd/delivery-miffe) | ✅ **MIT** — 1,083 B, read (`master/LICENSE.txt`), notice *2022 - NHK* | 11 | 2022-03-31 | APAC | **CMAF-ULL content streaming server** — the low-latency delivery edge, from NHK's research arm |
+| [nhkrd/relay-miffe](https://github.com/nhkrd/relay-miffe) | ✅ **MIT** — 1,083 B, read (`master/LICENSE.txt`), notice *2022 - NHK* | 10 | 2025-03-30 | APAC | Inserts **media timed events as `emsg` boxes in fMP4** — the write-back path for an agent's verdict |
+| [nhkrd/hyconet-android-sample](https://github.com/nhkrd/hyconet-android-sample) | ✅ **MIT** — 1,083 B, read (`master/LICENSE.txt`), notice *2020 - NHK* | 11 | 2021-11-17 | APAC | **Hybridcast-Connect** Android client — the second-screen leg of Japanese broadcast interop |
+| [svt/media-analyzer](https://github.com/svt/media-analyzer) | ✅ **Apache-2.0** — 11,357 B, read (`master/LICENSE`) ⚠️ placeholder UNFILLED | 18 | 2026-10-09 | EMEA | **Kotlin media analyzer wrapping FFprobe and MediaInfo** — structured QC output an agent can gate a publish on |
+| [svt/orm](https://github.com/svt/orm) | ✅ **MIT** — 1,043 B, read (`master/LICENSE.txt`) | 13 | 2021-10-13 | EMEA | **Origin Routing Machine** — CDN-edge origin routing |
+| [swisstxt/rpm-ffmpeg](https://github.com/swisstxt/rpm-ffmpeg) | ✅ **MIT** — 1,069 B, read (`el9/LICENSE`), notice *2022 SWISS TXT AG* | 5 | 2025-01-29 | EMEA | Packaged **FFmpeg with no RPMFusion dependency** — the build problem a broadcaster actually hits |
+| [drdk/lib-ffmpeg-farm](https://github.com/drdk/lib-ffmpeg-farm) | ✅ **MIT** — 1,093 B, read (`master/LICENSE`), notice *2018 DR - Danish Broadcasting Corporation* | 1 | 2022-12-07 | EMEA | C# client library for an **ffmpeg farm** — distributed transcode, from Danish public broadcasting |
+| [rodeofx/rdo_replace_resolver](https://github.com/rodeofx/rdo_replace_resolver) | ✅ **Apache-2.0** — 11,357 B, read (`dev/LICENSE`) ⚠️ placeholder UNFILLED | 68 | 2019-05-03 | North America | **USD asset resolver** that rewrites sub-strings in resolved paths — the only VFX-pipeline row in this harvest ⚠️ last push 2019-05-03 |
+| [bbc/html5-video-compositor](https://github.com/bbc/html5-video-compositor) | ✅ **Apache-2.0** — 11,358 B, read (`master/LICENSE`) ⚠️ placeholder UNFILLED | 204 | 2016-10-24 | EMEA | BBC R&D's experimental **HTML5 video compositing** engine ⚠️ last push 2016-10-24 |
+| [naver/egjs-view360](https://github.com/naver/egjs-view360) | ✅ **MIT** — 1,064 B, read (`master/LICENSE`), notice *2023-present NAVER Corp.* | 559 | 2024-01-24 | APAC | **360° integrated viewing** solution |
+| [nytimes/rd-blender-docker](https://github.com/nytimes/rd-blender-docker) | ✅ **Apache-2.0** — 11,356 B, read (`master/LICENSE`) | 460 | 2022-12-29 | North America | Docker containers for running **Blender headless** — the render-farm entry point |
+| [naver/kapture](https://github.com/naver/kapture) | ✅ **BSD-3-Clause** — 1,497 B, read (`main/LICENSE`), notice *2020, NAVER Corp* | 547 | 2026-11-18 | APAC | **File format and toolset for visual localisation datasets** — the geometry layer under an AR/VFX pipeline |
+| [abcnews/odyssey-360-scrollyteller](https://github.com/abcnews/odyssey-360-scrollyteller) | ✅ **MIT** — 1,075 B, read (`master/LICENSE`), notice *2019 ABC News* | 6 | 2023-03-15 | APAC | **360° image/video spheres with transitionable focal points** — immersive editorial, from a public broadcaster's news desk |
+
+🥇🥇🥇 **The find of the pass is a three-platform player family from one owner.** `SRGSSR/pillarbox-apple`,
+`pillarbox-android` and `pillarbox-web` are **MIT, 1,059 B, byte-identical grant files**, pushed
+**2026-12-26, 2026-12-21 and 2026-12-27** — the last of those is the day of this pass. ⚠️ **No other
+owner in this catalogue ships a permissive player on three platforms**, which is the difference between
+adopting a player and reconciling three vendors' playback semantics. `Pattern 550` wires it.
+
+🥇🥇 **NHK's research arm supplies the low-latency delivery edge** — `delivery-miffe` (CMAF-ULL server)
+and `relay-miffe` (`emsg` timed-event inserter), **MIT, 1,083 B each**. ⚠️ **Pass 183 probed `nhk` and
+got two repositories; the R&D organisation is `nhkrd`** and holds seven permissive, three new
+(`Trend 901`).
+
+🔴 **`184-D3`, a regional correction this pass made against itself.** `abcnews` was regioned **North
+America** from its **login**. Its repositories say otherwise: `geocoder` is built on **GNAF** (the
+Geocoded National Address File, Australian), `interactive-income-inequality` compares *"incomes across
+Australia"*, and **`aunty` is the ABC's own nickname for itself**. **Corrected to APAC on repository
+CONTENT.** ⚠️ **`orgs/{org}` is blocked for this session** (*"sessions are bound to their configured
+repositories"*), so the organisation's own `location` field — the obvious check — is **not a channel
+here**, and region had to be established from the code. `174-R3`'s fourteenth exemplar.
+
+⚠️ **Rows above with a last push before 2024 are published as evidence, not as dependencies:**
+`SRGSSR/videojs-hlsjs` (2017-11-07, carried for the `LICENSE-MIT` spelling), `bbc/html5-video-compositor`
+(2016-10-24) and `rodeofx/rdo_replace_resolver` (2019-05-03, **the only VFX-pipeline row in 279**).

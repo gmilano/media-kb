@@ -1,0 +1,581 @@
+[
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "sbsdev",
+  "region": "APAC",
+  "slug": "sbsdev/fop-pdf-images"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "warnerbros",
+  "region": "North America",
+  "slug": "warnerbros/clovers"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "bbc",
+  "region": "EMEA",
+  "slug": "bbc/html5-video-compositor"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "bbc",
+  "region": "EMEA",
+  "slug": "bbc/bbc_hdr_television_production_luts"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "bbc",
+  "region": "EMEA",
+  "slug": "bbc/lrud"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "bbc",
+  "region": "EMEA",
+  "slug": "bbc/lrud-spatial"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/mcma-projects"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/ebu-adm-toolbox"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/OpenMobileRadioInterface"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/mcma-libraries"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/mcma-projects-dotnet"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/mcma-media-asset-management-tool"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/r167"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/ebu_cs"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/mcma-libraries-dotnet"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/mcma-launch-control"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "ebu",
+  "region": "EMEA",
+  "slug": "ebu/mcma-module-repository"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "globocom",
+  "region": "LATAM",
+  "slug": "globocom/GloboNetworkAPI-client-python"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/gu-who"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/prout"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/elk-stack"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [
+   "Guardian News & Media Ltd"
+  ],
+  "establishable": true,
+  "found": {
+   "NOTICE.md": [
+    "Guardian News & Media Ltd"
+   ]
+  },
+  "n_sources": 1,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/prosemirror-typerighter"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/source"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/athena-cli"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/html-janitor"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/csnx"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/teamcity-s3-plugin"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/pasteup"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/play-brotli-filter"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [
+   "Guardian News & Media Ltd"
+  ],
+  "establishable": true,
+  "found": {
+   "NOTICE": [
+    "Guardian News & Media Ltd"
+   ]
+  },
+  "n_sources": 1,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/ssm-scala"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "guardian",
+  "region": "EMEA",
+  "slug": "guardian/commercial"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "naver",
+  "region": "APAC",
+  "slug": "naver/sqlova"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "naver",
+  "region": "APAC",
+  "slug": "naver/arcus"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [
+   "NAVER Corp",
+   "Naver Corp"
+  ],
+  "establishable": true,
+  "found": {
+   "NOTICE": [
+    "NAVER Corp"
+   ],
+   "README.md": [
+    "Naver Corp"
+   ]
+  },
+  "n_sources": 2,
+  "org": "naver",
+  "region": "APAC",
+  "slug": "naver/android-imagecropview"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [
+   "NAVER Corp"
+  ],
+  "establishable": true,
+  "found": {
+   "README.md": [
+    "NAVER Corp"
+   ],
+   "setup.py": [
+    "NAVER Corp"
+   ]
+  },
+  "n_sources": 2,
+  "org": "naver",
+  "region": "APAC",
+  "slug": "naver/kor2vec"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [
+   "NAVER Corp",
+   "Naver Corp"
+  ],
+  "establishable": true,
+  "found": {
+   "NOTICE": [
+    "NAVER Corp"
+   ],
+   "README.md": [
+    "Naver Corp"
+   ]
+  },
+  "n_sources": 2,
+  "org": "naver",
+  "region": "APAC",
+  "slug": "naver/nbase-arc"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "naver",
+  "region": "APAC",
+  "slug": "naver/cgd"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [
+   "Naver Corp"
+  ],
+  "establishable": true,
+  "found": {
+   "README.md": [
+    "Naver Corp"
+   ]
+  },
+  "n_sources": 1,
+  "org": "naver",
+  "region": "APAC",
+  "slug": "naver/naveridlogin-sdk-android"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "nytimes",
+  "region": "North America",
+  "slug": "nytimes/public_api_specs"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "nytimes",
+  "region": "North America",
+  "slug": "nytimes/data-training"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "nytimes",
+  "region": "North America",
+  "slug": "nytimes/mock-ec2-metadata"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "nytimes",
+  "region": "North America",
+  "slug": "nytimes/vault-fastly-secret-engine"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "nytimes",
+  "region": "North America",
+  "slug": "nytimes/prosemirror-change-tracking-prototype"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "pbs",
+  "region": "North America",
+  "slug": "pbs/agora-proc"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "rakuten",
+  "region": "APAC",
+  "slug": "rakuten/Startups-And-Docker"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [
+   "Amazon.com, Inc",
+   "Google Inc",
+   "Vox Media, Inc"
+  ],
+  "establishable": true,
+  "found": {
+   "NOTICE": [
+    "Amazon.com, Inc",
+    "Google Inc"
+   ],
+   "README.md": [
+    "Vox Media, Inc"
+   ]
+  },
+  "n_sources": 2,
+  "org": "voxmedia",
+  "region": "North America",
+  "slug": "voxmedia/maestro"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "voxmedia",
+  "region": "North America",
+  "slug": "voxmedia/tap-instagram"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "voxmedia",
+  "region": "North America",
+  "slug": "voxmedia/AutoTLS"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "voxmedia",
+  "region": "North America",
+  "slug": "voxmedia/tap-firestore"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "voxmedia",
+  "region": "North America",
+  "slug": "voxmedia/tap-twitter"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "voxmedia",
+  "region": "North America",
+  "slug": "voxmedia/identity-library"
+ },
+ {
+  "differs_from_org": false,
+  "entities": [],
+  "establishable": false,
+  "found": {},
+  "n_sources": 0,
+  "org": "voxmedia",
+  "region": "North America",
+  "slug": "voxmedia/environment-owlpaper-production"
+ }
+]

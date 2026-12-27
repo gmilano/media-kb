@@ -37095,3 +37095,140 @@ is its only permitted substitute — and on this pass's three new rows the subst
    organisation names and **6 of them did not exist**. The EBU, ABU and NABA publish member lists.
    **A 26 % guess rate is the cost of not reading the roster**, and it is the cheapest thing on this
    board to fix.
+
+---
+
+## Opportunities by region — pass 184 (2026-12-27): the ROSTER-AXIS plane, **where the region that supplies the permissive code is the one whose broadcasters are on GitHub under names no roster would give you**
+
+> † Every regulatory claim below is from **secondary press, a law-firm digest or an association
+> position paper**, not from primary articulated text, and is marked accordingly (`Trend 757`).
+> `WebFetch` is unavailable for every non-GitHub host (**44th pass**) — `www.ebu.ch` and
+> `en.wikipedia.org` both return **HTTP 403 at this session's network layer** — so no statute,
+> decree, directive or guideline was read in the original this pass. ⚠️ **Do not quote a section
+> number from this KB.**
+
+### North America
+
+- **The federal instrument finally has a committee vote behind it.** † The **NO FAKES Act**, reissued
+  as **S. 4591** on **2026-05-20**, was advanced by the **Senate Judiciary Committee on 2026-06-18**,
+  reportedly unanimously, and moved to the full Senate; no floor vote is confirmed in anything read
+  here. † It is described as **preempting future** state digital-replica laws while **preserving
+  existing** ones, with a cutoff of **2025-01-02** — which is why **Tennessee's ELVIS Act** is said to
+  survive it. ⚠️ **"Advanced from committee" is not "enacted"**, and this KB has carried the bill as
+  pending for several passes; the change this pass records is the committee step, nothing more.
+- **Studio behaviour moved faster than the statute.** † Trade coverage describes **2026** as the year
+  studios stopped hedging; † one digest reports **Netflix disclosing that roughly 300 titles touched
+  generative-AI workflows in H1 2026** and **Google investing $75 million in A24 in June 2026** to
+  co-develop AI filmmaking tools. † Guild contracts (**SAG-AFTRA, WGA, DGA**) are reported to have
+  expired **2026-06-30**. ⚠️ **Single-snippet claims, uncorroborated.**
+- 🔴 **The engagement opportunity, stated against what this pass actually measured.** North America is
+  the region where the **index axis found almost nothing**: `hearsttv` holds **1** repository and **0**
+  permissive; `abcnews` turned out to be **Australian** (`184-D3`); the region's only new index-axis row
+  is `rodeofx/rdo_replace_resolver`, **last pushed 2019**. **The NA substrate in this catalogue comes
+  from publishers — `nytimes` (29 permissive-and-new) and `voxmedia` (36) — not from broadcasters.**
+  **Start a NA engagement at the publisher stack, not the broadcaster stack.**
+
+### EMEA
+
+- **Article 50 is in force and the industry is arguing about its scope, not its date.** † The AI Act's
+  transparency duties apply from **2026-08-02**, with generative systems placed on the market before
+  that date given until **2026-12-02** to meet the **Article 50(2)** marking and machine-readable
+  detection duties — **a deadline that fell 25 days before this pass** — and penalties cited at
+  **€15 million or 3 % of worldwide annual turnover**. † Commission guidelines, non-binding, are dated
+  **2026-07-20**. ⚠️ **`Trend 843` already holds this date and `make datescope2` already polices its
+  scope; the reading here is unchanged** — the delay reaches **50(2) alone**.
+- 🥇🥇🥇 **The broadcasters filed against the labelling scope, by name, in June 2026.** † The **EBU**,
+  together with **VAUNET**, **ACT** and **egta**, sent a joint letter to Executive Vice-President
+  **Henna Virkkunen** arguing the draft defines **deepfake** so broadly that broadcasters would label
+  large volumes of **non-deceptive** content, and asking for a narrower definition excluding
+  **fictitious, non-deceptive** material plus clarity on **when** disclosure must appear.
+  ⚠️ **This is an association position paper, not law** — but it is the **named party, named
+  addressee, named instrument** level that `Pattern 511` asks for, and it is the first time this KB has
+  placed the broadcasters' own ask on the regulatory record.
+- 🥇🥇🥇 **EMEA is where the permissive code is, and this pass doubled the owners.** **12 of 16**
+  index-axis organisations are EMEA — `Yleisradio`, `nrkno`, `drdk`, `svt`, `SRGSSR`, `swisstxt`,
+  `bayerischer-rundfunk`, `sveriges-utbildningsradio`, `channel4` — supplying **38 of the 52** verified
+  index rows, including **the only three-platform permissive player family in this catalogue**
+  (`SRGSSR/pillarbox-*`). **An EMEA engagement now starts from Nordic and Swiss public broadcasting.**
+- 🔴 **And it is the region whose grant files name nobody.** **52.5 %** of organisation-owned Apache-2.0
+  bodies carry the unfilled appendix (`Trend 898`), and for **86.5 %** of them the repository's own files
+  establish no legal entity at all (`Trend 899`). **A counterparty question here is answered by the
+  organisation or not at all.**
+
+### APAC
+
+- **Three regimes, three different clocks, and only one of them is enforcing.** † **China**: the CAC
+  labelling measures, published **2025-03-14** and effective **2025-09-01**, are the most prescriptive,
+  and **enforcement has begun — three online platforms penalised** for mislabelling, with a reported
+  second phase targeting AI-generated misinformation and impersonation. † **South Korea**: the **AI
+  Basic Act** took effect **2026-01-22**, with **Article 31** cited as requiring labelling of synthetic
+  content *indistinguishable from reality*, and **2026 treated as a pilot year with a one-year grace
+  period on penalties**; advertisers are separately to be required to label AI-made ads. † **Japan**:
+  the **AI Promotion Act** passed **May 2025**, in force **June 2025**, and is a **framework** law —
+  voluntary frameworks, no labelling mandate. ⚠️ **None of the three sources read addressed
+  broadcaster-specific obligations**; these are general labelling rules, and this KB should not imply
+  otherwise.
+- 🥇🥇 **The clock divergence is the commercial fact.** A labelling component shipped to a Seoul client
+  faces a **graced** obligation in force now; the same component in Tokyo faces **none**; in mainland
+  China it faces **active enforcement with named penalties**. ⚠️ **A labelling feature cannot carry a
+  regional default** — the same argument healthcare's `c52` made about a restraint timer, arriving
+  here on content marking.
+- 🥇🥇 **The APAC substrate this pass added is standards-grade and small.** `nhkrd` (NHK's **research**
+  organisation, which pass 183 missed by probing `nhk`) supplies **CMAF-ULL delivery**, **`emsg` timed
+  events** and **Hybridcast-Connect**; `ptstaiwan` and the Australian `abcnews` add editorial tooling;
+  `naver` remains the volume contributor at **28** permissive-and-new. **For a broadcast-interop
+  question, APAC is now the strongest region in this catalogue.**
+
+### LATAM
+
+- **The region's flagship bill is still not law, and the contested chapter is the one media cares
+  about.** † **Brazil's PL 2338/2023** passed the Senate and, as of **July 2026**, awaited a
+  rapporteur's opinion in the Chamber of Deputies' special committee; † government bill **6.237/2025**
+  was attached to it in **March 2026**. † **Copyright is the most contested chapter** — reported to
+  require disclosure of protected works used in training and payment to authors, with music,
+  audiovisual, publishing and journalism rights holders lobbying on it. † Separately, **Superior
+  Electoral Court Resolution 23.755/2026** addresses deepfakes and synthetic content in **electoral**
+  advertising. ⚠️ **An electoral resolution is in force where the general statute is not** — the same
+  shape `c52` found in healthcare, where the sectoral instrument lands before the framework.
+- † **Chile** has no AI-specific law in force; **Ley 21.719** (data protection) is cited as taking
+  effect **2026-12-01**. † **Colombia** went policy-first with **CONPES 4144** (**February 2025**) and
+  has **three** AI bills under review.
+- 🔴 **A measured ZERO, and the honest reading is that the probe was in English.** The index axis
+  returned **0 LATAM organisations** across ~420 org names examined from `broadcasting`, `broadcaster`,
+  `television`, `public radio` and `media group`. ⚠️ **This is not a finding that LATAM broadcasters are
+  absent from GitHub** — `globocom` supplied **46** permissive-and-new repositories, **the largest single
+  org yield of pass 183**. `radiodifusión`, `televisão`, `emisora`, `radiodifusora` and `Grupo` were
+  **not tried**. **The zero is about the probe** (`Trend 903`), and it is nominated for pass 185.
+- **So a LATAM engagement still starts where pass 182 put it:** `globocom` — `database-as-a-service`,
+  `huskyCI`, `secDevLabs` — **all BSD-3-Clause, all verified by reading the file this pass**, and all
+  infrastructure rather than media systems. **The region's permissive media substrate remains one
+  owner deep.**
+
+---
+
+## Pass 184 (2026-12-27) — cross-region reading: **the defect was in the selection, not in the code, and the channel that fixes it is an index rather than a roster**
+
+1. 🥇🥇🥇 **The licence-hygiene problem this KB has measured for 180 passes is regional only because
+   its SELECTION was.** **279 of 279** organisation-owned repositories carry a grant file and **0**
+   disagree with their badge. Pass 177's **597** slugs with no grant file at any spelling were a fact
+   about **capability-ranked search results**, which are dominated by individual repositories, not
+   about GitHub and not about any region. **Every regional licence-quality claim this KB has published
+   should be read as a claim about the probe that found the rows.**
+2. 🥇🥇🥇 **Two regions supply code; two supply regulation; and they are not the same two.** EMEA and
+   APAC supply **51 of 52** verified index rows. North America and EMEA supply the enforceable
+   instruments — **S. 4591** at committee and **Article 50(2)** past its **2026-12-02** deadline.
+   **LATAM supplies a sectoral instrument in force (electoral deepfakes) beneath a framework that is
+   not.** ⚠️ **A studio that reads only the regulatory map will staff the wrong region for the build.**
+3. 🥇🥇 **The organisation is the unit for FINDING code and a dead end for NAMING a holder.** The same
+   organisation axis that produced **249 new permissive rows** produces a holder for **13.5 %** of the
+   Apache-2.0 files that need one. **Use the org to find; do not use the repository to attribute**
+   (`Pattern 549`).
+4. 🔴 **Of the 52 index rows verified by reading the file: 38 EMEA, 13 APAC, 1 North America, 0
+   LATAM.** The imbalance is partly real — Nordic and Swiss public broadcasters genuinely publish — and
+   partly **this pass's probe language** (`Trend 903`). **Both halves are stated; neither is hidden in a
+   total.**
+5. **Nomination for `185`: run the index axis in Spanish and Portuguese, and re-point it at R&D.** The
+   two cheapest things on this board. `nhkrd` was found only because `nhk` disappointed, and it is the
+   strongest APAC row of the pass; **`bbcrd`-class names were never probed.** And five English nouns
+   bought **zero** LATAM organisations in a region whose largest broadcaster is already this
+   catalogue's biggest single contributor.

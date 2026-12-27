@@ -4,6 +4,76 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 184) — 🥇🥇🥇 **the MIT byte screen pass 183 "repaired" gains 0.0 points from the repair it was credited with, and +32.5 from a term this KB published as its own headline one pass earlier and never wired in**
+
+🥇🥇🥇 **Three rules, one integer.** Pass 182 retired `Pattern 517` at **26.7 %** exact over a 120-body
+half. Pass 183 diagnosed a **character-vs-byte** confusion in the holder name, published `Pattern 544`
+as the repair, and nominated a re-score expecting **≥ 20 points**. Re-scored over **that exact
+population** — zero network, every body already committed:
+
+| rule | exact, pass 182's older half | non-ASCII-holder subset |
+| --- | --- | --- |
+| `Pattern 517` as written (holder in **characters**) | 32 / 120 = **26.7 %** | 0 / 5 |
+| holder in **bytes** only | 32 / 120 = **26.7 %** | 0 / 5 |
+| **`Pattern 544`** (bytes + title delta) | 32 / 120 = **26.7 %** | 0 / 5 |
+| **+ a TITLELESS term (`−13 B`)** | **71 / 120 = 59.2 %** | 0 / 5 |
+
+🔴 **The first three are identical because the retiring instrument already did both things.**
+`compose/code/p182-band-audit/band517.py` computes `1052 + len(rest.encode())` — **the holder in
+bytes** — and carries `10 * (first.strip() == OLD)` — **the title delta**. **`Pattern 544`'s two named
+repairs were already inside the instrument that retired `Pattern 517`.** The sealed lift is **0.0**.
+
+🥇🥇🥇 **The term that pays: 42 of the 88 misses sit at delta exactly `−13`, and their first line IS the
+copyright line.** Those bodies have **no title at all**, and `MIT License` plus two newlines is exactly
+**13 bytes**. All 88 misses, classified by reading: **non-canonical or absent TITLE 63 (71.6 %)**,
+second copyright line 13 (14.8 %), reflowed whitespace 12 (13.6 %), **holder encoding 0 (0.0 %)** —
+`184-P3` HIT on both clauses (bars: ≥ 50 % non-encoding, ≤ 10 % encoding).
+
+⚠️ **Pass 181's own headline was the TITLELESS GRANT plane.** This KB named the class, published it,
+and never put the term in the screen. **The repair was one pass old and one file away.** `Pattern 547`.
+Out-of-sample on the **152** scoreable MIT bodies fetched this pass: **73.0 % → 77.6 % (+4.6)**, with
+titleless bodies **19.8 %** of that corpus — **the `+32.5` is real and population-weighted**, exactly the
+error `Pattern 544` made with 11 bodies.
+
+🥇🥇 **`Trend 894` is CLOSED.** Pass 183 could not score this KB's Unlicense matcher — which looks for
+`unrestricted` where the licence says `unencumbered` (`181-R3`, four passes shipped) — because the
+corpus held **0 Unlicense bodies in 828**. This pass committed the **first**:
+**`swisstxt/http-cache-controller`, `LICENSE.md`, 1,211 B**, opening *"This is free and unencumbered
+software released into the public domain."* **The shipped classifier returns `UNKNOWN`** — and it is
+**the only badge/file disagreement in 53 verified index rows**.
+
+🔴 **And a hunch of my own, refuted and published anyway.** The listing showed `drdk/*` all **1,093 B**,
+`abcnews/*` all **1,075 B**, `nhkrd/*` all **1,083 B** — the holder is constant within an organisation,
+so the body length should be. Measured over the **19** organisations with more than one MIT body:
+**2 are byte-constant (10.5 %)**. **Seventeen are not.** `Trend 905` — *a pattern visible in a listing's
+first rows is a small sample wearing a corpus's clothes.*
+
+### Foundational repos added this pass — every licence READ to the byte
+
+| Repo | Licence (bytes, READ) | ★ | Last push | Region | Layer |
+| --- | --- | --- | --- | --- | --- |
+| [SRGSSR/pillarbox-apple](https://github.com/SRGSSR/pillarbox-apple) | **MIT** — 1,059 B | 109 | 2026-12-26 | EMEA | 🥇🥇🥇 Reactive playback ecosystem, Apple |
+| [SRGSSR/pillarbox-android](https://github.com/SRGSSR/pillarbox-android) | **MIT** — 1,059 B | 27 | 2026-12-21 | EMEA | The same ecosystem, Android |
+| [SRGSSR/pillarbox-web](https://github.com/SRGSSR/pillarbox-web) | **MIT** — 1,059 B | 20 | 2026-12-27 | EMEA | The same ecosystem, web — **pushed the day of this pass** |
+| [SRGSSR/srgmediaplayer-apple](https://github.com/SRGSSR/srgmediaplayer-apple) | **MIT** — 1,045 B | 162 | 2026-03-27 | EMEA | Pillarbox's predecessor, still up |
+| [nhkrd/delivery-miffe](https://github.com/nhkrd/delivery-miffe) | **MIT** — 1,083 B | 11 | 2022-03-31 | APAC | **CMAF-ULL streaming server** |
+| [nhkrd/relay-miffe](https://github.com/nhkrd/relay-miffe) | **MIT** — 1,083 B | 10 | 2025-03-30 | APAC | **`emsg` timed-event inserter for fMP4** |
+| [nhkrd/hyconet-android-sample](https://github.com/nhkrd/hyconet-android-sample) | **MIT** — 1,083 B | 11 | 2021-11-17 | APAC | **Hybridcast-Connect** client |
+| [svt/media-analyzer](https://github.com/svt/media-analyzer) | **Apache-2.0** — 11,357 B | 18 | 2026-10-09 | EMEA | FFprobe + MediaInfo as a Kotlin library |
+| [svt/orm](https://github.com/svt/orm) | **MIT** — 1,043 B | 13 | 2021-10-13 | EMEA | Origin Routing Machine, CDN edge |
+| [swisstxt/rpm-ffmpeg](https://github.com/swisstxt/rpm-ffmpeg) | **MIT** — 1,069 B | 5 | 2025-01-29 | EMEA | FFmpeg packaged without RPMFusion |
+| [drdk/lib-ffmpeg-farm](https://github.com/drdk/lib-ffmpeg-farm) | **MIT** — 1,093 B | 1 | 2022-12-07 | EMEA | Distributed transcode client |
+| [naver/kapture](https://github.com/naver/kapture) | **BSD-3-Clause** — 1,497 B | 547 | 2026-11-18 | APAC | Visual-localisation dataset format |
+| [nytimes/rd-blender-docker](https://github.com/nytimes/rd-blender-docker) | **Apache-2.0** — 11,356 B | 460 | 2022-12-29 | North America | Headless Blender containers |
+| [rodeofx/rdo_replace_resolver](https://github.com/rodeofx/rdo_replace_resolver) | **Apache-2.0** — 11,357 B | 68 | 2019-05-03 | North America | **USD asset resolver — the only VFX row in 279** ⚠️ not a live dependency |
+
+🥇🥇🥇 **279 of 279 organisation-owned repositories carry a grant file, and 0 disagree with their
+badge.** Pass 177 re-probed **597** catalogued slugs with *no grant file at any spelling*. **That was a
+fact about capability-ranked search results, not about GitHub** (`Trend 897`). ⚠️ **The spelling axis
+still pays:** plain `LICENSE` supplies **227 of 279 (81.4 %)**; the rest need `LICENSE.txt` (26),
+`LICENSE.md` (15), `COPYING` (6), **`LICENCE`** (4) and `license.md` (1) — **one row in five**
+(`170-R9`, twelfth exemplar).
+
 ## 2026-12-27 (pass 183) — 🥇🥇🥇 **the MIT byte screen pass 182 RETIRED is not broken: its residual is a character-vs-byte confusion in the measuring instrument, and 3 of 3 CJK-holder bodies go from 0/3 exact to 3/3 when the holder is counted in bytes**
 
 🥇🥇🥇 **`Pattern 517` was retired on an encoding bug.** Pass 182 scored `MIT = 1,057 B + len(holder)`

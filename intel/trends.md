@@ -27350,3 +27350,261 @@ exactly where `Trend 891`'s missing holder would have been filled in — and was
    globbed `LICENSE*` on a case-sensitive host (`170-R9`, **honoured: 24 explicit spellings, and
    `LICENCE.md` found both `bbc/tams` and `ebu/benchmarkstt`**), and `NOASSERTION` as a claim the
    licence is unknown (`175-R3`/`164-R7`).
+
+---
+
+## Trend 896 (`#743`) — 🥇🥇🥇 **A rule was retired on the wrong diagnosis, and the right one was in this KB's own headline one pass earlier: the MIT screen gains `+32.5` points from TITLELESSNESS and `0.0` from the repair it was credited with**
+
+Pass 182 retired `Pattern 517` at **26.7 %** exact over a 120-body half. Pass 183 diagnosed the cause as
+a **character-vs-byte** confusion in the holder name, published `Pattern 544` as the repair, and
+nominated a re-score expecting **≥ 20 points**. Re-scored over **that exact population**, under four
+rules read off the bodies:
+
+| rule | exact, pass 182's older half | non-ASCII-holder subset |
+| --- | --- | --- |
+| `Pattern 517` as written (holder in **characters**) | 32 / 120 = **26.7 %** | 0 / 5 |
+| holder in **bytes** only | 32 / 120 = **26.7 %** | 0 / 5 |
+| **`Pattern 544`** (bytes + title delta) | 32 / 120 = **26.7 %** | 0 / 5 |
+| **+ a TITLELESS term (`−13 B`)** | **71 / 120 = 59.2 %** | 0 / 5 |
+
+🔴 **The first three return the identical integer**, because the retired instrument
+(`compose/code/p182-band-audit/band517.py`) **already** computed `1052 + len(rest.encode())` — the
+holder in **bytes** — and **already** carried the `+10` title delta. **`Pattern 544`'s two named
+repairs were both already present in the instrument that retired `Pattern 517`.**
+
+🥇 **The real term: 42 of the 88 misses sit at delta exactly `−13`, and their first line IS the
+copyright line.** Those bodies have **no title at all**, and `MIT License` + two newlines is exactly
+**13 bytes**. Classified by reading all 88: **a non-canonical or absent TITLE line 63 (71.6 %)**, a
+second copyright line 13 (14.8 %), reflowed whitespace 12 (13.6 %), **holder encoding 0 (0.0 %)**.
+
+⚠️ **And pass 181's own headline was the TITLELESS GRANT.** This KB named the class, published it as
+a plane, and never put the term in the screen. **The repair was one pass old and one file away.**
+Out-of-sample on the **152** scoreable MIT bodies this pass fetched: **73.0 % → 77.6 % (+4.6)**, with
+titleless bodies at **19.8 %** of the corpus — so the `+32.5` is real but **population-weighted**, and
+pass 183's 11-body ladder was a sample property exactly as `Pattern 544` is. `Pattern 547`.
+
+---
+
+## Trend 897 (`#744`) — 🥇🥇🥇 **The licence-hygiene defect this KB has measured for 180 passes is a property of the POPULATION, not of GitHub: 279 of 279 organisation-owned repositories have a grant file, and 0 of 279 disagree with their badge**
+
+Pass 177 re-probed **597** catalogued slugs with *"no grant file at any spelling"*. Pass 178 read 272
+rows and found 10 prohibitions. The implicit model has been that grant files are often missing or
+wrong. **Measured over the 279 permissive-and-new repositories pass 183 identified from named
+broadcaster and publisher organisations and did not read:**
+
+| | measured |
+| --- | --- |
+| grant file found, over 24 explicit spellings | **279 / 279 = 100.0 %** |
+| badge vs **file actually read**, per row | **0 disagreements** |
+| families read | MIT 122, Apache-2.0 99, BSD-3-Clause 54, CC0-1.0 4 |
+| MIT bodies carrying the grant verb | **122 / 122 = 100.0 %** |
+
+🥇 **Organisations have legal departments; the capability-ranked search results that built most of
+this catalogue are dominated by individual repositories.** The 597 missing grants were never a fact
+about GitHub — they were a fact about **how the rows were selected**.
+
+⚠️ **The spelling axis still earns its keep**: plain `LICENSE` supplies **227 of 279 (81.4 %)**, and
+the remaining **18.6 %** need `LICENSE.txt` (26), `LICENSE.md` (15), `COPYING` (6), **`LICENCE`** (4)
+and `license.md` (1). **A probe that tries only `LICENSE` loses one row in five even here**
+(`170-R9`, twelfth exemplar).
+
+---
+
+## Trend 898 (`#745`) — 🥇🥇🥇 **The organisation proposed as the remedy for the empty-holder gap is where that gap is WORST: 52.5 % of org-owned Apache-2.0 grant files name nobody, against 32.2 % corpus-wide**
+
+`Trend 891` measured **91 of 283 (32.2 %)** committed Apache-2.0 bodies carrying an unfilled
+`[yyyy] [name of copyright owner]` appendix, and `Pattern 545` step 3 proposed *use the organisation*.
+Over the 99 Apache-2.0 bodies in this pass's organisation-owned harvest: **52 of 99 = 52.5 %**.
+
+🔴 **The rate is 20 points WORSE in exactly the population the remedy points at.** A broadcaster
+drops the stock Apache template in unmodified more often than an individual does — the appendix is
+boilerplate nobody is paid to fill in. **The holder gap is not an artefact of small projects.**
+
+---
+
+## Trend 899 (`#746`) — 🥇🥇🥇 **`Pattern 545` step 3 does not work: for 45 of 52 placeholder bodies the repository's own files name NO legal entity, and where they do the entity is never a different one**
+
+The remedy, tested over the 52 placeholder bodies above by probing **16** attribution files
+(`NOTICE`, `AUTHORS`, `CONTRIBUTORS`, `package.json`, `pyproject.toml`, `setup.py`, `Cargo.toml`,
+`pom.xml`, `README.md` and variants):
+
+| | measured | sealed bar |
+| --- | --- | --- |
+| holder establishable from the repository's own files | **7 / 52 = 13.5 %** | ≥ 20 |
+| of those, entity **differs** from the GitHub organisation | **0** | ≥ 5 |
+
+**Controls, PRINTED (`168-R1`):** must-hit `README.md` **200 for 49 of 52**; must-miss a bogus path
+**404 for 52 of 52**. ⚠️ **So the absence is real and not `184-D1` again.** The seven: `guardian/*` ×2
+(*Guardian News & Media Ltd*), `naver/*` ×4 (*NAVER Corp*), `voxmedia/maestro`.
+
+🥇 **The falsifier fired, so the question CLOSES in the useful direction:** where a name is findable
+at all, the organisation **is** a safe proxy — it is just findable **13.5 %** of the time. **For the
+other 86.5 %, stop looking in the repository.** `Pattern 549`.
+
+---
+
+## Trend 900 (`#747`) — 🥇🥇 **A `NOTICE` names the VENDORED PARTS, not the project: `voxmedia/maestro`'s names Amazon, Google and two individuals, and Vox Media appears only in the README**
+
+`165-R12` says a `NOTICE` is not a **grant**. One level deeper: it is not a statement of the
+project's own **holder** either. `voxmedia/maestro/NOTICE` opens *"Parts of this code is:"* and then
+lists **Amazon.com, Inc. (2010–2013)**, **Google Inc. (2015)**, **Guy Bedford (2016)** and
+**Jed Watson (2016)**. *Vox Media, Inc.* is in the **README**, nowhere in the `NOTICE`.
+
+🔴 **An instrument reading `NOTICE` for attribution would name four parties, none of whom own the
+project, and would miss the one that does.** `Pattern 549` step 2.
+
+---
+
+## Trend 901 (`#748`) — 🥇🥇🥇 **The published ROSTER is unreachable on three channels, and it would not have helped: the broadcaster pass 183 recorded as non-existent is on GitHub under its LEGAL name**
+
+Pass 183 nominated the EBU/ABU/NABA member rosters as the fix for a **26.1 %** guess-waste rate.
+Measured this pass:
+
+1. **Canonical hosts — HTTP 403** at this session's network layer (`www.ebu.ch`, `en.wikipedia.org`).
+2. **Search channel — returns COUNTS, not NAMES.** Both unions probed answered with membership
+   *categories and totals* (EBU "113 Members in 56 countries"; ABU "50 full members in 39 countries
+   as of 30 June 2026") and **no roster**. †
+3. **Code-mirror channel** (healthcare's `3052-R7` remedy) — **`public_suffix_list.dat`**. The phrase
+   *"European Broadcasting Union"* occurs in a **TLD comment**; **5,168 "hits", not one a roster.**
+
+🥇🥇🥇 **And the roster was never the fix.** Pass 183 probed **`yle`** and recorded a 422. The Finnish
+broadcaster's GitHub organisation is **`Yleisradio`** — its legal name — holding **20** permissive
+repositories new to this KB. The same for **`nrkno`** (not `nrk`), **`drdk`** (not `dr`),
+**`SRGSSR`**. **A roster prints the BRAND; GitHub stores the LEGAL ENTITY, and no roster maps one to
+the other.** The working channel is GitHub's **own organisation index** (`search/users type:org`),
+where every candidate exists by construction: **19 candidates → 19 organisations → 16 holding
+indexable repositories → 249 new permissive rows.** `Pattern 548`.
+
+⚠️ **The three that returned 422 were returned by GitHub's own index as organisations** (`nos-nl`,
+`ebu-it`, `RadioTaiwanInternational`): the two endpoints disagree, and **a 422 from
+`search/repositories` is a statement about indexable repositories, not about existence** —
+`168-R5`'s seventh exemplar, this time with the two channels in direct contradiction.
+
+---
+
+## Trend 902 (`#749`) — 🥇🥇 **`Trend 894` is CLOSED: the empty population is no longer empty, and the known-broken matcher fails on its first member**
+
+Pass 183 could not score this KB's Unlicense pattern — which spells the licence `unrestricted` where
+the licence says `unencumbered` (`181-R3`) — because the corpus held **0 Unlicense bodies in 828**.
+This pass committed the **first**: `swisstxt/http-cache-controller`, **`LICENSE.md`, 1,211 B**, opening
+*"This is free and unencumbered software released into the public domain."*
+
+**The shipped classifier returns `UNKNOWN` on it.** `unencumbered` present, `unrestricted` absent.
+🔴 **Four passes published, four passes shipped, and it is the only badge/file disagreement in 53
+verified index-axis rows.**
+
+---
+
+## Trend 903 (`#750`) — 🔴 **A measured LATAM zero on the index axis, and the honest reading is that the probe was in English**
+
+The organisation-index probes (`broadcasting`, `broadcaster`, `television`, `public radio`,
+`media group`, each `type:org`) returned **0 LATAM organisations** across **~420** org names
+examined, against 12 EMEA, 3 North America and 4 APAC adopted. ⚠️ **This is not a statement that
+LATAM broadcasters are absent from GitHub** — pass 182 found `globocom` and pass 183 harvested **46**
+permissive repositories from it, the largest single yield of that pass. **The probe terms are English
+nouns.** `radiodifusión`, `televisão`, `emisora`, `radiodifusora` and `Grupo` were **not** tried, and
+that is this pass's own gap, stated as a gap rather than left as silence. Nomination 3 for pass 185.
+
+---
+
+## Trend 904 (`#751`) — 🥇🥇 **"New to this KB" and "useful to this KB" diverge by 4x: the ORG axis returns 94.5 % new and 13.3 % media-specific**
+
+Pass 183's headline was **94.5 % new** against a ranked-search baseline of 6.25 %. Measured over the
+same rows, read this pass: of the **279** verified, **37 are media-specific (13.3 %)** by name or
+description — the rest is an organisation's general engineering output (style guides, Terraform
+providers, ORMs, load testers).
+
+| axis | verified rows | media-specific |
+| --- | --- | --- |
+| ORG axis — media companies (pass 183's orgs) | 279 | **37 = 13.3 %** |
+| INDEX axis — **broadcasters** (this pass's orgs) | 52 | **13 = 25.0 %** |
+
+🥇 **Targeting the BROADCASTER rather than the media company roughly doubles precision**, and both
+leave the majority generic. **A recall number is not a relevance number**, and pass 183's 296 is
+**~39 media rows** wearing a 296-row headline. ⚠️ **Published here because this KB's own catalogue is
+the thing that inflates**: 22,804 table rows, and a studio opening `repos/foundations.md` for a
+playout question does not want a Terraform provider.
+
+---
+
+## Trend 905 (`#752`) — 🔴 **A hunch that looked certain in the listing and failed on measurement: MIT grant bytes are NOT constant within an organisation**
+
+Reading the harvest rows by eye, `drdk/*` all showed **1,093 B**, `abcnews/*` all **1,075 B**,
+`nhkrd/*` all **1,083 B** — the holder string is the same across an organisation, so the body length
+should be too. Measured over the **19** organisations contributing more than one MIT body:
+**2 are byte-constant (10.5 %)**. 🔴 **Seventeen are not**, because title variants, trailing newlines
+and year ranges move within an organisation as freely as between them. **Recorded as refuted rather
+than dropped** — the pattern was visible in the first eight rows of a 167-row listing, which is what
+a small sample does (`Pattern 544`, `Trend 889`, and now this).
+
+---
+
+## Nominations for pass 185 (media reads its own first)
+
+1. 🥇🥇🥇 **HARVEST THE 249, AND RE-POINT THE AXIS AT R&D ORGS.** This pass resolved 19 organisations
+   from GitHub's own index and read the licence file of **53 of the 249** permissive rows they hold.
+   ⚠️ **The denominators are re-derived AFTER this pass's own growth, on one tree, so pass 185 does not
+   repeat `Pattern 521` (eleventh reproduction) — frozen in `compose/code/p184-roster-axis/postgrowth.json`:**
+   catalogue **4,497** distinct slugs (**+37** this pass), **3,803** carrying a URL and a licence token
+   (**+37**), **22,912** table rows (**+108**), and the committed body corpus **1,188** (**+360**, which is
+   more than the 53+279 repositories read because several carry more than one grant file and 36 carry a
+   `NOTICE`). **Prediction to seal: reading 60 of the remaining 196 yields ≥ 40 rows new to this KB, and
+   the media-specific share of an `R&D`-targeted org set (`nhkrd`, `bbcrd`-class names) is ≥ 2× the
+   25.0 % the broadcaster set returned.** Falsifier
+   on the second clause: < 2×, which would say the R&D suffix is a naming convention rather than a
+   content signal.
+2. 🥇🥇🥇 **GIVE THE SCREEN ITS THIRD TERM AND SCORE IT ON THE WHOLE CORPUS, NOT A BAND.** `Pattern 547`
+   is fitted on 88 misses and validated out-of-sample on 152 bodies at **+4.6**. Every MIT body this KB
+   holds is on disk. **Prediction to seal: scoring `Pattern 547` over all ~300 committed MIT bodies
+   puts the exact rate ≥ 60 %, and the residual is dominated (≥ 50 %) by the SECOND-COPYRIGHT-LINE
+   class rather than by titles.** Falsifier: < 60 %, which bounds the titleless term to the sub-1,500 B
+   band it was found in. ⚠️ **Zero network. And `148-R3` stands: it is a SCREEN, never an assertion.**
+3. 🥇🥇 **RUN THE INDEX AXIS IN SPANISH AND PORTUGUESE.** `Trend 903` is a zero produced by an
+   English-language probe. **Prediction to seal: `radiodifusión`, `televisão`, `emisora`,
+   `radiodifusora`, `Grupo` and `Globo` as `type:org` queries return ≥ 6 LATAM organisations not in
+   this catalogue, of which ≥ 3 hold a permissive repository.** Falsifier: < 3, which would make
+   `globocom` genuinely the region's only permissive media substrate on GitHub and close a question
+   this KB has re-opened for four passes. ⚠️ **A language is not a region (`168-R7`) — the region is
+   assigned from the organisation's country of establishment, never from the query that found it.**
+4. 🥇 **THE CORRECTION MARKER, STILL UNBUILT, NOW PRICED HONESTLY.** `184-P4` refuted its own first
+   clause: **23** of 72 both-token slugs are correction/comparison records, not the ≥ 40 predicted, and
+   **112 of 170 rows (65.9 %) are AMBIGUOUS on reading** — which is the finding. **Prediction to seal:
+   introducing a single literal marker token on correction rows and re-running `make gate` drops the
+   accusation count by ≥ 15 %.** ⚠️ **`184-D2`: scope the instrument to PRIOR passes. The first version
+   of `marker.py` matched this pass's own two output files, which contain all 72 slugs by
+   construction, and returned 72 of 72 where the honest figure against a prior instrument is 4.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a THIRTY-FOURTH pass.** `152-R0` stands: an unattended pass may
+   **BUILD** and may **not PUBLISH outward**. This pass holds a **four-pass-old broken Unlicense
+   pattern now proven to misclassify a real file**, a published `Pattern 544` whose stated mechanism
+   contributes **0.0 points**, and 52 Apache-2.0 files naming nobody. **Nothing was filed, mailed or
+   reported; no maintainer, standards body, directory, foundry or regulator was contacted. Left for a
+   human.** ⚠️ **And `gmilano/media-kb` still ships NO licence file** for its own 22,804 table rows —
+   **sixteen passes old**, and it committed **360 more licence bodies** this pass.
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a published REPAIR whose terms are
+   already in the instrument it repairs** (`Trend 896`; three rules, one integer, 0.0 points);
+   🥇🥇🥇 **a BRAND name as a GitHub organisation** (`Trend 901`; `yle` 422s, `Yleisradio` holds 20 —
+   and `nrk`/`nrkno`, `dr`/`drdk` the same); 🥇🥇🥇 **a licence-hygiene rate measured on a
+   capability-ranked population** (`Trend 897`; 100 % grant-file presence and 0 disagreements once the
+   rows come from organisations); 🥇🥇 **"new to this KB" as a relevance measure** (`Trend 904`; 94.5 %
+   new, 13.3 % media-specific); 🥇🥇 **a `type:org` index result as proof of indexable repositories**
+   (`Trend 901`; three orgs exist and 422 on `search/repositories`); 🥇 **an English noun as a global
+   probe** (`Trend 903`; 0 LATAM orgs over ~420 names); 🥇 **a pattern seen in a listing's first rows**
+   (`Trend 905`; byte-constant-per-org, 2 of 19); plus all carried: `curl -sI` / `| head -1`
+   (`181-R1`, **honoured: the SECOND status line was read for all 360 bodies**), a writing system as a
+   region (`Trend 888`), a legal-form suffix as a region (`Trend 879`), a project's documentation
+   language as its owner's region (`168-R7`), a nomination's denominator (`Trend 851`/`Pattern 527`,
+   **twelfth reproduction: 4,430 re-derives at 4,460, 3,736 at 3,766, and the 828-body corpus
+   reproduces EXACTLY — a first**), a figure whose halves come from different trees (`Trend 883`),
+   a `search/repositories` 422 as evidence (`168-R5`), a published BYTE RANGE for Apache-2.0
+   (`172-R4`), the MIT byte formula as anything but a screen (`148-R3`), a sweep's zero as a statement
+   about the class (`171-R3`, **and `184-D1` is the case where the sweep never ran at all**), a control
+   PRINTED rather than ASSERTED (`168-R1`, **honoured: it is what kept `Trend 899` from being an
+   artefact**), a corpus that counts its own probes (`176-R2`, **reproduced as `184-D2`**),
+   `gh api repos/{slug}` as a channel (`174-R3`), `gh api .../contents` as a retrieval channel
+   (`157-R3`, **thirty-third**), `git ls-remote` as proof of a current owner (`147-R3`/`145-R3`), a
+   licence family decided by a MENTION (`165-R1`), a `NOTICE` read as a grant (`165-R12`, **sharpened
+   by `Trend 900`: it is not a statement of the project's holder either**), secondary press's
+   characterisation of a statute (`Trend 757`, **honoured: every regional claim marked †**), a
+   per-LINE grep for a grant verb (`167-R5`), a text-mode read as a byte measurement (`178-D1`), a
+   globbed `LICENSE*` on a case-sensitive host (`170-R9`, **twelfth: `LICENCE` and `license.md` both
+   paid this pass**), and `NOASSERTION` as a claim the licence is unknown (`175-R3`/`164-R7`).

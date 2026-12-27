@@ -1,0 +1,4257 @@
+{
+ "RadioTaiwanInternational": {
+  "note": "Taiwan -- RTI.",
+  "region": "APAC",
+  "status": "422"
+ },
+ "SRGSSR": {
+  "already_owner_in_catalogue": false,
+  "examined": 75,
+  "new_permissive": [
+   {
+    "branch": "main",
+    "desc": "Data transfer service for Pillarbox Monitoring",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-monitoring-transfer",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Lightweight backend for media management.",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-demo-backend",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Infrastructure as Code definitions for automating Pillarbox Monitoring setup",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-monitoring-infra",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Demo application for the pillarbox-web",
+    "lic": "MIT",
+    "push": "2026-12-25",
+    "slug": "SRGSSR/pillarbox-web-demo",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "A suite of plugins, themes, and components for pillarbox-web",
+    "lic": "MIT",
+    "push": "2026-12-25",
+    "slug": "SRGSSR/pillarbox-web-suite",
+    "stars": 8
+   },
+   {
+    "branch": "main",
+    "desc": "A library to retrieve SRG SSR unified metadata",
+    "lic": "MIT",
+    "push": "2026-12-18",
+    "slug": "SRGSSR/srgdataprovider-android",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Play Features and Functionalities with Flair, a Play SRG service for Play SRG mobile applications",
+    "lic": "MIT",
+    "push": "2026-12-17",
+    "slug": "SRGSSR/playsrg-playfff",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "A next-generation reactive media playback ecosystem for Apple platforms.",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-apple",
+    "stars": 109
+   },
+   {
+    "branch": "main",
+    "desc": "An SDK for delightful Google Cast integration on iOS",
+    "lic": "MIT",
+    "push": "2026-12-17",
+    "slug": "SRGSSR/castor",
+    "stars": 16
+   },
+   {
+    "branch": "main",
+    "desc": "The modern SRG SSR Pillarbox player targeting Android platforms",
+    "lic": "MIT",
+    "push": "2026-12-21",
+    "slug": "SRGSSR/pillarbox-android",
+    "stars": 27
+   },
+   {
+    "branch": "main",
+    "desc": "Seamless integration of AndroidX MediaRouter with Compose",
+    "lic": "MIT",
+    "push": "2026-12-21",
+    "slug": "SRGSSR/MediaMaestro",
+    "stars": 10
+   },
+   {
+    "branch": "main",
+    "desc": "A TUI client for the pillarbox backend",
+    "lic": "MIT",
+    "push": "2026-12-24",
+    "slug": "SRGSSR/pbctl",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Pillarbox is a versatile media playback ecosystem engineered for the web.",
+    "lic": "MIT",
+    "push": "2026-12-27",
+    "slug": "SRGSSR/pillarbox-web",
+    "stars": 20
+   },
+   {
+    "branch": "main",
+    "desc": "A micro-service receiving events from Pillarbox players to broadcast them to multiple consumers",
+    "lic": "MIT",
+    "push": "2026-12-10",
+    "slug": "SRGSSR/pillarbox-event-dispatcher",
+    "stars": 4
+   },
+   {
+    "branch": "main",
+    "desc": "An online theme editor for pillarbox-web",
+    "lic": "MIT",
+    "push": "2026-12-25",
+    "slug": "SRGSSR/pillarbox-web-theme-editor",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Agent Skills and Claude Code plugins. project-phase makes coding agents work the way your project's phase need",
+    "lic": "MIT",
+    "push": "2026-12-04",
+    "slug": "SRGSSR/agent-skills",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "PDPCore MetaData Schema Specification",
+    "lic": "Apache-2.0",
+    "push": "2026-11-30",
+    "slug": "SRGSSR/pdpcore-schema",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "The Play SRG applications for iOS and tvOS",
+    "lic": "MIT",
+    "push": "2026-11-17",
+    "slug": "SRGSSR/playsrg-apple",
+    "stars": 56
+   },
+   {
+    "branch": "main",
+    "desc": "Technical cross-platform documentation for Pillarbox",
+    "lic": "MIT",
+    "push": "2026-10-23",
+    "slug": "SRGSSR/pillarbox-documentation",
+    "stars": 3
+   },
+   {
+    "branch": "public-ai-service",
+    "desc": "Collaborative AI project developed during the Swiss AI Weeks Hackathon 2026 in Zurich, bringing together engin",
+    "lic": "Apache-2.0",
+    "push": "2026-10-02",
+    "slug": "SRGSSR/srgssr-zh-hackathon-2026",
+    "stars": 2
+   },
+   {
+    "branch": "develop",
+    "desc": "Covers analytics needs for SRG SSR products.",
+    "lic": "MIT",
+    "push": "2026-09-16",
+    "slug": "SRGSSR/srganalytics-apple",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "A Kubernetes credential (exec) plugin implementing openshift authentication ",
+    "lic": "MIT",
+    "push": "2026-09-30",
+    "slug": "SRGSSR/openshift-login",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "A GitHub Action for backing up Grafana dashboards.",
+    "lic": "MIT",
+    "push": "2026-09-28",
+    "slug": "SRGSSR/grafana-sync-action",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-09-10",
+    "slug": "SRGSSR/react-native-local-network-permission",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-07-23",
+    "slug": "SRGSSR/rio-lint",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "The official SRG SSR media playback experience",
+    "lic": "MIT",
+    "push": "2026-06-30",
+    "slug": "SRGSSR/srgletterbox-apple",
+    "stars": 14
+   },
+   {
+    "branch": "develop",
+    "desc": "A framework to store user data and synchronize it with an account",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srguserdata-apple",
+    "stars": 1
+   },
+   {
+    "branch": "develop",
+    "desc": "Content protection for SRG SSR contents.",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgcontentprotection-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "The SRG signup and login framework",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgidentity-apple",
+    "stars": 1
+   },
+   {
+    "branch": "develop",
+    "desc": "An advanced media player library, simple and reliable",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgmediaplayer-apple",
+    "stars": 162
+   },
+   {
+    "branch": "develop",
+    "desc": "A library to retrieve SRG SSR unified metadata",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgdataprovider-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "A simple network library",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srgnetwork-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "A diagnostics framework",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srgdiagnostics-apple",
+    "stars": 1
+   },
+   {
+    "branch": "develop",
+    "desc": "The appearance toolbox for SRG SSR applications",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srgappearance-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "A tiny logging framework",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srglogger-apple",
+    "stars": 5
+   },
+   {
+    "branch": "main",
+    "desc": "Guides and templates for standardizing project quality at RTS",
+    "lic": "MIT",
+    "push": "2024-12-09",
+    "slug": "SRGSSR/rts-development-guidelines",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "A proof-of-concept integration of Pillarbox with React Native",
+    "lic": "MIT",
+    "push": "2024-07-10",
+    "slug": "SRGSSR/poc-react-native-pillarbox",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Python client to conveniently query PDP's GraphQL API",
+    "lic": "MIT",
+    "push": "2021-09-21",
+    "slug": "SRGSSR/srgssr-publication-data-api",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Just Another Statistics Sniffer",
+    "lic": "MIT",
+    "push": "2021-06-10",
+    "slug": "SRGSSR/jass",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A dummy binary for use in place of our non-public content protection framework",
+    "lic": "MIT",
+    "push": "2020-07-27",
+    "slug": "SRGSSR/srgcontentprotection-fake-apple",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Swift companion framework for SRG Logger, a tiny logging framework",
+    "lic": "MIT",
+    "push": "2020-07-08",
+    "slug": "SRGSSR/srglogger-swift-apple",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "TTML Text track plugin for videojs",
+    "lic": "MIT",
+    "push": "2019-08-06",
+    "slug": "SRGSSR/videojs-ttml",
+    "stars": 5
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2018-12-11",
+    "slug": "SRGSSR/videojs-chromecast",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "A quality switch plugin for videojs tech",
+    "lic": "MIT",
+    "push": "2018-08-10",
+    "slug": "SRGSSR/videojs-levels",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Plugin for playing a segment of a video with videojs",
+    "lic": "MIT",
+    "push": "2018-08-09",
+    "slug": "SRGSSR/videojs-offset",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "HLS playback plugin for videojs",
+    "lic": "MIT",
+    "push": "2017-11-07",
+    "slug": "SRGSSR/videojs-hlsjs",
+    "stars": 27
+   },
+   {
+    "branch": "master",
+    "desc": "WakeUp is an application which can prevent the screen saver based on the applications which are running on a m",
+    "lic": "Apache-2.0",
+    "push": "2017-08-28",
+    "slug": "SRGSSR/WakeUp",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2017-02-03",
+    "slug": "SRGSSR/swiss-cams",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A boilerplate project to get started with WebdriverIO, Jasmine and Browserstack",
+    "lic": "MIT",
+    "push": "2016-12-19",
+    "slug": "SRGSSR/wdio-jasmine-boilerplate",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Common Tools, Utils, Presentations and Documentations for the SRGMediaPlayer",
+    "lic": "MIT",
+    "push": "2015-10-15",
+    "slug": "SRGSSR/SRGMediaPlayer-Tools",
+    "stars": 0
+   }
+  ],
+  "note": "Switzerland -- SRG SSR.",
+  "permissive": [
+   {
+    "branch": "main",
+    "desc": "Data transfer service for Pillarbox Monitoring",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-monitoring-transfer",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Lightweight backend for media management.",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-demo-backend",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Infrastructure as Code definitions for automating Pillarbox Monitoring setup",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-monitoring-infra",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Demo application for the pillarbox-web",
+    "lic": "MIT",
+    "push": "2026-12-25",
+    "slug": "SRGSSR/pillarbox-web-demo",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "A suite of plugins, themes, and components for pillarbox-web",
+    "lic": "MIT",
+    "push": "2026-12-25",
+    "slug": "SRGSSR/pillarbox-web-suite",
+    "stars": 8
+   },
+   {
+    "branch": "main",
+    "desc": "A library to retrieve SRG SSR unified metadata",
+    "lic": "MIT",
+    "push": "2026-12-18",
+    "slug": "SRGSSR/srgdataprovider-android",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Play Features and Functionalities with Flair, a Play SRG service for Play SRG mobile applications",
+    "lic": "MIT",
+    "push": "2026-12-17",
+    "slug": "SRGSSR/playsrg-playfff",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "A next-generation reactive media playback ecosystem for Apple platforms.",
+    "lic": "MIT",
+    "push": "2026-12-26",
+    "slug": "SRGSSR/pillarbox-apple",
+    "stars": 109
+   },
+   {
+    "branch": "main",
+    "desc": "An SDK for delightful Google Cast integration on iOS",
+    "lic": "MIT",
+    "push": "2026-12-17",
+    "slug": "SRGSSR/castor",
+    "stars": 16
+   },
+   {
+    "branch": "main",
+    "desc": "The modern SRG SSR Pillarbox player targeting Android platforms",
+    "lic": "MIT",
+    "push": "2026-12-21",
+    "slug": "SRGSSR/pillarbox-android",
+    "stars": 27
+   },
+   {
+    "branch": "main",
+    "desc": "Seamless integration of AndroidX MediaRouter with Compose",
+    "lic": "MIT",
+    "push": "2026-12-21",
+    "slug": "SRGSSR/MediaMaestro",
+    "stars": 10
+   },
+   {
+    "branch": "main",
+    "desc": "A TUI client for the pillarbox backend",
+    "lic": "MIT",
+    "push": "2026-12-24",
+    "slug": "SRGSSR/pbctl",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Pillarbox is a versatile media playback ecosystem engineered for the web.",
+    "lic": "MIT",
+    "push": "2026-12-27",
+    "slug": "SRGSSR/pillarbox-web",
+    "stars": 20
+   },
+   {
+    "branch": "main",
+    "desc": "A micro-service receiving events from Pillarbox players to broadcast them to multiple consumers",
+    "lic": "MIT",
+    "push": "2026-12-10",
+    "slug": "SRGSSR/pillarbox-event-dispatcher",
+    "stars": 4
+   },
+   {
+    "branch": "main",
+    "desc": "An online theme editor for pillarbox-web",
+    "lic": "MIT",
+    "push": "2026-12-25",
+    "slug": "SRGSSR/pillarbox-web-theme-editor",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Agent Skills and Claude Code plugins. project-phase makes coding agents work the way your project's phase need",
+    "lic": "MIT",
+    "push": "2026-12-04",
+    "slug": "SRGSSR/agent-skills",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "PDPCore MetaData Schema Specification",
+    "lic": "Apache-2.0",
+    "push": "2026-11-30",
+    "slug": "SRGSSR/pdpcore-schema",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "The Play SRG applications for iOS and tvOS",
+    "lic": "MIT",
+    "push": "2026-11-17",
+    "slug": "SRGSSR/playsrg-apple",
+    "stars": 56
+   },
+   {
+    "branch": "main",
+    "desc": "Technical cross-platform documentation for Pillarbox",
+    "lic": "MIT",
+    "push": "2026-10-23",
+    "slug": "SRGSSR/pillarbox-documentation",
+    "stars": 3
+   },
+   {
+    "branch": "public-ai-service",
+    "desc": "Collaborative AI project developed during the Swiss AI Weeks Hackathon 2026 in Zurich, bringing together engin",
+    "lic": "Apache-2.0",
+    "push": "2026-10-02",
+    "slug": "SRGSSR/srgssr-zh-hackathon-2026",
+    "stars": 2
+   },
+   {
+    "branch": "develop",
+    "desc": "Covers analytics needs for SRG SSR products.",
+    "lic": "MIT",
+    "push": "2026-09-16",
+    "slug": "SRGSSR/srganalytics-apple",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "A Kubernetes credential (exec) plugin implementing openshift authentication ",
+    "lic": "MIT",
+    "push": "2026-09-30",
+    "slug": "SRGSSR/openshift-login",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "A GitHub Action for backing up Grafana dashboards.",
+    "lic": "MIT",
+    "push": "2026-09-28",
+    "slug": "SRGSSR/grafana-sync-action",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-09-10",
+    "slug": "SRGSSR/react-native-local-network-permission",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-07-23",
+    "slug": "SRGSSR/rio-lint",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "The official SRG SSR media playback experience",
+    "lic": "MIT",
+    "push": "2026-06-30",
+    "slug": "SRGSSR/srgletterbox-apple",
+    "stars": 14
+   },
+   {
+    "branch": "develop",
+    "desc": "A framework to store user data and synchronize it with an account",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srguserdata-apple",
+    "stars": 1
+   },
+   {
+    "branch": "develop",
+    "desc": "Content protection for SRG SSR contents.",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgcontentprotection-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "The SRG signup and login framework",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgidentity-apple",
+    "stars": 1
+   },
+   {
+    "branch": "develop",
+    "desc": "An advanced media player library, simple and reliable",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgmediaplayer-apple",
+    "stars": 162
+   },
+   {
+    "branch": "develop",
+    "desc": "A library to retrieve SRG SSR unified metadata",
+    "lic": "MIT",
+    "push": "2026-03-27",
+    "slug": "SRGSSR/srgdataprovider-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "A simple network library",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srgnetwork-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "A diagnostics framework",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srgdiagnostics-apple",
+    "stars": 1
+   },
+   {
+    "branch": "develop",
+    "desc": "The appearance toolbox for SRG SSR applications",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srgappearance-apple",
+    "stars": 0
+   },
+   {
+    "branch": "develop",
+    "desc": "A tiny logging framework",
+    "lic": "MIT",
+    "push": "2026-03-26",
+    "slug": "SRGSSR/srglogger-apple",
+    "stars": 5
+   },
+   {
+    "branch": "main",
+    "desc": "Guides and templates for standardizing project quality at RTS",
+    "lic": "MIT",
+    "push": "2024-12-09",
+    "slug": "SRGSSR/rts-development-guidelines",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "A proof-of-concept integration of Pillarbox with React Native",
+    "lic": "MIT",
+    "push": "2024-07-10",
+    "slug": "SRGSSR/poc-react-native-pillarbox",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Python client to conveniently query PDP's GraphQL API",
+    "lic": "MIT",
+    "push": "2021-09-21",
+    "slug": "SRGSSR/srgssr-publication-data-api",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Just Another Statistics Sniffer",
+    "lic": "MIT",
+    "push": "2021-06-10",
+    "slug": "SRGSSR/jass",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A dummy binary for use in place of our non-public content protection framework",
+    "lic": "MIT",
+    "push": "2020-07-27",
+    "slug": "SRGSSR/srgcontentprotection-fake-apple",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Swift companion framework for SRG Logger, a tiny logging framework",
+    "lic": "MIT",
+    "push": "2020-07-08",
+    "slug": "SRGSSR/srglogger-swift-apple",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "TTML Text track plugin for videojs",
+    "lic": "MIT",
+    "push": "2019-08-06",
+    "slug": "SRGSSR/videojs-ttml",
+    "stars": 5
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2018-12-11",
+    "slug": "SRGSSR/videojs-chromecast",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "A quality switch plugin for videojs tech",
+    "lic": "MIT",
+    "push": "2018-08-10",
+    "slug": "SRGSSR/videojs-levels",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Plugin for playing a segment of a video with videojs",
+    "lic": "MIT",
+    "push": "2018-08-09",
+    "slug": "SRGSSR/videojs-offset",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "HLS playback plugin for videojs",
+    "lic": "MIT",
+    "push": "2017-11-07",
+    "slug": "SRGSSR/videojs-hlsjs",
+    "stars": 27
+   },
+   {
+    "branch": "master",
+    "desc": "WakeUp is an application which can prevent the screen saver based on the applications which are running on a m",
+    "lic": "Apache-2.0",
+    "push": "2017-08-28",
+    "slug": "SRGSSR/WakeUp",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2017-02-03",
+    "slug": "SRGSSR/swiss-cams",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A boilerplate project to get started with WebdriverIO, Jasmine and Browserstack",
+    "lic": "MIT",
+    "push": "2016-12-19",
+    "slug": "SRGSSR/wdio-jasmine-boilerplate",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Common Tools, Utils, Presentations and Documentations for the SRGMediaPlayer",
+    "lic": "MIT",
+    "push": "2015-10-15",
+    "slug": "SRGSSR/SRGMediaPlayer-Tools",
+    "stars": 0
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 75
+ },
+ "Yleisradio": {
+  "already_owner_in_catalogue": false,
+  "examined": 41,
+  "new_permissive": [
+   {
+    "branch": "master",
+    "desc": "[OBSOLETE] AWS Request Signing v4 for http-kit",
+    "lic": "MIT",
+    "push": "2023-10-04",
+    "slug": "Yleisradio/http-kit-aws4",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Yle Nginx with Nginx-Clojure",
+    "lic": "MIT",
+    "push": "2022-06-06",
+    "slug": "Yleisradio/yle-nginx-clojure",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Tooling for Terraform to support environments, hooks, etc.",
+    "lic": "MIT",
+    "push": "2021-11-26",
+    "slug": "Yleisradio/yle_tf",
+    "stars": 49
+   },
+   {
+    "branch": "master",
+    "desc": "yle_tf plugin to verify `git status` after `tf apply`",
+    "lic": "MIT",
+    "push": "2021-09-17",
+    "slug": "Yleisradio/yle_tf-git_status",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Robot framework Docker-image for UI-tests",
+    "lic": "MIT",
+    "push": "2020-02-24",
+    "slug": "Yleisradio/docker-robotframework",
+    "stars": 13
+   },
+   {
+    "branch": "master",
+    "desc": "YleTf plugin for Terraform Landscape",
+    "lic": "MIT",
+    "push": "2020-01-28",
+    "slug": "Yleisradio/yle_tf-landscape",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "YleTf Plugin for Assuming AWS IAM Roles",
+    "lic": "MIT",
+    "push": "2020-01-28",
+    "slug": "Yleisradio/yle_tf-aws_assume_role",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Tooling to help to assume AWS IAM roles",
+    "lic": "MIT",
+    "push": "2020-01-28",
+    "slug": "Yleisradio/yle-aws-role",
+    "stars": 11
+   },
+   {
+    "branch": "master",
+    "desc": "Open source version of liiga-voitto",
+    "lic": "MIT",
+    "push": "2019-08-05",
+    "slug": "Yleisradio/avoin-voitto",
+    "stars": 53
+   },
+   {
+    "branch": "master",
+    "desc": "Fork of https://github.com/google/gcm",
+    "lic": "Apache-2.0",
+    "push": "2018-10-30",
+    "slug": "Yleisradio/google-gcm",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Dockerfiles for generic OpenJDK base images",
+    "lic": "MIT",
+    "push": "2018-01-10",
+    "slug": "Yleisradio/yle-docker-openjdk",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Simple Spring AMQP wrapper for clojure",
+    "lic": "MIT",
+    "push": "2016-12-07",
+    "slug": "Yleisradio/spring-rabbit-clojure",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "New Relic API v2 implementation for Ruby",
+    "lic": "MIT",
+    "push": "2016-05-26",
+    "slug": "Yleisradio/yle-newrelic_api_v2",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Yle esports ebot api",
+    "lic": "MIT",
+    "push": "2016-03-09",
+    "slug": "Yleisradio/yle-esports-ebot-api",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "CS:Go event collector app.",
+    "lic": "MIT",
+    "push": "2015-08-04",
+    "slug": "Yleisradio/esports-csgo-events",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Esports data receiver",
+    "lic": "Apache-2.0",
+    "push": "2015-07-09",
+    "slug": "Yleisradio/esports-slurper",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2015-02-02",
+    "slug": "Yleisradio/mean-comscore-api",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Filter with start and end dates. Includes datepickers and quick select buttons.",
+    "lic": "MIT",
+    "push": "2014-12-12",
+    "slug": "Yleisradio/mean-date-filter",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2014-04-02",
+    "slug": "Yleisradio/neo4j-rest-api-for-id-generation",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2013-10-16",
+    "slug": "Yleisradio/vagrant-aws-extras",
+    "stars": 5
+   }
+  ],
+  "note": "Finland -- Yle. Pass 183 GUESSED `yle` and got a 422.",
+  "permissive": [
+   {
+    "branch": "master",
+    "desc": "[OBSOLETE] AWS Request Signing v4 for http-kit",
+    "lic": "MIT",
+    "push": "2023-10-04",
+    "slug": "Yleisradio/http-kit-aws4",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Yle Nginx with Nginx-Clojure",
+    "lic": "MIT",
+    "push": "2022-06-06",
+    "slug": "Yleisradio/yle-nginx-clojure",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Tooling for Terraform to support environments, hooks, etc.",
+    "lic": "MIT",
+    "push": "2021-11-26",
+    "slug": "Yleisradio/yle_tf",
+    "stars": 49
+   },
+   {
+    "branch": "master",
+    "desc": "yle_tf plugin to verify `git status` after `tf apply`",
+    "lic": "MIT",
+    "push": "2021-09-17",
+    "slug": "Yleisradio/yle_tf-git_status",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Robot framework Docker-image for UI-tests",
+    "lic": "MIT",
+    "push": "2020-02-24",
+    "slug": "Yleisradio/docker-robotframework",
+    "stars": 13
+   },
+   {
+    "branch": "master",
+    "desc": "YleTf plugin for Terraform Landscape",
+    "lic": "MIT",
+    "push": "2020-01-28",
+    "slug": "Yleisradio/yle_tf-landscape",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "YleTf Plugin for Assuming AWS IAM Roles",
+    "lic": "MIT",
+    "push": "2020-01-28",
+    "slug": "Yleisradio/yle_tf-aws_assume_role",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Tooling to help to assume AWS IAM roles",
+    "lic": "MIT",
+    "push": "2020-01-28",
+    "slug": "Yleisradio/yle-aws-role",
+    "stars": 11
+   },
+   {
+    "branch": "master",
+    "desc": "Open source version of liiga-voitto",
+    "lic": "MIT",
+    "push": "2019-08-05",
+    "slug": "Yleisradio/avoin-voitto",
+    "stars": 53
+   },
+   {
+    "branch": "master",
+    "desc": "Fork of https://github.com/google/gcm",
+    "lic": "Apache-2.0",
+    "push": "2018-10-30",
+    "slug": "Yleisradio/google-gcm",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Dockerfiles for generic OpenJDK base images",
+    "lic": "MIT",
+    "push": "2018-01-10",
+    "slug": "Yleisradio/yle-docker-openjdk",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Simple Spring AMQP wrapper for clojure",
+    "lic": "MIT",
+    "push": "2016-12-07",
+    "slug": "Yleisradio/spring-rabbit-clojure",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "New Relic API v2 implementation for Ruby",
+    "lic": "MIT",
+    "push": "2016-05-26",
+    "slug": "Yleisradio/yle-newrelic_api_v2",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Yle esports ebot api",
+    "lic": "MIT",
+    "push": "2016-03-09",
+    "slug": "Yleisradio/yle-esports-ebot-api",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "CS:Go event collector app.",
+    "lic": "MIT",
+    "push": "2015-08-04",
+    "slug": "Yleisradio/esports-csgo-events",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Esports data receiver",
+    "lic": "Apache-2.0",
+    "push": "2015-07-09",
+    "slug": "Yleisradio/esports-slurper",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2015-02-02",
+    "slug": "Yleisradio/mean-comscore-api",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Filter with start and end dates. Includes datepickers and quick select buttons.",
+    "lic": "MIT",
+    "push": "2014-12-12",
+    "slug": "Yleisradio/mean-date-filter",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2014-04-02",
+    "slug": "Yleisradio/neo4j-rest-api-for-id-generation",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2013-10-16",
+    "slug": "Yleisradio/vagrant-aws-extras",
+    "stars": 5
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 41
+ },
+ "abcnews": {
+  "already_owner_in_catalogue": true,
+  "examined": 100,
+  "new_permissive": [
+   {
+    "branch": "main",
+    "desc": "Calculate a rolling average baseline for a given day, using ECMWF data from 1961 to 1990.",
+    "lic": "MIT",
+    "push": "2026-12-23",
+    "slug": "abcnews/scripts-ecmwf",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Show weather data in small multiples",
+    "lic": "MIT",
+    "push": "2026-12-21",
+    "slug": "abcnews/interactive-time-series-weather",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Add a little sticky nav to an Odyssey article.",
+    "lic": "MIT",
+    "push": "2026-12-08",
+    "slug": "abcnews/on-this-page",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Some style tweaks for Odyssey to center headings and add some extra overrides. Cloned from the US election, bu",
+    "lic": "MIT",
+    "push": "2026-12-08",
+    "slug": "abcnews/odyssey-style-tweaks-2026",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-12-02",
+    "slug": "abcnews/us-election-2026",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Intercept script initialisation and load an alternative script from a local dev server",
+    "lic": "MIT",
+    "push": "2026-11-11",
+    "slug": "abcnews/dev-proxy",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Add hero images to stories in CoreMedia",
+    "lic": "MIT",
+    "push": "2026-10-30",
+    "slug": "abcnews/interactive-hero-images",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "A journey between species ",
+    "lic": "MIT",
+    "push": "2026-10-28",
+    "slug": "abcnews/interactive-bird-flu",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Highlight text in a page, configurable with CoreMedia hash markers",
+    "lic": "MIT",
+    "push": "2026-10-27",
+    "slug": "abcnews/interactive-pill-text",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Utilities for identifying aspects of your code's execution environment and respectfully interacting with the D",
+    "lic": "MIT",
+    "push": "2026-10-08",
+    "slug": "abcnews/env-utils",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Convert CoreMedia hash strings to JavaScript objects",
+    "lic": "MIT",
+    "push": "2026-10-07",
+    "slug": "abcnews/core-hash-converter",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-09-24",
+    "slug": "abcnews/ups-and-downs",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A press-for-more revealing story collection",
+    "lic": "MIT",
+    "push": "2026-09-23",
+    "slug": "abcnews/interactive-tell-me-another",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "A MapLibre globe scrollyteller and builder",
+    "lic": "MIT",
+    "push": "2026-11-16",
+    "slug": "abcnews/globey-maplibre",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "A toolkit for working with ABC News projects",
+    "lic": "MIT",
+    "push": "2026-12-10",
+    "slug": "abcnews/aunty",
+    "stars": 34
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-08-27",
+    "slug": "abcnews/nepal-floods-layout-tweaks",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Grab a document from the Preview / Live Terminus content API, based on the current execution domain ",
+    "lic": "MIT",
+    "push": "2026-08-20",
+    "slug": "abcnews/terminus-fetch",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-08-18",
+    "slug": "abcnews/arrow-builder",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Audio visual plugin and reduced motion plugin written in Svelte",
+    "lic": "MIT",
+    "push": "2026-06-25",
+    "slug": "abcnews/interactive-plugins",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-06-22",
+    "slug": "abcnews/story-lab-component-library",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Deprecated. See https://github.com/abcnews/interactive-pill-text/",
+    "lic": "MIT",
+    "push": "2026-06-19",
+    "slug": "abcnews/text-annotator",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-06-17",
+    "slug": "abcnews/interactive-elon-musk-trillionaire",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A scrollyteller with grouped dots.",
+    "lic": "MIT",
+    "push": "2026-05-26",
+    "slug": "abcnews/groupyteller",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "Odyssey plugin for Freezeframe Scrollytellers",
+    "lic": "MIT",
+    "push": "2026-05-26",
+    "slug": "abcnews/interactive-freezeframe",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "A story format that uses dots and a scrollytelling style to show proportions or breakdowns of a population",
+    "lic": "MIT",
+    "push": "2026-05-07",
+    "slug": "abcnews/swarmyteller",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-04-17",
+    "slug": "abcnews/woolworths-accc-prices-data",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-04-13",
+    "slug": "abcnews/interactive-oil-tankers",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Utilities for working with mount points",
+    "lic": "MIT",
+    "push": "2026-03-31",
+    "slug": "abcnews/mount-utils",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-02-28",
+    "slug": "abcnews/hash-scripts-loader",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-02-20",
+    "slug": "abcnews/long-covid",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A fallback image generation service",
+    "lic": "MIT",
+    "push": "2026-02-16",
+    "slug": "abcnews/fallback-automation",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Colourise tags in articles with party colouds",
+    "lic": "MIT",
+    "push": "2026-02-13",
+    "slug": "abcnews/interactive-election-party-colours",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-01-23",
+    "slug": "abcnews/cyclone-tracker",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Placeholder for `npm init @abcnews` or `npm create @abcnews` special command",
+    "lic": "MIT",
+    "push": "2025-12-11",
+    "slug": "abcnews/create",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "A fairly naive, art-directed responsive image solution using embedded iframes.",
+    "lic": "MIT",
+    "push": "2025-12-01",
+    "slug": "abcnews/interactive-responsive-image-frame",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Story format that presents summary info in an expandable card",
+    "lic": "MIT",
+    "push": "2025-08-17",
+    "slug": "abcnews/dig-deeper",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Groups of expandable \"winners and losers\"-style cards that can be embedded in stories. ",
+    "lic": "MIT",
+    "push": "2025-08-05",
+    "slug": "abcnews/interactive-expandable-cards",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Entry & exits from Empire",
+    "lic": "MIT",
+    "push": "2025-06-19",
+    "slug": "abcnews/interactive-queen-empire-globe",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Election hexagons & geo maps for 2025",
+    "lic": "MIT",
+    "push": "2025-06-03",
+    "slug": "abcnews/elections-federal2025-lower-house",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2025-05-11",
+    "slug": "abcnews/reverse-geocoder",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2025-03-14",
+    "slug": "abcnews/html-importer-toggle",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2025-02-26",
+    "slug": "abcnews/edtech-consent",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Code for 'Tell me a secret'",
+    "lic": "MIT",
+    "push": "2024-12-17",
+    "slug": "abcnews/encryption-explainer",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Browser based address lookup and geocoding based on GNAF data",
+    "lic": "MIT",
+    "push": "2024-12-05",
+    "slug": "abcnews/geocoder",
+    "stars": 7
+   },
+   {
+    "branch": "main",
+    "desc": "Successor of https://github.com/abcnews/elections-us2020-electoral-college",
+    "lic": "MIT",
+    "push": "2024-11-07",
+    "slug": "abcnews/elections-us2024-electoral-college",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "A simple radius map embed",
+    "lic": "MIT",
+    "push": "2024-08-30",
+    "slug": "abcnews/radius-from",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2024-08-06",
+    "slug": "abcnews/olympics-2021-diving",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "ABC News GitHub Pages",
+    "lic": "ISC",
+    "push": "2024-07-19",
+    "slug": "abcnews/abcnews.github.io",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2024-07-15",
+    "slug": "abcnews/elections-us2020-electoral-college",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "A kids book about kids books",
+    "lic": "MIT",
+    "push": "2024-07-05",
+    "slug": "abcnews/interactive-kids-book",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "An embed for readers to help understand how their HECS/HELP debts will change due to indexation",
+    "lic": "MIT",
+    "push": "2024-04-17",
+    "slug": "abcnews/hecs-help-debt-calculator",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Tangle animations and interactive panels in article",
+    "lic": "MIT",
+    "push": "2024-04-10",
+    "slug": "abcnews/interactive-untangling-the-climate-mess",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Story Lab's reporting on the 2022 federal election, as well as tools used to help produce those stories.",
+    "lic": "MIT",
+    "push": "2024-03-27",
+    "slug": "abcnews/elections-federal2022-lower-house",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Code for a story about the destruction of the Titan submersible",
+    "lic": "MIT",
+    "push": "2024-03-06",
+    "slug": "abcnews/titanic-submersible",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Hey, stranger! What's on your phone?",
+    "lic": "MIT",
+    "push": "2024-03-06",
+    "slug": "abcnews/hey-stranger",
+    "stars": 4
+   },
+   {
+    "branch": "main",
+    "desc": "Legacy plugin, development continues in https://github.com/abcnews/interactive-plugins ",
+    "lic": "MIT",
+    "push": "2024-02-22",
+    "slug": "abcnews/odyssey-audio-visual-plugin",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-12-13",
+    "slug": "abcnews/conversationing",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Code to go with a story on housing stress in Australia",
+    "lic": "MIT",
+    "push": "2023-11-23",
+    "slug": "abcnews/housing-stress",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "How your postcode can influence whether you need help \u2014 and if you\u2019ll get it.",
+    "lic": "MIT",
+    "push": "2023-11-12",
+    "slug": "abcnews/interactive-mental-health-spending",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-07-20",
+    "slug": "abcnews/interactive-coronavirus-growth-factor",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-07-20",
+    "slug": "abcnews/content-carousel",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Drag & drop app to convert a video to optimised renditions in multiple aspect ratios, with the help of ffmpeg",
+    "lic": "MIT",
+    "push": "2023-05-07",
+    "slug": "abcnews/shrink-ray-app",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Use 360\u00b0 image/video spheres with transitionable focal points as the graphical element of a scrollyteller",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/odyssey-360-scrollyteller",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "A story format for synchronised podcast audio and visuals",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/podyssey",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Hide a limited number of elements between #remove and #endremove tags",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/simple-remove-tags",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/interactive-private-health",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Income comparisons across Australia",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/interactive-income-inequality",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Custom tabbed video interface and related elements for the article/video series",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/interactive-hear-me-out",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "An Odyssey plugin for rendering a parallax section",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/odyssey-parallax",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Tools for encoding / decoding JavaScript objects to / from base36 strings",
+    "lic": "MIT",
+    "push": "2023-03-07",
+    "slug": "abcnews/base-36-props",
+    "stars": 1
+   }
+  ],
+  "note": "Australia -- ABC. 184-D3: regioned North America from the LOGIN, corrected to APAC from REPOSITORY CONTENT (GNAF address data, \"across Australia\", and 'aunty' is the ABC's own nickname). orgs/{org} is blocked for this session.",
+  "permissive": [
+   {
+    "branch": "main",
+    "desc": "Display gridded data as isobands in a variety of palettes and scenarios",
+    "lic": "MIT",
+    "push": "2026-12-23",
+    "slug": "abcnews/interactive-isobands",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Calculate a rolling average baseline for a given day, using ECMWF data from 1961 to 1990.",
+    "lic": "MIT",
+    "push": "2026-12-23",
+    "slug": "abcnews/scripts-ecmwf",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Show weather data in small multiples",
+    "lic": "MIT",
+    "push": "2026-12-21",
+    "slug": "abcnews/interactive-time-series-weather",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "A chart scrollyteller",
+    "lic": "MIT",
+    "push": "2026-12-15",
+    "slug": "abcnews/chart-builder",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Enhance feature-worthy stories",
+    "lic": "MIT",
+    "push": "2026-12-10",
+    "slug": "abcnews/odyssey",
+    "stars": 23
+   },
+   {
+    "branch": "main",
+    "desc": "Add a little sticky nav to an Odyssey article.",
+    "lic": "MIT",
+    "push": "2026-12-08",
+    "slug": "abcnews/on-this-page",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Some style tweaks for Odyssey to center headings and add some extra overrides. Cloned from the US election, bu",
+    "lic": "MIT",
+    "push": "2026-12-08",
+    "slug": "abcnews/odyssey-style-tweaks-2026",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-12-02",
+    "slug": "abcnews/us-election-2026",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Show datawrapper charts in an Odyssey scrollyteller",
+    "lic": "MIT",
+    "push": "2026-11-16",
+    "slug": "abcnews/interactive-datawrapper-scrollyteller",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Intercept script initialisation and load an alternative script from a local dev server",
+    "lic": "MIT",
+    "push": "2026-11-11",
+    "slug": "abcnews/dev-proxy",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Add hero images to stories in CoreMedia",
+    "lic": "MIT",
+    "push": "2026-10-30",
+    "slug": "abcnews/interactive-hero-images",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "A journey between species ",
+    "lic": "MIT",
+    "push": "2026-10-28",
+    "slug": "abcnews/interactive-bird-flu",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Highlight text in a page, configurable with CoreMedia hash markers",
+    "lic": "MIT",
+    "push": "2026-10-27",
+    "slug": "abcnews/interactive-pill-text",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Utilities for identifying aspects of your code's execution environment and respectfully interacting with the D",
+    "lic": "MIT",
+    "push": "2026-10-08",
+    "slug": "abcnews/env-utils",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Convert CoreMedia hash strings to JavaScript objects",
+    "lic": "MIT",
+    "push": "2026-10-07",
+    "slug": "abcnews/core-hash-converter",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-09-24",
+    "slug": "abcnews/ups-and-downs",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A press-for-more revealing story collection",
+    "lic": "MIT",
+    "push": "2026-09-23",
+    "slug": "abcnews/interactive-tell-me-another",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "A MapLibre globe scrollyteller and builder",
+    "lic": "MIT",
+    "push": "2026-11-16",
+    "slug": "abcnews/globey-maplibre",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "A toolkit for working with ABC News projects",
+    "lic": "MIT",
+    "push": "2026-12-10",
+    "slug": "abcnews/aunty",
+    "stars": 34
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-08-27",
+    "slug": "abcnews/nepal-floods-layout-tweaks",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Grab a document from the Preview / Live Terminus content API, based on the current execution domain ",
+    "lic": "MIT",
+    "push": "2026-08-20",
+    "slug": "abcnews/terminus-fetch",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-08-18",
+    "slug": "abcnews/arrow-builder",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Audio visual plugin and reduced motion plugin written in Svelte",
+    "lic": "MIT",
+    "push": "2026-06-25",
+    "slug": "abcnews/interactive-plugins",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-06-22",
+    "slug": "abcnews/story-lab-component-library",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Deprecated. See https://github.com/abcnews/interactive-pill-text/",
+    "lic": "MIT",
+    "push": "2026-06-19",
+    "slug": "abcnews/text-annotator",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-06-17",
+    "slug": "abcnews/interactive-elon-musk-trillionaire",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A scrollyteller with grouped dots.",
+    "lic": "MIT",
+    "push": "2026-05-26",
+    "slug": "abcnews/groupyteller",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "Odyssey plugin for Freezeframe Scrollytellers",
+    "lic": "MIT",
+    "push": "2026-05-26",
+    "slug": "abcnews/interactive-freezeframe",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "A story format that uses dots and a scrollytelling style to show proportions or breakdowns of a population",
+    "lic": "MIT",
+    "push": "2026-05-07",
+    "slug": "abcnews/swarmyteller",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-04-17",
+    "slug": "abcnews/woolworths-accc-prices-data",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-04-13",
+    "slug": "abcnews/interactive-oil-tankers",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Utilities for working with mount points",
+    "lic": "MIT",
+    "push": "2026-03-31",
+    "slug": "abcnews/mount-utils",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-02-28",
+    "slug": "abcnews/hash-scripts-loader",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-02-20",
+    "slug": "abcnews/long-covid",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A fallback image generation service",
+    "lic": "MIT",
+    "push": "2026-02-16",
+    "slug": "abcnews/fallback-automation",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Colourise tags in articles with party colouds",
+    "lic": "MIT",
+    "push": "2026-02-13",
+    "slug": "abcnews/interactive-election-party-colours",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-01-23",
+    "slug": "abcnews/cyclone-tracker",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Placeholder for `npm init @abcnews` or `npm create @abcnews` special command",
+    "lic": "MIT",
+    "push": "2025-12-11",
+    "slug": "abcnews/create",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "A fairly naive, art-directed responsive image solution using embedded iframes.",
+    "lic": "MIT",
+    "push": "2025-12-01",
+    "slug": "abcnews/interactive-responsive-image-frame",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Story format that presents summary info in an expandable card",
+    "lic": "MIT",
+    "push": "2025-08-17",
+    "slug": "abcnews/dig-deeper",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Groups of expandable \"winners and losers\"-style cards that can be embedded in stories. ",
+    "lic": "MIT",
+    "push": "2025-08-05",
+    "slug": "abcnews/interactive-expandable-cards",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Entry & exits from Empire",
+    "lic": "MIT",
+    "push": "2025-06-19",
+    "slug": "abcnews/interactive-queen-empire-globe",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Election hexagons & geo maps for 2025",
+    "lic": "MIT",
+    "push": "2025-06-03",
+    "slug": "abcnews/elections-federal2025-lower-house",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2025-05-11",
+    "slug": "abcnews/reverse-geocoder",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2025-03-14",
+    "slug": "abcnews/html-importer-toggle",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2025-02-26",
+    "slug": "abcnews/edtech-consent",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Code for 'Tell me a secret'",
+    "lic": "MIT",
+    "push": "2024-12-17",
+    "slug": "abcnews/encryption-explainer",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Browser based address lookup and geocoding based on GNAF data",
+    "lic": "MIT",
+    "push": "2024-12-05",
+    "slug": "abcnews/geocoder",
+    "stars": 7
+   },
+   {
+    "branch": "main",
+    "desc": "Successor of https://github.com/abcnews/elections-us2020-electoral-college",
+    "lic": "MIT",
+    "push": "2024-11-07",
+    "slug": "abcnews/elections-us2024-electoral-college",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "A simple radius map embed",
+    "lic": "MIT",
+    "push": "2024-08-30",
+    "slug": "abcnews/radius-from",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2024-08-06",
+    "slug": "abcnews/olympics-2021-diving",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "ABC News GitHub Pages",
+    "lic": "ISC",
+    "push": "2024-07-19",
+    "slug": "abcnews/abcnews.github.io",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2024-07-15",
+    "slug": "abcnews/elections-us2020-electoral-college",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "A kids book about kids books",
+    "lic": "MIT",
+    "push": "2024-07-05",
+    "slug": "abcnews/interactive-kids-book",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "An embed for readers to help understand how their HECS/HELP debts will change due to indexation",
+    "lic": "MIT",
+    "push": "2024-04-17",
+    "slug": "abcnews/hecs-help-debt-calculator",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Tangle animations and interactive panels in article",
+    "lic": "MIT",
+    "push": "2024-04-10",
+    "slug": "abcnews/interactive-untangling-the-climate-mess",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Story Lab's reporting on the 2022 federal election, as well as tools used to help produce those stories.",
+    "lic": "MIT",
+    "push": "2024-03-27",
+    "slug": "abcnews/elections-federal2022-lower-house",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "Code for a story about the destruction of the Titan submersible",
+    "lic": "MIT",
+    "push": "2024-03-06",
+    "slug": "abcnews/titanic-submersible",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Hey, stranger! What's on your phone?",
+    "lic": "MIT",
+    "push": "2024-03-06",
+    "slug": "abcnews/hey-stranger",
+    "stars": 4
+   },
+   {
+    "branch": "main",
+    "desc": "Legacy plugin, development continues in https://github.com/abcnews/interactive-plugins ",
+    "lic": "MIT",
+    "push": "2024-02-22",
+    "slug": "abcnews/odyssey-audio-visual-plugin",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-12-13",
+    "slug": "abcnews/conversationing",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Code to go with a story on housing stress in Australia",
+    "lic": "MIT",
+    "push": "2023-11-23",
+    "slug": "abcnews/housing-stress",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "How your postcode can influence whether you need help \u2014 and if you\u2019ll get it.",
+    "lic": "MIT",
+    "push": "2023-11-12",
+    "slug": "abcnews/interactive-mental-health-spending",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-07-20",
+    "slug": "abcnews/interactive-coronavirus-growth-factor",
+    "stars": 2
+   },
+   {
+    "branch": "main",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-07-20",
+    "slug": "abcnews/content-carousel",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Drag & drop app to convert a video to optimised renditions in multiple aspect ratios, with the help of ffmpeg",
+    "lic": "MIT",
+    "push": "2023-05-07",
+    "slug": "abcnews/shrink-ray-app",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Use 360\u00b0 image/video spheres with transitionable focal points as the graphical element of a scrollyteller",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/odyssey-360-scrollyteller",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "A story format for synchronised podcast audio and visuals",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/podyssey",
+    "stars": 3
+   },
+   {
+    "branch": "main",
+    "desc": "Hide a limited number of elements between #remove and #endremove tags",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/simple-remove-tags",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/interactive-private-health",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Income comparisons across Australia",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/interactive-income-inequality",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Custom tabbed video interface and related elements for the article/video series",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/interactive-hear-me-out",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "An Odyssey plugin for rendering a parallax section",
+    "lic": "MIT",
+    "push": "2023-03-15",
+    "slug": "abcnews/odyssey-parallax",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Tools for encoding / decoding JavaScript objects to / from base36 strings",
+    "lic": "MIT",
+    "push": "2023-03-07",
+    "slug": "abcnews/base-36-props",
+    "stars": 1
+   }
+  ],
+  "region": "APAC",
+  "status": "200",
+  "total": 234
+ },
+ "bayerischer-rundfunk": {
+  "already_owner_in_catalogue": false,
+  "examined": 2,
+  "new_permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "Apache-2.0",
+    "push": "2022-05-01",
+    "slug": "bayerischer-rundfunk/android-env-picker",
+    "stars": 8
+   }
+  ],
+  "note": "Germany -- Bayerischer Rundfunk, an ARD member.",
+  "permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "Apache-2.0",
+    "push": "2022-05-01",
+    "slug": "bayerischer-rundfunk/android-env-picker",
+    "stars": 8
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 2
+ },
+ "channel4": {
+  "already_owner_in_catalogue": false,
+  "examined": 1,
+  "new_permissive": [],
+  "note": "UK -- Channel Four Television Corporation.",
+  "permissive": [],
+  "region": "EMEA",
+  "status": "200",
+  "total": 1
+ },
+ "channels-television": {
+  "already_owner_in_catalogue": false,
+  "examined": 0,
+  "new_permissive": [],
+  "note": "Nigeria -- Channels TV.",
+  "permissive": [],
+  "region": "EMEA",
+  "status": "200",
+  "total": 0
+ },
+ "drdk": {
+  "already_owner_in_catalogue": false,
+  "examined": 61,
+  "new_permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-08-11",
+    "slug": "drdk/dr-common-monitoring",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2022-12-08",
+    "slug": "drdk/dr-common-ironmq",
+    "stars": 0
+   },
+   {
+    "branch": "development",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2022-12-08",
+    "slug": "drdk/dr-common-restclient",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "C# client lib for ffmpeg farm",
+    "lic": "MIT",
+    "push": "2022-12-07",
+    "slug": "drdk/lib-ffmpeg-farm",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2021-05-21",
+    "slug": "drdk/DR.FfmpegUtil",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Allows controlling HTML5 video and audio players from Ruby",
+    "lic": "MIT",
+    "push": "2021-02-05",
+    "slug": "drdk/media_controller",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2020-07-08",
+    "slug": "drdk/DR-Stream2OdTokenDemo",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2019-09-20",
+    "slug": "drdk/DR-ThirdPartyTokenDemo",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Lille v\u00e6rkt\u00f8j til at rense productionsnumre kopieret fra WhatsOn. Og til at un-escape UNC-stier.",
+    "lic": "MIT",
+    "push": "2019-07-03",
+    "slug": "drdk/DR.NummerStripper",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "Apache-2.0",
+    "push": "2019-01-09",
+    "slug": "drdk/qa-selenium-grid",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "PlayDay POC of Hangfire based ffmpeg farm",
+    "lic": "MIT",
+    "push": "2018-09-27",
+    "slug": "drdk/plovhest",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2018-02-08",
+    "slug": "drdk/marvin-opensource",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2018-01-30",
+    "slug": "drdk/marvin-dashboard-opensource",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Adjusted version of MongoConnector that communicates with DRIP.",
+    "lic": "Apache-2.0",
+    "push": "2017-03-30",
+    "slug": "drdk/mongo-connector-drip",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2014-09-17",
+    "slug": "drdk/grunt-dr-player",
+    "stars": 0
+   }
+  ],
+  "note": "Denmark -- DR.",
+  "permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-08-11",
+    "slug": "drdk/dr-common-monitoring",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2022-12-08",
+    "slug": "drdk/dr-common-ironmq",
+    "stars": 0
+   },
+   {
+    "branch": "development",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2022-12-08",
+    "slug": "drdk/dr-common-restclient",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "C# client lib for ffmpeg farm",
+    "lic": "MIT",
+    "push": "2022-12-07",
+    "slug": "drdk/lib-ffmpeg-farm",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2021-05-21",
+    "slug": "drdk/DR.FfmpegUtil",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Allows controlling HTML5 video and audio players from Ruby",
+    "lic": "MIT",
+    "push": "2021-02-05",
+    "slug": "drdk/media_controller",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2020-07-08",
+    "slug": "drdk/DR-Stream2OdTokenDemo",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2019-09-20",
+    "slug": "drdk/DR-ThirdPartyTokenDemo",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Lille v\u00e6rkt\u00f8j til at rense productionsnumre kopieret fra WhatsOn. Og til at un-escape UNC-stier.",
+    "lic": "MIT",
+    "push": "2019-07-03",
+    "slug": "drdk/DR.NummerStripper",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "Apache-2.0",
+    "push": "2019-01-09",
+    "slug": "drdk/qa-selenium-grid",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "PlayDay POC of Hangfire based ffmpeg farm",
+    "lic": "MIT",
+    "push": "2018-09-27",
+    "slug": "drdk/plovhest",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2018-02-08",
+    "slug": "drdk/marvin-opensource",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2018-01-30",
+    "slug": "drdk/marvin-dashboard-opensource",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Adjusted version of MongoConnector that communicates with DRIP.",
+    "lic": "Apache-2.0",
+    "push": "2017-03-30",
+    "slug": "drdk/mongo-connector-drip",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2014-09-17",
+    "slug": "drdk/grunt-dr-player",
+    "stars": 0
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 61
+ },
+ "ebu-it": {
+  "note": "EBU's second org, distinct from `ebu`.",
+  "region": "EMEA",
+  "status": "422"
+ },
+ "hearsttv": {
+  "already_owner_in_catalogue": false,
+  "examined": 1,
+  "new_permissive": [],
+  "note": "US -- Hearst Television.",
+  "permissive": [],
+  "region": "North America",
+  "status": "200",
+  "total": 1
+ },
+ "nhkrd": {
+  "already_owner_in_catalogue": true,
+  "examined": 8,
+  "new_permissive": [
+   {
+    "branch": "master",
+    "desc": "Media timed events format data Inserter For Fmp4 as Emsg box",
+    "lic": "MIT",
+    "push": "2025-03-30",
+    "slug": "nhkrd/relay-miffe",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "video content streaming server (support CMAF-ULL distribution)",
+    "lic": "MIT",
+    "push": "2022-03-31",
+    "slug": "nhkrd/delivery-miffe",
+    "stars": 11
+   },
+   {
+    "branch": "master",
+    "desc": "Android Sample application with Hybridcast-Connect",
+    "lic": "MIT",
+    "push": "2021-11-17",
+    "slug": "nhkrd/hyconet-android-sample",
+    "stars": 11
+   }
+  ],
+  "note": "Japan -- NHK R&D. Pass 183 probed `nhk`.",
+  "permissive": [
+   {
+    "branch": "master",
+    "desc": "Media timed events format data Inserter For Fmp4 as Emsg box",
+    "lic": "MIT",
+    "push": "2025-03-30",
+    "slug": "nhkrd/relay-miffe",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "video content streaming server (support CMAF-ULL distribution)",
+    "lic": "MIT",
+    "push": "2022-03-31",
+    "slug": "nhkrd/delivery-miffe",
+    "stars": 11
+   },
+   {
+    "branch": "master",
+    "desc": "Android Tv Websocket APPlication for Hybridcast-Connect : (Hybridcast-Connect Server Emulator)",
+    "lic": "MIT",
+    "push": "2021-11-17",
+    "slug": "nhkrd/antwapp4hc",
+    "stars": 21
+   },
+   {
+    "branch": "master",
+    "desc": "Hybridcast-Connect reference SDK For Java",
+    "lic": "MIT",
+    "push": "2021-11-17",
+    "slug": "nhkrd/hyconet4j",
+    "stars": 15
+   },
+   {
+    "branch": "master",
+    "desc": "Android Sample application with Hybridcast-Connect",
+    "lic": "MIT",
+    "push": "2021-11-17",
+    "slug": "nhkrd/hyconet-android-sample",
+    "stars": 11
+   },
+   {
+    "branch": "master",
+    "desc": "Hybridcast-Connect node plugin for Node-RED",
+    "lic": "MIT",
+    "push": "2020-09-30",
+    "slug": "nhkrd/node-red-contrib-hyconet",
+    "stars": 7
+   },
+   {
+    "branch": "master",
+    "desc": "Hybridcast-Connect Reference SDK for javascript(node.js)",
+    "lic": "MIT",
+    "push": "2020-09-29",
+    "slug": "nhkrd/hyconet.js",
+    "stars": 7
+   }
+  ],
+  "region": "APAC",
+  "status": "200",
+  "total": 8
+ },
+ "nos-nl": {
+  "note": "Netherlands -- NOS.",
+  "region": "EMEA",
+  "status": "422"
+ },
+ "nrkno": {
+  "already_owner_in_catalogue": true,
+  "examined": 100,
+  "new_permissive": [
+   {
+    "branch": "main",
+    "desc": "Sofie Monitor: A Part of the Sofie TV Studio Automation System",
+    "lic": "MIT",
+    "push": "2026-12-18",
+    "slug": "nrkno/sofie-monitor",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A netbox device type library of broadcast devices",
+    "lic": "CC0-1.0",
+    "push": "2026-12-23",
+    "slug": "nrkno/netbox-devicetype-library",
+    "stars": 7
+   },
+   {
+    "branch": "main",
+    "desc": "MCP server for parsing documents constructed in the OKF standard format.",
+    "lic": "MIT",
+    "push": "2026-12-16",
+    "slug": "nrkno/okf-mcp",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "NetBox plugin for modelling port mirror sessions (SPAN, GRE mirror, CPU) with mandatory expiry",
+    "lic": "MIT",
+    "push": "2026-12-11",
+    "slug": "nrkno/netbox-plugin-mirror-session",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Bigquery library for scala",
+    "lic": "MIT",
+    "push": "2026-12-20",
+    "slug": "nrkno/bigquery-scala",
+    "stars": 13
+   },
+   {
+    "branch": "main",
+    "desc": "Semantic release",
+    "lic": "MIT",
+    "push": "2026-11-18",
+    "slug": "nrkno/github-action-semantic-release",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Set environment.",
+    "lic": "MIT",
+    "push": "2026-11-18",
+    "slug": "nrkno/github-workflow-setenv",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Manage Salt Minion Private Keys in Salt Master using Terraform ",
+    "lic": "Apache-2.0",
+    "push": "2026-06-29",
+    "slug": "nrkno/terraform-provider-salt",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Workflow to automaticly commit created docs from github-action-action-workflow-autodoc",
+    "lic": "MIT",
+    "push": "2026-11-18",
+    "slug": "nrkno/github-workflow-action-workflow-autodoc",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "nettside for \u00e5 generere hugin-offers emotes",
+    "lic": "MIT",
+    "push": "2026-03-16",
+    "slug": "nrkno/hugin-offers-generator",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Manage DNS records in a Windows DNS Servers using Terraform",
+    "lic": "MIT",
+    "push": "2026-03-01",
+    "slug": "nrkno/terraform-provider-windns",
+    "stars": 10
+   },
+   {
+    "branch": "main",
+    "desc": "A GitHub action that uses Yamale for YAML schema validation",
+    "lic": "MIT",
+    "push": "2026-02-12",
+    "slug": "nrkno/yaml-schema-validator-github-action",
+    "stars": 23
+   },
+   {
+    "branch": "main",
+    "desc": "Sofie End-to-end Test Runner and Report Browser: A Part of the Sofie TV Studio Automation System",
+    "lic": "MIT",
+    "push": "2025-12-15",
+    "slug": "nrkno/sofie-e2e-test-runner",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "The algorithm used to calculate distance between sets of positions for NRKs Valgomat",
+    "lic": "MIT",
+    "push": "2025-11-24",
+    "slug": "nrkno/valg-valgomat-algoritme",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Write documentation in markdown and render it beautifully",
+    "lic": "MIT",
+    "push": "2025-05-09",
+    "slug": "nrkno/core-docs",
+    "stars": 4
+   },
+   {
+    "branch": "main",
+    "desc": "Sofie Prompter Editor: A Part of the Sofie TV Studio Automation System",
+    "lic": "MIT",
+    "push": "2025-03-17",
+    "slug": "nrkno/sofie-prompter-editor",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Documenting how we use tile server data for wind and temperature from Norwegian Meteorological Institute, to g",
+    "lic": "MIT",
+    "push": "2025-02-28",
+    "slug": "nrkno/yr-map-docs",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Intelligently convert CSS classes to SASS, Less and Stylus mixins",
+    "lic": "MIT",
+    "push": "2024-11-05",
+    "slug": "nrkno/postcss-classes-to-mixins",
+    "stars": 14
+   },
+   {
+    "branch": "master",
+    "desc": "Super lightweight simple natural language date parsing in javascript",
+    "lic": "MIT",
+    "push": "2024-09-24",
+    "slug": "nrkno/simple-date-parse",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Lightweight and efficient bridge between webview and native app (iOS connector)",
+    "lic": "MIT",
+    "push": "2024-09-17",
+    "slug": "nrkno/nativebridge-ios",
+    "stars": 8
+   },
+   {
+    "branch": "main",
+    "desc": "Simple shell script to check your cluster for resources that will be or are deprecated.",
+    "lic": "MIT",
+    "push": "2024-08-20",
+    "slug": "nrkno/kubernetes-deprecations-checker",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Module for concatenating SVG files into JavaScript",
+    "lic": "MIT",
+    "push": "2024-08-15",
+    "slug": "nrkno/svg-to-js",
+    "stars": 7
+   },
+   {
+    "branch": "master",
+    "desc": "Accessible and lightweight Javascript components",
+    "lic": "MIT",
+    "push": "2024-04-08",
+    "slug": "nrkno/core-components",
+    "stars": 118
+   },
+   {
+    "branch": "main",
+    "desc": "Forbedre ytelse av canvas-animasjon ved \u00e5 avlaste hovedtr\u00e5den med web workers - Innovasjonsdager desember 2023",
+    "lic": "MIT",
+    "push": "2023-12-08",
+    "slug": "nrkno/innovasjonsdag-web-workers",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "In-memory cache supporting promise based workers and middleware hooks (distributed expiry and persistence prov",
+    "lic": "MIT",
+    "push": "2023-08-22",
+    "slug": "nrkno/nodecache-as-promised",
+    "stars": 20
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Media Manager)",
+    "lic": "MIT",
+    "push": "2023-08-11",
+    "slug": "nrkno/sofie-media-management",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "Android library for Native Bridge. A lightweight and efficient bridge between webview and native apps.",
+    "lic": "MIT",
+    "push": "2023-07-28",
+    "slug": "nrkno/nativebridge-android",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "XUnit-like asserts for text strings with JSON content.",
+    "lic": "MIT",
+    "push": "2023-07-19",
+    "slug": "nrkno/Quibble.Xunit",
+    "stars": 40
+   },
+   {
+    "branch": "master",
+    "desc": "JSON diff tool for .NET",
+    "lic": "MIT",
+    "push": "2023-07-13",
+    "slug": "nrkno/Quibble",
+    "stars": 57
+   },
+   {
+    "branch": "master",
+    "desc": "Terraform Lastpass provider",
+    "lic": "Apache-2.0",
+    "push": "2023-05-06",
+    "slug": "nrkno/terraform-provider-lastpass",
+    "stars": 59
+   },
+   {
+    "branch": "master",
+    "desc": "Expect matchers for OpenApi responses",
+    "lic": "MIT",
+    "push": "2023-04-10",
+    "slug": "nrkno/expect-openapi",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "Core CSS layer for web services.",
+    "lic": "MIT",
+    "push": "2023-04-05",
+    "slug": "nrkno/core-css",
+    "stars": 13
+   },
+   {
+    "branch": "master",
+    "desc": "Serialization projects for Halite",
+    "lic": "MIT",
+    "push": "2023-03-21",
+    "slug": "nrkno/halite.serialization",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Sony Visca Connection)",
+    "lic": "MIT",
+    "push": "2023-02-20",
+    "slug": "nrkno/sofie-sony-visca-connection",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-01-03",
+    "slug": "nrkno/transcriber-frontend",
+    "stars": 32
+   },
+   {
+    "branch": "develop",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2022-12-22",
+    "slug": "nrkno/transcriber-backend",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Command line tool for interacting with Transcriber Backend",
+    "lic": "MIT",
+    "push": "2022-12-03",
+    "slug": "nrkno/transcriber-cli",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (A tool to define cutouts/crops from live video sources.)",
+    "lic": "MIT",
+    "push": "2022-11-10",
+    "slug": "nrkno/sofie-cutout-tool",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "Apache-2.0",
+    "push": "2022-05-10",
+    "slug": "nrkno/trivy2es",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Kubernetes application to read aggregated akamai datastreams and send them to influxdb (archived)",
+    "lic": "MIT",
+    "push": "2022-03-04",
+    "slug": "nrkno/akamai-datastream-influxdb",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Schema migrations for Postgresql built with doobie",
+    "lic": "MIT",
+    "push": "2022-01-27",
+    "slug": "nrkno/doobie-postgres-migration",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Playout Gateway)",
+    "lic": "MIT",
+    "push": "2021-07-09",
+    "slug": "nrkno/sofie-playout-gateway",
+    "stars": 18
+   },
+   {
+    "branch": "master",
+    "desc": "An efficient, immutable, utility for working with time/dates.",
+    "lic": "MIT",
+    "push": "2021-05-11",
+    "slug": "nrkno/yr-time",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Server Core Integration library)",
+    "lic": "MIT",
+    "push": "2021-01-20",
+    "slug": "nrkno/sofie-core-integration",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Sofie Blueprints Integration library)",
+    "lic": "MIT",
+    "push": "2021-01-20",
+    "slug": "nrkno/sofie-blueprints-integration",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "An yr/data-store factory for managing locales",
+    "lic": "MIT",
+    "push": "2020-12-16",
+    "slug": "nrkno/yr-data-store-locales",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A small key-value data cache for iOS, macOS and tvOS, written in Swift.",
+    "lic": "MIT",
+    "push": "2020-12-01",
+    "slug": "nrkno/yr-cachyr",
+    "stars": 123
+   },
+   {
+    "branch": "master",
+    "desc": "A clever data object",
+    "lic": "MIT",
+    "push": "2020-10-14",
+    "slug": "nrkno/yr-data-store",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2020-07-14",
+    "slug": "nrkno/Quibble.MsTest",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Lightweight and efficient bridge between webview and native app",
+    "lic": "MIT",
+    "push": "2020-06-24",
+    "slug": "nrkno/nativebridge",
+    "stars": 32
+   },
+   {
+    "branch": "master",
+    "desc": "This repo is deprecated due to it never being used by the authors, and therefore no longer maintained.",
+    "lic": "MIT",
+    "push": "2020-06-12",
+    "slug": "nrkno/sofie-lawo-state",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-10-19",
+    "slug": "nrkno/halite",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Common stream specifications for NRK clients",
+    "lic": "MIT",
+    "push": "2019-09-25",
+    "slug": "nrkno/useragent_stream_specs",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Library for sending Http Requests, including a fluent interface for creating HttpClient instances",
+    "lic": "MIT",
+    "push": "2019-09-07",
+    "slug": "nrkno/Nrk.HttpRequester",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "A configurable dashboard with a simple plugin architecture",
+    "lic": "MIT",
+    "push": "2019-07-29",
+    "slug": "nrkno/odashboard",
+    "stars": 13
+   }
+  ],
+  "note": "Norway -- NRK.",
+  "permissive": [
+   {
+    "branch": "main",
+    "desc": "Sofie Monitor: A Part of the Sofie TV Studio Automation System",
+    "lic": "MIT",
+    "push": "2026-12-18",
+    "slug": "nrkno/sofie-monitor",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A netbox device type library of broadcast devices",
+    "lic": "CC0-1.0",
+    "push": "2026-12-23",
+    "slug": "nrkno/netbox-devicetype-library",
+    "stars": 7
+   },
+   {
+    "branch": "main",
+    "desc": "MCP server for parsing documents constructed in the OKF standard format.",
+    "lic": "MIT",
+    "push": "2026-12-16",
+    "slug": "nrkno/okf-mcp",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "NetBox plugin for modelling port mirror sessions (SPAN, GRE mirror, CPU) with mandatory expiry",
+    "lic": "MIT",
+    "push": "2026-12-11",
+    "slug": "nrkno/netbox-plugin-mirror-session",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Bigquery library for scala",
+    "lic": "MIT",
+    "push": "2026-12-20",
+    "slug": "nrkno/bigquery-scala",
+    "stars": 13
+   },
+   {
+    "branch": "main",
+    "desc": "Semantic release",
+    "lic": "MIT",
+    "push": "2026-11-18",
+    "slug": "nrkno/github-action-semantic-release",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Set environment.",
+    "lic": "MIT",
+    "push": "2026-11-18",
+    "slug": "nrkno/github-workflow-setenv",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Manage Salt Minion Private Keys in Salt Master using Terraform ",
+    "lic": "Apache-2.0",
+    "push": "2026-06-29",
+    "slug": "nrkno/terraform-provider-salt",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Workflow to automaticly commit created docs from github-action-action-workflow-autodoc",
+    "lic": "MIT",
+    "push": "2026-11-18",
+    "slug": "nrkno/github-workflow-action-workflow-autodoc",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "nettside for \u00e5 generere hugin-offers emotes",
+    "lic": "MIT",
+    "push": "2026-03-16",
+    "slug": "nrkno/hugin-offers-generator",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "Manage DNS records in a Windows DNS Servers using Terraform",
+    "lic": "MIT",
+    "push": "2026-03-01",
+    "slug": "nrkno/terraform-provider-windns",
+    "stars": 10
+   },
+   {
+    "branch": "main",
+    "desc": "A GitHub action that uses Yamale for YAML schema validation",
+    "lic": "MIT",
+    "push": "2026-02-12",
+    "slug": "nrkno/yaml-schema-validator-github-action",
+    "stars": 23
+   },
+   {
+    "branch": "main",
+    "desc": "Sofie End-to-end Test Runner and Report Browser: A Part of the Sofie TV Studio Automation System",
+    "lic": "MIT",
+    "push": "2025-12-15",
+    "slug": "nrkno/sofie-e2e-test-runner",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "The algorithm used to calculate distance between sets of positions for NRKs Valgomat",
+    "lic": "MIT",
+    "push": "2025-11-24",
+    "slug": "nrkno/valg-valgomat-algoritme",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Write documentation in markdown and render it beautifully",
+    "lic": "MIT",
+    "push": "2025-05-09",
+    "slug": "nrkno/core-docs",
+    "stars": 4
+   },
+   {
+    "branch": "main",
+    "desc": "Sofie Prompter Editor: A Part of the Sofie TV Studio Automation System",
+    "lic": "MIT",
+    "push": "2025-03-17",
+    "slug": "nrkno/sofie-prompter-editor",
+    "stars": 1
+   },
+   {
+    "branch": "main",
+    "desc": "Documenting how we use tile server data for wind and temperature from Norwegian Meteorological Institute, to g",
+    "lic": "MIT",
+    "push": "2025-02-28",
+    "slug": "nrkno/yr-map-docs",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Intelligently convert CSS classes to SASS, Less and Stylus mixins",
+    "lic": "MIT",
+    "push": "2024-11-05",
+    "slug": "nrkno/postcss-classes-to-mixins",
+    "stars": 14
+   },
+   {
+    "branch": "master",
+    "desc": "Super lightweight simple natural language date parsing in javascript",
+    "lic": "MIT",
+    "push": "2024-09-24",
+    "slug": "nrkno/simple-date-parse",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Lightweight and efficient bridge between webview and native app (iOS connector)",
+    "lic": "MIT",
+    "push": "2024-09-17",
+    "slug": "nrkno/nativebridge-ios",
+    "stars": 8
+   },
+   {
+    "branch": "main",
+    "desc": "Simple shell script to check your cluster for resources that will be or are deprecated.",
+    "lic": "MIT",
+    "push": "2024-08-20",
+    "slug": "nrkno/kubernetes-deprecations-checker",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Module for concatenating SVG files into JavaScript",
+    "lic": "MIT",
+    "push": "2024-08-15",
+    "slug": "nrkno/svg-to-js",
+    "stars": 7
+   },
+   {
+    "branch": "master",
+    "desc": "Accessible and lightweight Javascript components",
+    "lic": "MIT",
+    "push": "2024-04-08",
+    "slug": "nrkno/core-components",
+    "stars": 118
+   },
+   {
+    "branch": "main",
+    "desc": "Forbedre ytelse av canvas-animasjon ved \u00e5 avlaste hovedtr\u00e5den med web workers - Innovasjonsdager desember 2023",
+    "lic": "MIT",
+    "push": "2023-12-08",
+    "slug": "nrkno/innovasjonsdag-web-workers",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "In-memory cache supporting promise based workers and middleware hooks (distributed expiry and persistence prov",
+    "lic": "MIT",
+    "push": "2023-08-22",
+    "slug": "nrkno/nodecache-as-promised",
+    "stars": 20
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Media Manager)",
+    "lic": "MIT",
+    "push": "2023-08-11",
+    "slug": "nrkno/sofie-media-management",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "Android library for Native Bridge. A lightweight and efficient bridge between webview and native apps.",
+    "lic": "MIT",
+    "push": "2023-07-28",
+    "slug": "nrkno/nativebridge-android",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "XUnit-like asserts for text strings with JSON content.",
+    "lic": "MIT",
+    "push": "2023-07-19",
+    "slug": "nrkno/Quibble.Xunit",
+    "stars": 40
+   },
+   {
+    "branch": "master",
+    "desc": "JSON diff tool for .NET",
+    "lic": "MIT",
+    "push": "2023-07-13",
+    "slug": "nrkno/Quibble",
+    "stars": 57
+   },
+   {
+    "branch": "master",
+    "desc": "Terraform Lastpass provider",
+    "lic": "Apache-2.0",
+    "push": "2023-05-06",
+    "slug": "nrkno/terraform-provider-lastpass",
+    "stars": 59
+   },
+   {
+    "branch": "master",
+    "desc": "Expect matchers for OpenApi responses",
+    "lic": "MIT",
+    "push": "2023-04-10",
+    "slug": "nrkno/expect-openapi",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "Core CSS layer for web services.",
+    "lic": "MIT",
+    "push": "2023-04-05",
+    "slug": "nrkno/core-css",
+    "stars": 13
+   },
+   {
+    "branch": "master",
+    "desc": "Serialization projects for Halite",
+    "lic": "MIT",
+    "push": "2023-03-21",
+    "slug": "nrkno/halite.serialization",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Sony Visca Connection)",
+    "lic": "MIT",
+    "push": "2023-02-20",
+    "slug": "nrkno/sofie-sony-visca-connection",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2023-01-03",
+    "slug": "nrkno/transcriber-frontend",
+    "stars": 32
+   },
+   {
+    "branch": "develop",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2022-12-22",
+    "slug": "nrkno/transcriber-backend",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Command line tool for interacting with Transcriber Backend",
+    "lic": "MIT",
+    "push": "2022-12-03",
+    "slug": "nrkno/transcriber-cli",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (A tool to define cutouts/crops from live video sources.)",
+    "lic": "MIT",
+    "push": "2022-11-10",
+    "slug": "nrkno/sofie-cutout-tool",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "Apache-2.0",
+    "push": "2022-05-10",
+    "slug": "nrkno/trivy2es",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Kubernetes application to read aggregated akamai datastreams and send them to influxdb (archived)",
+    "lic": "MIT",
+    "push": "2022-03-04",
+    "slug": "nrkno/akamai-datastream-influxdb",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (MOS Gateway)",
+    "lic": "MIT",
+    "push": "2022-03-03",
+    "slug": "nrkno/sofie-mos-gateway",
+    "stars": 7
+   },
+   {
+    "branch": "master",
+    "desc": "Schema migrations for Postgresql built with doobie",
+    "lic": "MIT",
+    "push": "2022-01-27",
+    "slug": "nrkno/doobie-postgres-migration",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Playout Gateway)",
+    "lic": "MIT",
+    "push": "2021-07-09",
+    "slug": "nrkno/sofie-playout-gateway",
+    "stars": 18
+   },
+   {
+    "branch": "master",
+    "desc": "An efficient, immutable, utility for working with time/dates.",
+    "lic": "MIT",
+    "push": "2021-05-11",
+    "slug": "nrkno/yr-time",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Server Core Integration library)",
+    "lic": "MIT",
+    "push": "2021-01-20",
+    "slug": "nrkno/sofie-core-integration",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Sofie: The Modern TV News Studio Automation System (Sofie Blueprints Integration library)",
+    "lic": "MIT",
+    "push": "2021-01-20",
+    "slug": "nrkno/sofie-blueprints-integration",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "An yr/data-store factory for managing locales",
+    "lic": "MIT",
+    "push": "2020-12-16",
+    "slug": "nrkno/yr-data-store-locales",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A small key-value data cache for iOS, macOS and tvOS, written in Swift.",
+    "lic": "MIT",
+    "push": "2020-12-01",
+    "slug": "nrkno/yr-cachyr",
+    "stars": 123
+   },
+   {
+    "branch": "master",
+    "desc": "A clever data object",
+    "lic": "MIT",
+    "push": "2020-10-14",
+    "slug": "nrkno/yr-data-store",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2020-07-14",
+    "slug": "nrkno/Quibble.MsTest",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Lightweight and efficient bridge between webview and native app",
+    "lic": "MIT",
+    "push": "2020-06-24",
+    "slug": "nrkno/nativebridge",
+    "stars": 32
+   },
+   {
+    "branch": "master",
+    "desc": "This repo is deprecated due to it never being used by the authors, and therefore no longer maintained.",
+    "lic": "MIT",
+    "push": "2020-06-12",
+    "slug": "nrkno/sofie-lawo-state",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2026-10-19",
+    "slug": "nrkno/halite",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Common stream specifications for NRK clients",
+    "lic": "MIT",
+    "push": "2019-09-25",
+    "slug": "nrkno/useragent_stream_specs",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Library for sending Http Requests, including a fluent interface for creating HttpClient instances",
+    "lic": "MIT",
+    "push": "2019-09-07",
+    "slug": "nrkno/Nrk.HttpRequester",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "A configurable dashboard with a simple plugin architecture",
+    "lic": "MIT",
+    "push": "2019-07-29",
+    "slug": "nrkno/odashboard",
+    "stars": 13
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 114
+ },
+ "ptstaiwan": {
+  "already_owner_in_catalogue": false,
+  "examined": 5,
+  "new_permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2024-04-26",
+    "slug": "ptstaiwan/ptstaiwan.github.io",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Our Island",
+    "lic": "MIT",
+    "push": "2023-03-03",
+    "slug": "ptstaiwan/island20",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Website",
+    "lic": "MIT",
+    "push": "2023-01-04",
+    "slug": "ptstaiwan/mental_disorder",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2020-11-02",
+    "slug": "ptstaiwan/pts-data",
+    "stars": 13
+   }
+  ],
+  "note": "Taiwan -- PTS.",
+  "permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2024-04-26",
+    "slug": "ptstaiwan/ptstaiwan.github.io",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Our Island",
+    "lic": "MIT",
+    "push": "2023-03-03",
+    "slug": "ptstaiwan/island20",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Website",
+    "lic": "MIT",
+    "push": "2023-01-04",
+    "slug": "ptstaiwan/mental_disorder",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2020-11-02",
+    "slug": "ptstaiwan/pts-data",
+    "stars": 13
+   }
+  ],
+  "region": "APAC",
+  "status": "200",
+  "total": 5
+ },
+ "rodeofx": {
+  "already_owner_in_catalogue": false,
+  "examined": 4,
+  "new_permissive": [
+   {
+    "branch": "dev",
+    "desc": "A USD Asset Resolver that can replace sub-strings in resolved asset paths",
+    "lic": "Apache-2.0",
+    "push": "2019-05-03",
+    "slug": "rodeofx/rdo_replace_resolver",
+    "stars": 68
+   }
+  ],
+  "note": "Canada -- Rodeo FX, a VFX house.",
+  "permissive": [
+   {
+    "branch": "dev",
+    "desc": "A USD Asset Resolver that can replace sub-strings in resolved asset paths",
+    "lic": "Apache-2.0",
+    "push": "2019-05-03",
+    "slug": "rodeofx/rdo_replace_resolver",
+    "stars": 68
+   }
+  ],
+  "region": "North America",
+  "status": "200",
+  "total": 4
+ },
+ "skytvnz": {
+  "already_owner_in_catalogue": false,
+  "examined": 2,
+  "new_permissive": [],
+  "note": "New Zealand -- Sky Network Television.",
+  "permissive": [],
+  "region": "APAC",
+  "status": "200",
+  "total": 2
+ },
+ "sveriges-utbildningsradio": {
+  "already_owner_in_catalogue": false,
+  "examined": 6,
+  "new_permissive": [
+   {
+    "branch": "master",
+    "desc": "Mob programming app that helps you keep track of time, breaks and whose turn it is. ",
+    "lic": "MIT",
+    "push": "2022-12-15",
+    "slug": "sveriges-utbildningsradio/ur-mobster",
+    "stars": 7
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2019-02-21",
+    "slug": "sveriges-utbildningsradio/npf-blog-theme",
+    "stars": 0
+   }
+  ],
+  "note": "Sweden -- UR, the educational broadcaster.",
+  "permissive": [
+   {
+    "branch": "master",
+    "desc": "Mob programming app that helps you keep track of time, breaks and whose turn it is. ",
+    "lic": "MIT",
+    "push": "2022-12-15",
+    "slug": "sveriges-utbildningsradio/ur-mobster",
+    "stars": 7
+   },
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "MIT",
+    "push": "2019-02-21",
+    "slug": "sveriges-utbildningsradio/npf-blog-theme",
+    "stars": 0
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 6
+ },
+ "svt": {
+  "already_owner_in_catalogue": false,
+  "examined": 27,
+  "new_permissive": [
+   {
+    "branch": "main",
+    "desc": "A Brew Tap for a few audio and video tools in use by SVT - ffmpeg-encore, ffmpeg proxy filters and more",
+    "lic": "BSD-2-Clause",
+    "push": "2026-11-26",
+    "slug": "svt/homebrew-avtools",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "A kotlin media analyzer library that utilizes FFprobe and Mediainfo and merges their results into one data mod",
+    "lic": "Apache-2.0",
+    "push": "2026-10-09",
+    "slug": "svt/media-analyzer",
+    "stars": 18
+   },
+   {
+    "branch": "master",
+    "desc": "Algorithm for finding matching political views",
+    "lic": "MIT",
+    "push": "2026-06-23",
+    "slug": "svt/election-compass-match",
+    "stars": 26
+   },
+   {
+    "branch": "master",
+    "desc": "FFmpeg Filter Proxy Filters",
+    "lic": "Apache-2.0",
+    "push": "2026-05-27",
+    "slug": "svt/ffmpeg-filter-proxy-filters",
+    "stars": 5
+   },
+   {
+    "branch": "master",
+    "desc": "Light-weight static file hosting server designed for kubernetes.",
+    "lic": "Apache-2.0",
+    "push": "2024-09-17",
+    "slug": "svt/staticsrv",
+    "stars": 11
+   },
+   {
+    "branch": "master",
+    "desc": "Mingla is a Slack bot written to stimulate random conversations between colleagues during remote work",
+    "lic": "MIT",
+    "push": "2024-06-10",
+    "slug": "svt/mingla",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Library for building GraphQL queries from fragments. Goes nicely with React.",
+    "lic": "MIT",
+    "push": "2023-03-31",
+    "slug": "svt/graphql-defragmentizer",
+    "stars": 12
+   },
+   {
+    "branch": "main",
+    "desc": "Yet Another Publisher Plugin - easy publishing of Gradle based projects",
+    "lic": "Apache-2.0",
+    "push": "2023-03-15",
+    "slug": "svt/gradle-yapp-publisher-plugin",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "API for exploring Swedish candidates and parties political views for 2022 election",
+    "lic": "MIT",
+    "push": "2022-10-20",
+    "slug": "svt/election-compass-api",
+    "stars": 7
+   },
+   {
+    "branch": "main",
+    "desc": "A project template containing sensible defaults for starting a new FOSS-project",
+    "lic": "CC0-1.0",
+    "push": "2022-05-30",
+    "slug": "svt/open-source-project-template",
+    "stars": 17
+   },
+   {
+    "branch": "main",
+    "desc": "Spring boot starter that provides some utiliyclasses for redisson locks and queues.",
+    "lic": "Apache-2.0",
+    "push": "2022-05-26",
+    "slug": "svt/redisson-util-starter",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A junit5 extension for embedded Redis",
+    "lic": "Apache-2.0",
+    "push": "2022-05-25",
+    "slug": "svt/junit5-redis-extension",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "The default default community health files for SVT's GitHub",
+    "lic": "CC0-1.0",
+    "push": "2022-03-08",
+    "slug": "svt/.github",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Follow the SVT Styleguide with Jekyll. Minimalistic for simple sites.",
+    "lic": "MIT",
+    "push": "2022-02-09",
+    "slug": "svt/jekyll-theme-svt",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "ORM: Origin Routing Machine",
+    "lic": "MIT",
+    "push": "2021-10-13",
+    "slug": "svt/orm",
+    "stars": 13
+   },
+   {
+    "branch": "main",
+    "desc": "Streams HLS, TS and AAC content and uses Android MediaCodec for hardware decoding",
+    "lic": "Apache-2.0",
+    "push": "2021-08-19",
+    "slug": "svt/android-media-streaming",
+    "stars": 2
+   }
+  ],
+  "note": "Sweden -- Sveriges Television.",
+  "permissive": [
+   {
+    "branch": "main",
+    "desc": "A Brew Tap for a few audio and video tools in use by SVT - ffmpeg-encore, ffmpeg proxy filters and more",
+    "lic": "BSD-2-Clause",
+    "push": "2026-11-26",
+    "slug": "svt/homebrew-avtools",
+    "stars": 10
+   },
+   {
+    "branch": "master",
+    "desc": "A kotlin media analyzer library that utilizes FFprobe and Mediainfo and merges their results into one data mod",
+    "lic": "Apache-2.0",
+    "push": "2026-10-09",
+    "slug": "svt/media-analyzer",
+    "stars": 18
+   },
+   {
+    "branch": "master",
+    "desc": "Algorithm for finding matching political views",
+    "lic": "MIT",
+    "push": "2026-06-23",
+    "slug": "svt/election-compass-match",
+    "stars": 26
+   },
+   {
+    "branch": "master",
+    "desc": "FFmpeg Filter Proxy Filters",
+    "lic": "Apache-2.0",
+    "push": "2026-05-27",
+    "slug": "svt/ffmpeg-filter-proxy-filters",
+    "stars": 5
+   },
+   {
+    "branch": "master",
+    "desc": "Light-weight static file hosting server designed for kubernetes.",
+    "lic": "Apache-2.0",
+    "push": "2024-09-17",
+    "slug": "svt/staticsrv",
+    "stars": 11
+   },
+   {
+    "branch": "master",
+    "desc": "Mingla is a Slack bot written to stimulate random conversations between colleagues during remote work",
+    "lic": "MIT",
+    "push": "2024-06-10",
+    "slug": "svt/mingla",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "Library for building GraphQL queries from fragments. Goes nicely with React.",
+    "lic": "MIT",
+    "push": "2023-03-31",
+    "slug": "svt/graphql-defragmentizer",
+    "stars": 12
+   },
+   {
+    "branch": "main",
+    "desc": "Yet Another Publisher Plugin - easy publishing of Gradle based projects",
+    "lic": "Apache-2.0",
+    "push": "2023-03-15",
+    "slug": "svt/gradle-yapp-publisher-plugin",
+    "stars": 0
+   },
+   {
+    "branch": "main",
+    "desc": "API for exploring Swedish candidates and parties political views for 2022 election",
+    "lic": "MIT",
+    "push": "2022-10-20",
+    "slug": "svt/election-compass-api",
+    "stars": 7
+   },
+   {
+    "branch": "main",
+    "desc": "A project template containing sensible defaults for starting a new FOSS-project",
+    "lic": "CC0-1.0",
+    "push": "2022-05-30",
+    "slug": "svt/open-source-project-template",
+    "stars": 17
+   },
+   {
+    "branch": "main",
+    "desc": "Spring boot starter that provides some utiliyclasses for redisson locks and queues.",
+    "lic": "Apache-2.0",
+    "push": "2022-05-26",
+    "slug": "svt/redisson-util-starter",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A junit5 extension for embedded Redis",
+    "lic": "Apache-2.0",
+    "push": "2022-05-25",
+    "slug": "svt/junit5-redis-extension",
+    "stars": 4
+   },
+   {
+    "branch": "master",
+    "desc": "The default default community health files for SVT's GitHub",
+    "lic": "CC0-1.0",
+    "push": "2022-03-08",
+    "slug": "svt/.github",
+    "stars": 2
+   },
+   {
+    "branch": "master",
+    "desc": "Follow the SVT Styleguide with Jekyll. Minimalistic for simple sites.",
+    "lic": "MIT",
+    "push": "2022-02-09",
+    "slug": "svt/jekyll-theme-svt",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "ORM: Origin Routing Machine",
+    "lic": "MIT",
+    "push": "2021-10-13",
+    "slug": "svt/orm",
+    "stars": 13
+   },
+   {
+    "branch": "main",
+    "desc": "Streams HLS, TS and AAC content and uses Android MediaCodec for hardware decoding",
+    "lic": "Apache-2.0",
+    "push": "2021-08-19",
+    "slug": "svt/android-media-streaming",
+    "stars": 2
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 27
+ },
+ "swisstxt": {
+  "already_owner_in_catalogue": false,
+  "examined": 67,
+  "new_permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "ISC",
+    "push": "2025-12-09",
+    "slug": "swisstxt/gitbook-visitor-authenticator",
+    "stars": 3
+   },
+   {
+    "branch": "el9",
+    "desc": "Custom FFmpeg package that does not depend on RPMFusion, with MPEG-DASH decoder bug fixes",
+    "lic": "MIT",
+    "push": "2025-01-29",
+    "slug": "swisstxt/rpm-ffmpeg",
+    "stars": 5
+   },
+   {
+    "branch": "master",
+    "desc": "a kubernetes http cache controller",
+    "lic": "Unlicense",
+    "push": "2023-02-03",
+    "slug": "swisstxt/http-cache-controller",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "AWS temporary session token script to use MFA with CLI tools",
+    "lic": "BSD-2-Clause",
+    "push": "2023-01-12",
+    "slug": "swisstxt/aws-session",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Range request load testing tool",
+    "lic": "BSD-2-Clause",
+    "push": "2021-12-02",
+    "slug": "swisstxt/scattershot",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Nagios checks for Cloudstack",
+    "lic": "MIT",
+    "push": "2021-09-02",
+    "slug": "swisstxt/cloudstack-nagios",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Health checker with builtin web server",
+    "lic": "MIT",
+    "push": "2021-03-31",
+    "slug": "swisstxt/kube-health",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "This project is no longer maintained. Please migrate to https://github.com/apache/cloudstack-kubernetes-provid",
+    "lic": "Apache-2.0",
+    "push": "2019-09-20",
+    "slug": "swisstxt/cloudstack-cloud-controller-manager",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Automated CloudStack VM cloning",
+    "lic": "MIT",
+    "push": "2017-07-02",
+    "slug": "swisstxt/cloudstack_cloner",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "stack-encode on steroids (using a rabbitmq worker queue)",
+    "lic": "MIT",
+    "push": "2015-12-22",
+    "slug": "swisstxt/hardcode",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A simple gem for automating the encoding process with ffmpeg",
+    "lic": "MIT",
+    "push": "2015-12-22",
+    "slug": "swisstxt/stack-encode",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "SWISS TXT CDN logparser for the Xtendx Simplex Media Server",
+    "lic": "MIT",
+    "push": "2014-04-25",
+    "slug": "swisstxt/sms-logparser",
+    "stars": 0
+   }
+  ],
+  "note": "Switzerland -- SWISS TXT, an SRG SSR subsidiary.",
+  "permissive": [
+   {
+    "branch": "master",
+    "desc": "",
+    "lic": "ISC",
+    "push": "2025-12-09",
+    "slug": "swisstxt/gitbook-visitor-authenticator",
+    "stars": 3
+   },
+   {
+    "branch": "el9",
+    "desc": "Custom FFmpeg package that does not depend on RPMFusion, with MPEG-DASH decoder bug fixes",
+    "lic": "MIT",
+    "push": "2025-01-29",
+    "slug": "swisstxt/rpm-ffmpeg",
+    "stars": 5
+   },
+   {
+    "branch": "master",
+    "desc": "a kubernetes http cache controller",
+    "lic": "Unlicense",
+    "push": "2023-02-03",
+    "slug": "swisstxt/http-cache-controller",
+    "stars": 3
+   },
+   {
+    "branch": "master",
+    "desc": "AWS temporary session token script to use MFA with CLI tools",
+    "lic": "BSD-2-Clause",
+    "push": "2023-01-12",
+    "slug": "swisstxt/aws-session",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "Range request load testing tool",
+    "lic": "BSD-2-Clause",
+    "push": "2021-12-02",
+    "slug": "swisstxt/scattershot",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "Nagios checks for Cloudstack",
+    "lic": "MIT",
+    "push": "2021-09-02",
+    "slug": "swisstxt/cloudstack-nagios",
+    "stars": 6
+   },
+   {
+    "branch": "master",
+    "desc": "Health checker with builtin web server",
+    "lic": "MIT",
+    "push": "2021-03-31",
+    "slug": "swisstxt/kube-health",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "This project is no longer maintained. Please migrate to https://github.com/apache/cloudstack-kubernetes-provid",
+    "lic": "Apache-2.0",
+    "push": "2019-09-20",
+    "slug": "swisstxt/cloudstack-cloud-controller-manager",
+    "stars": 8
+   },
+   {
+    "branch": "master",
+    "desc": "Automated CloudStack VM cloning",
+    "lic": "MIT",
+    "push": "2017-07-02",
+    "slug": "swisstxt/cloudstack_cloner",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "stack-encode on steroids (using a rabbitmq worker queue)",
+    "lic": "MIT",
+    "push": "2015-12-22",
+    "slug": "swisstxt/hardcode",
+    "stars": 0
+   },
+   {
+    "branch": "master",
+    "desc": "A simple gem for automating the encoding process with ffmpeg",
+    "lic": "MIT",
+    "push": "2015-12-22",
+    "slug": "swisstxt/stack-encode",
+    "stars": 1
+   },
+   {
+    "branch": "master",
+    "desc": "SWISS TXT CDN logparser for the Xtendx Simplex Media Server",
+    "lic": "MIT",
+    "push": "2014-04-25",
+    "slug": "swisstxt/sms-logparser",
+    "stars": 0
+   }
+  ],
+  "region": "EMEA",
+  "status": "200",
+  "total": 67
+ }
+}

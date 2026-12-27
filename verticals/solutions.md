@@ -9459,3 +9459,45 @@ traffic"; it did not close.**
 carry an **unfilled `[yyyy] [name of copyright owner]`** appendix. **A studio that needs to name a
 counterparty — for a contribution agreement, a patent-grant question, or an indemnity — cannot get
 the name from the grant file on this plane.** Get it from the organisation. `Trend 891`.
+
+---
+
+## Pass 184 (2026-12-27) — the ROSTER-AXIS plane: 🔴 **the platform layer is where the organisation axis is WEAKEST, and this pass publishes that as its finding rather than dressing infrastructure up as a vertical**
+
+**The posture pass 183 set:** *"the permissive platform layer this KB has declared missing for 183
+passes exists, and it is sitting in broadcasters' own GitHub organisations."* ⚠️ **That held for `bbc/tams`
+and `guardian/grid`. It does not generalise.** Of the **279** organisation-owned repositories read this
+pass, **37 (13.3 %)** are media-specific at all, and the platform-shaped subset is **smaller still**:
+what a broadcaster's GitHub organisation mostly contains is **the infrastructure it runs its business
+on**, not the media systems it broadcasts with. Those stay internal or vendor-supplied.
+
+🔴 **Stated plainly, because a KB that pads this column is worse than one that admits it:** this pass
+found **no new permissive MAM, no new playout system and no new newsroom CMS**. The standing entries
+(`bbc/tams`, `guardian/grid`, `guardian/giant`, `voxmedia/autotune`) are unchanged and remain the
+answer to the mandated ERP/CRM-equivalent probe. The rows below are **real, verified and useful** —
+and they are **adjacent platforms**, labelled as such.
+
+| Platform | Repo | Licence (bytes, READ) | ★ | Last push | Region | What it actually is |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Document Viewer** | [nytimes/document-viewer](https://github.com/nytimes/document-viewer) | ✅ **Apache-2.0** — 10,844 B, read (`frontend/LICENSE`) | 313 | 2010-07-07 | North America | **The New York Times Document Viewer** — a running system for publishing and annotating source documents alongside a story ⚠️ last push 2010-07-07, the oldest row this pass publishes |
+| **Library** | [nytimes/library](https://github.com/nytimes/library) | ✅ **Apache-2.0** — 11,355 B, read (`main/LICENSE`) | 1,189 | 2026-08-12 | North America | **A collaborative documentation platform powered by Google Docs** — a real editorial CMS surface where the authoring tool is the one the desk already uses |
+| **Database As A Service** | [globocom/database-as-a-service](https://github.com/globocom/database-as-a-service) | ✅ **BSD-3-Clause** — 1,480 B, read (`master/LICENSE`), *2015, dbaas authors.* | 366 | 2023-06-19 | LATAM | **DBaaS the largest broadcaster in LATAM runs** — self-service provisioning for the data tier under a media estate |
+| **Huskyci** | [globocom/huskyCI](https://github.com/globocom/huskyCI) | ✅ **BSD-3-Clause** — 1,485 B, read (`main/LICENSE.md`), *2018, Globo.com authors. All rights reserved.* | 597 | 2024-05-15 | LATAM | **Security tests inside CI**, from the same broadcaster — the gate a media pipeline runs before it ships |
+| **Open Source Project Template** | [svt/open-source-project-template](https://github.com/svt/open-source-project-template) | ✅ **CC0-1.0** — 6,916 B, read (`main/LICENSE`) | 17 | 2022-05-30 | EMEA | **A public broadcaster's own open-source project template** — governance, licensing and contribution defaults, under CC0 |
+| **Ngrinder** | [naver/ngrinder](https://github.com/naver/ngrinder) | ✅ **Apache-2.0** — 11,350 B, read (`develop/LICENSE`) | 2,097 | 2024-10-10 | APAC | **Enterprise-level performance testing platform** — the load-test tier for a streaming launch |
+| **Arcus** | [naver/arcus](https://github.com/naver/arcus) | ✅ **Apache-2.0** — 11,358 B, read (`master/LICENSE`) ⚠️ placeholder UNFILLED | 317 | 2026-10-15 | APAC | **ARCUS — a memcached with lists, sets, maps and b+trees**, run at national-portal scale: the session and catalogue cache under a streaming front end |
+
+🥇🥇 **`svt/open-source-project-template` (CC0-1.0, 6,916 B) is the row with the longest reach**, and it
+is not a media system at all: it is **a public broadcaster's published defaults for releasing open
+source** — licence choice, governance, contribution terms. ⚠️ **This KB has spent sixteen passes
+observing that `gmilano/media-kb` ships no licence file for its own 22,804 table rows.** The template
+that fixes that is now catalogued in it.
+
+🔴 **Two rows carry a last push before 2024 and are published as evidence, not dependencies:**
+`nytimes/document-viewer` (**2010-07-07**) and `naver/yobi`, which its own description calls
+*"Deprecated"* and which is therefore **not** in the table above. ⚠️ **A deprecated platform is not a
+starting point, and this KB has published one as a row before** (`180-R8`-adjacent).
+
+⚠️ **The LATAM entries are both `globocom`**, as at pass 182 and 183. The index axis added **zero** LATAM
+organisations across ~420 org names examined — **because the probe terms were English nouns**
+(`Trend 903`), which is this pass's own gap and is nominated for 185 rather than left as silence.

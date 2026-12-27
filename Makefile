@@ -1,7 +1,8 @@
 # media-kb — pass 180. `make hooks` is the installer 167-R11 needed a third term for.
 .PHONY: hooks gate gate-asym asof scope term term-creation novel coverage sat sat176 accuse \
 	cross silence datescope novelhist cross2 read272 datescope2 \
-	coverage180 rebuild180 stemaxis family
+	coverage180 rebuild180 stemaxis family \
+	screen misses marker indexaxis oos
 hooks:
 	@bash scripts/install-hooks.sh
 gate:
@@ -126,3 +127,32 @@ stemaxis:
 # General Public License". Re-run over all 39 bodies: 0 UNKNOWN.
 family:
 	@python3 -I compose/code/p180-frozen-oracle/family.py
+
+# pass 184 -- 184-P3 / Trend 896. Re-scores pass 182's 120-body older half under FOUR rules and prints
+# the identical integer three times: band517.py already counted the holder in BYTES and already carried
+# the title delta, so Pattern 544's two named repairs were inside the instrument that retired
+# Pattern 517 and the sealed ">= 20 point" lift is 0.0. Zero network; every body already committed.
+misses:
+	@python3 -I compose/code/p184-roster-axis/misses.py
+# pass 184 -- Pattern 547, THE REPAIR THAT PAYS. 42 of the 88 misses sit at delta exactly -13 and their
+# first line IS the copyright line: the body has no title, and 'MIT License' + 2 newlines is 13 bytes.
+# Pass 181 published the TITLELESS GRANT as its headline and never wired the term into the screen.
+# 26.7 % -> 59.2 % on the retirement's own bar. `make oos` scores it out-of-sample on pass 184's bodies.
+screen:
+	@python3 -I compose/code/p184-roster-axis/screen.py
+oos:
+	@python3 -I compose/code/p184-roster-axis/screen_oos.py
+# pass 184 -- 184-P4. Reads all 170 both-token rows (172-R3: the count is not the evidence) and
+# classifies them DUAL / CORRECTION / COMPARISON / AMBIGUOUS. 112 of 170 (65.9 %) are AMBIGUOUS, which
+# refutes the sealed ">= 40 of 72" and IS the finding. 184-D2 is closed IN CODE: the first version
+# walked every JSON for the word `accus`, matched THIS PASS'S OWN two outputs -- which hold all 72 slugs
+# by construction -- and returned 72 of 72. Scoped to prior passes: 4. (176-R2.)
+marker:
+	@python3 -I compose/code/p184-roster-axis/marker.py
+# pass 184 -- Pattern 548, the INDEX axis: the substitute for a roster that is unreachable on three
+# channels. GitHub's OWN org index, where every candidate exists by construction. Prints 168-R5
+# correctly: nos-nl, ebu-it and RadioTaiwanInternational were returned BY THAT INDEX as organisations
+# and then 422 on search/repositories -- the two endpoints disagree, and a 422 is a statement about
+# indexable repositories, never about existence. NETWORK: gh api.
+indexaxis:
+	@python3 -I compose/code/p184-roster-axis/indexaxis.py

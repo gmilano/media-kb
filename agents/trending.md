@@ -4,6 +4,58 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 184) — 🥇🥇🥇 **the ROSTER this pass was sent to fetch is unreachable on three channels, and it would not have helped: the broadcaster recorded last pass as non-existent is on GitHub under its legal name, holding 20 permissive repositories**
+
+🥇🥇🥇 **`184-P1`'s input does not exist as a reachable thing, and the clause is scored NOT RUN rather
+than guessed at.** Pass 183 closed with a **26.1 %** guess-waste rate over 23 hand-picked organisation
+names and nominated the EBU/ABU/NABA member rosters as the fix. Measured, in order:
+
+| channel | result |
+| --- | --- |
+| canonical hosts (`www.ebu.ch`, `en.wikipedia.org`) | **HTTP 403** at this session's network layer |
+| search channel, both unions | membership **COUNTS and CATEGORIES**, **no names** † |
+| code-mirror channel (`3052-R7`'s remedy) | **`public_suffix_list.dat`** — 5,168 "hits", **none a roster** |
+
+🥇🥇🥇 **And the roster was never the fix.** Pass 183 probed **`yle`**, got a 422, and printed it as
+non-existent. The Finnish broadcaster's organisation is **`Yleisradio`** — its **legal name** — holding
+**20** permissive repositories new to this KB. The same for **`nrkno`** (not `nrk`), **`drdk`** (not
+`dr`) and **`SRGSSR`**. **A roster prints the BRAND; GitHub stores the LEGAL ENTITY, and no roster maps
+one to the other.**
+
+✅ **The channel that works is GitHub's own organisation index** (`search/users … type:org`), where
+every candidate exists by construction: **19 candidates → 19 organisations → 16 with indexable
+repositories → 249 new permissive rows → 53 read this pass.** `Pattern 548`.
+⚠️ **The three that 422'd were returned by that same index as organisations** (`nos-nl`, `ebu-it`,
+`RadioTaiwanInternational`): **the two endpoints disagree, and a 422 is a statement about indexable
+repositories, not about existence** (`168-R5`).
+
+🔴 **`184-P5` REFUTED on both clauses.** `Pattern 545` step 3 — *use the organisation* to fill the empty
+Apache-2.0 holder — establishes a named legal entity for **7 of 52 (13.5 %)**, against a sealed bar of
+20, and **0** differ from the GitHub org, against a bar of 5. **Controls PRINTED:** must-hit
+`README.md` **200 for 49 of 52**, must-miss bogus path **404 for 52 of 52**.
+
+🔴 **A `NOTICE` names the vendored parts, not the project.** `voxmedia/maestro/NOTICE` opens *"Parts of
+this code is:"* and lists **Amazon.com, Inc.**, **Google Inc.**, **Guy Bedford**, **Jed Watson** —
+*Vox Media, Inc.* appears only in the **README** (`Trend 900`).
+
+### Agent-layer rows added this pass — every licence READ
+
+| Repo | Licence (bytes, READ) | ★ | Region | Note |
+| --- | --- | --- | --- | --- |
+| [Yleisradio/avoin-voitto](https://github.com/Yleisradio/avoin-voitto) | **MIT** — 1,070 B | 53 | EMEA | 🥇🥇 **Automated sports journalism a national broadcaster actually published** — the open release of `liiga-voitto` ⚠️ last push 2019-08-05 |
+| [ebu/ebu-adm-toolbox](https://github.com/ebu/ebu-adm-toolbox) | **Apache-2.0** — 11,323 B | 12 | EMEA | **ADM (Audio Definition Model) tooling from the EBU itself** — object-based audio metadata, pushed 2026-06-24 |
+| [guardian/typerighter](https://github.com/guardian/typerighter) | **Apache-2.0** — 11,356 B | 277 | EMEA | A publisher's **rule-based prose-style checker** — the deterministic half of a copy desk |
+| [nrkno/transcriber-frontend](https://github.com/nrkno/transcriber-frontend) | **MIT** — 1,085 B | 32 | EMEA | A broadcaster's **human-in-the-loop transcription review surface** |
+| [naver/claf](https://github.com/naver/claf) | **MIT** — 1,074 B | 216 | APAC | **CLaF — Clova Language Framework**: composable NLP/NLU task harness |
+| [naver/deep-image-retrieval](https://github.com/naver/deep-image-retrieval) | **BSD-3-Clause** — 1,518 B | 686 | APAC | **Deep visual representations for image retrieval** — "find me this shot" over an archive |
+| [bbc/newslabs-datastringer](https://github.com/bbc/newslabs-datastringer) | **MIT** — 1,118 B | 211 | EMEA | **Dataset monitor with alerting** — the trigger an editorial agent subscribes to ⚠️ last push 2018-12-06 |
+| [abcnews/aunty](https://github.com/abcnews/aunty) | **MIT** — 1,075 B | 34 | APAC | A newsroom **project toolkit**, pushed 2026-12-10 ⚠️ **`184-D3`: regioned North America from the login, corrected to APAC from repository content** |
+| [svt/election-compass-match](https://github.com/svt/election-compass-match) | **MIT** — 1,079 B | 26 | EMEA | A public broadcaster's own **political-position recommender** |
+| [voxmedia/Transcriber](https://github.com/voxmedia/Transcriber) | **BSD-3-Clause** — 1,513 B | 41 | North America | Desktop transcription app ⚠️ last push 2017-01-09 — **the only NA transcription row found**, published as evidence |
+
+⚠️ **13.3 % of the 279 rows read this pass are media-specific at all** (`Trend 904`). **"New to this KB"
+is not "useful to this KB"**, and pass 183's 296-row headline is about **~39** media rows.
+
 ## 2026-12-27 (pass 183) — 🥇🥇🥇 **the search channel was never saturated; it was being asked the wrong question. Naming an organisation drops the already-held rate from 74.2 % to 5.5 %**
 
 🥇🥇🥇 **The ORG axis, run deliberately, returns 94.5 % new where ranked capability queries returned

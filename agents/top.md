@@ -15368,3 +15368,61 @@ composition value is in `Pattern 542`, not in the count.
 ⚠️ **`raccy/obs-rtmp-nicolive` was last pushed 2017-08-26.** It is published because it is the only
 Japanese *broadcast-infrastructure* row the probes reached, and that fact is the finding. **Do not
 cite it as a live dependency.**
+
+---
+
+## Pass 184 (2026-12-27) — the ROSTER-AXIS plane: 🥇🥇🥇 **twelve agent-layer rows verified by reading the file, and the published remedy for the empty-holder gap is refuted on the population it was proposed for**
+
+**What was probed.** The debt pass 183 left: its ORG axis identified **296** permissive-and-new
+repositories and read **30**. This pass froze the remaining population in the seal commit and read
+**279** of them, plus **53** from the new **INDEX axis** (`Pattern 548`). **360 licence bodies committed**,
+every one read as **bytes** (`178-D1`), whitespace flattened before matching (`167-R5`).
+
+🥇🥇🥇 **The roster this pass was nominated to use does not exist as a reachable thing** — canonical
+hosts **HTTP 403**, the search channel returns membership **counts not names** for both unions probed †,
+and the code-mirror channel returns **`public_suffix_list.dat`** over 5,168 "hits". **`184-P1`'s roster
+clause is scored NOT RUN, never HIT** (`172-P2`). ⚠️ **And it would not have helped:** pass 183 recorded
+**`yle`** as non-existent; the broadcaster is on GitHub as **`Yleisradio`**, its legal name, holding
+**20** permissive repositories new to this KB. **A roster prints the brand; GitHub stores the legal
+entity** (`Trend 901`).
+
+🔴 **`Pattern 545` step 3 — *use the organisation* — is REFUTED on its own population.** Over the 52
+organisation-owned Apache-2.0 bodies with an unfilled `[yyyy] [name of copyright owner]` appendix, a
+holder was establishable from the repository's own 16 attribution files for **7 (13.5 %)**, against a
+sealed bar of 20, and **0** named an entity different from the GitHub org, against a bar of 5.
+**Controls PRINTED (`168-R1`): must-hit `README.md` 200 for 49 of 52; must-miss a bogus path 404 for
+52 of 52** — so the absence is real. ⚠️ **And the gap is WORSE in org-owned code: 52.5 % against
+32.2 % corpus-wide** (`Trend 898`, `Trend 899`).
+
+### New agent-layer rows — licence READ to the byte
+
+| Repo | Licence (bytes, READ) | ★ | Last push | Region | What it does |
+| --- | --- | --- | --- | --- | --- |
+| [naver/claf](https://github.com/naver/claf) | ✅ **MIT** — 1,074 B, read (`master/LICENSE`), notice *2019-present NAVER Corp.* | 216 | 2021-03-26 | APAC | **CLaF — the Clova Language Framework**: an NLP/NLU experiment harness (reading comprehension, sequence tagging) from a national portal's AI lab. The closest thing in this harvest to a composable language-task layer |
+| [naver/deep-image-retrieval](https://github.com/naver/deep-image-retrieval) | ✅ **BSD-3-Clause** — 1,518 B, read (`master/LICENSE`), notice *2019, NAVER LABS* | 686 | 2021-05-19 | APAC | **End-to-end deep visual representations for image retrieval** — the 'find me this shot' model under an archive search agent |
+| [naver/kapture-localization](https://github.com/naver/kapture-localization) | ✅ **BSD-3-Clause** — 1,505 B, read (`main/LICENSE`), notice *2020-present NAVER Corp.* | 290 | 2024-03-28 | APAC | Mapping and localisation pipelines over the `kapture` format — **visual positioning**, the geometry an AR/virtual-production agent needs |
+| [ebu/ebu-adm-toolbox](https://github.com/ebu/ebu-adm-toolbox) | ✅ **Apache-2.0** — 11,323 B, read (`main/LICENSE.txt`) ⚠️ placeholder UNFILLED | 12 | 2026-06-24 | EMEA | **ADM (Audio Definition Model) processing tools** from the EBU itself — the next-generation-audio metadata layer, object-based sound |
+| [nrkno/transcriber-frontend](https://github.com/nrkno/transcriber-frontend) | ✅ **MIT** — 1,085 B, read (`master/LICENSE`), notice *2018 Norsk rikskringkasting (NRK)* | 32 | 2023-01-03 | EMEA | **A public broadcaster's own transcription front end** — the human-in-the-loop surface over an ASR backend |
+| [voxmedia/Transcriber](https://github.com/voxmedia/Transcriber) | ✅ **BSD-3-Clause** — 1,513 B, read (`master/LICENCE`), notice *2016, Vox Media, Inc. &  Pietro Passarelli.* | 41 | 2017-01-09 | North America | Desktop transcription application over video/audio ⚠️ last push 2017-01-09 — published as the only NA transcription row, not as a dependency |
+| [Yleisradio/avoin-voitto](https://github.com/Yleisradio/avoin-voitto) | ✅ **MIT** — 1,070 B, read (`master/LICENSE`), notice *2018 Yleisradio Oy* | 53 | 2019-08-05 | EMEA | **Open-source release of `liiga-voitto` — automated sports journalism**: generated match reports, in production at a national broadcaster |
+| [abcnews/aunty](https://github.com/abcnews/aunty) | ✅ **MIT** — 1,075 B, read (`main/LICENSE`), notice *2020 ABC News* | 34 | 2026-12-10 | APAC | **A public broadcaster's newsroom project toolkit** — scaffolding, build and deploy for interactive editorial |
+| [bbc/newslabs-datastringer](https://github.com/bbc/newslabs-datastringer) | ✅ **MIT** — 1,118 B, read (`master/LICENSE.txt`) | 211 | 2018-12-06 | EMEA | **BBC News Labs' dataset monitor** — watches datasets and alerts when something changes: the trigger an editorial agent subscribes to |
+| [svt/election-compass-match](https://github.com/svt/election-compass-match) | ✅ **MIT** — 1,079 B, read (`master/LICENSE`), notice *2019 Sveriges Television AB* | 26 | 2026-06-23 | EMEA | Algorithm matching a reader's political views against party positions — **a public broadcaster's own recommender**, in an area where recommenders are politically live |
+| [naver/egjs-view3d](https://github.com/naver/egjs-view3d) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`), notice *2020-present NAVER Corp.* | 224 | 2023-02-28 | APAC | Fast, customisable **3D model viewer** |
+| [guardian/typerighter](https://github.com/guardian/typerighter) | ✅ **Apache-2.0** — 11,356 B, read (`main/LICENSE.md`) | 277 | 2026-12-17 | EMEA | **A national publisher's prose-style checker** — rule-based editorial linting, the deterministic half of a copy-desk agent |
+
+🥇🥇 **`Yleisradio/avoin-voitto` is the row a studio should read first.** It is the open-source release of
+`liiga-voitto` — **automated match reports, generated and published by a national broadcaster** — and it
+is **MIT, 1,070 B**. ⚠️ **Last push 2019-08-05**: this is the *design*, not a live dependency. **It is
+also the only row in 332 repositories read that is an end-to-end generative editorial system a
+broadcaster actually ran.**
+
+⚠️ **`guardian/typerighter` and `nrkno/transcriber-frontend` are the two rows that bracket the agentic
+seam honestly:** one is a **rule-based** style checker and the other a **human-in-the-loop** review
+surface. **Neither contains a model.** The composition value is that both expose the place a model
+goes, with the editorial control already built — which is the expensive half.
+
+🔴 **A `NOTICE` is not a statement of the project's holder.** `voxmedia/maestro`'s opens *"Parts of this
+code is:"* and names **Amazon.com, Inc. (2010–2013)**, **Google Inc. (2015)**, **Guy Bedford** and
+**Jed Watson** — *Vox Media, Inc.* appears only in the **README**. An instrument reading `NOTICE` for
+attribution names four parties, **none of whom own the project** (`165-R12`, sharpened by `Trend 900`).

@@ -25967,3 +25967,131 @@ and **any regex reads it as a claim**. **56 distinct slugs** sit in such a row.
 itself that says *this records a cell that was wrong*. **This KB does not have one**, and until it does,
 every automated audit of its own licence cells will keep accusing it of errors it already fixed.
 `Trend 892`.
+
+---
+
+## Pattern 547 — the MIT byte screen, with the term that actually pays (supersedes `Pattern 544`)
+
+`Pattern 517`: `MIT ≈ 1,057 B + len(holder)`. Retired at pass 182 on **26.7 %**. `Pattern 544`
+attributed the failure to **holder encoding** and was credited with a 63.6-point repair. Measured over
+pass 182's own 120-body population, `Pattern 544` is worth **0.0 points** — its two terms were already
+in the retiring instrument (`Trend 896`). The term that pays is **titlelessness**.
+
+```
+expected_bytes = 1052
+               + len(holder_as_UTF8_BYTES)       # bytes, not characters -- but worth ~0 on its own
+               + title_term                      # +10  'The MIT License (MIT)'
+                                                 #   0  'MIT License'
+                                                 # -13  NO TITLE LINE AT ALL  <-- the term that pays
+               - 1 if the file does not end in a newline
+```
+
+The `−13` is `MIT License` (11 B) plus the two newlines that separate it from the copyright line.
+**Detection: the body's first non-blank line begins with `Copyright`.**
+
+| population | `Pattern 544` | `Pattern 547` | lift |
+| --- | --- | --- | --- |
+| pass 182's older half — **the retirement's own bar** | 32/120 = 26.7 % | **71/120 = 59.2 %** | **+32.5 pt** |
+| pass 181's fresh half | 70/80 = 87.5 % | 70/80 = 87.5 % | +0.0 pt |
+| the whole sub-1,500 B band | 102/200 = 51.0 % | **141/200 = 70.5 %** | +19.5 pt |
+| **out-of-sample — the 152 MIT bodies fetched at pass 184** | 111/152 = 73.0 % | **118/152 = 77.6 %** | +4.6 pt |
+
+🔴 **How to use it, and how not to.** It is a **screen**, never an assertion (`148-R3` stands): it says
+*which bodies to open*. ⚠️ **The lift is population-weighted** — `+32.5` where titleless bodies are
+42 of 88 misses, `+4.6` where they are 19.8 % of the corpus, `+0.0` where there are none. **Quote the
+population with the number or the number means nothing**, which is the whole of `Trend 896`.
+⚠️ **Unscoreability is real**: 15 of 167 bodies this pass fetched carry no literal `Copyright (c) `.
+
+---
+
+## Pattern 548 — harvesting by ORGANISATION INDEX (supersedes the roster nomination, which is unreachable)
+
+**The problem.** Capability-ranked search (`"video editing agent"`) saturated for this industry at
+**74.2 %** already-held. Naming an organisation dropped that to **5.5 %** — but pass 183 **guessed** the
+names and **26.1 %** did not exist. The obvious fix, a published member roster, is **unreachable on
+three channels** and **would not have worked anyway** (`Trend 901`).
+
+**The method, in order:**
+1. **Ask GitHub's own org index, not a roster.** `gh api -X GET search/users -f q='<term> type:org'`.
+   Terms that paid: `broadcasting` (179), `television` (205), `broadcaster` (36), `public radio`,
+   `media group`. **Every name returned exists by construction — the resolution rate is 100 % and the
+   guess-waste is structurally impossible.**
+2. ⚠️ **Do not assume the brand is the login.** `yle` → **`Yleisradio`**; `nrk` → **`nrkno`**;
+   `dr` → **`drdk`**; SRG SSR → **`SRGSSR`**. **GitHub stores the legal entity.** This is why step 1
+   beats any roster: the index is keyed on the login, which is the thing you actually need.
+3. **Then `org:<login> fork:false`, `sort=updated`, `per_page=100`.** ⚠️ **`per_page` is a window, not
+   a holding** — print `total_count` next to the count you examined.
+4. ⚠️ **A 422 here is NOT absence** (`168-R5`). `nos-nl`, `ebu-it` and `RadioTaiwanInternational` were
+   returned by the index as organisations and 422 on `search/repositories`: **the two endpoints
+   disagree.** Report "0 indexable repositories", never "does not exist".
+5. **Read the licence FILE** (`Pattern 516` spellings; `170-R9`). In this population the badge was
+   right **279 of 279** times (`Trend 897`) — but that is a finding you earn by reading, not an
+   assumption you start from.
+6. 🔴 **Price the RELEVANCE, not just the novelty.** Broadcaster orgs returned **25.0 %** media-specific
+   rows, media companies **13.3 %** (`Trend 904`). **The axis trades precision for recall**; say so in
+   the same sentence as the yield.
+7. **Region from the organisation's country of establishment** — never the writing system
+   (`Trend 888`), the legal-form suffix (`Trend 879`) or the docs language (`168-R7`). ⚠️ **And the
+   probe term's language bounds the regions you can see**: five English nouns returned **0** LATAM
+   organisations (`Trend 903`).
+
+---
+
+## Pattern 549 — establishing a counterparty when the grant file names nobody (REVISED; `Pattern 545` step 3 is refuted)
+
+`Pattern 545` proposed *use the organisation*. Tested over 52 organisation-owned Apache-2.0 bodies with
+an unfilled appendix: a holder was establishable from the repository's own files for **7 (13.5 %)**,
+and in **0** cases did it differ from the GitHub organisation (`Trend 899`).
+
+1. **Read the grant file first.** MIT/BSD carry the notice **~99 %** of the time.
+2. ⚠️ **Do not read a `NOTICE` as the project's holder.** `165-R12` says it is not a **grant**;
+   `Trend 900` adds it is not a statement of the **holder** either. `voxmedia/maestro/NOTICE` opens
+   *"Parts of this code is:"* and names **Amazon, Google, Guy Bedford, Jed Watson** — the project's own
+   holder, *Vox Media, Inc.*, is in the **README**. **A NOTICE is an attribution file for everything in
+   the distribution.**
+3. **Expect the Apache appendix to be empty, and expect it to be MORE empty in org-owned code** —
+   **52.5 %** against **32.2 %** corpus-wide (`Trend 898`).
+4. **Where nothing in the repository names an entity — 86.5 % of the time — stop looking in the
+   repository.** The organisation is a safe proxy where it is findable at all (0 counter-examples in
+   7), so **use the org and say that is what you did.** Do not manufacture a holder from a package
+   name, a docs language or a commit email.
+5. 🔴 **Never read a fork's notice as a statement about the fork** (`180-R8`).
+
+---
+
+## Pattern 550 — a broadcaster-grade playback and delivery stack, from code read this pass
+
+Every repo named here was verified at pass 184 by **reading its licence file**, and appears with its
+byte count and spelling in `repos/foundations.md` or `agents/top.md`.
+
+**The spine — player, at three platforms, from one broadcaster.** `SRGSSR/pillarbox-apple`,
+`pillarbox-android` and `pillarbox-web` (**MIT, `LICENSE`, 1,059 B each**) are one reactive playback
+ecosystem built by Swiss public broadcasting, **all three pushed within the last week**
+(2026-12-26 / 12-21 / 12-27). Its predecessor `SRGSSR/srgmediaplayer-apple` (**MIT, 1,045 B, 162★**) is
+still up. ⚠️ **This is the only three-platform permissive player family in this catalogue from a single
+owner** — a studio does not have to reconcile three vendors' semantics.
+
+**The delivery edge — low latency, from NHK's research arm.** `nhkrd/delivery-miffe`
+(**MIT, `LICENSE.txt`, 1,083 B**) is a CMAF-ULL content streaming server; `nhkrd/relay-miffe`
+(**MIT, 1,083 B**, pushed 2025-03-30) inserts media-timed-event data as `emsg` boxes in fMP4.
+**Wire them under Pillarbox** and the timed-event path is open source end to end.
+`nhkrd/hyconet-android-sample` (**MIT, 1,083 B**) is the Hybridcast-Connect client for the
+second-screen leg.
+
+**The ingest check — before anything is published.** `svt/media-analyzer`
+(**Apache-2.0, `LICENSE`, 11,357 B**, Kotlin, pushed 2026-10-09) wraps FFprobe and MediaInfo into a
+library, and `swisstxt/rpm-ffmpeg` (**MIT, 1,069 B**) is a packaged FFmpeg with no RPMFusion
+dependency — the build problem a broadcaster actually hits. `svt/orm`, the Origin Routing Machine
+(**MIT, `LICENSE.txt`, 1,043 B**), sits at the CDN edge.
+
+**The agentic layer, which is yours to add.** None of the above contains a model. The seam is
+`media-analyzer`'s report: it is structured QC output, so an agent reading it can gate a publish
+decision, and `relay-miffe` gives that agent a way to **write its verdict back into the stream** as a
+timed event rather than into a dashboard nobody reads.
+
+⚠️ **What this stack does NOT give you.** No rights or clearance layer, no likeness check, and nothing
+that answers the EU AI Act Article 50(2) marking duty — the deadline for pre-existing generative
+systems was **2026-12-02** and these are delivery components, not provenance ones (`Trend 843`).
+🔴 **And `rodeofx/rdo_replace_resolver` (Apache-2.0, 11,357 B, 68★) is the only VFX-pipeline row in
+this harvest** — a USD asset resolver, last pushed **2019-05-03**. **Do not cite it as a live
+dependency.**

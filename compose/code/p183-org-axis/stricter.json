@@ -1,0 +1,541 @@
+{
+ "2noise/ChatTTS": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "AntennaPod/AntennaPod": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 36447,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "Aseiel/VideoHighlighter": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "CCExtractor/ccextractor": {
+  "cell": "GPL-2.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 18092,
+    "family": "GPL",
+    "spelling": "LICENSE.txt"
+   }
+  ]
+ },
+ "CUNY-AI-Lab/pdf-accessibility-app": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34524,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "ColinGPT9/clips-studio": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 11358,
+    "family": "Apache",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "GeiserX/whisper-subs": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "KDE/lokalize": {
+  "cell": "GPL-2.0",
+  "file": "agents/top.md",
+  "grants": []
+ },
+ "LibreTranslate/LTEngine": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "LibreTranslate/LibreTranslate": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "MTG/essentia": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 31773,
+    "family": "AGPL",
+    "spelling": "COPYING.txt"
+   }
+  ]
+ },
+ "OpenMontageInc/OpenMontage": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "Permify/permify": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "SkyD666/PodAura": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "SoccerNet/sn-gamestate": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "WEIFENG2333/VideoCaptioner": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35143,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "advplyr/audiobookshelf": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35104,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "ahujasid/mcp-for-blender": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "arnabdotorg/open-vtt": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "aubio/aubio": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35147,
+    "family": "GPL",
+    "spelling": "COPYING"
+   }
+  ]
+ },
+ "dmMaze/BallonsTranslator": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "everywall/ladder": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "flexprice/flexprice": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34590,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "garlic-signage/garlic-hub": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "garlic-signage/garlic-player": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 34521,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "getlago/lago": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "imazen/imageflow": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34519,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "jianchang512/pyvideotrans": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "manualdousuario/marreta": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35148,
+    "family": "GPL",
+    "spelling": "LICENSE.md"
+   }
+  ]
+ },
+ "masouduut94/volleyball_analytics": {
+  "cell": "GPL-2.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 18431,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "meteroid-oss/meteroid": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "microfeed/microfeed": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "notAI-tech/NudeNet": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   },
+   {
+    "branch": "master",
+    "bytes": 34523,
+    "family": "AGPL",
+    "spelling": "LICENSE.md"
+   }
+  ]
+ },
+ "nsfw-filter/nsfw-filter": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "pierotofy/OpenSplat": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34520,
+    "family": "AGPL",
+    "spelling": "LICENSE.txt"
+   }
+  ]
+ },
+ "podverse/podverse-rn": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 34519,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "sergree/matchering": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35149,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "service-bot/servicebot": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 35141,
+    "family": "GPL",
+    "spelling": "LICENSE.md"
+   }
+  ]
+ },
+ "stefanw/bibbot": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35148,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "tabloy/keygate": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35507,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "xibosignage/xibo": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34501,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "xibosignage/xibo-cms": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34501,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "xulihang/BasicCAT": {
+  "cell": "GPL-2.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "master",
+    "bytes": 18092,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "xulihang/Silhouette": {
+  "cell": "GPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 35146,
+    "family": "GPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ },
+ "zitadel/zitadel": {
+  "cell": "AGPL-3.0",
+  "file": "agents/top.md",
+  "grants": [
+   {
+    "branch": "main",
+    "bytes": 34522,
+    "family": "AGPL",
+    "spelling": "LICENSE"
+   }
+  ]
+ }
+}

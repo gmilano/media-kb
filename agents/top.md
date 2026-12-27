@@ -15309,3 +15309,62 @@ line is a release string is a new member of the titleless class.**
 - 🔴 **`gh api repos/{slug}` 403s for every repository not attached to this session** — `Pattern 275`'s premise holds, `174-R3`'s **twelfth** reproduction. `search/repositories` works; `repos/{slug}` does not.
 - 🔴 **A raw fetch on a RENAMED path still answers 200.** `calesthio/OpenMontage/main/LICENSE` returns the AGPL-3.0 body at 34,523 B although this KB recorded the rename to `OpenMontageInc/OpenMontage` eight passes ago. **A 200 on a stale slug says nothing about the current owner** (`147-R3`/`145-R3`).
 - 🔴 **`github.com` HTML is not a URL verifier in this environment, and the control proves it is the HOST.** Every one of the **18** repository URLs written this pass answers **403** on `https://github.com/<slug>` — and so do **`torvalds/linux`** (must-hit) and **`this-owner-cannot-exist-182/nor-this-repo`** (must-miss). ⚠️ **A channel that answers 403 for the existent and the nonexistent alike is blind, and a 403 from it is evidence of nothing** (`171-R1`, 47th; `167-R1`). **All 18 were verified instead by fetching the licence body from `raw.githubusercontent.com` and reading it: 0 slugs written without a body read.**
+
+## Pass 183 (2026-12-27) — the ORG-AXIS plane: 🥇🥇🥇 **thirteen agents verified by reading the file, and the already-held rate collapses from 74.2 % to 5.5 % when the probe stops asking for a capability and starts naming an organisation**
+
+**What was probed.** The method pass 182 nominated, run deliberately: **23 broadcaster and publisher
+organisations**, frozen in `compose/code/p183-org-axis/preseal.json` **before the first search**, three
+to six per region. **17 resolved**; `gh api search/repositories` returned **602** repositories over the
+top-60-by-stars window of each, against **3,557** repositories those orgs hold in total. ⚠️ **The
+permissive counts below are over the 602 EXAMINED, not the 3,557 held** — the window is a window and
+is priced as one. Six Japanese- and Chinese-token probes added **206** more.
+
+🥇🥇🥇 **Already-held rate, both halves from the same tree (`Trend 883`): 5.5 % on the ORG axis
+(33 of 602) against the 74.2 % pass 182 measured on ranked capability queries, and 93.8 % on its
+ranked batch.** The new-row rate is **94.5 %** where the ranked batch returned **6.25 %** — **15.1×**,
+where `183-P1` sealed 3×. `175-R4` is paid and the number is published in both directions.
+
+⚠️ **`168-R5` honoured: six organisations returned HTTP 422 and are printed by name, not counted as
+zero** — `abcnews-au`, `yle`, `grupoabril`, `caracoltv`, `nprorg`, `cbcradiocanada`. **No org under
+that name is not the same as publishing nothing.** Four more resolved and held nothing permissive and
+new: `nhk` (2 repos), `zdf` (1), `lanacion` (1), `elpais` (0).
+
+### New agent rows — licence READ, never taken from a badge (`Trend 863`, `165-R1`)
+
+| Agent | Repo | Licence (bytes, READ) | ★ | Last push | Region | What it does |
+| --- | --- | --- | --- | --- | --- | --- |
+| infinite-canvas | [basketikun/infinite-canvas](https://github.com/basketikun/infinite-canvas) | ✅ **MIT** — 1,067 B, read (`main/LICENSE`), notice *Copyright (c) 2026 basketikun* | 11,493 | 2026-12-25 | APAC | Infinite-canvas workbench for AI creation: image generation, reference-image editing, video generation, multi-agent orchestration over one board |
+| BiliNote | [JefferyHcool/BiliNote](https://github.com/JefferyHcool/BiliNote) | ✅ **MIT** — 1,072 B, read (`master/LICENSE`), notice *Copyright (c) 2024 Jeffery Huang* ⚠️ body carries **literal `\"` escapes** | 8,006 | 2026-12-18 | APAC | Video → structured notes agent; takes a URL and returns a written note with timestamps |
+| srt-whiteboard-animation | [geeklee/srt-whiteboard-animation](https://github.com/geeklee/srt-whiteboard-animation) | ✅ **MIT** — 1,075 B, read (`main/LICENSE`), notice *Copyright (c) 2026 江哥是老登啊* | 6,281 | 2026-07-27 | APAC | Turns an SRT subtitle file into a streaming handwriting whiteboard animation; mask-region choreography plus continuous ink |
+| cicada | [wquguru/cicada](https://github.com/wquguru/cicada) | ✅ **Apache-2.0** — 11,358 B, read (`main/LICENSE`) ⚠️ **appendix placeholder `[yyyy] [name of copyright owner]` UNFILLED — the file names no holder** | 4,926 | 2026-12-21 | APAC | Real-time subtitles, simultaneous interpretation and AI minutes for any meeting or livestream; Mac, Windows, Linux, Android |
+| AI-Media2Doc | [hanshuaikang/AI-Media2Doc](https://github.com/hanshuaikang/AI-Media2Doc) | ✅ **MIT** — 1,063 B, read (`main/LICENSE`), notice *Copyright (c) 2025 韩数* | 4,134 | 2026-02-05 | APAC | One-click audio/video → social post, knowledge note, mind map or subtitle track, each in a different house style |
+| ChineseSubFinder | [ChineseSubFinder/ChineseSubFinder](https://github.com/ChineseSubFinder/ChineseSubFinder) | ✅ **MIT** — 1,067 B, read (`master/LICENSE`), notice *Copyright (c) 2021 Chin allan* | 3,932 | 2025-01-16 | APAC | Automated subtitle acquisition across five subtitle sources, wired into Emby / Jellyfin / Plex / Sonarr / Radarr |
+| bilive | [timerring/bilive](https://github.com/timerring/bilive) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE`), **at the canonical byte count** ⚠️ placeholder UNFILLED | 3,330 | 2026-04-24 | APAC | Livestream record → auto-slice → danmaku and subtitle render → re-upload, on low-spec hardware; multi-modal models composed |
+| Chenyme-AAVT | [chenyme/Chenyme-AAVT](https://github.com/chenyme/Chenyme-AAVT) | ✅ **MIT** — 1,064 B, read (`main/LICENSE`), notice *Copyright (c) 2023 Chenyme* | 3,143 | 2025-04-07 | APAC | Full-auto AV translation: Whisper for recognition, an LLM for subtitle translation, then mux back to a translated video |
+| video-subtitle-generator | [YaoFANGUK/video-subtitle-generator](https://github.com/YaoFANGUK/video-subtitle-generator) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE`), **at the canonical byte count** ⚠️ placeholder UNFILLED | 1,217 | 2024-02-01 | APAC | Transformer-based subtitle generation to SRT, entirely local — no third-party API |
+| covid19 | [kaz-ogiwara/covid19](https://github.com/kaz-ogiwara/covid19) | ✅ **MIT** — 1,087 B, read (`master/LICENSE`), notice *Copyright (c) 2020 Kazuki OGIWARA / 荻原 和樹* | 1,070 | 2021-01-31 | APAC | 🇯🇵 Data-journalism visual desk built from **MHLW 報道発表資料** (ministry press releases) — one of only **two** genuinely Japanese permissive rows the native-term probes surfaced |
+| VideoSubtitleGenerator | [buxuku/VideoSubtitleGenerator](https://github.com/buxuku/VideoSubtitleGenerator) | ✅ **MIT** — 1,070 B, read (`main/LICENSE`), notice *Copyright (c) 2024&nbsp;&nbsp;Lin Xiaodong* ⚠️ **double space after the year** | 883 | 2025-06-07 | APAC | Batch subtitle generation for local video plus translation into further languages; Windows and macOS |
+| LiberSonora | [LiberSonora/LiberSonora](https://github.com/LiberSonora/LiberSonora) | ✅ **MIT** — 1,068 B, read (`main/LICENSE`), notice *Copyright (c) 2024 LiberSonora* | 477 | 2025-07-30 | APAC | GPU-accelerated audiobook toolkit: subtitle extraction, AI title generation, multilingual translation, batch offline |
+| obs-rtmp-nicolive | [raccy/obs-rtmp-nicolive](https://github.com/raccy/obs-rtmp-nicolive) | ✅ **MIT** — 1,089 B, read (`master/LICENSE`), notice *Copyright (c) 2015 IGARASH Makoto (raccy)* ⚠️ title is **`The MIT License (MIT)`**, not `MIT License` | 56 | 2017-08-26 | APAC | 🇯🇵 OBS Studio plugin for **ニコニコ生放送** — the second of the two genuinely Japanese rows, and the only one that is media infrastructure |
+
+**Thirteen, against a sealed bar of five, and every one by reading the file.** `183-P4`'s agent clause
+is cleared for the first time in three passes — pass 182 missed it at 3 and recorded the miss. **The
+difference is not effort. It is the axis**: ranked capability queries returned rows this KB already
+held; naming an organisation returned rows it did not.
+
+### 🔴 What the thirteen rows are NOT
+
+🔴 **They are not thirteen Japanese rows, and the probe that found them does not localise.** `183-P3`
+sealed native-term probes in Japanese. `字幕`, `放送` and `生成AI` are **Han orthography shared with
+Chinese**, and GitHub's corpus answers them in **simplified Chinese**: bilibili recorders, 小红书
+pipelines, B站 danmaku. Of the eleven rows above that the Japanese probes or the APAC orgs produced,
+**two are attributable to Japan** — `kaz-ogiwara/covid19` and `raccy/obs-rtmp-nicolive`, both read to
+the byte. **A script is not a country.** See `Trend 888`.
+
+🔴 **Nine of the thirteen are one capability.** Subtitling and transcription dominate the APAC
+permissive layer so completely that a thirteen-row harvest reads as one row thirteen times. The
+composition value is in `Pattern 542`, not in the count.
+
+⚠️ **`raccy/obs-rtmp-nicolive` was last pushed 2017-08-26.** It is published because it is the only
+Japanese *broadcast-infrastructure* row the probes reached, and that fact is the finding. **Do not
+cite it as a live dependency.**

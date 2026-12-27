@@ -1,0 +1,1686 @@
+{
+ "字幕": {
+  "status": "200",
+  "total": 10724,
+  "items": [
+   {
+    "slug": "fighting41love/funNLP",
+    "lic": "NOASSERTION",
+    "stars": 85270,
+    "push": "2024-05-10",
+    "branch": "master",
+    "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库"
+   },
+   {
+    "slug": "Dujltqzv/Some-Many-Books",
+    "lic": "NOASSERTION",
+    "stars": 27925,
+    "push": "2026-06-18",
+    "branch": "main",
+    "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　"
+   },
+   {
+    "slug": "zhouxiaoka/autoclip",
+    "lic": "MIT",
+    "stars": 25341,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 A"
+   },
+   {
+    "slug": "immersive-translate/immersive-translate",
+    "lic": "NOASSERTION",
+    "stars": 20232,
+    "push": "2026-12-24",
+    "branch": "main",
+    "desc": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension "
+   },
+   {
+    "slug": "Huanshere/VideoLingo",
+    "lic": "Apache-2.0",
+    "stars": 19839,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle t"
+   },
+   {
+    "slug": "laoma528/awesome-zhuiju-free",
+    "lic": "CC-BY-4.0",
+    "stars": 19483,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。"
+   },
+   {
+    "slug": "WEIFENG2333/VideoCaptioner",
+    "lic": "GPL-3.0",
+    "stars": 16875,
+    "push": "2026-09-12",
+    "branch": "master",
+    "desc": "🎬 卡卡字幕助手 | VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient video subtit"
+   },
+   {
+    "slug": "YaoFANGUK/video-subtitle-remover",
+    "lic": "Apache-2.0",
+    "stars": 14255,
+    "push": "2026-12-04",
+    "branch": "main",
+    "desc": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-"
+   },
+   {
+    "slug": "YaoFANGUK/video-subtitle-extractor",
+    "lic": "Apache-2.0",
+    "stars": 9835,
+    "push": "2026-12-04",
+    "branch": "main",
+    "desc": "视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hards"
+   },
+   {
+    "slug": "NEKOparapa/AiNiee",
+    "lic": "AGPL-3.0",
+    "stars": 6668,
+    "push": "2026-12-23",
+    "branch": "main",
+    "desc": "一款专注于 AI 多模态翻译的工具，一键自动翻译 RPG/SLG 游戏、Epub/TXT 小说、PDF/Word/MD 文档、Srt/Ass/Vtt 字幕，以及漫画图片、音频与视频等内容。"
+   },
+   {
+    "slug": "buxuku/SmartSub",
+    "lic": "MIT",
+    "stars": 6440,
+    "push": "2026-12-23",
+    "branch": "main",
+    "desc": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Fr"
+   },
+   {
+    "slug": "geeklee/srt-whiteboard-animation",
+    "lic": "MIT",
+    "stars": 6281,
+    "push": "2026-07-27",
+    "branch": "main",
+    "desc": "将 SRT 字幕做成暖米黄纸张底的流式笔迹白板手绘动画 skill：mask 分区遮罩编排 + stream 连续笔迹（ink→color）。"
+   },
+   {
+    "slug": "fqscfqj/Y2A-Auto",
+    "lic": "GPL-3.0",
+    "stars": 5682,
+    "push": "2026-12-25",
+    "branch": "main",
+    "desc": "YouTube到AcFun和bilibili自动化搬运工具，支持AI翻译、字幕生成、内容审核、智能监控"
+   },
+   {
+    "slug": "cirosantilli/x86-bare-metal-examples",
+    "lic": "NOASSERTION",
+    "stars": 5502,
+    "push": "2022-07-18",
+    "branch": "master",
+    "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real h"
+   },
+   {
+    "slug": "wxbool/video-srt-windows",
+    "lic": "GPL-2.0",
+    "stars": 5036,
+    "push": "2023-03-10",
+    "branch": "master",
+    "desc": "这是一个可以识别视频语音自动生成字幕SRT文件的开源 Windows-GUI 软件工具。"
+   },
+   {
+    "slug": "wquguru/cicada",
+    "lic": "Apache-2.0",
+    "stars": 4926,
+    "push": "2026-12-21",
+    "branch": "main",
+    "desc": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for "
+   },
+   {
+    "slug": "jianchang512/stt",
+    "lic": "GPL-3.0",
+    "stars": 4867,
+    "push": "2026-01-22",
+    "branch": "main",
+    "desc": "Voice Recognition to Text Tool / 一个离线运行的本地音视频转字幕工具，输出json、srt字幕、纯文字格式"
+   },
+   {
+    "slug": "microshow/RxFFmpeg",
+    "lic": "NOASSERTION",
+    "stars": 4751,
+    "push": "2023-04-11",
+    "branch": "master",
+    "desc": "🔥💥RxFFmpeg 是基于 ( FFmpeg 4.0 + X264 + mp3lame + fdk-aac + opencore-amr + openssl ) 编译的适用于 Android 平台的音视频编辑、视频剪辑的快速处理框架，包含"
+   },
+   {
+    "slug": "lixiaoxiao9888-create/manju-laoli-skill",
+    "lic": "MIT",
+    "stars": 4215,
+    "push": "2026-12-26",
+    "branch": "main",
+    "desc": "漫剧老李 AIGC 短剧全流程工业化 Skill V9.0.0｜动态精简指令编译（≤6000 字零分支）× 9 条烧钱 P0 硬门禁 × Seedance 2.6 / 2.5 / 2.0 全通跑 × 制片级迷你工作台（Range 点播 / "
+   },
+   {
+    "slug": "hanshuaikang/AI-Media2Doc",
+    "lic": "MIT",
+    "stars": 4134,
+    "push": "2026-02-05",
+    "branch": "main",
+    "desc": "一键将音视频转化为小红书/公众号/知识笔记/思维导图/视频字幕等各种风格的文档。"
+   },
+   {
+    "slug": "ChineseSubFinder/ChineseSubFinder",
+    "lic": "MIT",
+    "stars": 3932,
+    "push": "2025-01-16",
+    "branch": "master",
+    "desc": "自动化中文字幕下载。字幕网站支持 shooter、xunlei、arrst、a4k、SubtitleBest 。支持 Emby、Jellyfin、Plex、Sonarr、Radarr、TMM"
+   },
+   {
+    "slug": "Cyletix/CyIME",
+    "lic": "GPL-3.0",
+    "stars": 3663,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android"
+   },
+   {
+    "slug": "cirosantilli/china-dictatorship",
+    "lic": "CC-BY-SA-4.0",
+    "stars": 3428,
+    "push": "2026-02-05",
+    "branch": "master",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 "
+   },
+   {
+    "slug": "timerring/bilive",
+    "lic": "Apache-2.0",
+    "stars": 3330,
+    "push": "2026-04-24",
+    "branch": "main",
+    "desc": "极快的B站直播录制、自动切片、自动渲染弹幕以及字幕并投稿至B站，综合多种模态模型，兼容超低配置机器。Extremely fast live recording, automatic slicing, rendering, uploading"
+   },
+   {
+    "slug": "chenyme/Chenyme-AAVT",
+    "lic": "MIT",
+    "stars": 3143,
+    "push": "2025-04-07",
+    "branch": "main",
+    "desc": "这是一个全自动（音频）视频翻译项目。利用Whisper识别声音，AI大模型翻译字幕，最后合并字幕视频，生成翻译后的视频。"
+   },
+   {
+    "slug": "chengyi-ai/native-subtitle-quote-image",
+    "lic": "MIT",
+    "stars": 3064,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "视频字幕长图 Agent Skill：台词定位、精确取帧、拼图与逐张质检；原生字幕直接取自画面像素，不做 OCR 重绘"
+   },
+   {
+    "slug": "EugeneLiu/translationCSAPP",
+    "lic": "NOASSERTION",
+    "stars": 2819,
+    "push": "2024-05-29",
+    "branch": "master",
+    "desc": "为 CSAPP 视频课程提供字幕，翻译 PPT，Lab。"
+   },
+   {
+    "slug": "LaoMengFlutter/flutter-do",
+    "lic": "Apache-2.0",
+    "stars": 2736,
+    "push": "2023-03-31",
+    "branch": "master",
+    "desc": "包含350多个组件用法、组件继承关系图、40多个 loading 组件，App升级、验证码、弹幕、音乐字幕 4个插件，一个小而全完整的App项目。"
+   },
+   {
+    "slug": "1c7/Translate-Subtitle-File",
+    "lic": "NOASSERTION",
+    "stars": 2644,
+    "push": "2026-12-14",
+    "branch": "master",
+    "desc": "译幕（Zimoo）是字幕翻译工具，支持 .srt / .ass / .vtt 文件，提供网页版和 macOS / Windows 桌面版，可使用 DeepSeek、Gemini、GPT、Claude、Kimi、智谱等 AI 模型，核心卖点（"
+   },
+   {
+    "slug": "X140Yu/Developing_iOS_8_Apps_With_Swift",
+    "lic": "NOASSERTION",
+    "stars": 2627,
+    "push": "2019-12-30",
+    "branch": "master",
+    "desc": "Stanford 公开课，Developing iOS 8 Apps with Swift 字幕翻译"
+   },
+   {
+    "slug": "91270/MeiamSubtitles",
+    "lic": "Apache-2.0",
+    "stars": 2588,
+    "push": "2026-09-17",
+    "branch": "master",
+    "desc": "Emby Server / Jellyfin Server 端字幕插件 ，使用  迅雷影音、 射手网 接口精准匹配视频字幕"
+   },
+   {
+    "slug": "lanyeeee/bilibili-video-downloader",
+    "lic": "MIT",
+    "stars": 2515,
+    "push": "2026-08-25",
+    "branch": "main",
+    "desc": "哔哩哔哩 bilibili B站 视频 下载器，图形界面 + nfo刮削 + 广告标记 + 字幕下载 + 弹幕下载，轻松将视频加入emby等媒体库"
+   },
+   {
+    "slug": "gege-circle/.github",
+    "lic": "NOASSERTION",
+    "stars": 2180,
+    "push": "2025-10-04",
+    "branch": "master",
+    "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for G"
+   },
+   {
+    "slug": "GitHubDaily/ChatGPT-Prompt-Engineering-for-Developers-in-Chinese",
+    "lic": "NOASSERTION",
+    "stars": 2130,
+    "push": "2023-05-08",
+    "branch": "main",
+    "desc": "《面向开发者的 ChatGPT 提示词工程》非官方版中英双语字幕 Unofficial subtitles of \"ChatGPT Prompt Engineering for Developers\""
+   },
+   {
+    "slug": "githubXiaowangzi/NP-Manager",
+    "lic": "NOASSERTION",
+    "stars": 2043,
+    "push": "2026-12-23",
+    "branch": "master",
+    "desc": "NP管理器：Apk控制流混淆；Apk-Dex2C；Res资源混淆；Dex、jar、smali文件的相互转换； Dex、Pdf文件合并； Apk、dex、jar混淆和字符串加密； Apk签名、共存； Res资源混淆； Dex、AXML、ARS"
+   },
+   {
+    "slug": "AimesSoft/NipaPlay-Reload",
+    "lic": "MIT",
+    "stars": 1941,
+    "push": "2026-12-24",
+    "branch": "main",
+    "desc": "NipaPlay-Reload 是一个现代化的跨平台本地视频播放器，支持 Windows、macOS、Linux、Android 和 iOS。集成了弹幕显示、多格式字幕支持、多音频轨道切换，新番查看等功能，支持挂载Emby/Jellyfin"
+   },
+   {
+    "slug": "DangJin/awesome-social-media-downloader",
+    "lic": "MIT",
+    "stars": 1938,
+    "push": "2026-12-06",
+    "branch": "main",
+    "desc": "精选社交媒体下载工具与字幕工具，覆盖 YouTube、B 站、抖音、TikTok 和 Instagram。 Curated social media downloaders and subtitle tools for YouTube, B"
+   },
+   {
+    "slug": "VienLi/CcClip",
+    "lic": "NOASSERTION",
+    "stars": 1859,
+    "push": "2025-02-24",
+    "branch": "master",
+    "desc": "vue and ffmpeg based tool for video clips. 使用vue(vue3) + ffmpeg + wasm 实现纯前端音视频编辑，功能包括：视频剪辑、音频剪辑、音频合成裁剪、音波展示、视频抽帧、gif抽帧、"
+   },
+   {
+    "slug": "xixihhhh/clipforge",
+    "lic": "AGPL-3.0",
+    "stars": 1773,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书"
+   },
+   {
+    "slug": "ciddwd/overlay-translator",
+    "lic": "Apache-2.0",
+    "stars": 1678,
+    "push": "2026-11-30",
+    "branch": "main",
+    "desc": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android re"
+   }
+  ]
+ },
+ "放送": {
+  "status": "200",
+  "total": 1124,
+  "items": [
+   {
+    "slug": "Dujltqzv/Some-Many-Books",
+    "lic": "NOASSERTION",
+    "stars": 27925,
+    "push": "2026-06-18",
+    "branch": "main",
+    "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　"
+   },
+   {
+    "slug": "cirosantilli/x86-bare-metal-examples",
+    "lic": "NOASSERTION",
+    "stars": 5502,
+    "push": "2022-07-18",
+    "branch": "master",
+    "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real h"
+   },
+   {
+    "slug": "easychen/pushdeer",
+    "lic": "NOASSERTION",
+    "stars": 5021,
+    "push": "2026-10-28",
+    "branch": "main",
+    "desc": "开放源码的无App推送服务，iOS14+扫码即用。亦支持快应用/iOS和Mac客户端、Android客户端、自制设备"
+   },
+   {
+    "slug": "BililiveRecorder/BililiveRecorder",
+    "lic": "GPL-3.0",
+    "stars": 4946,
+    "push": "2026-11-24",
+    "branch": "dev",
+    "desc": "录播姬 | mikufans 生放送录制"
+   },
+   {
+    "slug": "bilibili-helper/bilibili-helper-o",
+    "lic": "MPL-2.0",
+    "stars": 3842,
+    "push": "2021-06-11",
+    "branch": "master",
+    "desc": "哔哩哔哩 (bilibili.com) 辅助工具，可以替换播放器、推送通知并进行一些快捷操作"
+   },
+   {
+    "slug": "cirosantilli/china-dictatorship",
+    "lic": "CC-BY-SA-4.0",
+    "stars": 3428,
+    "push": "2026-02-05",
+    "branch": "master",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 "
+   },
+   {
+    "slug": "gege-circle/.github",
+    "lic": "NOASSERTION",
+    "stars": 2180,
+    "push": "2025-10-04",
+    "branch": "master",
+    "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for G"
+   },
+   {
+    "slug": "why2lyj/youxiang-Itchat",
+    "lic": "NOASSERTION",
+    "stars": 1421,
+    "push": "2026-07-21",
+    "branch": "master",
+    "desc": "无视微信Web无法登录问题。获取淘宝优惠券、京东优惠券、拼多多（多多客）优惠券、苏宁易购优惠券、唯品会优惠券，通过接入淘宝联盟、京东联盟、拼多多（多多进宝）、苏宁联盟（苏宁推客）、唯品会及其对应的开放平台，获取优惠商品图片和对应商品信息，利"
+   },
+   {
+    "slug": "EasyDarwin/EasyPusher",
+    "lic": "NOASSERTION",
+    "stars": 814,
+    "push": "2019-07-01",
+    "branch": "master",
+    "desc": "免费组件：简单、高效、稳定、免费的一款标准RTSP/RTP协议直播推送库，支持将H.264/H.265/G.711/G.726/AAC等音视频数据推送到RTSP流媒体服务器（例如EasyDarwin）进行低延时直播或者视频通信，支持Wind"
+   },
+   {
+    "slug": "xuexiangjys/XPush",
+    "lic": "Apache-2.0",
+    "stars": 773,
+    "push": "2023-12-15",
+    "branch": "master",
+    "desc": "🚀一个轻量级、可插拔的Android消息推送框架。一键集成推送（极光推送、友盟推送、信鸽推送、华为、小米推送等），提供有效的保活机制，支持推送的拓展，充分解耦推送和业务逻辑，解放你的双手！"
+   },
+   {
+    "slug": "zhongmiao0706/NumberOne-MM",
+    "lic": "NOASSERTION",
+    "stars": 754,
+    "push": "2017-08-02",
+    "branch": "master",
+    "desc": "Java SSM 商户管理系统 客户管理 库存管理 销售报表 项目源码 本商品卖的是源码，合适的地方直接拿来使用，不合适的根据自己的需求二次开发 系统介绍： 1.系统采用主流的 SSM 框架 jsp JSTL bootstrap html5"
+   },
+   {
+    "slug": "pxvr-official/1",
+    "lic": "NOASSERTION",
+    "stars": 598,
+    "push": "2021-03-15",
+    "branch": "main",
+    "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラ"
+   },
+   {
+    "slug": "lovezzzxxx/liverecord",
+    "lic": "GPL-3.0",
+    "stars": 570,
+    "push": "2022-09-14",
+    "branch": "master",
+    "desc": "自动录播并自动备份，支持youtube频道、twitcast频道、twitch频道、openrec频道、niconico生放送、niconico社区、niconico频道、mirrativ频道、reality频道、17live频道、bili"
+   },
+   {
+    "slug": "Soufaker/laoyue",
+    "lic": "NOASSERTION",
+    "stars": 556,
+    "push": "2024-01-31",
+    "branch": "main",
+    "desc": "自动化监控赏金项目-定期收集资产,漏洞进行推送(现在可以稳定收菜,有问题issues我)-关注-夜安团队SEC-加我微信进群可下载最新自动化版本,git目前不会更新了,群里目前版本1.3.1,项目优化了非常多,功能也加入了非常多,建议进群("
+   },
+   {
+    "slug": "apades/dmMiniPlayer",
+    "lic": "NOASSERTION",
+    "stars": 431,
+    "push": "2026-12-24",
+    "branch": "main",
+    "desc": "Enhanced picture in picture video player, support subtitle, danmaku etc web extension. 增强版画中画播放器，可以播放、发送弹幕，支持字幕，键盘控制进度等功"
+   },
+   {
+    "slug": "zyzsdy/biliroku",
+    "lic": "GPL-3.0",
+    "stars": 421,
+    "push": "2022-06-22",
+    "branch": "master",
+    "desc": "bilibili 生放送（直播）录制"
+   },
+   {
+    "slug": "cirosantilli/china-dictatroship-7",
+    "lic": "CC-BY-SA-4.0",
+    "stars": 403,
+    "push": "2026-02-05",
+    "branch": "master",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别"
+   },
+   {
+    "slug": "westnestling/N95-watcher",
+    "lic": "MIT",
+    "stars": 367,
+    "push": "2023-05-22",
+    "branch": "master",
+    "desc": "🤖️监控口罩存货，包含京东、天猫、苏宁等商城，也可监控消毒液、护目镜等物资的放货信息，并推送到微信提醒。目前有🏷️天猫淘宝秒杀自动下单、🏷️京东秒杀自动下单功能。可用于普通商品秒杀。抗击疫情！中国加油🇨🇳！"
+   },
+   {
+    "slug": "cirosantilli/cirosantilli",
+    "lic": "NOASSERTION",
+    "stars": 343,
+    "push": "2026-09-22",
+    "branch": "master",
+    "desc": "小粉红小朋友们，新issue 在这儿开： https://github.com/cirosantilli/china-dictatorship/issues # 21世纪新政宣言（2020年4月5曰笫四次修改稿)（2020年6月19曰第七次"
+   },
+   {
+    "slug": "esterTion/AcFun-HTML5-Player",
+    "lic": "NOASSERTION",
+    "stars": 329,
+    "push": "2021-12-08",
+    "branch": "master",
+    "desc": "一个装B播放器，送给缺B乐的各位"
+   },
+   {
+    "slug": "kuaidi100-api/java-demo",
+    "lic": "NOASSERTION",
+    "stars": 283,
+    "push": "2026-11-13",
+    "branch": "master",
+    "desc": "快递100API-Java快递查询接口主要应用在电商商城、ERP系统商、WMS系统商、独立站电商卖家、银行等企业。本Java快递查询接口目录提供：快递单号查询API接口、快递电子面单接口、寄快递接口、同城配送接口、快递地图跟踪接口等Java"
+   },
+   {
+    "slug": "aide-family/moon",
+    "lic": "NOASSERTION",
+    "stars": 253,
+    "push": "2026-11-22",
+    "branch": "main",
+    "desc": " aide-family 自建的运维平台，面向需要在自有环境里运行告警与值班流程的团队。它把数据源查询、告警规则评测、通知投递和 OnCall 值班放在同一条链路上，配置、事件与投递结果都保存在自己控制的 PostgreSQL 里。四个进程"
+   },
+   {
+    "slug": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
+    "lic": "CC-BY-SA-4.0",
+    "stars": 226,
+    "push": "2026-02-05",
+    "branch": "master",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别"
+   },
+   {
+    "slug": "panbinibn/OpenPacketFix_",
+    "lic": "MIT",
+    "stars": 218,
+    "push": "2022-08-12",
+    "branch": "main",
+    "desc": "大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小"
+   },
+   {
+    "slug": "fnet123/clover",
+    "lic": "NOASSERTION",
+    "stars": 197,
+    "push": "2015-04-15",
+    "branch": "master",
+    "desc": "clover 1、开发server和client端 定时向zk集群发送心跳数据包，利用Java自带的timer程序实现该功能 2、开发整天的monitor程序，用来定时向zk中获取server和client端的心跳数据信息，如果超过指定时间"
+   },
+   {
+    "slug": "sysgiven/AI-XiaoPi",
+    "lic": "MIT",
+    "stars": 186,
+    "push": "2026-08-02",
+    "branch": "main",
+    "desc": "小皮AI直播机器人 硬件+私有服务器解决方案 (XiaoPi)是一个将直播弹幕与AI硬件语音交互结合的解决方案。它能够：  - 📺 实时接收直播间弹幕消息 - 🤖 使用大语言模型(LLM)生成智能回复 - 🔊 将回复转换为语音(TTS) -"
+   },
+   {
+    "slug": "atcoder/live_library",
+    "lic": "NOASSERTION",
+    "stars": 149,
+    "push": "2025-05-24",
+    "branch": "master",
+    "desc": "解説放送で作ったライブラリ集です。コメントに該当放送へのURLを貼ります。"
+   },
+   {
+    "slug": "HouBin506/SocketPushClient",
+    "lic": "NOASSERTION",
+    "stars": 147,
+    "push": "2017-03-29",
+    "branch": "master",
+    "desc": "最近项目中要求做推送，基于内网的。由于工期不是很紧，需求不是很严格，所以放弃了使用三方的推送框架，基于Socket自己写了消息推送功能（服务端+android端）。服务器端使用java，客户端使用Android。本人是做Android开发的"
+   },
+   {
+    "slug": "gameclamp/115fullspeed",
+    "lic": "NOASSERTION",
+    "stars": 145,
+    "push": "2021-05-01",
+    "branch": "master",
+    "desc": "115.com(115网盘)批量获取下载地址;调用本地播放器(potplayer)播放原画视频和音乐;调用aria2c下载，小文件优先发送，大文件按文件名排序发送。"
+   },
+   {
+    "slug": "zpc1314521/PCL2",
+    "lic": "MIT",
+    "stars": 145,
+    "push": "2022-08-12",
+    "branch": "main",
+    "desc": "[stays mad] 反PCL宣传库。Anti PCL propaganda. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是"
+   },
+   {
+    "slug": "monoradio102/myradio",
+    "lic": "NOASSERTION",
+    "stars": 114,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "キャラクターが毎朝ニュースを読む放送局を、GitHub のリポジトリ 1 つで。お手本の局：ものラジオ"
+   },
+   {
+    "slug": "hubing8658/UPnP-DLNA-Demo",
+    "lic": "NOASSERTION",
+    "stars": 111,
+    "push": "2017-11-18",
+    "branch": "master",
+    "desc": "一个实现了大部分DLNA功能的DEMO，基于cling库，实现了1扫描UPnP设备、浏览查看DMS上的媒体(音乐、视频、图片)、将浏览的媒体媒体资源推送至支持的DLNA设备上播放(如：Windows Media Play)、控制DLNA设备"
+   },
+   {
+    "slug": "Pybsama/Caochaoxing",
+    "lic": "AGPL-3.0",
+    "stars": 105,
+    "push": "2026-12-04",
+    "branch": "main",
+    "desc": "伪造学习通全形式伪造签到与签退😗支持给其他用户扫码代签！兼容自定义位置、动态二维码、选择相册照片签到，以及验证码与人脸识别功能。支持学习通自动刷课程，自动扫描待刷课、自动播放、自动发送合法播放心跳、防休眠🤔。"
+   },
+   {
+    "slug": "fshmjl/RChat",
+    "lic": "NOASSERTION",
+    "stars": 96,
+    "push": "2018-09-12",
+    "branch": "master",
+    "desc": "iOS OC语言原生开发的IM模块，用于项目中需要原生开发IM的情况，具备发送文字、表情、语音、图片、视频等完整功能，包含图片预览视频播放等功能，此项目将会长期更新如有问题可以提出，我的邮箱：fshmjl@aliyun.com，我将尽快解决"
+   },
+   {
+    "slug": "zaohmeing/21-",
+    "lic": "NOASSERTION",
+    "stars": 89,
+    "push": "2021-03-07",
+    "branch": "master",
+    "desc": "召赫名推荐：“21世纪新政宣言”和“三朝罪恶元凶王沪宁” ----推崇一篇见解温和奇特不左不右极罕见难得而又解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和参考：       "
+   },
+   {
+    "slug": "cymheart/3DMahjong",
+    "lic": "GPL-3.0",
+    "stars": 84,
+    "push": "2022-09-16",
+    "branch": "master",
+    "desc": "这个项目是使用unity开发的3d麻将棋牌游戏，参考腾讯的欢乐麻将手游制作。 目前开发的是游戏前端，对游戏采取了抽象，包括 麻将机的抽象，各种打牌动作的解耦，使得在麻将机上的打牌 摸牌， 整理牌，等动作，都分离解耦，和具体的麻将规则不相关，"
+   },
+   {
+    "slug": "freevolunteer/hangqing",
+    "lic": "NOASSERTION",
+    "stars": 71,
+    "push": "2024-05-11",
+    "branch": "main",
+    "desc": "A股实时行情接口订阅工具，支持股票/可转债level2/level2数据，不限订阅数，主动推送，支持回放，支持记录行情到文件。"
+   },
+   {
+    "slug": "ciyahu/wemate",
+    "lic": "NOASSERTION",
+    "stars": 71,
+    "push": "2026-08-23",
+    "branch": "main",
+    "desc": "WeMate — 基于 TeslaMate 的 Tesla 车辆智能助手。全本地部署，数据自主掌控。通过微信实时推送车辆状态变化，提供 3D车辆可视化、行程能耗分析、充电监控、轨迹回放、驾驶评分、围栏报警、每日/周报等功能。支持内网穿透与 "
+   },
+   {
+    "slug": "caozichuan/TianChi_loadDefault",
+    "lic": "NOASSERTION",
+    "stars": 58,
+    "push": "2020-12-22",
+    "branch": "main",
+    "desc": "大家好，我是coggle开源小组成员 庐州小火锅，这篇文章将会介绍天池学习赛贷款违约预测的TOP6单模方案（具体介绍见我的csdn：），现附上比赛链接天池学习赛贷款违约预测.https://tianchi.aliyun.com/compet"
+   },
+   {
+    "slug": "raccy/obs-rtmp-nicolive",
+    "lic": "MIT",
+    "stars": 56,
+    "push": "2017-08-26",
+    "branch": "master",
+    "desc": "ニコニコ生放送用 OBS Studio プラグイン"
+   }
+  ]
+ },
+ "生成AI": {
+  "status": "200",
+  "total": 25962,
+  "items": [
+   {
+    "slug": "harry0703/MoneyPrinterTurbo",
+    "lic": "MIT",
+    "stars": 150980,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow."
+   },
+   {
+    "slug": "fighting41love/funNLP",
+    "lic": "NOASSERTION",
+    "stars": 85270,
+    "push": "2024-05-10",
+    "branch": "master",
+    "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库"
+   },
+   {
+    "slug": "byoungd/up",
+    "lic": "NOASSERTION",
+    "stars": 71702,
+    "push": "2026-12-15",
+    "branch": "main",
+    "desc": "人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。"
+   },
+   {
+    "slug": "jeecgboot/JeecgBoot",
+    "lic": "Apache-2.0",
+    "stars": 48881,
+    "push": "2026-12-02",
+    "branch": "main",
+    "desc": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限"
+   },
+   {
+    "slug": "Dujltqzv/Some-Many-Books",
+    "lic": "NOASSERTION",
+    "stars": 27925,
+    "push": "2026-06-18",
+    "branch": "main",
+    "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　"
+   },
+   {
+    "slug": "op7418/Humanizer-zh",
+    "lic": "MIT",
+    "stars": 25682,
+    "push": "2026-09-23",
+    "branch": "main",
+    "desc": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。"
+   },
+   {
+    "slug": "HBAI-Ltd/Toonflow-app",
+    "lic": "MIT",
+    "stars": 25344,
+    "push": "2026-12-19",
+    "branch": "master",
+    "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Ope"
+   },
+   {
+    "slug": "zhouxiaoka/autoclip",
+    "lic": "MIT",
+    "stars": 25341,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 A"
+   },
+   {
+    "slug": "flipped-aurora/gin-vue-admin",
+    "lic": "Apache-2.0",
+    "stars": 25192,
+    "push": "2026-12-26",
+    "branch": "main",
+    "desc": "🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登录拦截、资源权限、上传"
+   },
+   {
+    "slug": "JuneYaooo/rea-video",
+    "lic": "Apache-2.0",
+    "stars": 22140,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VI"
+   },
+   {
+    "slug": "chatfire-AI/huobao-drama",
+    "lic": "NOASSERTION",
+    "stars": 18675,
+    "push": "2026-12-18",
+    "branch": "master",
+    "desc": "🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》  Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sente"
+   },
+   {
+    "slug": "Anionex/banana-slides",
+    "lic": "AGPL-3.0",
+    "stars": 16280,
+    "push": "2026-12-26",
+    "branch": "main",
+    "desc": "一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides gen"
+   },
+   {
+    "slug": "YaoFANGUK/video-subtitle-remover",
+    "lic": "Apache-2.0",
+    "stars": 14255,
+    "push": "2026-12-04",
+    "branch": "main",
+    "desc": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-"
+   },
+   {
+    "slug": "basketikun/infinite-canvas",
+    "lic": "MIT",
+    "stars": 11493,
+    "push": "2026-12-25",
+    "branch": "main",
+    "desc": "面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgp"
+   },
+   {
+    "slug": "zenstory-ai/oh-story",
+    "lic": "MIT",
+    "stars": 9937,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels"
+   },
+   {
+    "slug": "WangRongsheng/awesome-LLM-resources",
+    "lic": "Apache-2.0",
+    "stars": 9229,
+    "push": "2026-12-12",
+    "branch": "main",
+    "desc": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resourc"
+   },
+   {
+    "slug": "jeecgboot/jimureport",
+    "lic": "GPL-3.0",
+    "stars": 8670,
+    "push": "2026-12-25",
+    "branch": "master",
+    "desc": "Free, open-source reporting & BI tool. Excel-like online report designer, dashboards, big screens, pixel-perfect printin"
+   },
+   {
+    "slug": "JefferyHcool/BiliNote",
+    "lic": "MIT",
+    "stars": 8006,
+    "push": "2026-12-18",
+    "branch": "master",
+    "desc": "AI 视频笔记生成工具 让 AI 为你的视频做笔记"
+   },
+   {
+    "slug": "Forget-C/Jellyfish",
+    "lic": "Apache-2.0",
+    "stars": 7797,
+    "push": "2026-12-24",
+    "branch": "main",
+    "desc": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation."
+   },
+   {
+    "slug": "lintsinghua/DeepAudit",
+    "lic": "AGPL-3.0",
+    "stars": 7492,
+    "push": "2026-12-26",
+    "branch": "master",
+    "desc": "DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。小白一键部署运行，自主协作审计 + 自动化沙箱 PoC 验证。支持 Ollama 私有部署 ，一键生成报告。支持中转站。​让安全不再昂贵，让审计不再复杂。Your AI h"
+   },
+   {
+    "slug": "ddean2009/MoneyPrinterPlus",
+    "lic": "GPL-3.0",
+    "stars": 7485,
+    "push": "2025-03-07",
+    "branch": "main",
+    "desc": "AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小红书,视频号上,赚钱从来没有这么容易过! 支持本地语音模型chatTTS,fasterwhisper,GPTSoVITS,支持云语音：Azure,阿里云,腾讯云。"
+   },
+   {
+    "slug": "larashero3-dotcom/lieflat-charts",
+    "lic": "NOASSERTION",
+    "stars": 7272,
+    "push": "2026-11-12",
+    "branch": "main",
+    "desc": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将"
+   },
+   {
+    "slug": "latentcat/qrbtf",
+    "lic": "GPL-3.0",
+    "stars": 7057,
+    "push": "2026-11-25",
+    "branch": "main",
+    "desc": "AI & parametric QR code generator. AI & 参数化二维码生成器。https://qrbtf.com"
+   },
+   {
+    "slug": "PenglongHuang/chinese-novelist-skill",
+    "lic": "MIT",
+    "stars": 6764,
+    "push": "2026-12-27",
+    "branch": "master",
+    "desc": "🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI nove"
+   },
+   {
+    "slug": "YILING0013/AI_NovelGenerator",
+    "lic": "AGPL-3.0",
+    "stars": 6729,
+    "push": "2026-11-05",
+    "branch": "main",
+    "desc": "使用ai生成多章节的长篇小说，自动衔接上下文、伏笔"
+   },
+   {
+    "slug": "YILS-LIN/short-video-factory",
+    "lic": "AGPL-3.0",
+    "stars": 6557,
+    "push": "2026-12-25",
+    "branch": "main",
+    "desc": "一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batc"
+   },
+   {
+    "slug": "zenstory-ai/drama-skills",
+    "lic": "MIT",
+    "stars": 6322,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion c"
+   },
+   {
+    "slug": "phodal/understand-prompt",
+    "lic": "NOASSERTION",
+    "stars": 5753,
+    "push": "2023-03-11",
+    "branch": "master",
+    "desc": "【🔞🔞🔞 内含不适合未成年人阅读的图片】基于我擅长的编程、绘画、写作展开的 AI 探索和总结：StableDiffusion 是一种强大的图像生成模型，能够通过对一张图片进行演化来生成新的图片。ChatGPT 是一个基于 Transform"
+   },
+   {
+    "slug": "fqscfqj/Y2A-Auto",
+    "lic": "GPL-3.0",
+    "stars": 5682,
+    "push": "2026-12-25",
+    "branch": "main",
+    "desc": "YouTube到AcFun和bilibili自动化搬运工具，支持AI翻译、字幕生成、内容审核、智能监控"
+   },
+   {
+    "slug": "rachelos/we-mp-rss",
+    "lic": "NOASSERTION",
+    "stars": 5454,
+    "push": "2026-12-23",
+    "branch": "main",
+    "desc": "✨符合阅读习惯的微信公众号助手、微信公众号转MarkDown、微信公众号转PDF、定时更新订阅公众号文章、生成微信公众号RSS订阅源、导出微信公众号订阅源、支持微信公众号Webhook/微信公众号API/AI Agent接入微信公众号微信公"
+   },
+   {
+    "slug": "HugoBlox/hugo-theme-academic-cv",
+    "lic": "MIT",
+    "stars": 5104,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "🎓 Academic portfolio that boosts citations. AI generates pages, you own as Markdown. BibTeX auto-import, Jupyter, LaTeX,"
+   },
+   {
+    "slug": "palxiao/poster-design",
+    "lic": "AGPL-3.0",
+    "stars": 5090,
+    "push": "2026-12-19",
+    "branch": "main",
+    "desc": "迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various s"
+   },
+   {
+    "slug": "MemeCalculate/moyin-creator",
+    "lic": "AGPL-3.0",
+    "stars": 4945,
+    "push": "2026-12-02",
+    "branch": "main",
+    "desc": "AI 影视生产级工具 | 支持 Seedance 2.5| 剧本到成片全流程批量化 | AI-powered film production tool with Seedance 2.5 support"
+   },
+   {
+    "slug": "Hoper-J/AI-Guide-and-Demos-zh_CN",
+    "lic": "MIT",
+    "stars": 4903,
+    "push": "2026-12-22",
+    "branch": "master",
+    "desc": "这是一份入门AI/LLM大模型的逐步指南，包含教程和演示代码，带你从API走进本地大模型部署和微调，代码文件会提供Kaggle或Colab在线版本，即便没有显卡也可以进行学习。项目中还开设了一个小型的代码游乐场🎡，你可以尝试在里面实验一些有"
+   },
+   {
+    "slug": "ruc-datalab/DeepAnalyze",
+    "lic": "MIT",
+    "stars": 4897,
+    "push": "2026-11-02",
+    "branch": "main",
+    "desc": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！"
+   },
+   {
+    "slug": "isjiamu/gzh-design-skill",
+    "lic": "NOASSERTION",
+    "stars": 4701,
+    "push": "2026-10-21",
+    "branch": "main",
+    "desc": "把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeC"
+   },
+   {
+    "slug": "CookSleep/gpt_image_playground",
+    "lic": "MIT",
+    "stars": 4296,
+    "push": "2026-12-25",
+    "branch": "main",
+    "desc": "GPT Image Playground — 支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 的图片生成与编辑工具，提供 Web 与 Windows 端，支持自定义供应商、画板标注、遮罩编辑"
+   },
+   {
+    "slug": "Hacker233/resume-design",
+    "lic": "MIT",
+    "stars": 4166,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "猫步简历 – 一款开源免费的简历制作神器，支持导出超高清PDF、图片、源码级JSON数据、Markdown格式等，AI简历生成、AI润色、AI语种翻译等。提供海量在线制作模版、主题任意切换、高度定制化的简历模块。使用猫步简历，您可以制作出一"
+   },
+   {
+    "slug": "Netw0rkNoob/VulnClaw",
+    "lic": "MIT",
+    "stars": 4125,
+    "push": "2026-10-30",
+    "branch": "main",
+    "desc": "基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「信息收集 → 漏洞发现 → 漏洞利用 → 报告生成」全流程。"
+   },
+   {
+    "slug": "BlinkDL/AI-Writer",
+    "lic": "Apache-2.0",
+    "stars": 3954,
+    "push": "2025-05-15",
+    "branch": "main",
+    "desc": "AI 写小说，生成玄幻和言情网文等等。中文预训练生成模型。采用我的 RWKV 模型，类似 GPT-2 。AI写作。RWKV for Chinese novel generation."
+   }
+  ]
+ },
+ "報道": {
+  "status": "200",
+  "total": 302,
+  "items": [
+   {
+    "slug": "Dujltqzv/Some-Many-Books",
+    "lic": "NOASSERTION",
+    "stars": 27925,
+    "push": "2026-06-18",
+    "branch": "main",
+    "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　"
+   },
+   {
+    "slug": "kaz-ogiwara/covid19",
+    "lic": "MIT",
+    "stars": 1070,
+    "push": "2021-01-31",
+    "branch": "master",
+    "desc": "新型コロナウイルス感染症（COVID-19）の国内における状況を厚生労働省の報道発表資料からビジュアルにまとめた。"
+   },
+   {
+    "slug": "zhaohmng-outlook-com/21-",
+    "lic": "NOASSERTION",
+    "stars": 47,
+    "push": "2019-08-23",
+    "branch": "master",
+    "desc": "“21世纪新政宣言”和“三朝罪恶元凶王沪宁”  ----推崇一篇见解温和奇特不左不右极罕见难得解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和参考：   21世纪新政宣言【让香"
+   },
+   {
+    "slug": "notoriouslab/personal-cfo",
+    "lic": "MIT",
+    "stars": 15,
+    "push": "2026-04-02",
+    "branch": "main",
+    "desc": "personal-cfo , Reference implementation — 展示非專業投資人如何用確定性運算做退休軌道監控。銀行帳單進，財務報表出，資料留在本地。Fork 後依照你的情況改 config.yaml 就能用。"
+   },
+   {
+    "slug": "gsi-cyberjapan/experimental_rdcl",
+    "lic": "NOASSERTION",
+    "stars": 10,
+    "push": "2017-08-17",
+    "branch": "master",
+    "desc": "地図情報（道路中心線）のベクトルタイル提供実験"
+   },
+   {
+    "slug": "uedayou/jrslod-geojson-downloader",
+    "lic": "MIT",
+    "stars": 8,
+    "push": "2026-11-24",
+    "branch": "master",
+    "desc": "鉄道駅LODから鉄道路線・駅の位置情報をGeoJSONに変換してブラウザからダウンロードできるVue製Webアプリ"
+   },
+   {
+    "slug": "hghkiiy121/Shang-Chi-and-the-Legend-of-the-Ten-Rings",
+    "lic": "NOASSERTION",
+    "stars": 6,
+    "push": "2021-09-12",
+    "branch": "master",
+    "desc": "尚气与十环传奇：毁灭 完整版, 尚气与十环传奇：毁灭 线上, 尚气与十环传奇：毁灭 下载, 尚气与十环传奇：毁灭 Shang-Chi and the Legend of the Ten Rings电影完整版, 尚气与十环传奇：毁灭 小说完整"
+   },
+   {
+    "slug": "tomo0611/train-monitor",
+    "lic": "NOASSERTION",
+    "stars": 5,
+    "push": "2024-04-06",
+    "branch": "main",
+    "desc": "鉄道会社間の壁を越えて運行情報を確認できるようにするアプリケーション"
+   },
+   {
+    "slug": "utubo/nostr-bot-traininfo",
+    "lic": "NOASSERTION",
+    "stars": 5,
+    "push": "2024-10-03",
+    "branch": "main",
+    "desc": "🚃NHK鉄道運行情報を10分毎に確認し変化があったらポストするnostrのbotです(非公式)"
+   },
+   {
+    "slug": "bingxyz/tg-earthquake-warning",
+    "lic": "NOASSERTION",
+    "stars": 4,
+    "push": "2023-12-14",
+    "branch": "master",
+    "desc": "telegram 台灣地震報告廣播頻道"
+   },
+   {
+    "slug": "workHMZ/tokyo-transit-monitor",
+    "lic": "MIT",
+    "stars": 4,
+    "push": "2026-12-06",
+    "branch": "main",
+    "desc": "Tokyo train delay monitor with GitHub Pages dashboard and Synology Chat notifications |Yahoo!路線情報から東京圏の鉄道運行情報をリアルタイムで取得す"
+   },
+   {
+    "slug": "jiangchuen21/-2020-HD-4K",
+    "lic": "NOASSERTION",
+    "stars": 4,
+    "push": "2020-10-07",
+    "branch": "main",
+    "desc": "金刚川 / Jingang Chuan / 2020 / 完整版本  立即观看 🎬▶ https://v.ht/K8nX  金刚川的剧情简介 · · · · · · 　　1953年，抗美援朝战争进入最终阶段，志愿军在金城发动最后一场大型战役"
+   },
+   {
+    "slug": "kaz-ogiwara/digital-journalism-showcase",
+    "lic": "NOASSERTION",
+    "stars": 3,
+    "push": "2026-12-21",
+    "branch": "main",
+    "desc": "デジタル報道カタログ"
+   },
+   {
+    "slug": "mima3/railway_location",
+    "lic": "NOASSERTION",
+    "stars": 3,
+    "push": "2015-01-12",
+    "branch": "master",
+    "desc": "鉄道路線情報"
+   },
+   {
+    "slug": "segishunsuke/extract-river-channel-shape",
+    "lic": "MIT",
+    "stars": 3,
+    "push": "2026-04-30",
+    "branch": "main",
+    "desc": "日本の数値標高モデルと国土数値情報の河川データから，氾濫解析用の河道縦横断データを自動抽出するプログラムを公開しています．"
+   },
+   {
+    "slug": "94AI/taiwan-gmail-organizer",
+    "lic": "MIT",
+    "stars": 3,
+    "push": "2026-10-12",
+    "branch": "main",
+    "desc": "珍惜生命，遠離廣告信｜給台灣人的 Gmail 收件匣清道夫。廣告進垃圾桶，重要信留下；分類、封存與整理報告一次處理。Codex Skill／MIT 開源。"
+   },
+   {
+    "slug": "kishida-devil/jp-payroll-mcp",
+    "lic": "MIT",
+    "stars": 3,
+    "push": "2026-09-03",
+    "branch": "main",
+    "desc": "日本の給与計算・社会保険・労務のAPIとMCPサーバー。47都道府県の保険料率、源泉所得税、標準報酬月額の決定と改定、割増賃金、年次有給休暇、最低賃金を計算し、根拠の条文または通達を返します。Japanese payroll, social"
+   },
+   {
+    "slug": "WayneMoore1006/Gemini-BB-Telegram-Bot",
+    "lic": "MIT",
+    "stars": 3,
+    "push": "2026-04-18",
+    "branch": "main",
+    "desc": "一個由 AI 驅動的量化交易機器人，整合 Binance 市場數據與 Gemini API，用於分析價格趨勢並生成交易訊號，並結合先前寫出的 bb-breakout-trading-bot-strategy 專案中的 BB Breakout"
+   },
+   {
+    "slug": "shiwaku/ksj-route-search-api-legacy",
+    "lic": "MIT",
+    "stars": 2,
+    "push": "2026-09-06",
+    "branch": "main",
+    "desc": "国土数値情報 道路データに基づく経路探索・到達圏 API（FastAPI + scipy Dijkstra、PMTiles ビューワー付き）"
+   },
+   {
+    "slug": "shiwaku/ksj-timeslice-reachability",
+    "lic": "MIT",
+    "stars": 2,
+    "push": "2026-08-05",
+    "branch": "main",
+    "desc": "移動実績（A→B・T分）から立ち寄り可能エリアを125mメッシュで推定する時刻スライス型到達圏分析ツール（国土数値情報 道路データ使用）"
+   },
+   {
+    "slug": "AppleDaily-Backup/AppleDaily-Telegram-Backup",
+    "lic": "MIT",
+    "stars": 1,
+    "push": "2021-06-27",
+    "branch": "main",
+    "desc": "《蘋果日報》Telegram頻道備份"
+   },
+   {
+    "slug": "koukita/japan_Road",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2026-04-02",
+    "branch": "main",
+    "desc": "国土数値情報の道路データを編集"
+   },
+   {
+    "slug": "lafleurblanche/hiiragi-nestjs-restapi",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2025-12-16",
+    "branch": "main",
+    "desc": "柊交通鉄道部駅名情報取得API"
+   },
+   {
+    "slug": "lafleurblanche/hiiragi-db-setup",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2022-12-14",
+    "branch": "main",
+    "desc": "柊交通鉄道部駅名情報テーブル作成用"
+   },
+   {
+    "slug": "hato52/linebot",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2022-12-10",
+    "branch": "master",
+    "desc": "蕨王国のための鉄道遅延情報bot"
+   },
+   {
+    "slug": "lafleurblanche/hiiragi-frontend",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2025-12-16",
+    "branch": "main",
+    "desc": "柊交通鉄道部駅名情報表示画面"
+   },
+   {
+    "slug": "kimuray/prefecture_collect",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2017-12-01",
+    "branch": "master",
+    "desc": "RESAS APIから都道府県情報を取得する"
+   },
+   {
+    "slug": "gsi-cyberjapan/experimental_railcl",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2017-08-17",
+    "branch": "master",
+    "desc": "地図情報（鉄道中心線）のベクトルタイル提供実験 "
+   },
+   {
+    "slug": "pfunami/Arrival_information_of_large_military_vessels",
+    "lic": "MIT",
+    "stars": 1,
+    "push": "2022-01-17",
+    "branch": "master",
+    "desc": "大型官船の浦賀水道航路通過情報自動取得プログラム"
+   },
+   {
+    "slug": "trz47/rail2kml",
+    "lic": "MIT",
+    "stars": 1,
+    "push": "2024-03-20",
+    "branch": "main",
+    "desc": "国土数値情報の鉄道線形データをKMLファイルで出力するプログラム。"
+   },
+   {
+    "slug": "ffxiv-tc-port/LatihasChocobo",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2026-12-26",
+    "branch": "tc-7.30",
+    "desc": "陸行鳥競賽自動化：自動報名、操作跑完賽事並使用道具與技能，逐場學習賽道。"
+   },
+   {
+    "slug": "underMHz/pico-earthquake-mon",
+    "lic": "MIT",
+    "stars": 1,
+    "push": "2024-04-21",
+    "branch": "main",
+    "desc": "Raspberry Pi Pico WとP2P地震情報（WebSocket）を使って「地震情報と揺れた都道府県」をOLEDとLEDで表示するインフォメーションモニタ"
+   },
+   {
+    "slug": "xtetsuji/p5-App-HokkaidoOkuyami",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2019-10-09",
+    "branch": "master",
+    "desc": "北海道お悔やみ情報を取得してタブ区切りテキストとして出力"
+   },
+   {
+    "slug": "ckhotgav/YouTube-auto-knowledge",
+    "lic": "MIT",
+    "stars": 1,
+    "push": "2026-06-09",
+    "branch": "master",
+    "desc": "📚 自動掃描 YouTube 頻道 → NotebookLM 分析 → 繁體中文報告 + 簡報 + 錄音 + 影片 + 資訊圖表  讓 AI Agent 幫你自動整理 YouTube 知識！"
+   },
+   {
+    "slug": "HiroItozzz/trail-condition-portal",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2026-12-19",
+    "branch": "main",
+    "desc": "登山道の危険情報を公的機関から自動収集・統合表示するWebサービス"
+   },
+   {
+    "slug": "naoki-ah4/railwayinfo-on-discord",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2020-05-31",
+    "branch": "master",
+    "desc": "鉄道運行情報bot(https://github.com/aho4ahoaho/railway-info-bot )をDiscordにGoで移植したものです。"
+   },
+   {
+    "slug": "FumaIwami/Kaion-legal",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2026-12-12",
+    "branch": "main",
+    "desc": "会社経営オンライン-資産王への道- の法的情報（プライバシーポリシー／利用規約／特定商取引法に基づく表記）"
+   },
+   {
+    "slug": "shiwaku/ksj-route-search-api",
+    "lic": "MIT",
+    "stars": 1,
+    "push": "2026-11-29",
+    "branch": "main",
+    "desc": "国土数値情報 道路データによる全国規模の到達圏分析・経路探索（SvelteKit + FastAPI + PostgreSQL/PostGIS の3層構成、scipy Dijkstra・PMTiles）。"
+   },
+   {
+    "slug": "yiansujiang/ReadQuest",
+    "lic": "NOASSERTION",
+    "stars": 1,
+    "push": "2026-10-11",
+    "branch": "main",
+    "desc": " 讓「不知道怎麼預習」的孩子，也能找到自己的閱讀方法 在資源班的教學現場，我常看到一個問題： 當孩子拿到一本新的國語課本，他知道老師說「回家先預習」，卻不知道到底要預習什麼。 是把課文讀幾遍？ 還是查生字？ 哪些詞語需要注意？ 一句話應該怎"
+   },
+   {
+    "slug": "HU-ICN/huengmnexii",
+    "lic": "MIT",
+    "stars": 0,
+    "push": "2026-07-11",
+    "branch": "main",
+    "desc": "北海道大学工学部情報エレクトロニクス学科メディアネットワークコース メディアネットワーク演習II"
+   }
+  ]
+ },
+ "字幕 生成": {
+  "status": "200",
+  "total": 1422,
+  "items": [
+   {
+    "slug": "fighting41love/funNLP",
+    "lic": "NOASSERTION",
+    "stars": 85270,
+    "push": "2024-05-10",
+    "branch": "master",
+    "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库"
+   },
+   {
+    "slug": "zhouxiaoka/autoclip",
+    "lic": "MIT",
+    "stars": 25341,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 A"
+   },
+   {
+    "slug": "WEIFENG2333/VideoCaptioner",
+    "lic": "GPL-3.0",
+    "stars": 16875,
+    "push": "2026-09-12",
+    "branch": "master",
+    "desc": "🎬 卡卡字幕助手 | VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient video subtit"
+   },
+   {
+    "slug": "YaoFANGUK/video-subtitle-remover",
+    "lic": "Apache-2.0",
+    "stars": 14255,
+    "push": "2026-12-04",
+    "branch": "main",
+    "desc": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-"
+   },
+   {
+    "slug": "YaoFANGUK/video-subtitle-extractor",
+    "lic": "Apache-2.0",
+    "stars": 9835,
+    "push": "2026-12-04",
+    "branch": "main",
+    "desc": "视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hards"
+   },
+   {
+    "slug": "fqscfqj/Y2A-Auto",
+    "lic": "GPL-3.0",
+    "stars": 5682,
+    "push": "2026-12-25",
+    "branch": "main",
+    "desc": "YouTube到AcFun和bilibili自动化搬运工具，支持AI翻译、字幕生成、内容审核、智能监控"
+   },
+   {
+    "slug": "wxbool/video-srt-windows",
+    "lic": "GPL-2.0",
+    "stars": 5036,
+    "push": "2023-03-10",
+    "branch": "master",
+    "desc": "这是一个可以识别视频语音自动生成字幕SRT文件的开源 Windows-GUI 软件工具。"
+   },
+   {
+    "slug": "cirosantilli/china-dictatorship",
+    "lic": "CC-BY-SA-4.0",
+    "stars": 3428,
+    "push": "2026-02-05",
+    "branch": "master",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 "
+   },
+   {
+    "slug": "chenyme/Chenyme-AAVT",
+    "lic": "MIT",
+    "stars": 3143,
+    "push": "2025-04-07",
+    "branch": "main",
+    "desc": "这是一个全自动（音频）视频翻译项目。利用Whisper识别声音，AI大模型翻译字幕，最后合并字幕视频，生成翻译后的视频。"
+   },
+   {
+    "slug": "gege-circle/.github",
+    "lic": "NOASSERTION",
+    "stars": 2180,
+    "push": "2025-10-04",
+    "branch": "master",
+    "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for G"
+   },
+   {
+    "slug": "YaoFANGUK/video-subtitle-generator",
+    "lic": "Apache-2.0",
+    "stars": 1217,
+    "push": "2024-02-01",
+    "branch": "main",
+    "desc": "视频音频生成字幕，生成srt文件。无需申请第三方API，本地实现音频转文本。基于Transformer的视频字幕生成框架。A GUI tool for generating subtitle from videos and generati"
+   },
+   {
+    "slug": "neavo/KeywordGacha",
+    "lic": "NOASSERTION",
+    "stars": 929,
+    "push": "2026-09-22",
+    "branch": "main",
+    "desc": "使用 AI 能力一键分析 小说、游戏、字幕 等文本内容并生成术语表的次世代翻译辅助工具"
+   },
+   {
+    "slug": "tangshimin/typing-learner",
+    "lic": "GPL-3.0",
+    "stars": 914,
+    "push": "2023-02-21",
+    "branch": "master",
+    "desc": "使用电影、美剧、字幕或文档生成词库（单词本），让每个单词都有具体的语境。然后通过语境记忆单词。"
+   },
+   {
+    "slug": "LuoGen-AI/LuoGen-agent",
+    "lic": "GPL-3.0",
+    "stars": 911,
+    "push": "2025-10-03",
+    "branch": "main",
+    "desc": "一键产出爆款视频：1.自动提取对标文案 2.自动进行文案仿写 3.自动根据文案声音克隆 4.自动生成数字人口播 5.自动添加字幕 6.自动添加背景音乐 7.自动添加视频标题 8.自动生成视频封面 9.自动将视频发布到各平台"
+   },
+   {
+    "slug": "buxuku/VideoSubtitleGenerator",
+    "lic": "MIT",
+    "stars": 883,
+    "push": "2025-06-07",
+    "branch": "main",
+    "desc": "批量为本地视频生成字幕文件，并可将字幕文件翻译成其它语言， 跨平台支持 window, mac 系统"
+   },
+   {
+    "slug": "corvo007/MioSub",
+    "lic": "AGPL-3.0",
+    "stars": 852,
+    "push": "2026-12-09",
+    "branch": "main",
+    "desc": "一站式全自动字幕生成软件，下载、转录、翻译、压制全流程覆盖，无需人工介入 / One-stop automated subtitle generator. Handles downloading, transcription, transl"
+   },
+   {
+    "slug": "JuneYaooo/awesome-ai-media-cn",
+    "lic": "NOASSERTION",
+    "stars": 500,
+    "push": "2026-12-16",
+    "branch": "main",
+    "desc": "AI 视频制作与自媒体运营工具精选合集 — 涵盖一键生成、文生视频、多平台分发、字幕翻译等 150+ 开源项目，每周更新。"
+   },
+   {
+    "slug": "LiberSonora/LiberSonora",
+    "lic": "MIT",
+    "stars": 477,
+    "push": "2025-07-30",
+    "branch": "main",
+    "desc": "LiberSonora，寓意“自由的声音”，是一个 AI 赋能的、强大的、开源有声书工具集，包含智能字幕提取、AI标题生成、多语言翻译等功能，支持 GPU 加速、批量离线处理。LiberSonora, meaning \"The Voice "
+   },
+   {
+    "slug": "v3ucn/Modelscope_Faster_Whisper_Multi_Subtitle",
+    "lic": "MIT",
+    "stars": 420,
+    "push": "2026-11-12",
+    "branch": "main",
+    "desc": "基于Faster-whisper和modelscope一键生成双语字幕，双语字幕生成器,基于离线大模型,Generate bilingual subtitles with one click based on Faster-whisper "
+   },
+   {
+    "slug": "cirosantilli/china-dictatroship-7",
+    "lic": "CC-BY-SA-4.0",
+    "stars": 403,
+    "push": "2026-02-05",
+    "branch": "master",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别"
+   },
+   {
+    "slug": "wxbool/video-srt",
+    "lic": "NOASSERTION",
+    "stars": 397,
+    "push": "2022-03-19",
+    "branch": "master",
+    "desc": "这是一个可以识别视频语音自动生成字幕SRT文件的开源命令行工具。"
+   },
+   {
+    "slug": "pashangshangpo/AI-Create-Video",
+    "lic": "NOASSERTION",
+    "stars": 384,
+    "push": "2023-06-11",
+    "branch": "main",
+    "desc": "AI批量文本一键生成短视频工具，傻瓜式图文生成视频软件，智能配图、智能配音、视频字幕。"
+   },
+   {
+    "slug": "op7418/Video-Wrapper-Skills",
+    "lic": "NOASSERTION",
+    "stars": 355,
+    "push": "2026-02-10",
+    "branch": "main",
+    "desc": "为访谈视频添加综艺风格视觉特效的 Claude Skill。AI 分析字幕内容生成建议，用户审批后自动渲染。A Claude Skill for adding variety-show-style visual effects to int"
+   },
+   {
+    "slug": "dlsandy/Transub",
+    "lic": "NOASSERTION",
+    "stars": 320,
+    "push": "2026-12-25",
+    "branch": "3.3.x",
+    "desc": "拖进视频就能批量生成高质量字幕，自动质检修复，自带专业级字幕编辑器和字幕烧录。支持多国语言转写、翻译与双语。Drag in videos to batch-generate high-quality subtitles, with auto"
+   },
+   {
+    "slug": "hmjz100/BaiduNetDiskYouthMember",
+    "lic": "AGPL-3.0",
+    "stars": 318,
+    "push": "2025-11-13",
+    "branch": "main",
+    "desc": "百度网盘会员青春版 - 模拟百度云盘会员，支持隐藏云一朵、使用视频倍速、生成/查看/下载 AI字幕、修改头像、用户名、等级、SVIP 10 ID 等功能"
+   },
+   {
+    "slug": "liyupi/free-video-downloader",
+    "lic": "NOASSERTION",
+    "stars": 314,
+    "push": "2026-11-23",
+    "branch": "master",
+    "desc": "2026 年编程导航 AI 编程实战新项目，基于 Vue 3 + FastAPI + yt-dlp + DeepSeek + Stripe 的 AI 万能视频下载总结器，支持 1800+ 平台视频下载、AI 视频总结摘要、思维导图生成、AI"
+   },
+   {
+    "slug": "xiazhuo123456789/vibe-knowledge-video",
+    "lic": "NOASSERTION",
+    "stars": 296,
+    "push": "2026-12-11",
+    "branch": "main",
+    "desc": "Vibe知识大赏风格 AI 知识视频 Skill — 纯代码生成电影感知识短视频（无配音·双语字幕·合成BGM·历史文献再现），风格规范逆向自 8 条抖音爆款原片（1091 帧逐秒分析）"
+   },
+   {
+    "slug": "AmusementClub/AssFontSubset",
+    "lic": "NOASSERTION",
+    "stars": 268,
+    "push": "2026-04-22",
+    "branch": "master",
+    "desc": "生成 ASS 字幕文件的字体子集，并自动修改字体名称及 ASS 文件中对应的字体名称"
+   },
+   {
+    "slug": "dososo/blcaptain-lingjian-video",
+    "lic": "NOASSERTION",
+    "stars": 258,
+    "push": "2026-07-20",
+    "branch": "main",
+    "desc": "一句话生成可逐关审核的发布级中文短视频：脚本·配音·画面·配乐·字幕·音效全自动 | One sentence → a publish-grade Chinese short video — script, voiceover, visua"
+   },
+   {
+    "slug": "anghunk/video-transcript",
+    "lic": "MIT",
+    "stars": 256,
+    "push": "2026-11-11",
+    "branch": "main",
+    "desc": "在浏览器中完成视频字幕编辑与烧录，全程本地处理。支持本地自动识别生成字幕。"
+   },
+   {
+    "slug": "jaykwok/jav-sub",
+    "lic": "Apache-2.0",
+    "stars": 253,
+    "push": "2026-12-27",
+    "branch": "main",
+    "desc": "为 JAV 日语视频一键生成日文、中文或双语 SRT 字幕。基于 GGML 运行 MOSS-Transcribe-Diarize 语音识别与说话人时间轴，内置 Hy-MT3-7B 本地翻译并支持 OpenAI 兼容 API 与在线升级，支持"
+   },
+   {
+    "slug": "like-attract/video-to-note",
+    "lic": "MIT",
+    "stars": 240,
+    "push": "2026-12-25",
+    "branch": "main",
+    "desc": "本地优先的视频→结构化笔记服务：B站/抖音/本地视频，平台字幕+本地离线转写，LLM 生成带时间轴笔记；桌面应用 / MCP / Agent Skill 三种接入。"
+   },
+   {
+    "slug": "dean9703111/ai-agent-skill-for-video-workflow",
+    "lic": "NOASSERTION",
+    "stars": 232,
+    "push": "2026-01-28",
+    "branch": "master",
+    "desc": "這是一個專為影片字幕處理設計的 AI Agent Skills 集合，提供從音訊轉字幕、優化字幕、設計字卡到生成社群媒體摘要的完整工作流程。"
+   },
+   {
+    "slug": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
+    "lic": "CC-BY-SA-4.0",
+    "stars": 226,
+    "push": "2026-02-05",
+    "branch": "master",
+    "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别"
+   },
+   {
+    "slug": "panbinibn/OpenPacketFix_",
+    "lic": "MIT",
+    "stars": 218,
+    "push": "2022-08-12",
+    "branch": "main",
+    "desc": "大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小"
+   },
+   {
+    "slug": "OpenDemon/Pilipili-AutoVideo",
+    "lic": "NOASSERTION",
+    "stars": 214,
+    "push": "2026-03-25",
+    "branch": "main",
+    "desc": "🎬 全自动 AI 视频代理 · 一句话生成带字幕成片 · Fully Automated AI Video Agent · Local Deployment"
+   },
+   {
+    "slug": "MkvAutoSubset/MkvAutoSubset",
+    "lic": "GPL-3.0",
+    "stars": 210,
+    "push": "2025-04-19",
+    "branch": "next",
+    "desc": "ASS字幕字体子集化 ASS转PGS MKV批量提取/生成"
+   },
+   {
+    "slug": "aronhy/tiktok-agent-skills",
+    "lic": "MIT",
+    "stars": 210,
+    "push": "2026-08-03",
+    "branch": "main",
+    "desc": "搭配 KSS MCP 使用的 TikTok Shop 运营 Skill，支持商品选品、店铺分析、爆款视频发现、达人匹配、字幕提取和行动方案生成。"
+   },
+   {
+    "slug": "10291124jcjc-dotcom/guiji-storybook-english",
+    "lic": "NOASSERTION",
+    "stars": 187,
+    "push": "2026-12-15",
+    "branch": "main",
+    "desc": "真人童话和绘本英语短片 Skill。可换剧本、换人物、生成双语教学字幕，支持 OpenRouter、MiniMax、MAGI-2 与 Renoise MCP。"
+   },
+   {
+    "slug": "renmengwen/MuseDock",
+    "lic": "Apache-2.0",
+    "stars": 172,
+    "push": "2026-10-19",
+    "branch": "main",
+    "desc": "MuseDock 是一个本地优先的 AI 短视频创作与编辑工作台。它将素材整理、脚本与分镜、配音字幕、画面生成、视频渲染和后续修改集中在同一个创作流程中，目前支持 HyperFrames 动态视频 与 线稿白板动画 两种创作模式。"
+   }
+  ]
+ },
+ "放送 AI": {
+  "status": "200",
+  "total": 6,
+  "items": [
+   {
+    "slug": "fa0311/docker-dtv-aio-server",
+    "lic": "NOASSERTION",
+    "stars": 3,
+    "push": "2026-12-16",
+    "branch": "master",
+    "desc": " Docker を使用した日本のデジタルテレビ放送受信・録画・ストリーミングのオールインワンソリューション"
+   },
+   {
+    "slug": "marc2825/AnimeAirtimeTracker",
+    "lic": "MIT",
+    "stars": 0,
+    "push": "2026-12-23",
+    "branch": "main",
+    "desc": "アニメ放送枠観測所 (Anime Airtime Tracker): Japanese TV anime programming slots, their history and statistics, with the weekly sc"
+   },
+   {
+    "slug": "Naoto-110616/ai-housoushitsu",
+    "lic": "NOASSERTION",
+    "stars": 0,
+    "push": "2026-09-07",
+    "branch": "main",
+    "desc": "AIの放送室 — エピソード選定・原稿・収録・投稿まで全自動のAIポッドキャスト (VOICEVOX + GitHub Actions + GitHub Pages)"
+   },
+   {
+    "slug": "mtane0412/ouj-notebook-converter",
+    "lic": "NOASSERTION",
+    "stars": 0,
+    "push": "2026-10-11",
+    "branch": "main",
+    "desc": "放送大学スキャン教科書PDFをAIフレンドリーなMarkdown等に変換するCLIツール"
+   },
+   {
+    "slug": "AchooLuv/AirDate",
+    "lic": "MIT",
+    "stars": 0,
+    "push": "2026-11-22",
+    "branch": "main",
+    "desc": "AirDate · 电影、剧集、番剧与游戏的上映 / 放送 / 发售日历。Next.js 16 SSR + Vercel，聚合豆瓣、TVMaze、AniList、Bangumi、Steam，支持时间线、周日历、中文搜索、四类主题色与多级缓存"
+   },
+   {
+    "slug": "Chikachi00/yakiniku-studio",
+    "lic": "NOASSERTION",
+    "stars": 0,
+    "push": "2026-12-06",
+    "branch": "main",
+    "desc": "烤肉工坊是面向日语生放送的本地字幕工作台，支持语音转写、AI 翻译、回听校对和拆句，导出日中双语 SRT 与 ASS 字幕。"
+   }
+  ]
+ }
+}

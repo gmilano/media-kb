@@ -1,0 +1,113 @@
+[
+ {
+  "string": "Copyright (c) ",
+  "claims": "MIT",
+  "n": 284,
+  "absent": 38,
+  "absent_pct": 13.4,
+  "casefold_gain": 3
+ },
+ {
+  "string": "Permission is hereby granted",
+  "claims": "MIT",
+  "n": 284,
+  "absent": 0,
+  "absent_pct": 0.0,
+  "casefold_gain": 0
+ },
+ {
+  "string": "to deal in the Software without restriction",
+  "claims": "MIT",
+  "n": 284,
+  "absent": 3,
+  "absent_pct": 1.1,
+  "casefold_gain": 0
+ },
+ {
+  "string": "MIT License (as a TITLE)",
+  "claims": "MIT",
+  "n": 284,
+  "absent": 101,
+  "absent_pct": 35.6,
+  "casefold_gain": 2
+ },
+ {
+  "string": "Apache License",
+  "claims": "Apache",
+  "n": 279,
+  "absent": 0,
+  "absent_pct": 0.0,
+  "casefold_gain": 0
+ },
+ {
+  "string": "GNU GENERAL PUBLIC LICENSE",
+  "claims": "GPL",
+  "n": 40,
+  "absent": 4,
+  "absent_pct": 10.0,
+  "casefold_gain": 4
+ },
+ {
+  "string": "LESSER",
+  "claims": "LGPL",
+  "n": 7,
+  "absent": 1,
+  "absent_pct": 14.3,
+  "casefold_gain": 1
+ },
+ {
+  "string": "AFFERO",
+  "claims": "AGPL",
+  "n": 39,
+  "absent": 1,
+  "absent_pct": 2.6,
+  "casefold_gain": 1
+ },
+ {
+  "string": "unencumbered (Unlicense, CORRECT)",
+  "claims": "Unlicense",
+  "n": 0
+ },
+ {
+  "string": "unrestricted (Unlicense, AS SHIPPED)",
+  "claims": "Unlicense",
+  "n": 0
+ },
+ {
+  "string": "Redistribution and use",
+  "claims": "BSD",
+  "n": 103,
+  "absent": 1,
+  "absent_pct": 1.0,
+  "casefold_gain": 1
+ },
+ {
+  "string": "NonCommercial",
+  "claims": "CC-BY-NC",
+  "n": 2,
+  "absent": 0,
+  "absent_pct": 0.0,
+  "casefold_gain": 0
+ },
+ {
+  "string": "Mozilla Public License",
+  "claims": "MPL",
+  "n": 4,
+  "absent": 0,
+  "absent_pct": 0.0,
+  "casefold_gain": 0
+ },
+ {
+  "string": "ISC License",
+  "claims": "ISC",
+  "n": 7,
+  "absent": 5,
+  "absent_pct": 71.4,
+  "casefold_gain": 0
+ },
+ {
+  "string": "CC0 1.0 Universal",
+  "claims": "CC0",
+  "n": 0
+ }
+]

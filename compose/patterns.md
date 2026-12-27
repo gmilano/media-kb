@@ -25785,3 +25785,185 @@ or, worse, the wrong family.
    catalogued **GPL-2.0** and its file says **LGPL-2.1** — the cell is **stricter** than the file. That
    costs a client *freedom it was entitled to* (LGPL permits dynamic linking into a proprietary
    deliverable; GPL-2.0 does not). **Flag it, price both postures, and let a human settle it.**
+
+## Pattern 541 — the EMEA public-broadcaster newsroom substrate, **Apache-2.0 end to end**
+
+> Every repo below had its licence **read to the byte this pass**; bytes and spelling are in
+> `repos/foundations.md` under *Pass 183*. Nothing here is taken from a badge.
+
+| Layer | Component | Licence (READ) | Why this one |
+| --- | --- | --- | --- |
+| Time-based media store | [`bbc/tams`](https://github.com/bbc/tams) | Apache-2.0, 11,358 B (`main/LICENCE.md`) | Content-addressed flows/segments/timeranges with an API — the MAM *specification* layer, permissive |
+| Stills + rights | [`guardian/grid`](https://github.com/guardian/grid) | Apache-2.0, 11,357 B | Usage-rights model and usage tracking already in the data model |
+| Documents + retrieval | [`guardian/giant`](https://github.com/guardian/giant) | Apache-2.0, 11,357 B | Ingest, OCR, entity extraction **with per-collection access control** |
+| Composition | [`bbc/VideoContext`](https://github.com/bbc/VideoContext) | Apache-2.0, 11,334 B, *Copyright 2016 BBC* | WebGL composition graph — renders the edit the agent proposes |
+| Live mix/route | [`bbc/brave`](https://github.com/bbc/brave) | Apache-2.0, 11,357 B | Server-side preview, mix and route for live A/V |
+| Client playback | [`bbc/bigscreen-player`](https://github.com/bbc/bigscreen-player) | Apache-2.0, 11,357 B | TV-device playback abstraction |
+| Object audio | [`ebu/libear`](https://github.com/ebu/libear) | Apache-2.0, 11,357 B | ITU-R **BS.2127** ADM renderer, to the recommendation |
+
+**Wiring.** `tams` is the spine: register every ingest as a **flow**, and address everything
+downstream by **timerange** rather than by file. `giant` and `grid` hang off it as the document and
+stills tiers, and both already carry an access/rights model, so an agent's retrieval is **gated by
+data the system already owns** rather than by a prompt instruction. `VideoContext` renders a proposed
+edit as a composition graph in the browser — the agent emits graph nodes, a human scrubs. `brave`
+takes the same graph live. `libear` is bolted on only when the deliverable is object-based audio.
+
+🥇🥇 **Why this is worth more than a stack of utilities.** Every published posture on the platform
+plane for 182 passes was *"operate copyleft, ship permissive, sell the measurement"*, because the only
+asset-management systems reachable by capability search were `nebula` (GPL-3.0), `mediacms`
+(AGPL-3.0) and `jellyfin` (GPL-2.0). **This stack is Apache-2.0 from top to bottom and a studio may
+distribute a derivative of all seven.**
+
+🔴 **The two cautions, both measured, not inferred.**
+1. **No playout and no traffic/scheduling.** That layer is still copyleft only. Do not pitch this as a
+   channel-origination replacement.
+2. **Five of the seven grant files name NOBODY** — `[yyyy] [name of copyright owner]` left unfilled.
+   For a contribution agreement, a patent-grant question or an indemnity, **the counterparty must be
+   established from the organisation, not from the file** (`Trend 891`).
+
+---
+
+## Pattern 542 — the caption & localisation conformance pipeline, **where a disclosure duty becomes a measurement**
+
+| Step | Component | Licence (READ) | Role |
+| --- | --- | --- | --- |
+| 1. Recognise | `whisper`-class ASR (already catalogued) | — | Transcript with word timings |
+| 2. Generate | [`YaoFANGUK/video-subtitle-generator`](https://github.com/YaoFANGUK/video-subtitle-generator) | Apache-2.0, 11,357 B | Local, no third-party API — the step a broadcaster can run on-prem |
+| 3. Translate + mux | [`chenyme/Chenyme-AAVT`](https://github.com/chenyme/Chenyme-AAVT) | MIT, 1,064 B | Whisper → LLM translation → remux to a translated master |
+| 4. Batch + fan out | [`buxuku/VideoSubtitleGenerator`](https://github.com/buxuku/VideoSubtitleGenerator) | MIT, 1,070 B | Batch over a library, many target languages |
+| 5. Interchange | [`pbs/pycaption`](https://github.com/pbs/pycaption) | Apache-2.0, 11,346 B | **SRT / DFXP-TTML / SAMI / SCC / WebVTT in and out** — the format-conformance gate |
+| 6. Vendor abstraction | [`nytimes/video-captions-api`](https://github.com/nytimes/video-captions-api) | Apache-2.0, 11,361 B | One API over several transcription vendors, so step 1 is swappable |
+| 7. **Measure** | [`ebu/benchmarkstt`](https://github.com/ebu/benchmarkstt) | MIT, 1,043 B, *Copyright 2019 EBU* | **WER/CER against a reference, reproducibly, from the standards body** |
+| 8. Live | [`wquguru/cicada`](https://github.com/wquguru/cicada) | Apache-2.0, 11,358 B | Real-time subtitles and simultaneous interpretation for live feeds |
+
+**Wiring.** Steps 1–4 produce the asset; **step 5 is the gate** (`pycaption` either round-trips the
+caption or it does not, which is a pass/fail a client can read); **step 7 is the product**.
+`benchmarkstt` turns "we used AI subtitling" into a **number with a reference transcript behind it**,
+and the number is computed by a tool the **EBU** publishes — which is a very different conversation
+from a vendor's own quality claim.
+
+🥇🥇🥇 **Why step 7 is the sale.** Korea's **AI Framework Act** has been in force since **22 January
+2026** and Korean policymakers are reported to be considering an **"AI-generated" label for broadcast
+content**; the EU's labelling duty is what the **ACT** issue paper is arguing against in writing. ⚠️ †
+**Both claims are secondary** (`Trend 757`). **But in every version of them, the obligation is
+discharged by evidence, and this pipeline is the only one in this KB that produces evidence a standards
+body signs the tooling for.**
+
+🔴 **Caution: steps 2–4 and 8 are all APAC-origin and nine of this pass's thirteen agent rows are the
+same capability.** Subtitling is where the permissive AI layer is dense; **do not read that density as
+breadth.** There is no comparable permissive layer for rights clearance, residuals or scheduling.
+
+---
+
+## Pattern 543 — the ORG AXIS, as a repeatable harvest method
+
+**The measurement that justifies it.** Ranked capability queries over this industry return **74.2 %**
+rows this KB already holds (pass 182; **93.8 %** on its ranked batch). The same catalogue, probed by
+**organisation**, returns **5.5 %** already held over **602** repositories — a new-row rate of
+**94.5 %** against **6.25 %**, i.e. **15.1×**. **The saturation pass 182 published was a property of the
+question.**
+
+**The recipe.**
+1. **Name the organisations BEFORE the first probe and commit the list.** Otherwise "new to this KB" is
+   decided after the result is known (`Pattern 527`).
+2. `gh api -X GET search/repositories -f q='org:NAME fork:false' -f sort=stars -f per_page=60`.
+3. **Price the window.** `per_page=60` examines 60; the org may hold 1,947 (`guardian`). Publish
+   *examined*, never *held*, as the denominator.
+4. **A 422 is not a zero** (`168-R5`). Print every name that does not resolve. **6 of 23 did not exist**
+   this pass. Keep *resolved-but-empty* (`nhk` 2 repos, `zdf` 1, `lanacion` 1, `elpais` 0) in a
+   separate bucket from *does not exist*.
+5. **Both halves of the rate from the SAME tree** (`Trend 883`).
+6. **Then read the licence file.** The badge is not the licence (`165-R1`); `NOASSERTION` is not a
+   claim the licence is unknown (`175-R3`).
+
+🔴 **The method's own limit, measured.** It is **not** uniform within a region: LATAM cleared the bar in
+**one organisation of six**. `org:globocom` is a property of Globo; **the axis** is the property of the
+method, and pass 183 is the first pass that can tell them apart.
+
+⚠️ **Next refinement, and it is cheap:** this pass **guessed** 23 organisation names and 6 were wrong.
+**The EBU, ABU and NABA publish member rosters.** Read the roster.
+
+---
+
+## Pattern 544 — the MIT byte screen, REPAIRED (supersedes `Pattern 517` as retired at pass 182)
+
+`Pattern 517` says `MIT ≈ 1,057 B + len(holder)`. Pass 182 scored it at **26.7 %** exact and
+**retired it outright**. **The screen was not the defect; the measurement was.**
+
+```
+expected_bytes = 1057
+               + len(holder_as_UTF8_BYTES)        # NOT len(characters)
+               + title_delta                      # 'The MIT License (MIT)' = +10 over 'MIT License'
+               + whitespace_and_escape_artefacts  # double space, literal \" , extra copyright line
+```
+
+**Measured over the 11 scoreable MIT bodies read at pass 183:**
+
+| holder measured in | exact | rate |
+| --- | --- | --- |
+| characters (`Pattern 517` as written) | 4 of 11 | 36.4 % |
+| **bytes** | **7 of 11** | **63.6 %** |
+| bytes **+ title_delta + artefacts** | **11 of 11** | **100 %, each residual named** |
+
+**The three CJK-holder bodies go 0-of-3 → 3-of-3, and the misses equal the byte/char difference
+exactly:** `江哥是老登啊` 6 chars / 18 bytes → `+12`; `韩数` 2 / 6 → `+4`;
+`Kazuki OGIWARA / 荻原 和樹` 22 / 30 → `+8`.
+
+🔴 **How to use it, and how not to.** It is a **screen**, never an assertion (`148-R3` stands): it tells
+you *which bodies to open*, not what the licence is. ⚠️ **And `20 %`-class unscoreability is real**:
+`ebu/benchmarkstt` carries no `(c)` token at all and reflows its lines, landing **14 B below the base
+constant** — 38 of 284 MIT bodies (13.4 %) have no literal `Copyright (c) ` to measure from
+(`Trend 893`).
+
+---
+
+## Pattern 545 — establishing a counterparty when the grant file names nobody
+
+**The problem, measured corpus-wide:** **89 of 279 (31.9 %)** committed Apache-2.0 bodies carry an
+**unfilled appendix placeholder** — `[yyyy] [name of copyright owner]` (84) or `{yyyy} {name of
+copyright owner}` (5, a different template vintage a single-bracket matcher misses). Against **0.7 %**
+for MIT (282 of 284 carry a readable copyright line).
+
+**So, in order, cheapest first:**
+1. **Read the grant file.** MIT/BSD: the notice is there **99.3 %** of the time, and it is the strongest
+   evidence available.
+2. **Apache-2.0: expect no name.** Do not infer one. Do not fall back to the documentation language
+   (`168-R7`, dead), the legal-form suffix (`Trend 879`, dead) or the writing system (`Trend 888`,
+   dead this pass).
+3. **Use the ORGANISATION.** `bbc`, `guardian`, `ebu`, `pbs`, `nytimes`, `globocom` are the attribution
+   — the org is a published, verifiable fact about the owner in a way the empty appendix is not.
+4. ⚠️ **Where a second copyright line exists, read BOTH.** `naver/billboard.js` carries *NAVER Corp.*
+   (2017–present) **over** *Masayuki Tanaka* (2013): a Korean corporate holder on top of a Japanese
+   individual one, in one file. **The newest holder is not the only holder.**
+5. 🔴 **And never read a fork's notice as a statement about the fork** (`180-R8`, three instances).
+
+---
+
+## Pattern 546 — telling a published CLAIM from a published CORRECTION (an unsolved one, stated as unsolved)
+
+🔴 **This pattern has no working implementation, and that is the point of recording it.**
+
+Pass 183 probed **45 catalogued rows published with a copyleft cell** to test whether the catalogue is
+ever **stricter than the file** — the error direction that costs a client *freedom it was entitled to*.
+It read 45 bodies and found **one** candidate: `ColinGPT9/clips-studio`, cell `AGPL-3.0`, file
+canonical **Apache-2.0**.
+
+**It is not an error. It is this KB's own correction record.** `agents/top.md:1860` publishes the row as
+**Apache-2.0, file-verified**; the `AGPL` token sits inside the words *"Corrected pass 170"*, and
+`agents/top.md:13867` and `:14444` are the accusation tables that recorded the fix.
+
+**Two instruments were built and both fail:**
+
+| instrument | result on this row |
+| --- | --- |
+| licence token matched over the **LINE** | reads `AGPL-3.0` — **wrong** |
+| licence token matched over the pipe-delimited **CELL**, excluding the URL cell | still reads `AGPL-3.0` — **wrong**, because the correction note lives in a *description* cell |
+
+**Scale of the exposure:** of **1,974** table rows carrying a copyleft token, **134 (6.8 %)** also carry
+a permissive token — a cell cannot be both, so each is a comparison, an accusation or a dual grant,
+and **any regex reads it as a claim**. **56 distinct slugs** sit in such a row.
+
+⚠️ **The remedy is not a better regex.** It is a **marker on correction rows** — a token in the row
+itself that says *this records a cell that was wrong*. **This KB does not have one**, and until it does,
+every automated audit of its own licence cells will keep accusing it of errors it already fixed.
+`Trend 892`.

@@ -4,6 +4,59 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 183) — 🥇🥇🥇 **the search channel was never saturated; it was being asked the wrong question. Naming an organisation drops the already-held rate from 74.2 % to 5.5 %**
+
+🥇🥇🥇 **The ORG axis, run deliberately, returns 94.5 % new where ranked capability queries returned
+6.25 %.** Pass 182 closed with the search channel declared **saturated for this industry** at 74.2 %
+already-held over 31 candidates and 93.8 % on its ranked batch, and nominated the ORG axis as a
+method on the strength of one organisation. Measured this pass over **23 organisations frozen before
+the first search**, **17 of which resolved**: **602** repositories examined, **33 already held
+(5.5 %)**, **569 new (94.5 %)**, of which **296 permissive and new**. `183-P1` sealed *≥ 8 permissive
+new rows, at ≥ 3× the ranked rate*; measured **296 at 15.1×**. ⚠️ **The ceiling pass 182 published was
+a property of the QUESTION, not of the corpus.** A ranked query for a capability returns, at 3,736
+catalogued licence-bearing slugs, this catalogue's own contents. A named organisation does not.
+
+⚠️ **The window is priced, not hidden.** 602 repositories were EXAMINED, from a top-60-by-stars window
+per organisation; the 17 orgs hold **3,557**. The 296 is a count over the window.
+
+✅ **`168-R5` honoured in full: six organisations returned HTTP 422 and are printed by name** —
+`abcnews-au`, `yle`, `grupoabril`, `caracoltv`, `nprorg`, `cbcradiocanada`. **No org under that name
+is not the same as publishing nothing.** Four more resolved and held nothing permissive and new:
+`nhk` (2 repos), `zdf` (1), `lanacion` (1), `elpais` (0 non-fork).
+
+🥇🥇🥇 **A SCRIPT IS NOT A COUNTRY, and that retires the third regional instrument in three passes.**
+`183-P3` sealed native-term probes in Japanese: `字幕`, `放送`, `生成AI`, `報道`. Both sealed clauses
+hold — the probes return **10,724 / 1,124 / 25,962 / 302** and surface far more than 2 new permissive
+rows — **but the rows are overwhelmingly Chinese**. `字幕` and `放送` are **Han orthography shared
+between Japanese and Chinese**, there is **no word boundary in CJK to bind them with** (`44-R1` has no
+`\b` to offer here), and GitHub's corpus answers them in simplified Chinese: bilibili recorders,
+小红书 pipelines, B站 danmaku renderers. **The only token that localised was the rarest** — `報道`, at
+302 total, which returned **MHLW press-release visualisations** and a **ニコニコ生放送 OBS plugin**.
+**Genuinely Japanese permissive rows new to this KB: exactly 2** (`kaz-ogiwara/covid19`,
+`raccy/obs-rtmp-nicolive`), both read to the byte. ⚠️ **Chain: pass 181 retired documentation
+language as a region (`168-R7`); pass 182 retired the legal-form suffix (`Trend 879`); this pass
+retires WRITING SYSTEM. Three passes, three regional proxies, all dead.**
+
+🥇🥇 **Thirteen agents published, against a sealed bar of five, and nine of them are one capability.**
+Subtitling and transcription dominate the APAC permissive layer so heavily that the harvest reads as
+one row thirteen times. **The count is not the finding; `Pattern 542` is.**
+
+🔴 **`183-P5` is REFUTED, and the refutation is against my own instrument, not the catalogue.** Sealed:
+≥ 1 published cell STRICTER than its file over ≥ 20 bodies. Measured: **45 catalogued copyleft rows
+probed, 45 bodies read, 43 agree, 0 live disagreements** — and the single candidate,
+`ColinGPT9/clips-studio`, turns out to be **this KB's own correction record**: `agents/top.md:1860`
+publishes it as **Apache-2.0, file-verified**, and the AGPL token my extractor caught sits in the
+words *"Corrected pass 170"*. ⚠️ **I then built the obvious remedy — parse the licence CELL, not the
+line — and it fails on the same row**, because the correction note lives in a description cell.
+**Nomination 3's own bar (≥ 3 over ≥ 40 bodies) is RUN and REFUTED at 0 of 45**; `grame-cncm/faust`
+stands as isolated on this sample. `Trend 892`.
+
+🥇 **Both of my instruments broke in hand this pass, and both are published rather than quietly
+fixed** — a line-level copyleft extractor that read a correction as a claim, and its cell-level
+successor that did the same. **Fifth consecutive pass in which the instrument built to honour the
+previous pass's rules fails on first use.**
+
+
 ## 2026-12-27 (pass 182) — 🥇🥇🥇 **the LATAM legal-form test is refuted in BOTH directions before it is used, and the real Brazilian suffix is the one it cannot match**
 
 🥇🥇🥇 **`S.A.` is not a LATAM marker, and `S/A` is the one that was needed.** Pass 181 nominated

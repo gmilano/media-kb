@@ -27104,3 +27104,249 @@ branch order broke the ordering rule it cites (`Trend 886`), and an `N of N` ext
    a text-mode read as a byte measurement (`178-D1`, **honoured: binary throughout**), and a globbed
    `LICENSE*` on a case-sensitive host (`170-R9`, **honoured: explicit spellings, and `LICENCE` found
    the National Archives row**).
+
+---
+
+# Pass 183 (2026-12-27) — the ORG-AXIS plane
+
+## Trend 887 (`#734`) — 🥇🥇🥇 **The saturation ceiling was a property of the QUESTION: 74.2 % already-held becomes 5.5 % when the probe names an organisation instead of a capability**
+
+Pass 182 closed by declaring the search channel **saturated for this industry**: 74.2 % already-held
+over 31 candidates, 93.8 % on its ranked batch, at 3,344 catalogued licence-bearing slugs. Pass 183
+ran the ORG axis as a method over **23 organisations frozen before the first search**.
+
+| channel | examined | already held | new | new-row rate |
+| --- | --- | --- | --- | --- |
+| ranked capability queries (pass 182, ranked batch) | 16 | 15 | 1 | **6.25 %** |
+| ranked capability queries (pass 182, whole pass) | 31 | 23 | 8 | 25.8 % |
+| **ORG axis (pass 183, 17 resolved orgs)** | **602** | **33** | **569** | **94.5 %** |
+| Japanese/Han-token probes (pass 183) | 183 distinct | 15 | 168 | 91.8 % |
+
+**296 of the 569 are permissive.** `183-P1` sealed *≥ 8 permissive new rows at ≥ 3× the ranked rate*;
+measured **296 at 15.1×**. ⚠️ **The window is priced:** 602 were examined over a top-60-by-stars window
+per org; the 17 resolved orgs hold **3,557**. ✅ **`168-R5` honoured: 6 orgs returned HTTP 422 and are
+printed by name** (`abcnews-au`, `yle`, `grupoabril`, `caracoltv`, `nprorg`, `cbcradiocanada`), and
+4 more resolved while holding nothing permissive and new. 🔴 **But the axis is not uniform within a
+region: LATAM cleared the bar in ONE organisation of six.** `org:globocom` is a property of Globo; the
+axis is a property of the method — **and this is the first pass that can separate them.**
+
+## Trend 888 (`#735`) — 🥇🥇🥇 **A SCRIPT IS NOT A COUNTRY: Han-orthography probes measure the Sinosphere, and that retires the third regional instrument in three passes**
+
+`183-P3` sealed native-term probes in Japanese. Measured: `字幕` **10,724**, `放送` **1,124**, `生成AI`
+**25,962**, `報道` **302** — all **> 0**, and far more than 2 new permissive rows. **Both sealed clauses
+hold. The result is still nearly worthless as a statement about Japan.**
+
+**`字幕` (subtitles) and `放送` (broadcast) are Han orthography shared between Japanese and Chinese**,
+and there is **no word boundary in CJK** to bind them with — `44-R1`'s frontier check has no `\b` to
+offer. GitHub's corpus answers them in **simplified Chinese**: bilibili recorders, 小红书 pipelines,
+B站 danmaku renderers, `哔哩哔哩` helpers. **The only token that localised was the rarest**: `報道`, at
+302 total, returning **MHLW 報道発表資料** visualisations and a **ニコニコ生放送** OBS plugin.
+
+🥇🥇🥇 **Genuinely Japanese permissive repositories new to this KB: exactly 2** —
+`kaz-ogiwara/covid19` (MIT, 1,087 B, holder *Kazuki OGIWARA / 荻原 和樹*) and
+`raccy/obs-rtmp-nicolive` (MIT, 1,089 B, holder *IGARASH Makoto (raccy)*, last pushed **2017-08-26**).
+**Both read to the byte.**
+
+⚠️ **The chain:** pass 181 retired **documentation language** as a region (`168-R7`); pass 182 retired
+the **legal-form suffix** (`Trend 879`); pass 183 retires the **writing system**. **Three passes, three
+regional proxies, all dead — and `Trend 891` below undercuts the one pass 182 left standing.**
+
+## Trend 889 (`#736`) — 🥇🥇🥇 **A rule was RETIRED on an encoding bug: `Pattern 517`'s residual is a character-vs-byte confusion, and 3 of 3 CJK-holder bodies go from 0 exact to 3 exact when it is fixed**
+
+Pass 182 scored `MIT = 1,057 B + len(holder)` at **26.7 %** over its older half and took nomination 1's
+stated consequence — **retire the screen outright**. Re-measured over **11 scoreable MIT bodies read
+fresh this pass**: **36.4 %** exact with the holder in **characters**, **63.6 %** with the holder in
+**bytes**. **Every point of the gain is a non-ASCII holder, and the misses equal the byte/char
+difference exactly:**
+
+| holder | chars | bytes | char-formula miss | byte-formula |
+| --- | --- | --- | --- | --- |
+| `江哥是老登啊` | 6 | 18 | **+12** = 18 − 6 | **exact** |
+| `韩数` | 2 | 6 | **+4** = 6 − 2 | **exact** |
+| `Kazuki OGIWARA / 荻原 和樹` | 22 | 30 | **+8** = 30 − 22 | **exact** |
+
+⚠️ **`178-D1` one level deeper.** That rule says read the FILE as bytes — and it was. **The HOLDER was
+still measured in characters**, and this KB's corpus is heavily CJK, so the defect concentrates exactly
+where the screen was being scored. **The screen was not broken. The ruler was.** `Pattern 544`.
+
+## Trend 890 (`#737`) — 🥇🥇 **All four remaining MIT residuals decompose exactly, and one of them is a licence notice that was never unescaped**
+
+| repo | residual | cause, read off the body |
+| --- | --- | --- |
+| `raccy/obs-rtmp-nicolive` | **+10** | title `The MIT License (MIT)` (21) vs `MIT License` (11) — **exactly +10** |
+| `naver/billboard.js` | **+10** | same title variant; its **second copyright line** was already inside the holder span (`Trend 880`) |
+| `buxuku/VideoSubtitleGenerator` | **+1** | a **double space** after the year: `Copyright (c) 2024␣␣Lin Xiaodong` |
+| `JefferyHcool/BiliNote` | **+2** | the body contains **literal backslash escapes** — `\"AS IS\"` for `"AS IS"`. **The notice was emitted through a JSON or shell escape and never unescaped** |
+
+**11 of 11 scoreable bodies accounted for.** 🥇 **The `BiliNote` case is a new class: a grant file that
+is byte-for-byte canonical MIT except that it was written by a program that forgot to unescape itself.**
+A matcher keyed on `"AS IS"` with quotes would miss it; one keyed on `AS IS` would not.
+
+## Trend 891 (`#738`) — 🥇🥇🥇 **31.9 % of Apache-2.0 grant files name NOBODY — so the one regional instrument pass 182 left standing is absent on a third of the family EMEA ships**
+
+`Trend 879` concluded: *"what survives is the holder's NAME, read in context."* Measured over the
+**279 Apache-2.0 bodies** in this KB's committed corpus:
+
+| appendix state | bodies | share |
+| --- | --- | --- |
+| `[yyyy] [name of copyright owner]` UNFILLED | 84 | 30.1 % |
+| `{yyyy} {name of copyright owner}` UNFILLED (**braces** vintage — a single-bracket matcher misses these**)** | 5 | 1.8 % |
+| a named holder readable (**upper bound**; the bucket also holds files with **no copyright line at all**) | 190 | ≤ 68.1 % |
+
+**31.9 % carry no holder.** ✅ **Control, printed:** the MIT family carries a readable copyright line in
+**282 of 284 (99.3 %)** bodies. ⚠️ **And 9 of the 11 EMEA rows verified this pass are in the 31.9 %** —
+`bbc/tams`, `bbc/brave`, `bbc/audio-offset-finder`, `bbc/bigscreen-player`, `bbc/audio_waveform-ruby`,
+`guardian/grid`, `guardian/coverdrop`, `guardian/giant`, `ebu/libear`. **The region that supplies the
+permissive code is the region whose grant files do not say who they belong to.** `Pattern 545`.
+
+## Trend 892 (`#739`) — 🥇🥇🥇 **A published CORRECTION is indistinguishable from a published CLAIM, and the obvious remedy fails on the same row**
+
+`183-P5` and pass 182's nomination 3 asked whether the catalogue is ever **stricter than the file** —
+the error direction that costs a client *freedom it was entitled to*, after `grame-cncm/faust`
+(catalogued GPL-2.0, file LGPL-2.1). **45 catalogued copyleft rows probed, 45 bodies read, 43 agree,
+and the single candidate is this KB's own correction record.**
+
+`ColinGPT9/clips-studio` reads `AGPL-3.0` to a line-level matcher. `agents/top.md:1860` publishes it as
+**Apache-2.0, file-verified, 11,358 B**; the `AGPL` token sits in the words **"Corrected pass 170"**.
+⚠️ **The obvious remedy — match the pipe-delimited CELL, not the line, and skip the URL cell — reads
+the same row the same wrong way**, because the correction note lives in a *description* cell.
+
+**Exposure, measured:** of **1,974** table rows carrying a copyleft token, **134 (6.8 %)** also carry a
+permissive token across **56 distinct slugs**. **A cell cannot be both**, so every one of those rows is
+a comparison, an accusation or a dual grant — **and any regex reads it as a claim.**
+
+🔴 **`183-P5` is REFUTED at 0, and nomination 3's own bar (≥ 3 over ≥ 40 bodies) is RUN and REFUTED at
+0 of 45.** `faust` stands as isolated on this sample. 🔴 **The remedy is not a better regex; it is a
+MARKER on correction rows, and this KB does not have one.** `Pattern 546`.
+
+## Trend 893 (`#740`) — 🥇🥇 **The matcher that DEFINES a family fails on a majority of that family: `ISC License` is absent from 5 of 7 ISC bodies**
+
+`183-P2` was re-specified before use, because the nomination's form was **vacuous**: *≥ 4 strings
+absent from ≥ 10 % of the corpus* is cleared by **15 of 15**, and its majority clause by **13 of 15**,
+since a family matcher must be absent from every body not of its family (`AFFERO`: 97.9 % absent, which
+is arithmetic). Re-scored against each string's **own in-family population** over **828** bodies:
+
+| string | claims | in-family n | absent | absent % |
+| --- | --- | --- | --- | --- |
+| `ISC License` | ISC | 7 | **5** | **71.4 %** |
+| `MIT License` (TITLE) | MIT | 284 | **101** | **35.6 %** |
+| `LESSER` | LGPL | 7 | 1 | 14.3 % |
+| `Copyright (c) ` | MIT | 284 | 38 | 13.4 % |
+| `GNU GENERAL PUBLIC LICENSE` | GPL | 40 | 4 | 10.0 % |
+| `to deal in the Software without restriction` | MIT | 284 | 3 | 1.1 % |
+| `Permission is hereby granted` / `Apache License` | MIT / Apache | 284 / 279 | **0** / **0** | 0.0 % |
+
+**`183-P2` HIT on both clauses (5 ≥ 2, and 1 majority ≥ 1).** 🥇 **The GPL title's entire 10.0 %
+absence is a CASE artefact** — case-folding recovers **4 of 4**, so `48-L3` reproduces **inside this
+KB's own family test**. 🥇🥇 **And `MIT License` as a title being absent from 101 of 284 MIT bodies is
+pass 181's TITLELESS-GRANT plane, finally quantified in-family at 35.6 %.**
+
+## Trend 894 (`#741`) — 🔴 **A dead matcher over an EMPTY population looks exactly like a working one: this KB has committed ZERO Unlicense bodies in 828**
+
+Pass 181 found that the committed family classifier spells the Unlicense **`unrestricted`** where the
+licence says **`unencumbered`**, and published it. **The broken pattern is still shipped in
+`compose/code/p180-frozen-oracle/family.py` two passes later** — and `183-P2` cannot score it either
+way, because **the Unlicense in-family population is 0 of 828**. ✅ **Control, printed (`168-R1`):** the
+corrected and the shipped patterns both return **0** over the 31 bodies read this pass. **That
+agreement is worth nothing and is published as worth nothing.** ⚠️ **A matcher with no population to
+cover cannot be validated, and its silence is indistinguishable from success.**
+
+## Trend 895 (`#742`) — 🥇 **The Apache-2.0 byte constant is a MODE, not a value: 8 of 17, spread 510 B**
+
+| bytes | files | note |
+| --- | --- | --- |
+| 10,851 | 1 | `bbc/audio_waveform-ruby` — **506 B below** |
+| 11,323 | 1 | `pbs/iframe-playlist-generator` (`{yyyy}` braces vintage) |
+| 11,334 | 1 | `bbc/VideoContext` |
+| 11,346 | 1 | `pbs/pycaption` |
+| **11,357** | **8** | **the published constant** |
+| 11,358 | 3 | `bbc/tams`, `bbc/audio-offset-finder`, `wquguru/cicada` |
+| 11,361 | 2 | both NYT repositories |
+
+**47.1 % at the constant** — better than pass 182's **1 of 5**, and still not a test. `172-R4` reaches
+its fifth consecutive measurement. ⚠️ **Note what the off-constant files are: two PBS repos and one BBC
+repo differ from the canonical body, which means the appendix was EDITED, and an edited appendix is
+exactly where `Trend 891`'s missing holder would have been filled in — and was not.**
+
+## Nominations for pass 184 (media reads its own first)
+
+1. 🥇🥇🥇 **RUN THE ORG AXIS AT A PUBLISHED ROSTER, NOT A GUESS — AND HARVEST THE 296.** This pass
+   **guessed** 23 organisation names and **6 did not exist (26.1 %)**, while the 17 that resolved
+   returned **296 permissive repositories new to this KB** of which only **30 were read**. Two debts,
+   one cheap and one large. ⚠️ **Re-derive both denominators first (`Pattern 527`, `Trend 883` — same
+   tree):** at the close of this pass the catalogue stands at **4,430 distinct slugs** / **3,736**
+   carrying both a GitHub URL and a licence token, and the committed body corpus at **828**; all three
+   will have moved, because this pass appended to the files it measured (`Pattern 521`, and it is the
+   reason pass 182's nominations all quoted 721 for a 752-body corpus). **Prediction to seal: the EBU,
+   ABU and NABA member rosters yield ≥ 20 organisation names of which ≥ 90 % resolve (against this
+   pass's 73.9 %), and reading 40 of the 296 already-identified permissive repositories' licence files
+   yields ≥ 25 rows new to this KB.** Falsifier on the first clause: < 90 % resolution, which would mean
+   broadcaster orgs are simply not on GitHub under their own names and the guess rate was not the
+   problem.
+2. 🥇🥇🥇 **GIVE THIS KB A CORRECTION MARKER, AND MEASURE WHAT IT WOULD HAVE CAUGHT.** `Trend 892` is
+   the only finding this pass produced that is an **architectural defect of the KB itself**: **134 of
+   1,974** copyleft-token rows (6.8 %, **56 slugs**) are comparisons, accusations or dual grants that
+   every regex reads as live claims, and **two successive instruments failed on the same row**.
+   **Prediction to seal: of the 56 slugs in a both-token row, ≥ 40 are correction or comparison
+   records rather than dual grants, and ≥ 3 have ALREADY been re-accused by an instrument in a prior
+   pass** — i.e. this KB has already paid for the missing marker more than once. Falsifier: < 3, which
+   makes `clips-studio` the first and the marker a nicety rather than a debt. ⚠️ **Read each row
+   (`172-R3`); the count is not the evidence.**
+3. 🥇🥇 **UN-RETIRE `Pattern 517` PROPERLY, OR CONFIRM ITS RETIREMENT ON A FIXED RULER.** Pass 182
+   retired it at 26.7 % exact; pass 183 measures **63.6 %** on the same rule with the holder counted in
+   **bytes**, and **11 of 11** once the title variant and the whitespace/escape artefacts are named.
+   **That is 11 bodies. Pass 182 scored 120.** **Prediction to seal: re-scoring pass 182's own 120-body
+   older half with `Pattern 544` (byte-length holder + title delta) lifts the exact rate by ≥ 20
+   points, and the non-ASCII-holder subset of that population moves by ≥ 50 points.** Falsifier: < 20,
+   which means the CJK correction is real but local to this pass's sample and the retirement stands.
+   ⚠️ **Zero network: all 120 bodies are already committed.** 🥇 **This is the cheapest high-value item
+   on the board — it re-scores a RETIREMENT using files already on disk.**
+4. 🥇 **FILL THE HOLDER GAP FROM THE ORGANISATION, AND PRICE IT.** `Trend 891` measured **89 of 279
+   (31.9 %)** Apache-2.0 bodies with an unfilled appendix, against **0.7 %** for MIT. The remedy
+   `Pattern 545` proposes is *use the organisation* — untested. **Prediction to seal: for ≥ 20 of the 89
+   placeholder bodies, a holder attributable to a named legal entity is establishable from the
+   repository's own files (`NOTICE`, `AUTHORS`, `pyproject.toml`/`package.json` author field, source
+   headers) — and ≥ 5 of those name an entity DIFFERENT from the GitHub organisation.** Falsifier: < 5
+   different, which would make the org a safe proxy and close the question. ⚠️ **A `NOTICE` is not a
+   grant (`165-R12`) — it is being read here as ATTRIBUTION, which is what it is for.**
+5. 🔴 **DECLINED AND NOT RE-NOMINATED, a THIRTY-THIRD pass.** `152-R0` stands: an unattended pass may
+   **BUILD** and may **not PUBLISH outward**. This pass holds a still-shipped broken Unlicense pattern
+   in a committed gate, a published Apache-2.0 byte constant that **8 of 17** genuine files match, and
+   two `NOASSERTION` badges carried from pass 182 over canonical MIT. **Nothing was filed, mailed or
+   reported; no maintainer, standards body, directory, foundry or regulator was contacted. Left for a
+   human.** ⚠️ **And `gmilano/media-kb` ships NO licence file** for its own 20,000-plus rows — **fifteen
+   passes old**, and it read **76 more licence files** this pass.
+6. **Unusable-token list — this pass's additions first:** 🥇🥇🥇 **a WRITING SYSTEM as a region**
+   (`Trend 888`; `字幕`/`放送`/`生成AI` measure the Sinosphere, and only the rarest token, `報道`,
+   localised); 🥇🥇🥇 **`len()` on a holder name** (`Trend 889`; characters where the file counts bytes —
+   3 of 3 CJK bodies misscored, and a RULE WAS RETIRED on it); 🥇🥇🥇 **a published correction read as a
+   published claim** (`Trend 892`; **two** instruments, line-level and cell-level, fail on the same row);
+   🥇🥇🥇 **an Apache-2.0 copyright line as attribution** (`Trend 891`; 31.9 % are the unfilled template);
+   🥇🥇 **a matcher validated over an EMPTY in-family population** (`Trend 894`; 0 Unlicense bodies in
+   828, so the known-broken pattern cannot be scored either way); 🥇🥇 **a corpus-wide absence rate for a
+   FAMILY matcher** (`Trend 893`; the nomination's own bar was cleared 15-of-15 before any work, because
+   `AFFERO` is absent from 97.9 % of non-AGPL bodies **by arithmetic**); 🥇 **a `per_page` window quoted
+   as an organisation's holdings** (602 examined against 3,557 held — priced, not hidden); 🥇 **`"AS IS"`
+   with quotes as a matcher** (`Trend 890`; `JefferyHcool/BiliNote` ships `\"AS IS\"`, literal
+   backslashes, never unescaped); 🥇 **a single bracket style in an Apache placeholder matcher**
+   (`{yyyy}` braces, 5 bodies, invisible to a `[yyyy]` matcher); plus all carried: `curl -sI | head -1`
+   (`181-R1`, **honoured: the SECOND status line was read for all 76 bodies**), a legal-form suffix as a
+   region (`Trend 879`), a project's documentation language as its owner's region (`168-R7`), a
+   nomination's denominator (`Trend 851`/`Pattern 527`, **eleventh reproduction: 3,344 re-derives at
+   3,736 and 5,312 at 8,142**), a figure whose halves come from different trees (`Trend 883`,
+   **honoured**), a gate's TOTAL quoted as one of its rules (`Trend 882`), a `search/repositories` 422
+   as evidence (`168-R5`, **honoured: six non-existent orgs printed by name**), a published BYTE RANGE
+   for Apache-2.0 (`172-R4`, **fifth measurement: 8 of 17 at the constant, 510 B spread**), the MIT byte
+   formula as anything but a screen (`148-R3`, **and `Pattern 544` repairs the screen without
+   un-retiring the assertion**), a sweep's zero as a statement about the class (`171-R3`), a control
+   PRINTED rather than ASSERTED (`168-R1`, **honoured: it is what caught `Trend 894`'s emptiness**),
+   `gh api repos/{slug}` as a channel (`174-R3`, **thirteenth: 403 for `ColinGPT9/clips-studio`**),
+   `gh api .../contents` as a retrieval channel (`157-R3`, **thirty-second**), `git ls-remote` as proof
+   of a current owner (`147-R3`/`145-R3`), a licence family decided by a MENTION (`165-R1`), a `NOTICE`
+   read as a grant (`165-R12`, **honoured: 1 NOTICE fetched, labelled, not classified**), secondary
+   press's characterisation of a statute (`Trend 757`, **honoured: every regional claim marked †**), a
+   per-LINE grep for a grant verb (`167-R5`, **honoured: flattened throughout**), a text-mode read as a
+   byte measurement (`178-D1`, **honoured — and `Trend 889` is the same rule one level deeper**), a
+   globbed `LICENSE*` on a case-sensitive host (`170-R9`, **honoured: 24 explicit spellings, and
+   `LICENCE.md` found both `bbc/tams` and `ebu/benchmarkstt`**), and `NOASSERTION` as a claim the
+   licence is unknown (`175-R3`/`164-R7`).

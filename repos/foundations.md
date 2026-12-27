@@ -16610,3 +16610,63 @@ badges both `m3u8` and `hlsclient` `NOASSERTION`; both files are **canonical MIT
 **Spread 5,746 B across five genuine Apache-2.0 files; 1 of 5 at the constant.** `172-R4` reproduces,
 and this is the widest measurement of it this KB has made. **A byte count does not identify
 Apache-2.0 either — in both directions.**
+
+## Pass 183 (2026-12-27) — the ORG-AXIS plane: 🥇🥇🥇 **seventeen foundational repos from named broadcasters and publishers, and the region that supplies the permissive code is the region whose grant files do not say who they belong to**
+
+**Channel.** The ORG axis (`183-P1`), not a capability query. **17 of 23 pre-committed organisations
+resolved**; **602** repositories examined over a top-60-by-stars window each; **5.5 % already held**
+against pass 182's **74.2 %** on ranked queries. Every licence below was **read**; every URL confirmed
+by a `200` taken from the **SECOND** status line, past the agent proxy's `CONNECT` (`181-R1`).
+
+### New foundational rows — licence READ to the byte
+
+| Repo | Licence (bytes, READ) | ★ | Last push | Region | Layer it sits in |
+| --- | --- | --- | --- | --- | --- |
+| [naver/billboard.js](https://github.com/naver/billboard.js) | ✅ **MIT** — 1,123 B, read (`master/LICENSE`) ⚠️ **TWO copyright lines** (*NAVER Corp.* 2017–present **and** *Masayuki Tanaka* 2013) and the title is `The MIT License (MIT)` | 6,032 | 2026-12-22 | APAC | Charting for the data desk: D3-based, SVG **and** Canvas renderers |
+| [guardian/grid](https://github.com/guardian/grid) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE`), **canonical byte count** ⚠️ placeholder UNFILLED | 1,461 | 2026-12-26 | EMEA | **The image management system a national publisher actually runs** — the permissive MAM-adjacent entry this KB has lacked for 183 passes |
+| [bbc/VideoContext](https://github.com/bbc/VideoContext) | ✅ **Apache-2.0** — 11,334 B, read (`develop/LICENSE`), notice *Copyright 2016 BBC* | 1,355 | 2026-12-04 | EMEA | HTML5 + WebGL video composition and rendering graph — the composition layer, in the browser |
+| [bbc/brave](https://github.com/bbc/brave) | ✅ **Apache-2.0** — 11,357 B, read (`master/LICENSE`) ⚠️ placeholder UNFILLED | 693 | 2023-09-01 | EMEA | Basic Real-time AV Editor: preview, mix and route live A/V in the cloud |
+| [voxmedia/autotune](https://github.com/voxmedia/autotune) | ✅ **BSD-3-Clause** — 1,491 B, read (`master/LICENSE`), notice *Copyright (c) 2015, Vox Media, Inc.* | 409 | 2024-04-22 | North America | Platform for **reusable news tools** — the template/embed layer of a digital newsroom |
+| [guardian/coverdrop](https://github.com/guardian/coverdrop) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE.md`), **canonical** ⚠️ placeholder UNFILLED | 345 | 2026-12-14 | EMEA | Source protection: whistleblowing inside a news app, cover traffic and all |
+| [pbs/pycaption](https://github.com/pbs/pycaption) | ✅ **Apache-2.0** — 11,346 B, read (`main/LICENSE`), notice *Copyright 2012-2026 PBS.org* | 272 | 2026-12-03 | North America | **Caption format interchange** — SRT, DFXP/TTML, SAMI, SCC, WebVTT, read and written |
+| [bbc/audio-offset-finder](https://github.com/bbc/audio-offset-finder) | ✅ **Apache-2.0** — 11,358 B, read (`master/COPYING`) ⚠️ placeholder UNFILLED | 241 | 2026-10-02 | EMEA | Finds the offset of one audio file inside another — the sync primitive under dubbing and simulcast QC |
+| [nytimes/nginx-vod-module-docker](https://github.com/nytimes/nginx-vod-module-docker) | ✅ **Apache-2.0** — 11,361 B, read (`master/LICENSE`), notice *Copyright 2017-2019 The New York Times Company* | 169 | 2023-07-04 | North America | Packaging/origin: nginx with Kaltura's VoD module, as a publisher ran it |
+| [bbc/tams](https://github.com/bbc/tams) | ✅ **Apache-2.0** — 11,358 B, read (`main/LICENCE.md`) ⚠️ **British spelling `LICENCE.md`; placeholder UNFILLED** | 126 | 2026-12-21 | EMEA | **Time Addressable Media Store API** — a content-addressed store for time-based media; the closest thing to a permissive MAM *specification* |
+| [bbc/bigscreen-player](https://github.com/bbc/bigscreen-player) | ✅ **Apache-2.0** — 11,357 B, read (`master/LICENSE`), **canonical** ⚠️ placeholder UNFILLED | 110 | 2026-12-19 | EMEA | Playback abstraction for TV devices — the client layer behind iPlayer-class apps |
+| [bbc/audio_waveform-ruby](https://github.com/bbc/audio_waveform-ruby) | ✅ **Apache-2.0** — **10,851 B**, read (`master/COPYING`) ⚠️ **506 B BELOW the published constant; placeholder UNFILLED** | 86 | 2024-03-01 | EMEA | Reads `audiowaveform` peak files — the waveform layer under any audio editor UI |
+| [nytimes/video-captions-api](https://github.com/nytimes/video-captions-api) | ✅ **Apache-2.0** — 11,361 B, read (`main/LICENSE`), notice *Copyright 2017-2019 The New York Times Company* | 62 | 2022-04-22 | North America | Provider-agnostic captioning API across transcription vendors — the abstraction a studio would otherwise build |
+| [guardian/giant](https://github.com/guardian/giant) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE`), **canonical** ⚠️ placeholder UNFILLED | 62 | 2026-12-18 | EMEA | Investigative search over unstructured documents — ingest, OCR, entity extraction, sharing |
+| [pbs/iframe-playlist-generator](https://github.com/pbs/iframe-playlist-generator) | ✅ **Apache-2.0** — 11,323 B, read (`master/LICENSE`) ⚠️ placeholder uses **`{yyyy}` BRACES**, a different template vintage | 60 | 2015-06-16 | North America | HLS I-frame playlists for trick-play — the scrub-bar primitive |
+| [ebu/benchmarkstt](https://github.com/ebu/benchmarkstt) | ✅ **MIT** — **1,043 B**, read (`master/LICENCE.md`), notice *Copyright 2019 EBU* ⚠️ **no `(c)` token and reflowed lines — 14 B BELOW the MIT base constant** | 59 | 2024-04-17 | EMEA | **Speech-to-text benchmarking** from the standards body itself — WER/CER against a reference, reproducibly |
+| [ebu/libear](https://github.com/ebu/libear) | ✅ **Apache-2.0** — 11,357 B, read (`master/LICENSE`), **canonical** ⚠️ placeholder UNFILLED | 40 | 2024-04-10 | EMEA | **ITU-R BS.2127 ADM renderer** — object-based audio, to the recommendation, in C++ |
+
+**Seventeen, against a sealed bar of five.** `183-P4`'s repo clause is cleared for the second
+consecutive pass. 🥇🥇 **And the layer is the one this KB has been missing**: `bbc/tams` + `guardian/grid`
+are a content-addressed media store and a running image-management system, both permissive, both from
+broadcasters — not the small utilities the permissive column has carried for 183 passes.
+
+### 🔴 The finding the rows themselves produce: **a third of Apache-2.0 grant files name NOBODY**
+
+`Trend 879` closed pass 182 by establishing that a holder's region cannot be read from documentation
+language (`168-R7`) or from a legal-form suffix, and concluded: *"what survives is the holder's NAME,
+read in context."* **Measured this pass over the 279 Apache-2.0 bodies in the committed corpus:**
+
+| Apache-2.0 appendix state | bodies | share |
+| --- | --- | --- |
+| `[yyyy] [name of copyright owner]` left UNFILLED | 84 | 30.1 % |
+| `{yyyy} {name of copyright owner}` left UNFILLED (braces vintage) | 5 | 1.8 % |
+| a named holder readable (**upper bound** — the bucket also holds files with no copyright line at all) | 190 | ≤ 68.1 % |
+
+🥇🥇🥇 **`31.9 %` of Apache-2.0 bodies carry no holder, against `0.7 %` of MIT bodies (282 of 284 carry
+a readable copyright line).** And **9 of the 11 EMEA rows above** are in that 31.9 %. ⚠️ **So the one
+regional instrument pass 182 left standing is unavailable on roughly a third of the family that
+EMEA's broadcasters actually ship.** `Trend 891`. **Read the ORG, not the notice, when the family is
+Apache-2.0** — which is exactly the axis `183-P1` was testing.
+
+### Apache-2.0 bytes, a fourth consecutive measurement of `172-R4`
+
+**17 Apache-2.0 bodies, spread 10,851 B – 11,361 B = 510 B.** At the published constant **11,357 B**:
+**8 of 17 (47.1 %)**. Off-constant: `+1` ×3 (`tams`, `audio-offset-finder`, `cicada`), `+4` ×2 (both
+NYT), `−11` (`pycaption`), `−23` (`VideoContext`), `−34` (`iframe-playlist-generator`), **`−506`**
+(`audio_waveform-ruby`). ⚠️ **Better than pass 182's 1-of-5, worse than a constant.** The constant is
+the **mode**, not the value. `Trend 895`.

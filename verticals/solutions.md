@@ -9426,3 +9426,36 @@ that layer is where the margin is.
 `mediacms` AGPL-3.0, `jellyfin` GPL-2.0, `PlayoutAutomation` GPL-2.0. **The permissive entries are the
 small ones** — `Serpent` (MIT, 840★) and the Globo components. **Operate copyleft, ship permissive, and
 sell the measurement** remains the only honest posture on this plane.
+
+## Pass 183 (2026-12-27) — the ORG-AXIS plane: 🥇🥇🥇 **the permissive platform layer this KB has declared missing for 183 passes exists, and it is sitting in broadcasters' own GitHub organisations**
+
+**The standing posture on this plane, from pass 182:** *"The platform layer still has no permissive MAM
+at scale — `nebula` GPL-3.0, `mediacms` AGPL-3.0, `jellyfin` GPL-2.0, `PlayoutAutomation` GPL-2.0; the
+permissive entries are the small ones."* ⚠️ **That was true of what a ranked capability query returns.
+It is not true of what a named organisation holds.**
+
+| Platform | Repo | Licence (bytes, READ) | Region | What it actually is | Where the agentic layer goes |
+| --- | --- | --- | --- | --- | --- |
+| **Time Addressable Media Store** | [bbc/tams](https://github.com/bbc/tams) | ✅ **Apache-2.0** — 11,358 B, read (`main/LICENCE.md`) | EMEA | A **content-addressed store and API for time-based media** — flows, segments, timeranges. The nearest thing to a permissive MAM *specification*, from a public broadcaster | An agent that reasons over *timeranges* instead of files: "find every shot where X appears" becomes a range query, not a scan |
+| **Grid** | [guardian/grid](https://github.com/guardian/grid) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE`) | EMEA | **A running image-management system at a national publisher** — ingest, crop, rights, usage tracking, search | Rights-aware generation: the usage-rights model is already there, so an AI crop/alt-text agent can be gated on it rather than bolted beside it |
+| **Giant** | [guardian/giant](https://github.com/guardian/giant) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE`) | EMEA | Investigative platform over **unstructured** document sets: ingest, OCR, entity extraction, access control | The retrieval tier of a newsroom RAG stack that already has **per-collection permissions** — the part studios usually rebuild badly |
+| **CoverDrop** | [guardian/coverdrop](https://github.com/guardian/coverdrop) | ✅ **Apache-2.0** — 11,357 B, read (`main/LICENSE.md`) | EMEA | **Source protection inside a consumer news app**: cover traffic, so that contacting a journalist is not itself observable | ⚠️ **The one row on this plane where an agent must NOT be added.** Published as a platform because a studio asked for "secure tips" should start here and stop here |
+| **BRAVE** | [bbc/brave](https://github.com/bbc/brave) | ✅ **Apache-2.0** — 11,357 B, read (`master/LICENSE`) | EMEA | Basic Real-time AV Editor — preview, mix and route live A/V server-side | Show-control: an agent that re-routes sources on a cue sheet rather than a human on a vision mixer |
+| **Autotune** | [voxmedia/autotune](https://github.com/voxmedia/autotune) | ✅ **BSD-3-Clause** — 1,491 B, read (`master/LICENSE`), *Vox Media, Inc.* | North America | Platform for **reusable news tools** — templated embeds a desk fills in without a developer | Generation into a TEMPLATE that already has an editorial review step, which is the cheapest provenance control there is |
+
+🥇🥇🥇 **Four of the six are Apache-2.0 from two EMEA public-service and national publishers, and all
+six are permissive.** For 183 passes this KB has told studios to *"operate copyleft, ship permissive,
+and sell the measurement"* on this plane. **On the evidence of this pass that posture is now
+optional**: `tams` + `grid` + `giant` is a store, an image system and a retrieval tier, all Apache-2.0,
+all pushed within the last nine days (`grid` 2026-12-26, `tams` 2026-12-21, `giant` 2026-12-18).
+
+🔴 **What has NOT changed, and should not be read as changed.** None of these is a **playout** or
+**traffic/scheduling** system. `nebula` (GPL-3.0), `PlayoutAutomation` (GPL-2.0) and `xibo-cms`
+(AGPL-3.0, **re-verified this pass by reading the file**) remain the only entries on those two layers,
+and all three are copyleft. **The permissive gap moved from "asset management" to "playout and
+traffic"; it did not close.**
+
+🔴 **And the licence files do not say whose they are.** Nine of the eleven EMEA rows this pass verified
+carry an **unfilled `[yyyy] [name of copyright owner]`** appendix. **A studio that needs to name a
+counterparty — for a contribution agreement, a patent-grant question, or an indemnity — cannot get
+the name from the grant file on this plane.** Get it from the organisation. `Trend 891`.

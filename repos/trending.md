@@ -4,6 +4,75 @@ region: Global
 updated: 2026-12-27
 ---
 
+## 2026-12-27 (pass 183) — 🥇🥇🥇 **the MIT byte screen pass 182 RETIRED is not broken: its residual is a character-vs-byte confusion in the measuring instrument, and 3 of 3 CJK-holder bodies go from 0/3 exact to 3/3 when the holder is counted in bytes**
+
+🥇🥇🥇 **`Pattern 517` was retired on an encoding bug.** Pass 182 scored `MIT = 1,057 B + len(holder)`
+at **26.7 % exact** over its older half and **took nomination 1's stated consequence: the screen is
+retired outright.** Re-measured this pass over **11 scoreable MIT bodies read fresh**:
+
+| holder measured as | exact | rate |
+| --- | --- | --- |
+| **characters** — what `Pattern 517` says, and what pass 182 scored | 4 of 11 | **36.4 %** |
+| **bytes** — the same rule, with the holder counted the way the file is | 7 of 11 | **63.6 %** |
+
+🥇🥇🥇 **Every one of the gain came from a non-ASCII holder, and the fit is exact, not approximate.**
+`江哥是老登啊` is **6 characters and 18 bytes** → the character formula misses by **+12 = 18 − 6**.
+`韩数` is **2 and 6** → misses by **+4 = 6 − 2**. `Kazuki OGIWARA / 荻原 和樹` is **22 and 30** → misses
+by **+8 = 30 − 22**. **Rows with a non-ASCII holder: 3. Character formula exact: 0 of 3. Byte formula
+exact: 3 of 3.** ⚠️ **`178-D1` one level deeper: that rule says read the FILE as bytes. It did. The
+HOLDER was still measured in characters** — and this KB's corpus is heavily CJK, so the defect
+concentrates exactly where the screen was scored.
+
+🥇🥇🥇 **And the four remaining residuals decompose EXACTLY, each to a named cause read off the body:**
+
+| repo | residual | cause, read |
+| --- | --- | --- |
+| `raccy/obs-rtmp-nicolive` | **+10** | title is **`The MIT License (MIT)`** (21 chars) where the base constant assumes `MIT License` (11) — **exactly +10** |
+| `naver/billboard.js` | **+10** | the same title variant; its **second copyright line** (*Masayuki Tanaka* 2013 under *NAVER Corp.*) was already inside the holder span — `Trend 880`'s class, measured again |
+| `buxuku/VideoSubtitleGenerator` | **+1** | a **double space** after the year — `Copyright (c) 2024␣␣Lin Xiaodong`; the normaliser ate it and the file did not |
+| `JefferyHcool/BiliNote` | **+2** | the body contains **literal backslash escapes**: `\"AS IS\"` instead of `"AS IS"`. **The notice was written through a JSON or shell escape and never unescaped** |
+
+**11 of 11 scoreable bodies are therefore fully accounted for** as
+`1,057 B + bytes(holder) + title_delta + whitespace/escape artefacts`. 🔴 **A rule was retired on a
+measurement whose instrument confused characters with bytes.** `Trend 889`, `Trend 890`, and
+`Pattern 544` is the repaired screen.
+
+🥇🥇 **`183-P2` HIT, and the nomination it came from was VACUOUS — which the pre-seal proved before
+using it.** Pass 182 asked for *≥ 4 matcher strings absent from ≥ 10 % of the 721 committed bodies*.
+**15 of 15 clear that bar and 13 of 15 clear its majority bar**, because *a licence-family matcher must
+be absent from every body not of that family*: `AFFERO` is absent from **97.9 %** of the corpus, and
+that is arithmetic. Re-specified against each string's **own in-family population** (membership decided
+by the committed title classifier, never by the string under test), over **828** committed bodies:
+
+| string | claims to cover | in-family n | absent | absent % |
+| --- | --- | --- | --- | --- |
+| `ISC License` | ISC | 7 | **5** | **71.4 %** |
+| `MIT License` (as a TITLE) | MIT | 284 | **101** | **35.6 %** |
+| `LESSER` | LGPL | 7 | 1 | 14.3 % |
+| `Copyright (c) ` | MIT | 284 | 38 | 13.4 % |
+| `GNU GENERAL PUBLIC LICENSE` | GPL | 40 | 4 | **10.0 %, and ALL FOUR are case** |
+| `to deal in the Software without restriction` | MIT | 284 | 3 | 1.1 % |
+| `Permission is hereby granted` | MIT | 284 | **0** | 0.0 % |
+| `Apache License` | Apache | 279 | **0** | 0.0 % |
+
+🥇🥇 **The matcher that DEFINES a family fails on a majority of that family: `ISC License` is absent
+from 5 of 7 ISC bodies.** They carry the ISC grant and no title line at all. 🥇🥇 **`MIT License` as a
+title is absent from 101 of 284 MIT bodies** — pass 181's TITLELESS-GRANT plane, now quantified
+in-family at **35.6 %**. 🥇 **`GNU GENERAL PUBLIC LICENSE`'s entire 10.0 % absence is a CASE
+artefact**: case-folding recovers **4 of 4**. `48-L3` reproduces **inside this KB's own family test**.
+
+🔴 **A defect over an EMPTY population: this KB has committed ZERO Unlicense bodies in 828.** Pass 181
+found the committed classifier spells the Unlicense `unrestricted` where the licence says
+`unencumbered`; **the broken pattern is still shipped in `p180-frozen-oracle/family.py` two passes
+later**, and it cannot be scored either way, because no body it claims to cover has ever been
+committed. ⚠️ **A dead matcher over an empty population looks exactly like a working one.**
+`Trend 894`.
+
+✅ **Control, printed (`168-R1`):** the corrected `unencumbered` pattern and the shipped `unrestricted`
+pattern both return **0** over the 31 bodies read this pass — agreement, over a population where
+neither can fire. **That agreement is worth nothing and is published as worth nothing.**
+
+
 ## 2026-12-27 (pass 182) — 🥇🥇🥇 **the number "11" this KB published was never a count of empty rows, and the search channel is saturated: 93.8 % of the ranked batch was already held**
 
 🥇🥇🥇 **`Trend 878`'s figure was the gate's TOTAL, read as one of its rules.** Pass 181 published

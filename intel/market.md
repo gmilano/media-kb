@@ -36928,3 +36928,170 @@ is its only permitted substitute — and on this pass's three new rows the subst
 4. **Nomination for `183`: the ORG axis, across all four regions.** One organisation out-yielded seven
    ranked capability queries **6 to 3** this pass. That is a method, not an anecdote, and it has never
    been run deliberately.
+
+---
+
+## Opportunities by region — pass 183 (2026-12-27): the ORG-AXIS plane, **where the region that supplies the permissive code turns out to be the region whose grant files name nobody**
+
+> † Every regulatory claim below is from **secondary press, a law-firm digest or an association
+> position paper**, not from primary articulated text, and is marked accordingly (`Trend 757`).
+> `WebFetch` is unavailable (**43rd pass**), so no statute, decree, directive or guideline was read in
+> the original this pass. ⚠️ **Do not quote a section number from this KB.**
+
+### North America
+
+- **Adoption is described as past the question and short of the value.** † Akamai's *State of AI in
+  Media 2026* frames adoption as no longer the question, with AI's value to the media business
+  **largely unproven** and its long-term costs uncertain; † Forrester describes North American M&E
+  firms as *bullish on genAI but bogged down in early experimentation*. ⚠️ **Two vendor-adjacent
+  reports agreeing is not a measurement.**
+- **Regulation remains state-level, and the guild contracts are doing the enforceable work.**
+  † Chambers' 2026 USA practice guide describes the federal picture as unanswered questions on
+  **ownership, consent and compensation**, with emerging protections against unauthorised voice
+  cloning; the **WGA / SAG-AFTRA / DGA** agreements remain the instruments with teeth. ⚠️ **Not read
+  in the original.**
+- 🔴 **The gap, stated because silence looks like coverage.** No FCC rule text and no state statute
+  text was reached. **The region's primary channel was not probed — only secondary outlooks were.**
+  This is a probe gap, not an absence of regulation. **Fourth consecutive pass with the same gap.**
+- 🥇🥇 **What IS newly measured: North America's publishers ship real newsroom infrastructure, and
+  none of this KB's 3,397 catalogued owners was one of them.** The pre-seal recorded **zero** of the
+  six pre-committed North American organisations as already represented. The axis then returned
+  **`nytimes` (95 repos), `voxmedia` (87), `pbs` (43)** and, from them, **five Apache-2.0 / BSD-3-Clause
+  rows read to the byte**: `pbs/pycaption` (caption-format interchange), `nytimes/video-captions-api`
+  (provider-agnostic captioning), `pbs/iframe-playlist-generator` (HLS trick-play),
+  `nytimes/nginx-vod-module-docker` (origin/packaging), `voxmedia/autotune` (reusable news tools).
+  ⚠️ **`nprorg` and `cbcradiocanada` returned HTTP 422 — no org under that name, which is not the same
+  as publishing nothing** (`168-R5`).
+- **Opportunity.** The region's permissive code is concentrated in **captioning and packaging** — the
+  two layers where a disclosure obligation, whenever one lands, will be *mechanically* enforceable.
+  🥇 **`pycaption` + `video-captions-api` is a conformance product, not a feature**: a studio can
+  evidence what was captioned, by which vendor, in which format, without touching a copyleft file.
+
+### EMEA
+
+- **Adoption is broad and uneven, and the broadcasters are rewriting technology strategy around it.**
+  † The European Commission's *AI in the European Media Industry Outlook* finds uptake **uneven across
+  the audiovisual sector**; † the DPP's *European Media Trends 2026* reports AI as the **dominant
+  driver** of technological change, with a majority of European broadcasters and suppliers rethinking
+  core technology strategy and **a growing appetite for digital sovereignty**.
+- **The commercial broadcasters are arguing against the labelling duty, in writing.** † The ACT issue
+  paper *AI Principles for Broadcasters* (June 2026) argues restrictions on AI use by audiovisual
+  media services must be **proportionate** and account for interference with **editorial and artistic
+  freedom**, objecting specifically to **blanket mandatory labelling of genAI content under the AI
+  Act**. ⚠️ **Position paper, not law.** † Separately, one year into the **European Media Freedom Act**,
+  public service broadcasters are reported to remain under *severe pressure*.
+- † **MENA, inside this region's bucket:** Deloitte reports **96 % AI adoption** across media and
+  telecommunications — among the highest of any industry — and media AI spending reaching **USD 520 m
+  in 2026**, with adoption spanning **75 % (UAE) to 35 % (Lebanon)**. ⚠️ **Self-reported adoption.**
+- 🥇🥇🥇 **And EMEA supplies the code, a third consecutive pass.** `bbc` (592 repos), `guardian`
+  (1,947), `ebu` (109), `francetv` (54) resolved; **11 permissive rows were read to the byte**,
+  including **`bbc/tams`** (Time Addressable Media Store — a content-addressed media store API),
+  **`guardian/grid`** (a running image-management system), **`guardian/giant`** (investigative search
+  over unstructured documents), **`ebu/libear`** (ITU-R **BS.2127** ADM renderer) and
+  **`ebu/benchmarkstt`** (speech-to-text benchmarking from the standards body). ⚠️ **`yle` returned
+  HTTP 422; `zdf` resolved with 1 repository and nothing permissive.**
+- 🔴 **The objection this region raises against this KB's own method.** **9 of the 11 EMEA rows carry an
+  unfilled `[yyyy] [name of copyright owner]` appendix** — the grant file names **nobody**. Pass 182
+  concluded that the holder's NAME read in context is the one regional signal that survives. **On the
+  family EMEA's broadcasters actually ship, it is absent 31.9 % of the time** (89 of 279 Apache-2.0
+  bodies, corpus-wide). `Trend 891`.
+- **Opportunity.** 🥇 **`tams` is the asset this plane has been missing**: a permissive, specified,
+  content-addressed store for time-based media, from a public broadcaster, pushed 2026-12-21. Wire
+  `grid` beside it for stills and rights, `giant` for documents, and the result is a newsroom
+  substrate under Apache-2.0 — **a sovereignty story told in licences rather than in slides**, which is
+  exactly what the DPP report says the region is buying. `Pattern 541`.
+
+### APAC
+
+- **The public broadcasters are the ones moving, and Korea has the binding instrument.** † The ABU
+  reports broadcasters in **Japan and South Korea** advancing **AI-assisted production and real-time
+  localisation**, with public broadcasters in **Australia and Singapore** testing AI for newsroom
+  workflows, archiving and verification. † South Korea's **AI Framework Act (AI Basic Act)** took
+  effect **22 January 2026** (Latham & Watkins), grouped with Vietnam as a binding, risk-based regime;
+  † Korean policymakers are considering an **"AI-generated" label requirement for broadcast content**
+  (KOCCA, Korean-language source). † Japan's instrument is described as a **framework law** setting
+  national AI policy structure, not a conduct rule.
+- † **Production numbers:** Fuji TV is reported to have stood up a **generative-AI sandbox studio** in
+  Tokyo for live-action drama, with some production steps cutting workload **70–80 %** (KOCCA).
+  † Korea's regulator and KOBACO surveyed **101** broadcast and media operators in 2026, finding
+  strong activity in **production and planning** and weak activity in **distribution and analytics**.
+  ⚠️ **Headline-level only; the findings are unverified.**
+- 🥇🥇🥇 **`183-P3` ran the native-term probe this region has been owed for 43 passes — and the probe
+  does not localise.** `字幕` (10,724), `放送` (1,124), `生成AI` (25,962), `報道` (302) all return > 0,
+  but **`字幕` and `放送` are Han orthography shared with Chinese**, and GitHub's corpus answers them in
+  **simplified Chinese**. **The only token that localised was the rarest**, `報道`. ⚠️ **Genuinely
+  Japanese permissive repositories new to this KB: exactly 2** — `kaz-ogiwara/covid19` (MHLW
+  **報道発表資料** visualisations) and `raccy/obs-rtmp-nicolive` (**ニコニコ生放送** OBS plugin, last
+  pushed 2017). **`nhk` resolved with 2 repositories and nothing permissive.**
+- 🔴 **So the honest statement for Japan, which this KB can now make for the first time:** the gap is
+  **partly** in the probe — a Han-script token measures the Sinosphere, not Japan — and **partly real**:
+  the world's third-largest media market returns **two** permissive, media-relevant repositories new
+  to this KB, one of them nine years stale. **Both halves are published.** `3052-G4`'s media analogue
+  is **half-closed**, not closed.
+- 🥇 **What the axis DID return from APAC:** `naver` (277 repos) and `rakuten` (16) and `SBSdev` (39)
+  resolved, yielding **`naver/billboard.js`** — ⚠️ whose notice carries **two copyright lines**, *NAVER
+  Corp.* (2017–present) over *Masayuki Tanaka* (2013). **A Korean corporate holder sitting on top of a
+  Japanese individual one, in one file.** `180-R8`'s class, from the other side: the newest holder is
+  not the only one.
+- **Opportunity.** Korea has the **statute**, Japan has the **production budget**, and the open source
+  in both languages is **subtitling**. 🥇 **A localisation-conformance engagement is the only one this
+  region's evidence supports**: Korea's labelling proposal plus real-time localisation plus
+  `benchmarkstt`-style measurement of the output. **Do not sell a Japanese open source story; there
+  isn't one yet.**
+
+### LATAM
+
+- **The region's AI story is still told by broadcasters' vendor deals, not by its code.** † TV Azteca
+  signed a two-year deal with **WSC Sports** for AI sports-content tooling; † **Camb.ai** supplied live
+  Spanish-language AI translation for NASCAR radio in Mexico City, reported as a first for the Motor
+  Racing Network; † an Iberoamerican public-television association names **Mexico, Brazil, Colombia,
+  Peru and Chile** as leaders in public-TV AI adoption. ⚠️ **Trade-press sourcing throughout.**
+- † **Brazil is rebuilding the transmission layer, not just the AI layer.** Broadcasters are preparing
+  for **DTV+ / TV 3.0**, described as a move to a more interactive and personalised television
+  ecosystem. † **Mexico:** a proposed **Film & Audiovisual Law** carrying a **10 % quota**, streaming
+  visibility rules and **AI labour protections** is reported, ⚠️ **status unconfirmed — only the
+  headline and summary were reachable, and this KB does not know whether it passed.**
+- 🔴 **The gap, stated: no Brazilian or Mexican rule applying specifically to broadcasters was found,
+  and no current status for the Mexican bill.** Carried from pass 182, unpaid.
+- 🥇🥇 **The LATAM org axis reproduces pass 182's finding and bounds it.** `globocom` resolved with
+  **268** repositories and **46 permissive rows new to this KB** — the single highest yield of the 17
+  resolved organisations, confirming that pass 182's `org:globocom` harvest was not exhausted.
+  **But it does not generalise within the region:** `estadao` returned **25 repos / 1 new permissive**,
+  `lanacion` **1 repo / 0**, `elpais` **0 non-fork**, and **`grupoabril` and `caracoltv` both returned
+  HTTP 422** — ⚠️ **no org under that name, printed and not counted as zero** (`168-R5`).
+- 🥇🥇🥇 **So the correction to pass 182 is specific: `org:globocom` IS a property of Globo, and the ORG
+  AXIS is a property of the method — and the two are separable.** The axis cleared its bar **15.1×**
+  across four regions; **within LATAM it cleared it in one organisation out of six.** `Trend 887`.
+- **Opportunity.** Unchanged in substance and now better bounded: Globo's stack is the content model
+  (`megadraft`), its renderers (`react-native-draftjs-render`) and the delivery parser (`m3u8`), all
+  MIT, from a holder in the region. 🥇 **What pass 183 adds is that there is no second Globo** — a LATAM
+  engagement starts from Globo's code or from EMEA's, and saying otherwise would be padding.
+
+---
+
+## Pass 183 (2026-12-27) — cross-region reading: **the axis was right about the method and wrong about the region, and the grant file has stopped answering the only question it was still being asked**
+
+1. **All four regions were placed by a PROBED denominator this pass, which has not happened before.**
+   Every region's organisation list was **frozen before the first search**, every 422 is printed by
+   name, and the permissive counts are stated over the **602 repositories examined**, not over the
+   **3,557** the resolved orgs hold. `172-D2` honoured in all four directions.
+2. 🥇🥇🥇 **The regional instrument chain is now three deep and all three links are dead.** Pass 181
+   retired **documentation language** as a statement about the owner's region (`168-R7`). Pass 182
+   retired the **legal-form suffix** (`Trend 879`: `S.A.` is 2-of-3 EMEA, and Brazil writes `S/A`).
+   This pass retires **writing system** (`Trend 888`: Han script measures the Sinosphere, not Japan)
+   **and undercuts the replacement pass 182 crowned** — the holder's NAME is **absent from 31.9 % of
+   Apache-2.0 bodies**, the family EMEA's broadcasters ship (`Trend 891`). ⚠️ **What is left is the
+   ORGANISATION, which is the axis this pass was testing for an unrelated reason.**
+3. 🥇🥇 **The division of labour held and sharpened.** **EMEA supplies the code and the objection**
+   (11 permissive rows read; the ACT paper arguing against the labelling duty). **APAC supplies the
+   statute and the production number** (Korea's AI Framework Act in force 22 Jan 2026; Fuji TV's
+   70–80 %). **LATAM supplies the transmission-layer rebuild** (DTV+ / TV 3.0) **and exactly one
+   organisation's code.** **North America supplies the adoption claim and, a fourth consecutive pass,
+   no primary text.**
+4. 🔴 **The region that is best served by this pass is EMEA, and that is a fact about THIS KB's reach,
+   not about the industry.** Of 30 repositories verified by reading the file, **11 are EMEA, 5 North
+   America, 14 APAC, 0 LATAM**. A LATAM engagement still starts from pass 182's Globo rows.
+5. **Nomination for `184`: run the ORG axis at the ROSTER, not at a guess.** This pass hand-picked 23
+   organisation names and **6 of them did not exist**. The EBU, ABU and NABA publish member lists.
+   **A 26 % guess rate is the cost of not reading the roster**, and it is the cheapest thing on this
+   board to fix.
